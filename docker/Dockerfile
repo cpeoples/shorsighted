@@ -1,6 +1,6 @@
 # OpenSSL 3.5+ s_server images for the @pytest.mark.docker SSD-KEX tests.
-# Alpine 3.22 ships OpenSSL 3.5.x, which negotiates X25519MLKEM768.
-FROM alpine:3.22
+# Alpine 3.24 ships OpenSSL 3.5.x, which negotiates X25519MLKEM768.
+FROM alpine:3.24
 
 RUN apk add --no-cache openssl \
  && openssl version \
