@@ -335,7 +335,7 @@ BADGE_COLORS = (
     (40, "yellow"),
     (20, "orange"),
 )
-# Page colors for the badge steps, on the HTML report's green-to-red scale.
+# Hex values for the badge colors, used by the page gauge.
 GAUGE_HEX = {
     "brightgreen": "#1f9d55",
     "green": "#6cae2f",
@@ -347,7 +347,7 @@ GAUGE_HEX = {
 
 
 def share_color(pct: int) -> str:
-    """Badge color for a post-quantum share; the page gauge uses the same step."""
+    """Badge color for a post-quantum share."""
     return next((c for floor, c in BADGE_COLORS if pct >= floor), "red")
 
 
@@ -356,7 +356,7 @@ def pct(n: int, total: int) -> int:
 
 
 def rw_bar(parts: list[tuple[str, int, str]], *, legend: bool = True, thin: bool = False) -> str:
-    """Stacked bar like the HTML report's: (label, count, css class suffix)."""
+    """Stacked bar from (label, count, css class suffix) segments."""
     total = sum(n for _, n, _ in parts) or 1
     spans = "".join(
         f'<span class="rw-c-{cls}" style="width:{100 * n / total:.2f}%" '
@@ -426,6 +426,9 @@ def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> s
     return f'<div class="rw-cards">{html_cards}</div><div class="rw-cards rw-cards-2">{bars}</div>'
 
 
+BADGE_FILE = HUGO_DIR / "static" / "badges" / "realworld.json"
+
+
 def write_realworld_badge(pq: int, measured: int) -> None:
     """shields.io endpoint JSON for the README's Real-world badge."""
     pct = round(100 * pq / measured) if measured else 0
@@ -438,9 +441,8 @@ def write_realworld_badge(pq: int, measured: int) -> None:
         "labelColor": "#1b1640",
         "logoSvg": BADGE_LOGO,
     }
-    out = HUGO_DIR / "static" / "badges" / "realworld.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(badge) + "\n", encoding="utf-8")
+    BADGE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    BADGE_FILE.write_text(json.dumps(badge) + "\n", encoding="utf-8")
 
 
 def gen_realworld() -> None:
@@ -543,7 +545,7 @@ def gen_realworld() -> None:
         "|---|---|---|---|---|---|---|---|",
     ]
 
-    # Best post-quantum share first, so the table reads leaders to laggards.
+    # Highest post-quantum share first.
     def pq_share(items: list[dict]) -> float:
         ok = [r for r in items if r["result"] in ("agree", "disagree")]
         return sum(r["kex"] == "pq_hybrid" for r in ok) / len(ok) if ok else -1
@@ -770,8 +772,7 @@ def rw_table(rows: list[dict]) -> str:
     for r in rows:
         kind, label = KEX_LABEL.get(r["kex"], ("info", r["kex"]))
         if r["grade"] == "A":
-            # An A has nothing above info (older summaries still list info
-            # rules), and a dash reads better than a blank, missing-looking cell.
+            # Older summaries still list info rules for an A; show a dash instead.
             rules = (
                 '<span class="rw-none" title="No findings above info, so nothing '
                 'lowers this grade">—</span>'

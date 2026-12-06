@@ -309,6 +309,43 @@ food_delivery:
   - {target: opentable.com, why: "reservations"}
   - {target: yelp.com, why: "reviews"}
 
+grocery:
+  - {target: kroger.com, why: "US"}
+  - {target: albertsons.com, why: "US"}
+  - {target: safeway.com, why: "US"}
+  - {target: publix.com, why: "US"}
+  - {target: wholefoodsmarket.com, why: "US, Amazon"}
+  - {target: traderjoes.com, why: "US"}
+  - {target: aldi.us, why: "US"}
+  - {target: heb.com, why: "US"}
+  - {target: wegmans.com, why: "US"}
+  - {target: meijer.com, why: "US"}
+  - {target: shipt.com, why: "US, delivery"}
+  - {target: gopuff.com, why: "US, delivery"}
+  - {target: hellofresh.com, why: "meal kits"}
+  - {target: lidl.com, why: "Europe"}
+  - {target: sainsburys.co.uk, why: "UK"}
+  - {target: asda.com, why: "UK"}
+  - {target: carrefour.fr, why: "France"}
+  - {target: rewe.de, why: "Germany"}
+  - {target: woolworths.com.au, why: "Australia"}
+  - {target: loblaws.ca, why: "Canada"}
+
+restaurants:
+  - {target: subway.com, why: "fast food"}
+  - {target: bk.com, why: "fast food"}
+  - {target: wendys.com, why: "fast food"}
+  - {target: tacobell.com, why: "fast food"}
+  - {target: kfc.com, why: "fast food"}
+  - {target: pizzahut.com, why: "pizza"}
+  - {target: papajohns.com, why: "pizza"}
+  - {target: dunkindonuts.com, why: "coffee"}
+  - {target: wingstop.com, why: "fast casual"}
+  - {target: olivegarden.com, why: "casual dining"}
+  - {target: dennys.com, why: "casual dining"}
+  - {target: resy.com, why: "reservations"}
+  - {target: toasttab.com, why: "restaurant POS"}
+
 video:
   - {target: youtube.com, why: "Google video"}
   - {target: hulu.com, why: "subscription"}
@@ -435,6 +472,26 @@ travel:
   - {target: amtrak.com, why: "US rail"}
   - {target: trainline.com, why: "EU rail"}
   - {target: flightaware.com, why: "flight tracking"}
+  - {target: accor.com, why: "hotels"}
+  - {target: wyndhamhotels.com, why: "hotels"}
+  - {target: choicehotels.com, why: "hotels"}
+  - {target: bestwestern.com, why: "hotels"}
+  - {target: fourseasons.com, why: "hotels"}
+  - {target: radissonhotels.com, why: "hotels"}
+  - {target: hotels.com, why: "booking"}
+  - {target: carnival.com, why: "cruise"}
+  - {target: royalcaribbean.com, why: "cruise"}
+  - {target: ncl.com, why: "cruise"}
+  - {target: avis.com, why: "car rental"}
+  - {target: eurostar.com, why: "rail"}
+  - {target: sncf-connect.com, why: "rail, France"}
+  - {target: bahn.de, why: "rail, Germany"}
+  - {target: turkishairlines.com, why: "airline"}
+  - {target: klm.com, why: "airline"}
+  - {target: cathaypacific.com, why: "airline"}
+  - {target: latamairlines.com, why: "airline"}
+  - {target: nps.gov, why: "US national parks"}
+  - {target: recreation.gov, why: "US park reservations"}
 
 productivity:
   - {target: zoom.us, why: "video"}
@@ -1096,7 +1153,6 @@ messaging_webhooks:
   - {target: events.pagerduty.com, why: "PagerDuty Events API"}
 
 security:
-  # Vendors that sell or advise on security, including PQ readiness.
   # endpoint, XDR, firewall and SASE
   - {target: crowdstrike.com, why: "EDR"}
   - {target: sentinelone.com, why: "EDR"}
@@ -1193,7 +1249,7 @@ security:
   - {target: quantinuum.com, why: "quantum computing"}
   - {target: qrypt.com, why: "quantum-safe keys"}
   - {target: quantumxchange.com, why: "quantum-safe networking"}
-  # more endpoint, network and email security
+  # endpoint, network and email security
   - {target: trellix.com, why: "endpoint"}
   - {target: gendigital.com, why: "Norton, Avast parent"}
   - {target: avira.com, why: "antivirus"}
@@ -1238,7 +1294,7 @@ security:
   - {target: enisa.europa.eu, why: "EU cybersecurity agency"}
 
 top_sites:
-  # Most-visited sites not covered by another category.
+  # high-traffic sites not in another category
   - {target: bing.com, why: "Microsoft search"}
   - {target: msn.com, why: "Microsoft portal"}
   - {target: live.com, why: "Microsoft accounts and Outlook"}
