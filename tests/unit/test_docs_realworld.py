@@ -13,6 +13,13 @@ import pytest
 SCRIPT = Path(__file__).resolve().parents[2] / ".hugo" / "scripts" / "build_docs.py"
 
 
+def _page(tmp_path: Path) -> str:
+    """The real-world page plus its separately served table."""
+    page = (tmp_path / "content" / "realworld.md").read_text()
+    table = tmp_path / "data" / "realworld-table.html"
+    return page + (table.read_text() if table.exists() else "")
+
+
 @pytest.fixture
 def build_docs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> ModuleType:
     spec = importlib.util.spec_from_file_location("build_docs", SCRIPT)
@@ -22,6 +29,7 @@ def build_docs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> ModuleType:
     monkeypatch.setattr(mod, "DOCS", tmp_path / "docs")
     monkeypatch.setattr(mod, "CONTENT", tmp_path / "content")
     monkeypatch.setattr(mod, "BADGE_FILE", tmp_path / "badges" / "realworld.json")
+    monkeypatch.setattr(mod, "TABLE_FILE", tmp_path / "data" / "realworld-table.html")
     (tmp_path / "docs").mkdir()
     return mod
 
@@ -52,7 +60,7 @@ def test_remote_text_is_escaped(build_docs: ModuleType, tmp_path: Path) -> None:
     data = _summary(result="disagree", notes=[hostile], group=hostile, why=hostile)
     (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
     build_docs.gen_realworld()
-    page = (tmp_path / "content" / "realworld.md").read_text()
+    page = _page(tmp_path)
     assert "<img" not in page
     assert "&lt;img src=x onerror=&quot;alert(1)&quot;&gt;&#124;" in page
 
@@ -63,14 +71,14 @@ def test_intercepted_targets_are_not_counted(build_docs: ModuleType, tmp_path: P
     data["totals"].update(targets=2, intercepted=1)
     (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
     build_docs.gen_realworld()
-    page = (tmp_path / "content" / "realworld.md").read_text()
+    page = _page(tmp_path)
     assert "1 of 1 measured endpoints negotiated post-quantum" in page
     assert "**1 targets were not measured**" in page
     assert '>web</a> | 2 | 1 (100%) | <span class="rw-bar rw-bar-thin">' in page
     assert "</span> | 0 | 0 | 1 | 0 |" in page
     # Dashboard counts measured endpoints only.
     assert 'aria-label="100% post-quantum"' in page
-    assert "--c:#1f9d55" in page  # same step as the badge: brightgreen
+    assert "--c:#1f9d55" in page  # 100%: grade A green
     assert "1<small> / 1</small>" in page
     assert "1 measured, 1 not" in page
 
@@ -85,16 +93,19 @@ def test_committed_summary_renders(build_docs: ModuleType, tmp_path: Path) -> No
     data = json.loads(committed.read_text())
     (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
     build_docs.gen_realworld()
-    page = (tmp_path / "content" / "realworld.md").read_text()
+    page = _page(tmp_path)
     assert f"**{data['totals']['targets']} targets**" in page
     assert page.count("<tr data-cat=") == len(data["targets"])
+    main = (tmp_path / "content" / "realworld.md").read_text()
+    assert "<tr data-cat=" not in main
+    assert 'data-src="/data/realworld-table.html?v=' in main
 
 
 def test_grade_rules_link_to_catalog(build_docs: ModuleType, tmp_path: Path) -> None:
     data = _summary(grade="C", grade_rules=["tls.legacy-enabled"])
     (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
     build_docs.gen_realworld()
-    page = (tmp_path / "content" / "realworld.md").read_text()
+    page = _page(tmp_path)
     assert '<a class="rw-rule" href="/rules/#tls-legacy-enabled">tls.legacy-enabled</a>' in page
     assert '<td data-sort="C"><span class="chip chip-grade-C">C</span></td>' in page
 
@@ -119,7 +130,7 @@ def test_grade_a_lists_no_driving_rules(build_docs: ModuleType, tmp_path: Path) 
     data = _summary(grade="A", grade_rules=["chain.quantum-vulnerable-auth"])
     (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
     build_docs.gen_realworld()
-    page = (tmp_path / "content" / "realworld.md").read_text()
+    page = _page(tmp_path)
     assert 'href="/rules/#chain-quantum-vulnerable-auth"' not in page
 
 
@@ -129,3 +140,26 @@ def test_overview_hero_replaces_whole_picture_block(build_docs: ModuleType, tmp_
     assert "{{< brandhero >}}" in page
     assert "<picture>" not in page
     assert '<p align="center">' not in page  # would nest the shortcode's <p>
+
+
+@pytest.mark.parametrize(
+    ("pct", "color"),
+    [
+        (100, "#1f9d55"),
+        (90, "#1f9d55"),
+        (89, "#6cae2f"),
+        (80, "#6cae2f"),
+        (70, "#d4a20b"),
+        (69, "#d0312d"),
+        (0, "#d0312d"),
+    ],
+)
+def test_share_color_uses_grade_cutoffs(build_docs: ModuleType, pct: int, color: str) -> None:
+    assert build_docs.share_color(pct) == color
+
+
+def test_badge_matches_gauge(build_docs: ModuleType, tmp_path: Path) -> None:
+    build_docs.write_realworld_badge(69, 100)
+    badge = json.loads((tmp_path / "badges" / "realworld.json").read_text())
+    assert badge["message"] == "69/100 (69%)"
+    assert badge["color"] == "#d0312d"
