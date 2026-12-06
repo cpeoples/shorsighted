@@ -35,6 +35,9 @@ home = ["HTML", "RSS"]
   # No copy button on every inline `code` (table cells, rule ids, hostnames);
   # fenced code blocks keep theirs.
   disableInlineCopyToClipBoard = true
+  # Served from a web server only, so links and the sitemap use /page/, not
+  # /page/index.html (one URL per page for search engines).
+  disableExplicitIndexURLs = true
 
   [params.author]
     name = "ShorSighted contributors"

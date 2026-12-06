@@ -2,6 +2,8 @@
   Custom header: favicon, the brand-color CSS override, and SEO/social
   metadata.
 */ -}}
+<link rel="canonical" href="{{ .Permalink }}" />
+<meta name="google-site-verification" content="ZwtXu4I3Awbxnd1dDpGjRBlCxxOHHW5Eplsw6rG8ujs" />
 <link rel="icon" href="{{ "images/favicon.svg" | relURL }}" type="image/svg+xml" />
 
 {{- /* Content hash in the URL so browsers drop a cached copy after a deploy. */}}
