@@ -69,6 +69,7 @@ def test_intercepted_targets_are_not_counted(build_docs: ModuleType, tmp_path: P
     assert "</span> | 0 | 0 | 1 | 0 |" in page
     # Dashboard counts measured endpoints only.
     assert 'aria-label="100% post-quantum"' in page
+    assert "--c:#1f9d55" in page  # same step as the badge: brightgreen
     assert "1<small> / 1</small>" in page
     assert "1 measured, 1 not" in page
 
