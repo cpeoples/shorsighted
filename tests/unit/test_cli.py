@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -66,7 +67,8 @@ def test_version_and_help() -> None:
     from shorsighted import __version__
 
     assert f"shorsighted {__version__}" in invoke("--version").output
-    out = invoke("scan", "url", "--help").output
+    # Rich colours help under CI (FORCE_COLOR / GITHUB_ACTIONS), splitting option names.
+    out = re.sub(r"\x1b\[[0-9;]*m", "", invoke("scan", "url", "--help").output)
     assert "--fail-on" in out and "--ports" in out
 
 

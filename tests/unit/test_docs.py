@@ -14,7 +14,7 @@ DOCS = Path(__file__).parents[2] / "docs"
 
 
 def test_report_schema_is_current() -> None:
-    on_disk = json.loads((DOCS / "report.schema.json").read_text())
+    on_disk = json.loads((DOCS / "report.schema.json").read_text(encoding="utf-8"))
     current = Report.model_json_schema()
     on_disk.pop("$schema", None)
     on_disk.pop("$id", None)
@@ -24,7 +24,7 @@ def test_report_schema_is_current() -> None:
 def test_report_validates_against_schema() -> None:
     import datetime as dt
 
-    schema = json.loads((DOCS / "report.schema.json").read_text())
+    schema = json.loads((DOCS / "report.schema.json").read_text(encoding="utf-8"))
     report = Report(tool_version="0", generated_at=dt.datetime(2026, 12, 5, tzinfo=dt.UTC))
     jsonschema.validate(json.loads(report.model_dump_json()), schema)
 
@@ -44,7 +44,7 @@ def test_check_pages_are_current() -> None:
     gen = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gen)
     for cid in all_checks():
-        page = (DOCS / "checks" / f"{cid}.md").read_text()
+        page = (DOCS / "checks" / f"{cid}.md").read_text(encoding="utf-8")
         assert page == gen.check_page(cid), f"{cid}: regenerate with python scripts/gen_docs.py"
         assert "```" not in page, f"{cid}: check pages render as Markdown, not a code block"
 
@@ -70,6 +70,6 @@ def test_cli_reference_is_current(tmp_path: Path) -> None:
         check=True,
         capture_output=True,
     )
-    assert out.read_text() == (DOCS / "cli.md").read_text(), (
+    assert out.read_text(encoding="utf-8") == (DOCS / "cli.md").read_text(encoding="utf-8"), (
         "regenerate: python -m typer shorsighted.cli utils docs --name shorsighted --output docs/cli.md"
     )

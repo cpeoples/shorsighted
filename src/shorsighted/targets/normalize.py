@@ -59,9 +59,14 @@ def normalize_host(host: str) -> str:
     if not host:
         raise NormalizeError("empty host")
     try:
-        return str(ipaddress.ip_address(host.split("%", 1)[0]))
+        ip = ipaddress.ip_address(host.split("%", 1)[0])
     except ValueError:
         pass
+    else:
+        # Python < 3.13 prints IPv4-mapped addresses as hex (::ffff:c000:201).
+        if isinstance(ip, ipaddress.IPv6Address) and ip.ipv4_mapped:
+            return f"::ffff:{ip.ipv4_mapped}"
+        return str(ip)
     if _LEGACY_IPV4_RE.match(host):
         # Connect calls read these as IPv4, so treat them as the address they mean.
         return str(_legacy_ipv4(host))
