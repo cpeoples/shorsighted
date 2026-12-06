@@ -50,13 +50,28 @@
   });
   q.addEventListener("input", filter);
   cat.addEventListener("change", filter);
+  // Clear button: shown only while there is text; Escape clears too.
+  var clear = document.getElementById("rw-q-clear");
+  function syncClear() { clear.hidden = !q.value; }
+  clear.addEventListener("click", function () {
+    q.value = "";
+    syncClear();
+    filter();
+    q.focus();
+  });
+  q.addEventListener("input", syncClear);
+  q.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && q.value) clear.click();
+  });
   // Category names in the summary table jump here pre-filtered.
   document.querySelectorAll("[data-rw-cat]").forEach(function (a) {
     a.addEventListener("click", function () {
       cat.value = a.getAttribute("data-rw-cat");
       q.value = "";
+      syncClear();
       filter();
     });
   });
+  syncClear();
   filter();
 })();
