@@ -190,7 +190,7 @@ class FakeTlsServer:
                 writer.write(out)
                 await writer.drain()
         except (asyncio.IncompleteReadError, ConnectionError, TimeoutError):
-            pass
+            pass  # the client under test may hang up first
         finally:
             writer.close()
             with contextlib.suppress(Exception):

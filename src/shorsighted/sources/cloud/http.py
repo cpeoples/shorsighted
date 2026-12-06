@@ -202,5 +202,5 @@ def _error(status: int, body: bytes, url: str) -> CloudApiError:
             code = str(err.get("code") or err.get("status") or "")
             message = str(err.get("message") or message)
     except (ValueError, AttributeError):
-        pass
+        pass  # not a JSON error body; keep the HTTP status message
     return CloudApiError(status, code, message, url)

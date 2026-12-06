@@ -100,7 +100,7 @@ class FakeSshServer:
             self.received = await asyncio.wait_for(r.readline(), 2)
             await asyncio.sleep(0.2)
         except (OSError, TimeoutError):
-            pass
+            pass  # the client under test may hang up first
         finally:
             w.close()
 

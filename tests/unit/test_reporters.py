@@ -41,11 +41,8 @@ from tests.fixtures.certs import NOW, make_cert
 @pytest.fixture(autouse=True)
 def _pinned_version(monkeypatch: pytest.MonkeyPatch) -> None:
     """The version comes from the git tag; pin it so snapshots survive releases."""
-    import shorsighted.pipeline
-    import shorsighted.report.sarif
-
-    monkeypatch.setattr(shorsighted.pipeline, "__version__", "0.1.0")
-    monkeypatch.setattr(shorsighted.report.sarif, "__version__", "0.1.0")
+    monkeypatch.setattr("shorsighted.pipeline.__version__", "0.1.0")
+    monkeypatch.setattr("shorsighted.report.sarif.__version__", "0.1.0")
 
 
 SCHEMA = json.loads((Path(__file__).parent.parent / "fixtures" / "sarif-2.1.0.json").read_text())
