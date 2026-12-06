@@ -47,7 +47,7 @@ class Outcome:
     unreachable: bool = False
 
 
-def load_groups(path: Path = TARGETS_DIR) -> dict[str, list[dict]]:
+def load_groups(path: Path = TARGETS_DIR) -> dict[str, list[dict[str, Any]]]:
     """Category -> entries. A directory holds one list per file, named for its
     category; a single file maps categories to lists."""
     if path.is_dir():
