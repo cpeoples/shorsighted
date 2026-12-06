@@ -592,6 +592,33 @@ payroll:
   - {target: remote.com, why: "global payroll"}
   - {target: bamboohr.com, why: "HR"}
   - {target: namely.com, why: "HR"}
+  - {target: apps.adp.com, why: "ADP Marketplace"}
+  - {target: marketplace.adp.com, why: "ADP Marketplace"}
+  - {target: api.adp.com, why: "ADP API"}
+  - {target: accounts.adp.com, why: "ADP API OAuth"}
+  - {target: online.adp.com, why: "ADP sign-in"}
+  - {target: login.adp.com, why: "ADP sign-in"}
+  - {target: my.adp.com, why: "ADP employee app"}
+  - {target: runpayroll.adp.com, why: "ADP RUN small business payroll"}
+  - {target: myapps.paychex.com, why: "Paychex Flex sign-in"}
+  - {target: api.paychex.com, why: "Paychex API"}
+  - {target: wd5.myworkday.com, why: "Workday tenant host"}
+  - {target: wd1.myworkday.com, why: "Workday tenant host"}
+  - {target: marketplace.workday.com, why: "Workday Marketplace"}
+  - {target: app.gusto.com, why: "Gusto app"}
+  - {target: api.gusto.com, why: "Gusto API"}
+  - {target: app.rippling.com, why: "Rippling app"}
+  - {target: api.rippling.com, why: "Rippling API"}
+  - {target: access.paylocity.com, why: "Paylocity sign-in"}
+  - {target: api.paylocity.com, why: "Paylocity API"}
+  - {target: www.paycomonline.net, why: "Paycom sign-in"}
+  - {target: www.dayforcehcm.com, why: "Dayforce sign-in"}
+  - {target: app.deel.com, why: "Deel app"}
+  - {target: api.letsdeel.com, why: "Deel API"}
+  - {target: api.bamboohr.com, why: "BambooHR API"}
+  - {target: api.oysterhr.com, why: "Oyster API"}
+  - {target: app.namely.com, why: "Namely app"}
+  - {target: api.zenefits.com, why: "Zenefits API"}
 
 sports:
   - {target: nfl.com, why: "NFL"}
@@ -1920,6 +1947,32 @@ apis:
   - {target: sheets.googleapis.com, why: "Google Sheets API"}
   - {target: gmail.googleapis.com, why: "Gmail API"}
   - {target: api.hubspot.com, why: "HubSpot API"}
+  - {target: appexchange.salesforce.com, why: "Salesforce AppExchange"}
+  - {target: apps.shopify.com, why: "Shopify App Store"}
+  - {target: marketplace.atlassian.com, why: "Atlassian Marketplace"}
+  - {target: appsource.microsoft.com, why: "Microsoft AppSource"}
+  - {target: azuremarketplace.microsoft.com, why: "Azure Marketplace"}
+  - {target: marketplace.zoom.us, why: "Zoom App Marketplace"}
+  - {target: ecosystem.hubspot.com, why: "HubSpot App Marketplace"}
+  - {target: apps.intuit.com, why: "Intuit app marketplace"}
+  - {target: apps.xero.com, why: "Xero App Store"}
+  - {target: store.servicenow.com, why: "ServiceNow Store"}
+  - {target: marketplace.zendesk.com, why: "Zendesk Marketplace"}
+  - {target: zapier.com, why: "Zapier integrations"}
+  - {target: api.zapier.com, why: "Zapier API"}
+  - {target: hooks.zapier.com, why: "Zapier webhooks"}
+  - {target: www.make.com, why: "Make integrations"}
+  - {target: hook.us1.make.com, why: "Make webhooks"}
+  - {target: n8n.io, why: "n8n integrations"}
+  - {target: ifttt.com, why: "IFTTT"}
+  - {target: apps.apple.com, why: "App Store web"}
+  - {target: play.google.com, why: "Google Play web"}
+  - {target: chromewebstore.google.com, why: "Chrome Web Store"}
+  - {target: addons.mozilla.org, why: "Firefox add-ons"}
+  - {target: marketplace.digitalocean.com, why: "DigitalOcean Marketplace"}
+  - {target: marketplace.okta.com, why: "Okta Integration Network"}
+  - {target: www.g2.com, why: "G2 software reviews"}
+  - {target: www.capterra.com, why: "Capterra software directory"}
 
 webhooks:
   # Where alerting and webhook payloads go, often carrying tokens in the URL.

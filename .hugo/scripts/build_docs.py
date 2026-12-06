@@ -740,6 +740,7 @@ def cat_label(key: str) -> str:
 
 # Domains one company runs. The first is the one its icon comes from.
 COMPANY_DOMAINS = {
+    "ADP": ("adp.com",),
     "Adobe": ("adobe.com", "adobelogin.com", "adobe.io"),
     "Ahold Delhaize": (
         "aholddelhaize.com",
@@ -772,6 +773,8 @@ COMPANY_DOMAINS = {
         "cloudflareresearch.com",
         "one.one.one.one",
     ),
+    "Dayforce": ("dayforce.com", "dayforcehcm.com"),
+    "Deel": ("deel.com", "letsdeel.com"),
     "Darden": ("darden.com", "olivegarden.com", "longhornsteakhouse.com"),
     "Disney": ("disney.com", "disneyplus.com", "bamgrid.com", "hulu.com", "espn.com"),
     "DoorDash": ("doordash.com", "wolt.com", "caviar.com"),
@@ -840,8 +843,11 @@ COMPANY_DOMAINS = {
     "Proton": ("proton.me", "protonmail.com", "protonvpn.com"),
     "Salesforce": ("salesforce.com", "slack.com", "tableau.com"),
     "Tesla": ("tesla.com", "teslamotors.com"),
+    "Paycom": ("paycom.com", "paycomonline.net"),
+    "UKG": ("ukg.com", "ultipro.com"),
     "Twilio": ("twilio.com", "sendgrid.com"),
     "Uber": ("uber.com", "ubereats.com", "postmates.com"),
+    "Workday": ("workday.com", "myworkday.com"),
     "Yum! Brands": ("yum.com", "kfc.com", "tacobell.com", "pizzahut.com"),
 }
 COMPANY_OF = {d: name for name, ds in COMPANY_DOMAINS.items() for d in ds}
