@@ -288,6 +288,21 @@ def test_appliance_factory_certificate_is_not_interception() -> None:
     assert interception.detect(res) is None
 
 
+def test_vendor_leaf_sent_twice_is_not_interception() -> None:
+    """forcepoint.com repeats its own leaf (O=Forcepoint LLC) at the end of the chain."""
+    root = make_cert("Sectigo Public Server Authentication Root R46", "rsa2048", ca=True)
+    inter = make_cert(
+        "Sectigo Public Server Authentication CA OV R36", "rsa2048", issuer=root, ca=True
+    )
+    leaf = make_cert("Forcepoint LLC", "rsa2048", issuer=inter, sans=["forcepoint.com"])
+    leaf_info = cert_info(leaf.cert, "leaf")
+    res = ProbeResult(
+        target=Target(host="forcepoint.com", port=443),
+        chain=[leaf_info, cert_info(inter.cert, "intermediate"), leaf_info],
+    )
+    assert interception.detect(res) is None
+
+
 def test_public_ca_not_flagged() -> None:
     root = make_cert("ISRG Root X1", "rsa2048", ca=True)
     inter = make_cert("R11", "rsa2048", issuer=root, ca=True)

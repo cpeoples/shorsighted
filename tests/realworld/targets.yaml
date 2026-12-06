@@ -40,6 +40,11 @@ web:
   - {target: irs.gov, why: "no TLS 1.3"}
   - {target: baidu.com, why: "no TLS 1.3"}
   - {target: tls13.1d.pw, why: "expired cert; SecP256r1MLKEM768"}
+  - {target: cloudflare-dns.com, why: "Cloudflare DNS over HTTPS"}
+  - {target: dns.quad9.net, why: "Quad9 DNS over HTTPS"}
+  - {target: doh.opendns.com, why: "OpenDNS DNS over HTTPS"}
+  - {target: ietf.org, why: "IETF"}
+  - {target: w3.org, why: "W3C"}
 
 badssl:
   - {target: "tls-v1-0.badssl.com:1010", why: "TLS 1.0 only"}
@@ -73,7 +78,7 @@ mail:
   - {target: "imap.gmx.net:993", why: "GMX, classical"}
   - {target: "imap.zoho.com:993", why: "Zoho, classical, TLS 1.0 enabled"}
 
-other_protocols:
+protocols:
   - {target: "ftp://test.rebex.net", why: "FTP AUTH TLS; multi-line 220 banner with free-text lines"}
   - {target: "ftp://ftp.gnu.org", why: "FTP without AUTH TLS (plaintext-only)"}
   - {target: "ldap://ldap.forumsys.com", why: "LDAP StartTLS, TLS 1.0/1.1 only, cert expired 2015 (raw-chain fallback)"}
@@ -127,6 +132,20 @@ payments:
   - {target: zellepay.com, why: "P2P, bank network"}
   - {target: affirm.com, why: "BNPL"}
   - {target: afterpay.com, why: "BNPL"}
+  - {target: api.wise.com, why: "Wise API"}
+  - {target: api.paddle.com, why: "Paddle API"}
+  - {target: api.lemonsqueezy.com, why: "Lemon Squeezy API"}
+  - {target: api.gocardless.com, why: "GoCardless API"}
+  - {target: api.mollie.com, why: "Mollie API"}
+  - {target: api.razorpay.com, why: "Razorpay API"}
+  - {target: api.klarna.com, why: "Klarna API"}
+  - {target: api.affirm.com, why: "Affirm API"}
+  - {target: api.dwolla.com, why: "Dwolla API"}
+  - {target: api.moov.io, why: "Moov API"}
+  - {target: api.marqeta.com, why: "Marqeta API"}
+  - {target: api.chargebee.com, why: "Chargebee"}
+  - {target: api.recurly.com, why: "Recurly API"}
+  - {target: api.authorize.net, why: "Authorize.net API"}
 
 crypto:
   # Exchanges, wallets and chain infrastructure. Custody keys and API traffic
@@ -159,6 +178,16 @@ crypto:
   - {target: app.uniswap.org, why: "DEX front end"}
   - {target: opensea.io, why: "NFT marketplace"}
   - {target: bitcoin.org, why: "project site"}
+  - {target: api.exchange.coinbase.com, why: "Coinbase Exchange API"}
+  - {target: api.gemini.com, why: "Gemini exchange API"}
+  - {target: www.okx.com, why: "OKX"}
+  - {target: api.bybit.com, why: "Bybit API"}
+  - {target: api.kucoin.com, why: "KuCoin API"}
+  - {target: blockchain.info, why: "Blockchain.com API"}
+  - {target: api.etherscan.io, why: "Etherscan API"}
+  - {target: eth-mainnet.g.alchemy.com, why: "Alchemy Ethereum node"}
+  - {target: api.mainnet-beta.solana.com, why: "Solana RPC"}
+  - {target: api.coingecko.com, why: "CoinGecko API"}
 
 investing:
   - {target: schwab.com, why: "brokerage"}
@@ -219,6 +248,12 @@ investing:
   - {target: api.schwabapi.com, why: "Schwab trading API"}
   - {target: www.alphavantage.co, why: "market-data API"}
   - {target: api.tiingo.com, why: "market-data API"}
+  - {target: query1.finance.yahoo.com, why: "Yahoo Finance API"}
+  - {target: finnhub.io, why: "Finnhub market data"}
+  - {target: paper-api.alpaca.markets, why: "Alpaca paper trading"}
+  - {target: data.sec.gov, why: "SEC EDGAR API"}
+  - {target: api.stlouisfed.org, why: "FRED API"}
+  - {target: api.tradier.com, why: "Tradier API"}
 
 banks:
   - {target: bankofamerica.com, why: "US bank"}
@@ -308,8 +343,71 @@ shopping:
   - {target: mercadolibre.com, why: "LatAm"}
   - {target: coupang.com, why: "Korea"}
   - {target: craigslist.org, why: "classifieds"}
+  - {target: alibaba.com, why: "China, wholesale"}
+  - {target: macys.com, why: "retail"}
+  - {target: nordstrom.com, why: "retail"}
+  - {target: kohls.com, why: "retail"}
+  - {target: tjmaxx.tjx.com, why: "retail"}
+  - {target: gap.com, why: "retail"}
+  - {target: oldnavy.gap.com, why: "retail"}
+  - {target: adidas.com, why: "retail"}
+  - {target: hm.com, why: "retail"}
+  - {target: uniqlo.com, why: "retail"}
+  - {target: ulta.com, why: "retail"}
+  - {target: petco.com, why: "pet"}
+  - {target: petsmart.com, why: "pet"}
+  - {target: overstock.com, why: "retail"}
+  - {target: bhphotovideo.com, why: "retail"}
+  - {target: wish.com, why: "retail"}
+  - {target: rakuten.com, why: "cashback"}
+  - {target: zalando.com, why: "Europe, fashion"}
+  - {target: asos.com, why: "UK, fashion"}
+  - {target: otto.de, why: "Germany"}
+  - {target: allegro.pl, why: "Poland"}
+  - {target: shopee.com, why: "Southeast Asia"}
+  - {target: lazada.com, why: "Southeast Asia"}
+  - {target: poshmark.com, why: "resale"}
+  - {target: depop.com, why: "resale"}
+  - {target: vinted.com, why: "resale"}
+  - {target: mercari.com, why: "resale"}
+  - {target: offerup.com, why: "local resale"}
+  - {target: stockx.com, why: "sneaker resale"}
+  - {target: goat.com, why: "sneaker resale"}
+  - {target: rei.com, why: "retail"}
+  - {target: dickssportinggoods.com, why: "retail"}
+  - {target: academy.com, why: "retail"}
+  - {target: williams-sonoma.com, why: "retail"}
+  - {target: potterybarn.com, why: "retail"}
+  - {target: crateandbarrel.com, why: "retail"}
+  - {target: bedbathandbeyond.com, why: "retail"}
+  - {target: dollargeneral.com, why: "dollar store"}
+  - {target: dollartree.com, why: "dollar store"}
+  - {target: fivebelow.com, why: "discount"}
+  - {target: samsclub.com, why: "warehouse club"}
+  - {target: bjs.com, why: "warehouse club"}
+  - {target: qvc.com, why: "TV shopping"}
+  - {target: hsn.com, why: "TV shopping"}
+  - {target: zappos.com, why: "retail"}
+  - {target: lululemon.com, why: "retail"}
+  - {target: victoriassecret.com, why: "retail"}
+  - {target: bathandbodyworks.com, why: "retail"}
+  - {target: ae.com, why: "retail"}
+  - {target: abercrombie.com, why: "retail"}
+  - {target: jcpenney.com, why: "retail"}
+  - {target: belk.com, why: "retail"}
+  - {target: dillards.com, why: "retail"}
+  - {target: saksfifthavenue.com, why: "retail"}
+  - {target: neimanmarcus.com, why: "retail"}
+  - {target: farfetch.com, why: "retail"}
+  - {target: ssense.com, why: "retail"}
+  - {target: groupon.com, why: "deals"}
+  - {target: joinhoney.com, why: "coupons"}
+  - {target: retailmenot.com, why: "coupons"}
+  - {target: shop.app, why: "Shopify checkout"}
+  - {target: bigcommerce.com, why: "store platform"}
+  - {target: woocommerce.com, why: "store platform"}
 
-food_delivery:
+delivery:
   - {target: doordash.com, why: "delivery"}
   - {target: instacart.com, why: "grocery delivery"}
   - {target: ubereats.com, why: "delivery"}
@@ -322,6 +420,13 @@ food_delivery:
   - {target: chipotle.com, why: "online ordering"}
   - {target: opentable.com, why: "reservations"}
   - {target: yelp.com, why: "reviews"}
+  - {target: wolt.com, why: "Europe, delivery"}
+  - {target: glovoapp.com, why: "Europe, delivery"}
+  - {target: zomato.com, why: "India, delivery"}
+  - {target: swiggy.com, why: "India, delivery"}
+  - {target: menulog.com.au, why: "Australia, delivery"}
+  - {target: skipthedishes.com, why: "Canada, delivery"}
+  - {target: seamless.com, why: "Grubhub brand"}
 
 grocery:
   - {target: kroger.com, why: "US"}
@@ -347,6 +452,41 @@ grocery:
   - {target: api.kroger.com, why: "Kroger public API"}
   - {target: connect.instacart.com, why: "Instacart Connect API"}
   - {target: openapi.doordash.com, why: "DoorDash Drive API"}
+  - {target: hy-vee.com, why: "grocery chain"}
+  - {target: foodlion.com, why: "Ahold Delhaize"}
+  - {target: stopandshop.com, why: "Ahold Delhaize"}
+  - {target: giantfood.com, why: "Ahold Delhaize"}
+  - {target: harristeeter.com, why: "Kroger banner"}
+  - {target: sprouts.com, why: "grocery chain"}
+  - {target: www.winco.com, why: "grocery chain"}
+  - {target: shoprite.com, why: "grocery chain"}
+  - {target: vons.com, why: "Albertsons banner"}
+  - {target: jewelosco.com, why: "Albertsons banner"}
+  - {target: ralphs.com, why: "Kroger banner"}
+  - {target: fredmeyer.com, why: "Kroger banner"}
+  - {target: kingsoopers.com, why: "Kroger banner"}
+  - {target: smithsfoodanddrug.com, why: "Kroger banner"}
+  - {target: frysfood.com, why: "Kroger banner"}
+  - {target: qfc.com, why: "Kroger banner"}
+  - {target: marianos.com, why: "Kroger banner"}
+  - {target: freshdirect.com, why: "grocery delivery"}
+  - {target: thrivemarket.com, why: "online grocery"}
+  - {target: misfitsmarket.com, why: "online grocery"}
+  - {target: weee.com, why: "Asian grocery delivery"}
+  - {target: blueapron.com, why: "meal kit"}
+  - {target: factor75.com, why: "meal kit"}
+  - {target: homechef.com, why: "meal kit"}
+  - {target: morrisons.com, why: "UK"}
+  - {target: ocado.com, why: "UK online grocery"}
+  - {target: waitrose.com, why: "UK"}
+  - {target: metro.ca, why: "Canada"}
+  - {target: sobeys.com, why: "Canada"}
+  - {target: coles.com.au, why: "Australia"}
+  - {target: edeka.de, why: "Germany"}
+  - {target: ah.nl, why: "Netherlands, Ahold Delhaize"}
+  - {target: walmart.ca, why: "Canada"}
+  - {target: savealot.com, why: "grocery chain"}
+  - {target: winn-dixie.com, why: "grocery chain"}
 
 restaurants:
   - {target: subway.com, why: "fast food"}
@@ -362,6 +502,57 @@ restaurants:
   - {target: dennys.com, why: "casual dining"}
   - {target: resy.com, why: "reservations"}
   - {target: toasttab.com, why: "restaurant POS"}
+  - {target: burgerking.com, why: "restaurant chain"}
+  - {target: littlecaesars.com, why: "restaurant chain"}
+  - {target: www.panerabread.com, why: "restaurant chain"}
+  - {target: dunkin.com, why: "restaurant chain"}
+  - {target: sonicdrivein.com, why: "restaurant chain"}
+  - {target: arbys.com, why: "restaurant chain"}
+  - {target: popeyes.com, why: "restaurant chain"}
+  - {target: jackinthebox.com, why: "restaurant chain"}
+  - {target: whataburger.com, why: "restaurant chain"}
+  - {target: in-n-out.com, why: "restaurant chain"}
+  - {target: fiveguys.com, why: "restaurant chain"}
+  - {target: shakeshack.com, why: "restaurant chain"}
+  - {target: raisingcanes.com, why: "restaurant chain"}
+  - {target: culvers.com, why: "restaurant chain"}
+  - {target: zaxbys.com, why: "restaurant chain"}
+  - {target: jimmyjohns.com, why: "restaurant chain"}
+  - {target: jerseymikes.com, why: "restaurant chain"}
+  - {target: firehousesubs.com, why: "restaurant chain"}
+  - {target: qdoba.com, why: "restaurant chain"}
+  - {target: moes.com, why: "restaurant chain"}
+  - {target: pandaexpress.com, why: "restaurant chain"}
+  - {target: applebees.com, why: "restaurant chain"}
+  - {target: chilis.com, why: "restaurant chain"}
+  - {target: tgifridays.com, why: "restaurant chain"}
+  - {target: redlobster.com, why: "restaurant chain"}
+  - {target: outback.com, why: "restaurant chain"}
+  - {target: texasroadhouse.com, why: "restaurant chain"}
+  - {target: crackerbarrel.com, why: "restaurant chain"}
+  - {target: ihop.com, why: "restaurant chain"}
+  - {target: wafflehouse.com, why: "restaurant chain"}
+  - {target: buffalowildwings.com, why: "restaurant chain"}
+  - {target: thecheesecakefactory.com, why: "restaurant chain"}
+  - {target: redrobin.com, why: "restaurant chain"}
+  - {target: longhornsteakhouse.com, why: "restaurant chain"}
+  - {target: darden.com, why: "Olive Garden parent"}
+  - {target: yum.com, why: "KFC, Taco Bell parent"}
+  - {target: inspirebrands.com, why: "Arby's, Dunkin' parent"}
+  - {target: sweetgreen.com, why: "restaurant chain"}
+  - {target: cava.com, why: "restaurant chain"}
+  - {target: dutchbros.com, why: "restaurant chain"}
+  - {target: timhortons.com, why: "Canada"}
+  - {target: krispykreme.com, why: "restaurant chain"}
+  - {target: baskinrobbins.com, why: "restaurant chain"}
+  - {target: dairyqueen.com, why: "restaurant chain"}
+  - {target: olo.com, why: "online ordering API"}
+  - {target: sevenrooms.com, why: "reservations"}
+  - {target: exploretock.com, why: "reservations"}
+  - {target: ezcater.com, why: "catering orders"}
+  - {target: chownow.com, why: "online ordering"}
+  - {target: slicelife.com, why: "pizza ordering"}
+  - {target: www.chick-fil-a.com, why: "restaurant chain"}
 
 jobs:
   - {target: indeed.com, why: "job board"}
@@ -385,7 +576,7 @@ jobs:
   - {target: smartrecruiters.com, why: "ATS"}
   - {target: icims.com, why: "ATS"}
 
-payroll_hr:
+payroll:
   - {target: adp.com, why: "payroll"}
   - {target: workforcenow.adp.com, why: "ADP employee portal"}
   - {target: paychex.com, why: "payroll"}
@@ -402,7 +593,7 @@ payroll_hr:
   - {target: bamboohr.com, why: "HR"}
   - {target: namely.com, why: "HR"}
 
-sports_tickets:
+sports:
   - {target: nfl.com, why: "NFL"}
   - {target: nba.com, why: "NBA"}
   - {target: mlb.com, why: "MLB"}
@@ -438,7 +629,7 @@ dating:
   - {target: grindr.com, why: "Grindr"}
   - {target: eharmony.com, why: "eharmony"}
 
-fitness_wearables:
+fitness:
   - {target: strava.com, why: "activity"}
   - {target: onepeloton.com, why: "fitness"}
   - {target: fitbit.com, why: "Google"}
@@ -452,7 +643,7 @@ fitness_wearables:
   - {target: calm.com, why: "meditation"}
   - {target: planetfitness.com, why: "gyms"}
 
-home_services:
+household:
   - {target: taskrabbit.com, why: "gig work"}
   - {target: angi.com, why: "contractors"}
   - {target: thumbtack.com, why: "contractors"}
@@ -462,7 +653,7 @@ home_services:
   - {target: lowes.com, why: "hardware"}
   - {target: adt.com, why: "home security"}
 
-dev_platforms:
+developer:
   - {target: gitlab.com, why: "Git hosting"}
   - {target: bitbucket.org, why: "Git hosting"}
   - {target: atlassian.com, why: "Jira, Confluence"}
@@ -487,7 +678,7 @@ dev_platforms:
   - {target: kubernetes.io, why: "Kubernetes"}
   - {target: docker.com, why: "Docker"}
 
-hosting_domains:
+hosting:
   - {target: godaddy.com, why: "domains"}
   - {target: namecheap.com, why: "domains"}
   - {target: porkbun.com, why: "domains"}
@@ -504,7 +695,7 @@ hosting_domains:
   - {target: bunny.net, why: "CDN"}
   - {target: gcore.com, why: "CDN"}
 
-email_providers:
+webmail:
   - {target: mail.yahoo.com, why: "Yahoo Mail"}
   - {target: aol.com, why: "AOL"}
   - {target: zoho.com, why: "Zoho Mail"}
@@ -514,7 +705,7 @@ email_providers:
   - {target: tuta.com, why: "Tuta"}
   - {target: hey.com, why: "HEY"}
 
-business_saas:
+saas:
   - {target: intercom.com, why: "support"}
   - {target: mailchimp.com, why: "email marketing"}
   - {target: pandadoc.com, why: "e-signature"}
@@ -533,7 +724,7 @@ business_saas:
   - {target: ramp.com, why: "corporate cards"}
   - {target: bill.com, why: "payables"}
 
-hardware_vendors:
+hardware:
   - {target: dell.com, why: "PCs"}
   - {target: hp.com, why: "PCs"}
   - {target: lenovo.com, why: "PCs"}
@@ -549,7 +740,7 @@ hardware_vendors:
   - {target: acer.com, why: "PCs"}
   - {target: microcenter.com, why: "retail"}
 
-weather_maps:
+weather:
   - {target: accuweather.com, why: "weather"}
   - {target: weather.gov, why: "NWS"}
   - {target: api.weather.gov, why: "NWS API"}
@@ -560,7 +751,7 @@ weather_maps:
   - {target: mapbox.com, why: "maps API"}
   - {target: here.com, why: "maps"}
 
-publishing_reading:
+publishing:
   - {target: medium.com, why: "blogs"}
   - {target: goodreads.com, why: "books"}
   - {target: scribd.com, why: "documents"}
@@ -573,7 +764,7 @@ publishing_reading:
   - {target: gettyimages.com, why: "stock media"}
   - {target: pexels.com, why: "photos"}
 
-software_updates:
+updates:
   - {target: updates.cdn-apple.com, why: "Apple updates CDN"}
   - {target: archive.mozilla.org, why: "Firefox archive"}
   - {target: download.microsoft.com, why: "Microsoft downloads"}
@@ -585,6 +776,160 @@ software_updates:
   - {target: go.dev, why: "Go"}
   - {target: rustup.rs, why: "Rust installer"}
   - {target: download.visualstudio.microsoft.com, why: "Visual Studio"}
+  - {target: repo.maven.apache.org, why: "Maven Central"}
+
+communications:
+  - {target: teams.microsoft.com, why: "Microsoft Teams"}
+  - {target: meet.google.com, why: "Google Meet"}
+  - {target: ringcentral.com, why: "business phone"}
+  - {target: dialpad.com, why: "business phone"}
+  - {target: "8x8.com", why: "business phone"}
+  - {target: vonage.com, why: "business phone"}
+  - {target: nextiva.com, why: "business phone"}
+  - {target: goto.com, why: "GoTo Meeting"}
+  - {target: gotomeeting.com, why: "GoTo Meeting"}
+  - {target: skype.com, why: "Skype"}
+  - {target: web.telegram.org, why: "Telegram web"}
+  - {target: web.whatsapp.com, why: "WhatsApp web"}
+  - {target: viber.com, why: "messaging"}
+  - {target: wechat.com, why: "messaging, China"}
+  - {target: kakaocorp.com, why: "messaging, Korea"}
+  - {target: element.io, why: "Matrix"}
+  - {target: matrix.org, why: "Matrix"}
+  - {target: mattermost.com, why: "team chat"}
+  - {target: rocket.chat, why: "team chat"}
+  - {target: chime.aws, why: "Amazon Chime"}
+  - {target: jitsi.org, why: "video calls"}
+  - {target: whereby.com, why: "video calls"}
+  - {target: textnow.com, why: "phone service"}
+  - {target: voice.google.com, why: "Google Voice"}
+  - {target: messagebird.com, why: "communications API"}
+  - {target: sinch.com, why: "communications API"}
+  - {target: plivo.com, why: "communications API"}
+  - {target: telnyx.com, why: "communications API"}
+  - {target: bandwidth.com, why: "communications API"}
+  - {target: pusher.com, why: "realtime API"}
+  - {target: ably.com, why: "realtime API"}
+
+identity:
+  - {target: login.live.com, why: "Microsoft account sign-in"}
+  - {target: idmsa.apple.com, why: "Apple sign-in"}
+  - {target: www.facebook.com, why: "Meta sign-in"}
+  - {target: login.salesforce.com, why: "Salesforce sign-in"}
+  - {target: console.aws.amazon.com, why: "AWS console"}
+  - {target: id.atlassian.com, why: "Atlassian sign-in"}
+  - {target: auth.atlassian.com, why: "Atlassian OAuth"}
+  - {target: ims-na1.adobelogin.com, why: "Adobe sign-in"}
+  - {target: account.adobe.com, why: "Adobe account"}
+  - {target: login.yahoo.com, why: "Yahoo sign-in"}
+  - {target: login.okta.com, why: "Okta sign-in"}
+  - {target: sso.godaddy.com, why: "GoDaddy sign-in"}
+  - {target: account.proton.me, why: "Proton sign-in"}
+  - {target: my.1password.com, why: "1Password web"}
+  - {target: vault.bitwarden.com, why: "Bitwarden web vault"}
+  - {target: api.duosecurity.com, why: "Duo API"}
+  - {target: secure.login.gov, why: "login.gov app"}
+  - {target: clerk.com, why: "auth API"}
+  - {target: workos.com, why: "auth API"}
+  - {target: stytch.com, why: "auth API"}
+
+mobile:
+  # hosts phone apps call, often not the company website
+  - {target: i.instagram.com, why: "Instagram app"}
+  - {target: graph.instagram.com, why: "Instagram API"}
+  - {target: api16-normal-c-useast1a.tiktokv.com, why: "TikTok app"}
+  - {target: api.tiktokv.com, why: "TikTok app"}
+  - {target: app.snapchat.com, why: "Snapchat app"}
+  - {target: oauth.reddit.com, why: "Reddit app"}
+  - {target: gql.reddit.com, why: "Reddit app"}
+  - {target: api.pinterest.com, why: "Pinterest app"}
+  - {target: gql.twitch.tv, why: "Twitch app"}
+  - {target: gateway.discord.gg, why: "Discord gateway"}
+  - {target: chat.signal.org, why: "Signal service"}
+  - {target: mmg.whatsapp.net, why: "WhatsApp media"}
+  - {target: api.gotinder.com, why: "Tinder app"}
+  - {target: prod-api.hingeaws.net, why: "Hinge app"}
+  - {target: youtubei.googleapis.com, why: "YouTube app"}
+  - {target: android.clients.google.com, why: "Google Play services"}
+  - {target: play.googleapis.com, why: "Google Play"}
+  - {target: android.googleapis.com, why: "Android device API"}
+  - {target: firebaseinstallations.googleapis.com, why: "Firebase SDK"}
+  - {target: firebaselogging-pa.googleapis.com, why: "Firebase SDK"}
+  - {target: firebase-settings.crashlytics.com, why: "Crashlytics SDK"}
+  - {target: identitytoolkit.googleapis.com, why: "Firebase Auth"}
+  - {target: securetoken.googleapis.com, why: "Firebase Auth"}
+  - {target: app-measurement.com, why: "Google Analytics for Firebase"}
+  - {target: gateway.icloud.com, why: "iCloud"}
+  - {target: gsa.apple.com, why: "Apple ID auth"}
+  - {target: init.itunes.apple.com, why: "App Store"}
+  - {target: amp-api.music.apple.com, why: "Apple Music app"}
+  - {target: mesu.apple.com, why: "iOS update catalog"}
+  - {target: spclient.wg.spotify.com, why: "Spotify app"}
+  - {target: apresolve.spotify.com, why: "Spotify app"}
+  - {target: api-global.netflix.com, why: "Netflix app"}
+  - {target: android.prod.cloud.netflix.com, why: "Netflix app"}
+  - {target: disney.api.edge.bamgrid.com, why: "Disney+ app"}
+  - {target: global.edge.bamgrid.com, why: "Disney+ app"}
+  - {target: discover.hulu.com, why: "Hulu app"}
+  - {target: play.hulu.com, why: "Hulu app"}
+  - {target: default.any-any.prd.api.max.com, why: "Max app"}
+  - {target: api.uber.com, why: "Uber API"}
+  - {target: cn-geo1.uber.com, why: "Uber app"}
+  - {target: api.lyft.com, why: "Lyft app"}
+  - {target: consumer-mobile-bff.doordash.com, why: "DoorDash app"}
+  - {target: api-gtm.grubhub.com, why: "Grubhub app"}
+  - {target: api.instacart.com, why: "Instacart app"}
+  - {target: openapi.starbucks.com, why: "Starbucks app"}
+  - {target: us-prod.api.mcd.com, why: "McDonald's app"}
+  - {target: api.airbnb.com, why: "Airbnb app"}
+  - {target: iphone-xml.booking.com, why: "Booking.com app"}
+  - {target: api.robinhood.com, why: "Robinhood app"}
+  - {target: api.venmo.com, why: "Venmo app"}
+  - {target: api.paypal.com, why: "PayPal API"}
+  - {target: api.cash.app, why: "Cash App"}
+  - {target: api.revenuecat.com, why: "in-app purchases SDK"}
+  - {target: api.onesignal.com, why: "push SDK"}
+  - {target: api2.branch.io, why: "deep link SDK"}
+  - {target: app.adjust.com, why: "attribution SDK"}
+  - {target: inapps.appsflyer.com, why: "attribution SDK"}
+  - {target: api.fitbit.com, why: "Fitbit app"}
+  - {target: android-api.fitbit.com, why: "Fitbit app"}
+  - {target: www.strava.com, why: "Strava app"}
+  - {target: api.onepeloton.com, why: "Peloton app"}
+  - {target: api.ring.com, why: "Ring app"}
+  - {target: fleet-api.prd.na.vn.cloud.tesla.com, why: "Tesla fleet API"}
+  - {target: api-cloudfront.life360.com, why: "Life360 app"}
+  - {target: ios-api-2.duolingo.com, why: "Duolingo app"}
+  - {target: api.duolingo.com, why: "Duolingo app"}
+  - {target: redsky.target.com, why: "Target app"}
+  - {target: api.target.com, why: "Target app"}
+  - {target: api.mobile.walmart.com, why: "Walmart app"}
+  - {target: api.etsy.com, why: "Etsy app"}
+  - {target: mobile.southwest.com, why: "Southwest app"}
+  - {target: api.delta.com, why: "Delta app"}
+  - {target: api.waze.com, why: "Waze app"}
+  - {target: mobilemaps.googleapis.com, why: "Google Maps app"}
+  - {target: clientservices.googleapis.com, why: "Chrome and Android"}
+  - {target: outlook.office.com, why: "Outlook app"}
+  - {target: mobile.events.data.microsoft.com, why: "Microsoft app telemetry"}
+  - {target: api.dropbox.com, why: "Dropbox app"}
+  - {target: app.ticketmaster.com, why: "Ticketmaster app"}
+  - {target: api.weather.com, why: "Weather Channel app"}
+  - {target: api.nytimes.com, why: "NYT app"}
+  - {target: api.espn.com, why: "ESPN app"}
+  - {target: site.api.espn.com, why: "ESPN app"}
+  - {target: api.draftkings.com, why: "DraftKings app"}
+  - {target: sportsbook-us-nj.draftkings.com, why: "DraftKings app"}
+  - {target: api.fanduel.com, why: "FanDuel app"}
+  - {target: api.audible.com, why: "Audible app"}
+  - {target: api.amazonalexa.com, why: "Alexa"}
+  - {target: msh.amazon.com, why: "Amazon app"}
+  - {target: api.wellsfargo.com, why: "Wells Fargo API"}
+  - {target: api.americanexpress.com, why: "Amex API"}
+  - {target: api.capitalone.com, why: "Capital One API"}
+  - {target: api.citi.com, why: "Citi API"}
+  - {target: api.usbank.com, why: "U.S. Bank API"}
+  - {target: api.schwab.com, why: "Schwab API"}
 
 video:
   - {target: youtube.com, why: "Google video"}
@@ -606,7 +951,7 @@ video:
   - {target: kick.com, why: "live"}
   - {target: dailymotion.com, why: "video hosting"}
 
-music_audio:
+music:
   - {target: spotify.com, why: "music"}
   - {target: api.spotify.com, why: "Spotify Web API"}
   - {target: music.apple.com, why: "music"}
@@ -624,7 +969,7 @@ music_audio:
   - {target: audible.com, why: "audiobooks"}
   - {target: pocketcasts.com, why: "podcasts"}
 
-media_servers:
+media:
   # Self-hosted media stacks phone home to these for auth, discovery and relay.
   - {target: plex.tv, why: "Plex account and discovery"}
   - {target: app.plex.tv, why: "Plex web app"}
@@ -770,14 +1115,17 @@ shipping:
   - {target: purolator.com, why: "Canada parcel"}
   - {target: auspost.com.au, why: "Australia post"}
 
-credit_tax:
-  # credit bureaus, credit scores and tax filing
+credit:
+  # credit bureaus and scores
   - {target: experian.com, why: "credit bureau"}
   - {target: equifax.com, why: "credit bureau"}
   - {target: transunion.com, why: "credit bureau"}
   - {target: myfico.com, why: "credit scores"}
   - {target: creditkarma.com, why: "credit scores"}
   - {target: nerdwallet.com, why: "personal finance"}
+
+tax:
+  # tax filing, accounting and tax authorities
   - {target: turbotax.intuit.com, why: "tax filing"}
   - {target: hrblock.com, why: "tax filing"}
   - {target: freetaxusa.com, why: "tax filing"}
@@ -791,7 +1139,7 @@ credit_tax:
   - {target: hmrc.gov.uk, why: "UK tax authority"}
   - {target: ato.gov.au, why: "Australia tax authority"}
 
-smart_home:
+iot:
   # cloud backends for home cameras, locks and thermostats
   - {target: ring.com, why: "doorbells, cameras"}
   - {target: nest.com, why: "thermostats, cameras"}
@@ -1029,7 +1377,7 @@ government:
   - {target: gov.br, why: "Brazil"}
   - {target: un.org, why: "United Nations"}
 
-energy_utilities:
+utilities:
   # Critical infrastructure: long-lived OT and often the oldest stacks.
   - {target: duke-energy.com, why: "electric utility"}
   - {target: pge.com, why: "electric / gas utility"}
@@ -1166,6 +1514,14 @@ ai:
   - {target: smithery.ai, why: "MCP server registry"}
   - {target: mcp.notion.com, why: "hosted MCP server"}
   - {target: mcp.linear.app, why: "hosted MCP server"}
+  - {target: api.cohere.com, why: "Cohere API"}
+  - {target: router.huggingface.co, why: "Hugging Face inference"}
+  - {target: api.replicate.com, why: "Replicate API"}
+  - {target: api.elevenlabs.io, why: "ElevenLabs API"}
+  - {target: api.stability.ai, why: "Stability API"}
+  - {target: api.assemblyai.com, why: "AssemblyAI API"}
+  - {target: api.deepgram.com, why: "Deepgram API"}
+  - {target: api.pinecone.io, why: "Pinecone API"}
 
 telecom:
   # mobile carriers, ISPs and backbones
@@ -1205,8 +1561,43 @@ telecom:
   - {target: cox.com, why: "US ISP"}
   - {target: frontier.com, why: "US ISP"}
   - {target: api.starlink.com, why: "Starlink API, separate stack from the marketing site"}
+  - {target: centurylink.com, why: "US ISP"}
+  - {target: optimum.com, why: "US ISP"}
+  - {target: mediacomcable.com, why: "US ISP"}
+  - {target: fiber.google.com, why: "US ISP"}
+  - {target: viasat.com, why: "satellite ISP"}
+  - {target: hughesnet.com, why: "satellite ISP"}
+  - {target: mintmobile.com, why: "US MVNO"}
+  - {target: visible.com, why: "US MVNO"}
+  - {target: cricketwireless.com, why: "US MVNO"}
+  - {target: boostmobile.com, why: "US carrier"}
+  - {target: uscellular.com, why: "US carrier"}
+  - {target: telus.com, why: "Canada"}
+  - {target: optus.com.au, why: "Australia"}
+  - {target: americamovil.com, why: "Mexico"}
+  - {target: claro.com.br, why: "Brazil"}
+  - {target: three.co.uk, why: "UK"}
+  - {target: virginmedia.com, why: "UK"}
+  - {target: sky.com, why: "UK"}
+  - {target: o2.co.uk, why: "UK"}
+  - {target: free.fr, why: "France"}
+  - {target: sfr.fr, why: "France"}
+  - {target: cogentco.com, why: "backbone"}
+  - {target: he.net, why: "backbone"}
+  - {target: zayo.com, why: "backbone"}
+  - {target: gtt.net, why: "backbone"}
+  - {target: equinix.com, why: "data centers, IX"}
+  - {target: de-cix.net, why: "internet exchange"}
+  - {target: arin.net, why: "regional internet registry"}
+  - {target: ripe.net, why: "regional internet registry"}
+  - {target: apnic.net, why: "regional internet registry"}
+  - {target: icann.org, why: "DNS root"}
+  - {target: verisign.com, why: ".com registry"}
+  - {target: speedtest.net, why: "Ookla"}
+  - {target: fast.com, why: "Netflix speed test"}
+  - {target: downdetector.com, why: "outages"}
 
-legal_real_estate:
+legal:
   # law and e-discovery
   - {target: westlaw.com, why: "legal research"}
   - {target: lexisnexis.com, why: "legal research"}
@@ -1226,6 +1617,8 @@ legal_real_estate:
   - {target: copyright.gov, why: "copyright"}
   - {target: notarize.com, why: "remote notarization"}
   - {target: dropboxsign.com, why: "e-signature"}
+
+property:
   # real estate, title and escrow (wire-fraud targets)
   - {target: realtor.com, why: "listings"}
   - {target: trulia.com, why: "listings"}
@@ -1360,7 +1753,7 @@ software:
   - {target: jetbrains.com, why: "IDE vendor"}
   - {target: sourceforge.net, why: "downloads"}
 
-cloud_control_planes:
+cloud:
   # The endpoints ShorSighted's own collectors call (sources/aws, azure.py,
   # gcp.py, cloud/auth.py): the credentials of every cloud scan cross these.
   - {target: sts.amazonaws.com, why: "AWS STS global"}
@@ -1377,8 +1770,32 @@ cloud_control_planes:
   - {target: cloudresourcemanager.googleapis.com, why: "GCP Resource Manager"}
   - {target: certificatemanager.googleapis.com, why: "GCP Certificate Manager"}
   - {target: oauth2.googleapis.com, why: "GCP token endpoint"}
+  - {target: s3.amazonaws.com, why: "AWS S3"}
+  - {target: s3.us-east-1.amazonaws.com, why: "AWS S3 regional"}
+  - {target: kms.us-east-1.amazonaws.com, why: "AWS KMS"}
+  - {target: secretsmanager.us-east-1.amazonaws.com, why: "AWS Secrets Manager"}
+  - {target: iam.amazonaws.com, why: "AWS IAM"}
+  - {target: dynamodb.us-east-1.amazonaws.com, why: "AWS DynamoDB"}
+  - {target: lambda.us-east-1.amazonaws.com, why: "AWS Lambda"}
+  - {target: cognito-idp.us-east-1.amazonaws.com, why: "AWS Cognito"}
+  - {target: bedrock-runtime.us-east-1.amazonaws.com, why: "AWS Bedrock"}
+  - {target: sqs.us-east-1.amazonaws.com, why: "AWS SQS"}
+  - {target: sns.us-east-1.amazonaws.com, why: "AWS SNS"}
+  - {target: storage.googleapis.com, why: "Google Cloud Storage"}
+  - {target: bigquery.googleapis.com, why: "BigQuery"}
+  - {target: pubsub.googleapis.com, why: "Pub/Sub"}
+  - {target: cloudkms.googleapis.com, why: "Google Cloud KMS"}
+  - {target: secretmanager.googleapis.com, why: "Google Secret Manager"}
+  - {target: firestore.googleapis.com, why: "Firestore"}
+  - {target: api.fly.io, why: "Fly.io API"}
+  - {target: backboard.railway.app, why: "Railway API"}
+  - {target: api.render.com, why: "Render API"}
+  - {target: api.supabase.com, why: "Supabase API"}
+  - {target: api.planetscale.com, why: "PlanetScale API"}
+  - {target: cloud.mongodb.com, why: "MongoDB Atlas"}
+  - {target: accounts.cloud.databricks.com, why: "Databricks"}
 
-infra_apis:
+apis:
   # Provider APIs that hold infrastructure credentials; often a different
   # stack from the provider's marketing site listed elsewhere.
   - {target: api.cloudflare.com, why: "Cloudflare API"}
@@ -1394,8 +1811,117 @@ infra_apis:
   - {target: api.datadoghq.com, why: "Datadog intake"}
   - {target: api.newrelic.com, why: "New Relic API"}
   - {target: api.honeycomb.io, why: "Honeycomb API, TLS 1.2 only"}
+  - {target: graph.facebook.com, why: "Meta Graph API"}
+  - {target: api.linkedin.com, why: "LinkedIn API"}
+  - {target: api.x.com, why: "X API"}
+  - {target: api.twitter.com, why: "X API (legacy host)"}
+  - {target: api.slack.com, why: "Slack API"}
+  - {target: api.zoom.us, why: "Zoom API"}
+  - {target: api.atlassian.com, why: "Atlassian API"}
+  - {target: jira.atlassian.com, why: "Atlassian Cloud Jira"}
+  - {target: api.adobe.io, why: "Adobe API"}
+  - {target: api.dropboxapi.com, why: "Dropbox API"}
+  - {target: content.dropboxapi.com, why: "Dropbox files"}
+  - {target: api.box.com, why: "Box API"}
+  - {target: api.notion.com, why: "Notion API"}
+  - {target: api.airtable.com, why: "Airtable API"}
+  - {target: api.figma.com, why: "Figma API"}
+  - {target: api.hubapi.com, why: "HubSpot API"}
+  - {target: api.mapbox.com, why: "Mapbox API"}
+  - {target: maps.googleapis.com, why: "Google Maps API"}
+  - {target: www.googleapis.com, why: "Google APIs"}
+  - {target: fcm.googleapis.com, why: "Firebase push"}
+  - {target: api.push.apple.com, why: "Apple push"}
+  - {target: connect.squareup.com, why: "Square API"}
+  - {target: api.shopify.com, why: "Shopify API"}
+  - {target: api.ebay.com, why: "eBay API"}
+  - {target: api.amazon.com, why: "Login with Amazon API"}
+  - {target: sellingpartnerapi-na.amazon.com, why: "Amazon seller API"}
+  - {target: api.intuit.com, why: "Intuit API"}
+  - {target: quickbooks.api.intuit.com, why: "QuickBooks API"}
+  - {target: api.zendesk.com, why: "Zendesk API"}
+  - {target: api.intercom.io, why: "Intercom API"}
+  - {target: api.mailchimp.com, why: "Mailchimp API"}
+  - {target: api.docusign.net, why: "DocuSign API"}
+  - {target: api.gitlab.com, why: "GitLab API"}
+  - {target: api.bitbucket.org, why: "Bitbucket API"}
+  - {target: registry.terraform.io, why: "Terraform registry"}
+  - {target: api.segment.io, why: "Segment API"}
+  - {target: api.mixpanel.com, why: "Mixpanel API"}
+  - {target: api.amplitude.com, why: "Amplitude API"}
+  - {target: o1.ingest.sentry.io, why: "Sentry ingest"}
+  - {target: api.lookout.com, why: "Lookout API"}
+  - {target: api.crowdstrike.com, why: "CrowdStrike Falcon API"}
+  - {target: api.securitycenter.microsoft.com, why: "Defender for Endpoint API"}
+  - {target: api.shodan.io, why: "Shodan API"}
+  - {target: api.telegram.org, why: "Telegram Bot API"}
+  - {target: api.openweathermap.org, why: "OpenWeather API"}
+  - {target: api.nasa.gov, why: "NASA API"}
+  - {target: api.resend.com, why: "Resend API"}
+  - {target: api.sparkpost.com, why: "SparkPost API"}
+  - {target: api.brevo.com, why: "Brevo API"}
+  - {target: email.us-east-1.amazonaws.com, why: "AWS SES"}
+  - {target: api.nexmo.com, why: "Vonage API"}
+  - {target: api.plivo.com, why: "Plivo API"}
+  - {target: api.telnyx.com, why: "Telnyx API"}
+  - {target: rest.messagebird.com, why: "MessageBird API"}
+  - {target: verify.twilio.com, why: "Twilio Verify"}
+  - {target: uploads.github.com, why: "GitHub uploads"}
+  - {target: api.trello.com, why: "Trello API"}
+  - {target: app.asana.com, why: "Asana API"}
+  - {target: api.clickup.com, why: "ClickUp API"}
+  - {target: api.monday.com, why: "monday.com API"}
+  - {target: api.linear.app, why: "Linear API"}
+  - {target: api.todoist.com, why: "Todoist API"}
+  - {target: api.calendly.com, why: "Calendly API"}
+  - {target: api.typeform.com, why: "Typeform API"}
+  - {target: api.surveymonkey.com, why: "SurveyMonkey API"}
+  - {target: api.pipedrive.com, why: "Pipedrive API"}
+  - {target: api.helpscout.net, why: "Help Scout API"}
+  - {target: api.freshservice.com, why: "Freshservice API"}
+  - {target: api.opsgenie.com, why: "Opsgenie API"}
+  - {target: http-intake.logs.datadoghq.com, why: "Datadog logs intake"}
+  - {target: api.circleci.com, why: "CircleCI API"}
+  - {target: api.buildkite.com, why: "Buildkite API"}
+  - {target: hub.docker.com, why: "Docker Hub API"}
+  - {target: api.snyk.io, why: "Snyk API"}
+  - {target: api.bigcommerce.com, why: "BigCommerce API"}
+  - {target: www.wixapis.com, why: "Wix API"}
+  - {target: api.squarespace.com, why: "Squarespace API"}
+  - {target: api.gumroad.com, why: "Gumroad API"}
+  - {target: apis.fedex.com, why: "FedEx API"}
+  - {target: onlinetools.ups.com, why: "UPS API"}
+  - {target: apis.usps.com, why: "USPS API"}
+  - {target: api-eu.dhl.com, why: "DHL API"}
+  - {target: api.easypost.com, why: "EasyPost API"}
+  - {target: api.shipengine.com, why: "ShipEngine API"}
+  - {target: api.goshippo.com, why: "Shippo API"}
+  - {target: api.tomtom.com, why: "TomTom API"}
+  - {target: router.hereapi.com, why: "HERE API"}
+  - {target: nominatim.openstreetmap.org, why: "OpenStreetMap geocoding"}
+  - {target: api.vimeo.com, why: "Vimeo API"}
+  - {target: api.giphy.com, why: "Giphy API"}
+  - {target: api.unsplash.com, why: "Unsplash API"}
+  - {target: api.imgur.com, why: "Imgur API"}
+  - {target: api.cloudinary.com, why: "Cloudinary API"}
+  - {target: api.mux.com, why: "Mux API"}
+  - {target: api.tomorrow.io, why: "Tomorrow.io API"}
+  - {target: api.weatherapi.com, why: "WeatherAPI"}
+  - {target: api.census.gov, why: "Census API"}
+  - {target: api.data.gov, why: "api.data.gov"}
+  - {target: api.fda.gov, why: "openFDA"}
+  - {target: api.worldbank.org, why: "World Bank API"}
+  - {target: api.duffel.com, why: "Duffel travel API"}
+  - {target: api.pushover.net, why: "Pushover API"}
+  - {target: ntfy.sh, why: "ntfy push"}
+  - {target: rest.ably.io, why: "Ably API"}
+  - {target: api.appstoreconnect.apple.com, why: "App Store Connect API"}
+  - {target: androidpublisher.googleapis.com, why: "Google Play publisher API"}
+  - {target: sheets.googleapis.com, why: "Google Sheets API"}
+  - {target: gmail.googleapis.com, why: "Gmail API"}
+  - {target: api.hubspot.com, why: "HubSpot API"}
 
-messaging_webhooks:
+webhooks:
   # Where alerting and webhook payloads go, often carrying tokens in the URL.
   - {target: hooks.slack.com, why: "Slack incoming webhooks"}
   - {target: api.twilio.com, why: "Twilio API"}
@@ -1545,8 +2071,42 @@ security:
   - {target: quad9.net, why: "protective DNS"}
   - {target: nextdns.io, why: "protective DNS"}
   - {target: enisa.europa.eu, why: "EU cybersecurity agency"}
+  - {target: privateinternetaccess.com, why: "VPN (PIA)"}
+  - {target: cyberghostvpn.com, why: "VPN"}
+  - {target: ipvanish.com, why: "VPN"}
+  - {target: protonvpn.com, why: "VPN"}
+  - {target: windscribe.com, why: "VPN"}
+  - {target: privadovpn.com, why: "VPN"}
+  - {target: hide.me, why: "VPN"}
+  - {target: purevpn.com, why: "VPN"}
+  - {target: hotspotshield.com, why: "VPN"}
+  - {target: tunnelbear.com, why: "VPN"}
+  - {target: atlasvpn.com, why: "VPN"}
+  - {target: ivpn.net, why: "VPN"}
+  - {target: airvpn.org, why: "VPN"}
+  - {target: strongvpn.com, why: "VPN"}
+  - {target: vyprvpn.com, why: "VPN"}
+  - {target: torguard.net, why: "VPN"}
+  - {target: astrill.com, why: "VPN"}
+  - {target: perimeter81.com, why: "business VPN"}
+  - {target: twingate.com, why: "zero trust access"}
+  - {target: zerotier.com, why: "mesh VPN"}
+  - {target: netbird.io, why: "mesh VPN"}
+  - {target: one.one.one.one, why: "Cloudflare WARP / DNS"}
+  - {target: dns.google, why: "Google Public DNS"}
+  - {target: adguard.com, why: "ad blocking, DNS"}
+  - {target: controld.com, why: "protective DNS"}
+  - {target: api.abuseipdb.com, why: "AbuseIPDB API"}
+  - {target: otx.alienvault.com, why: "AlienVault OTX"}
+  - {target: api.greynoise.io, why: "GreyNoise API"}
+  - {target: api.pwnedpasswords.com, why: "Pwned Passwords API"}
+  - {target: api.securitytrails.com, why: "SecurityTrails API"}
+  - {target: search.censys.io, why: "Censys API"}
+  - {target: www.virustotal.com, why: "VirusTotal API"}
+  - {target: api.first.org, why: "EPSS API"}
+  - {target: crt.sh, why: "certificate transparency search"}
 
-top_sites:
+popular:
   # high-traffic sites not in another category
   - {target: bing.com, why: "Microsoft search"}
   - {target: msn.com, why: "Microsoft portal"}

@@ -187,6 +187,37 @@
   opacity: 0.75;
   font-size: 0.9em;
 }
+/* Company cell: clicking filters to that company. */
+.rw-sortable button.rw-co {
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.rw-sortable button.rw-co:hover {
+  text-decoration: underline;
+}
+.rw-sortable button.rw-co:focus-visible {
+  outline: 2px solid var(--PRIMARY-color);
+  outline-offset: 2px;
+}
+.rw-sortable button.rw-co img {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  flex: none;
+}
+.rw-co-chip {
+  padding: 0.2em 0.7em;
+  border: 1px solid var(--PRIMARY-color);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--PRIMARY-color) 14%, transparent);
+  color: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+}
 .rw-sortable th button {
   all: unset;
   cursor: pointer;
@@ -219,6 +250,12 @@
 #R-body-inner .rw-sortable td.rw-target {
   white-space: normal;
   max-width: 18rem;
+}
+#R-body-inner .rw-sortable td.rw-target a {
+  text-decoration: none;
+}
+#R-body-inner .rw-sortable td.rw-target a:hover code {
+  text-decoration: underline;
 }
 #R-body-inner .rw-sortable .rw-none {
   opacity: 0.45;

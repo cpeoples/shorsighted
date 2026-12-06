@@ -72,7 +72,14 @@ def detect(result: ProbeResult) -> tuple[str, str] | None:
     if not result.chain or not _covers_host(result.chain[0], result.target.server_name):
         return None
     names = [result.chain[0].issuer]
-    names += [n for c in result.chain[1:] if not c.from_trust_store for n in (c.subject, c.issuer)]
+    # CA certificates only: forcepoint.com sends its own leaf twice, and that
+    # copy's subject (O=Forcepoint LLC) is not a proxy.
+    names += [
+        n
+        for c in result.chain[1:]
+        if c.is_ca and not c.from_trust_store
+        for n in (c.subject, c.issuer)
+    ]
     for dn in names:
         for rx, product in _RE:
             if rx.search(dn):
