@@ -35,3 +35,4 @@
 - {target: siemens-energy.com, why: "grid equipment"}
 - {target: se.com, why: "Schneider Electric, ICS vendor"}
 - {target: enphase.com, why: "solar inverters (cloud-managed)"}
+- {target: srpnet.com, why: "Salt River Project, Arizona power and water"}

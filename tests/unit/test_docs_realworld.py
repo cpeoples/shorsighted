@@ -9,6 +9,7 @@ from types import ModuleType
 from typing import Any
 
 import pytest
+import yaml
 
 SCRIPT = Path(__file__).resolve().parents[2] / ".hugo" / "scripts" / "build_docs.py"
 
@@ -170,23 +171,41 @@ def test_badge_matches_gauge(build_docs: ModuleType, tmp_path: Path) -> None:
 @pytest.mark.parametrize(
     ("target", "name", "icon"),
     [
-        ("api16-normal-c-useast1a.tiktokv.com", "tiktokv.com", "tiktokv.com"),
-        ("www.sainsburys.co.uk", "sainsburys.co.uk", "sainsburys.co.uk"),
-        ("smtps://smtp.yandex.com:465", "yandex.com", "yandex.com"),
-        ("firebaseinstallations.googleapis.com", "Google", "google.com"),
-        ("smtp.gmail.com:587", "Google", "google.com"),
-        ("api.venmo.com", "PayPal", "paypal.com"),
-        ("one.one.one.one", "Cloudflare", "cloudflare.com"),
+        ("api16-normal-c-useast1a.tiktokv.com", "TikTok", "tiktokv.com"),
+        ("www.sainsburys.co.uk", "Sainsbury's", "sainsburys.co.uk"),
+        ("smtps://smtp.yandex.com:465", "Yandex", "yandex.com"),
+        ("play.hulu.com", "Hulu", "hulu.com"),
+        ("spclient.wg.spotify.com", "Spotify", "spotify.com"),
+        ("smtp.gmail.com:587", "Gmail", "gmail.com"),
+        ("one.one.one.one", "Cloudflare", "one.one.one.one"),
+        ("unlisted.example", "unlisted.example", "unlisted.example"),
     ],
 )
-def test_company_groups_domains(build_docs: ModuleType, target: str, name: str, icon: str) -> None:
+def test_company_names(build_docs: ModuleType, target: str, name: str, icon: str) -> None:
     assert build_docs.company(target) == (name, icon)
 
 
-def test_company_cell_icon_only_when_fetched(build_docs: ModuleType) -> None:
-    with_icon = build_docs.company_cell("api.venmo.com", {"paypal.com": "paypal.com.png"})
-    assert 'icons/paypal.com.png"' in with_icon and 'data-rw-co="PayPal"' in with_icon
-    assert "<img" not in build_docs.company_cell("api.venmo.com", {})
+def test_every_target_has_a_company(build_docs: ModuleType) -> None:
+    targets = build_docs.REPO / "tests" / "realworld" / "targets"
+    hosts = {
+        build_docs.base_domain(build_docs.target_host(str(e["target"])))
+        for p in targets.glob("*.yaml")
+        for e in yaml.safe_load(p.read_text(encoding="utf-8")) or []
+    }
+    missing = sorted(
+        h for h in hosts if h not in build_docs.COMPANY_OF and not h.replace(".", "").isdigit()
+    )
+    assert not missing, f"add to tests/realworld/companies.yaml: {missing}"
+
+
+def test_company_cell_falls_back_to_sibling_icon(build_docs: ModuleType) -> None:
+    own = build_docs.company_cell(
+        "api.ably.io", {"ably.io": "ably.io.png", "ably.com": "ably.com.png"}
+    )
+    assert 'icons/ably.io.png"' in own and 'data-rw-co="Ably"' in own
+    sibling = build_docs.company_cell("api.ably.io", {"ably.com": "ably.com.png"})
+    assert 'icons/ably.com.png"' in sibling
+    assert "<img" not in build_docs.company_cell("api.ably.io", {})
 
 
 def test_fetch_icons_accepts_images_only(build_docs: ModuleType) -> None:

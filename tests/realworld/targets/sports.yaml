@@ -2,12 +2,29 @@
 - {target: nba.com, why: "NBA"}
 - {target: mlb.com, why: "MLB"}
 - {target: nhl.com, why: "NHL"}
+- {target: wnba.com, why: "WNBA"}
+- {target: mlssoccer.com, why: "MLS"}
+- {target: nascar.com, why: "NASCAR"}
+- {target: pgatour.com, why: "PGA Tour"}
+- {target: ufc.com, why: "UFC"}
+- {target: wwe.com, why: "WWE"}
+- {target: ncaa.com, why: "NCAA"}
+- {target: premierleague.com, why: "Premier League"}
+- {target: formula1.com, why: "Formula 1"}
 - {target: fifa.com, why: "FIFA"}
 - {target: uefa.com, why: "UEFA"}
 - {target: olympics.com, why: "IOC"}
-- {target: ticketmaster.com, why: "tickets"}
-- {target: livenation.com, why: "concerts"}
-- {target: stubhub.com, why: "resale"}
-- {target: seatgeek.com, why: "tickets"}
-- {target: eventbrite.com, why: "events"}
-- {target: axs.com, why: "tickets"}
+- {target: cbssports.com, why: "sports news"}
+- {target: foxsports.com, why: "sports news"}
+- {target: bleacherreport.com, why: "sports news"}
+- {target: thescore.com, why: "scores app"}
+- {target: flosports.tv, why: "streaming"}
+- {target: fanatics.com, why: "merchandise"}
+- {target: nflshop.com, why: "merchandise"}
+- {target: teamsnap.com, why: "youth sports"}
+- {target: sleeper.com, why: "fantasy sports"}
+- {target: api.sleeper.app, why: "Sleeper API"}
+- {target: statsapi.mlb.com, why: "MLB stats API"}
+- {target: api-web.nhle.com, why: "NHL stats API"}
+- {target: cdn.nba.com, why: "NBA stats feed"}
+- {target: v3.football.api-sports.io, why: "football data API"}

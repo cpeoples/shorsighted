@@ -739,118 +739,8 @@ def cat_label(key: str) -> str:
     return CATEGORY_LABELS.get(key, key.capitalize())
 
 
-# Domains one company runs. The first is the one its icon comes from.
-COMPANY_DOMAINS = {
-    "ADP": ("adp.com",),
-    "Adobe": ("adobe.com", "adobelogin.com", "adobe.io"),
-    "Ahold Delhaize": (
-        "aholddelhaize.com",
-        "foodlion.com",
-        "stopandshop.com",
-        "giantfood.com",
-        "ah.nl",
-    ),
-    "Albertsons": ("albertsons.com", "safeway.com", "vons.com", "jewelosco.com"),
-    "Amazon": (
-        "amazon.com",
-        "amazonaws.com",
-        "amazon.co.uk",
-        "amazon.co.jp",
-        "amazonalexa.com",
-        "audible.com",
-        "ring.com",
-        "imdb.com",
-        "twitch.tv",
-        "zappos.com",
-        "wholefoodsmarket.com",
-    ),
-    "Apple": ("apple.com", "icloud.com", "me.com", "itunes.com"),
-    "Atlassian": ("atlassian.com", "bitbucket.org", "trello.com"),
-    "Block": ("squareup.com", "cash.app", "afterpay.com"),
-    "Booking Holdings": ("booking.com", "priceline.com", "kayak.com", "opentable.com"),
-    "Cloudflare": (
-        "cloudflare.com",
-        "cloudflare-dns.com",
-        "cloudflareresearch.com",
-        "one.one.one.one",
-    ),
-    "Dayforce": ("dayforce.com", "dayforcehcm.com"),
-    "Deel": ("deel.com", "letsdeel.com"),
-    "Darden": ("darden.com", "olivegarden.com", "longhornsteakhouse.com"),
-    "Disney": ("disney.com", "disneyplus.com", "bamgrid.com", "hulu.com", "espn.com"),
-    "DoorDash": ("doordash.com", "wolt.com", "caviar.com"),
-    "Expedia": ("expedia.com", "hotels.com", "vrbo.com"),
-    "Google": (
-        "google.com",
-        "googleapis.com",
-        "gmail.com",
-        "youtube.com",
-        "app-measurement.com",
-        "crashlytics.com",
-        "dns.google",
-        "waze.com",
-        "fitbit.com",
-        "nest.com",
-    ),
-    "Grubhub": ("grubhub.com", "seamless.com"),
-    "Inspire Brands": (
-        "inspirebrands.com",
-        "arbys.com",
-        "dunkin.com",
-        "dunkindonuts.com",
-        "buffalowildwings.com",
-        "baskinrobbins.com",
-        "sonicdrivein.com",
-        "jimmyjohns.com",
-    ),
-    "Intuit": ("intuit.com", "creditkarma.com", "mailchimp.com"),
-    "Kroger": (
-        "kroger.com",
-        "ralphs.com",
-        "fredmeyer.com",
-        "kingsoopers.com",
-        "smithsfoodanddrug.com",
-        "frysfood.com",
-        "qfc.com",
-        "marianos.com",
-        "harristeeter.com",
-    ),
-    "Meta": (
-        "meta.com",
-        "facebook.com",
-        "instagram.com",
-        "whatsapp.com",
-        "whatsapp.net",
-        "threads.net",
-    ),
-    "Microsoft": (
-        "microsoft.com",
-        "microsoftonline.com",
-        "live.com",
-        "office.com",
-        "office365.com",
-        "outlook.com",
-        "azure.com",
-        "azure.net",
-        "bing.com",
-        "msn.com",
-        "linkedin.com",
-        "github.com",
-        "xbox.com",
-        "skype.com",
-        "windowsupdate.com",
-    ),
-    "PayPal": ("paypal.com", "venmo.com", "braintreegateway.com"),
-    "Proton": ("proton.me", "protonmail.com", "protonvpn.com"),
-    "Salesforce": ("salesforce.com", "slack.com", "tableau.com"),
-    "Tesla": ("tesla.com", "teslamotors.com"),
-    "Paycom": ("paycom.com", "paycomonline.net"),
-    "UKG": ("ukg.com", "ultipro.com"),
-    "Twilio": ("twilio.com", "sendgrid.com"),
-    "Uber": ("uber.com", "ubereats.com", "postmates.com"),
-    "Workday": ("workday.com", "myworkday.com"),
-    "Yum! Brands": ("yum.com", "kfc.com", "tacobell.com", "pizzahut.com"),
-}
+COMPANIES_FILE = REPO / "tests" / "realworld" / "companies.yaml"
+COMPANY_DOMAINS: dict[str, list[str]] = yaml.safe_load(COMPANIES_FILE.read_text(encoding="utf-8"))
 COMPANY_OF = {d: name for name, ds in COMPANY_DOMAINS.items() for d in ds}
 # Second-level labels under a country code: example.co.uk is one site, not co.uk.
 _SECOND_LEVEL = {"co", "com", "net", "org", "gov", "ac", "ne", "or", "go", "edu", "gob"}
@@ -875,10 +765,9 @@ def base_domain(host: str) -> str:
 
 
 def company(target: str) -> tuple[str, str]:
-    """(display name, icon domain). Unlisted companies show their domain."""
+    """(company name, icon domain). Unlisted domains show as-is."""
     base = base_domain(target_host(target))
-    name = COMPANY_OF.get(base)
-    return (name, COMPANY_DOMAINS[name][0]) if name else (base, base)
+    return COMPANY_OF.get(base, base), base
 
 
 def icon_index() -> dict[str, str]:
@@ -889,9 +778,11 @@ def icon_index() -> dict[str, str]:
 
 
 def company_cell(target: str, icons: dict[str, str]) -> str:
-    name, icon = company(target)
+    name, base = company(target)
+    # Fall back to another domain of the same company.
+    icon = next((d for d in (base, *COMPANY_DOMAINS.get(name, ())) if d in icons), "")
     img = ""
-    if icon in icons:
+    if icon:
         img = (
             f'<img src="{site_base()}icons/{esc(icons[icon])}" alt="" width="16" height="16" '
             'loading="lazy" decoding="async">'
