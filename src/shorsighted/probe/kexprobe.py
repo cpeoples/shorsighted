@@ -416,7 +416,9 @@ def _needs_size_control(
     if not _tls13_hello(first) or _group_kind(first) != G.GroupKind.CLASSICAL:
         return False
     if second_err is not None:
-        return second_err.kind not in NO_RETRY_KINDS
+        # The host just answered, so a timeout here is the PQ hello hanging
+        # (CloudFront on cdn-lfs.hf.co never answers one), not a dead host.
+        return second_err.kind not in ("refused", "unreachable")
     return _is_alert(second) and not _is_alert(second, NO_PQ_ALERTS | {"protocol_version"})
 
 

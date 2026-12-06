@@ -70,6 +70,8 @@ SITE_LINKS = {
 LINK_RE = re.compile(r"\]\((?!https?://|#|mailto:|/)([^)\s]+)\)")
 # The README's centered <picture> hero, including its <p align="center"> wrapper.
 PICTURE_RE = re.compile(r"(?:<p[^>]*>\s*)?<picture>.*?</picture>(?:\s*</p>)?", re.DOTALL)
+# GitHub-only status badges; the site has no use for them.
+BADGES_RE = re.compile(r"<!-- BADGES_START.*?<!-- BADGES_END -->\n*", re.DOTALL)
 
 
 def log(msg: str) -> None:
@@ -124,6 +126,7 @@ def copy_prose() -> None:
             log(f"skip missing {src.relative_to(REPO)}")
             continue
         body = src.read_text(encoding="utf-8")
+        body = BADGES_RE.sub("", body)
         if slug == "overview":
             # <picture> follows the OS theme; the site has its own toggle, so
             # swap in the class-switched hero the CSS shows per variant.
@@ -313,11 +316,34 @@ RESULT_LABEL = {
 }
 
 
+def write_realworld_badge(pq: int, measured: int) -> None:
+    """shields.io endpoint JSON for the README's Real-world badge."""
+    pct = round(100 * pq / measured) if measured else 0
+    color = (
+        "brightgreen"
+        if pct >= 80
+        else "green"
+        if pct >= 60
+        else "yellow"
+        if pct >= 40
+        else "orange"
+    )
+    badge = {
+        "schemaVersion": 1,
+        "label": "real-world PQ",
+        "message": f"{pq}/{measured} ({pct}%)",
+        "color": color,
+    }
+    out = HUGO_DIR / "static" / "badges" / "realworld.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(badge) + "\n", encoding="utf-8")
+
+
 def gen_realworld() -> None:
     """Live results from the differential suite (docs/realworld.json).
 
     The JSON is written by `python -m tests.realworld --summary docs/realworld.json`
-    (by hand, or the nightly Real-world workflow); this page only renders it.
+    (by hand, or the daily Real-world workflow); this page only renders it.
     """
     src = DOCS / "realworld.json"
     if not src.exists():
@@ -331,6 +357,7 @@ def gen_realworld() -> None:
     measured = [r for r in rows if r["result"] in ("agree", "disagree")]
     pq = sum(r["kex"] == "pq_hybrid" for r in measured)
     oracles = ", ".join(map(esc, data.get("oracles", {}).values())) or "none recorded"
+    write_realworld_badge(pq, len(measured))
 
     by_cat: dict[str, list[dict]] = {}
     for r in rows:

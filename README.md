@@ -5,6 +5,20 @@
   </picture>
 </p>
 
+<!-- BADGES_START - stripped from the Hugo docs build; see .hugo/scripts/build_docs.py -->
+<p align="center">
+  <a href="https://github.com/cpeoples/shorsighted/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/cpeoples/shorsighted/ci.yml?branch=main&label=CI&style=flat-square&logo=github&logoColor=white" alt="CI" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/cpeoples/shorsighted/security/code-scanning"><img src="https://img.shields.io/github/actions/workflow/status/cpeoples/shorsighted/codeql.yml?branch=main&label=CodeQL&style=flat-square&logo=github&logoColor=white" alt="CodeQL" /></a>&nbsp;&nbsp;
+  <a href="https://cpeoples.github.io/shorsighted/realworld/"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcpeoples.github.io%2Fshorsighted%2Fbadges%2Frealworld.json&style=flat-square" alt="Real-world endpoints negotiating post-quantum key exchange" /></a>&nbsp;&nbsp;
+  <a href="https://cpeoples.github.io/shorsighted/"><img src="https://img.shields.io/badge/docs-cpeoples.github.io-blue?style=flat-square&logo=hugo&logoColor=white" alt="Docs" /></a>&nbsp;&nbsp;
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue?style=flat-square&logo=python&logoColor=white" alt="Python 3.11 to 3.14" /></a>&nbsp;&nbsp;
+  <a href="RELEASING.md"><img src="https://img.shields.io/badge/SLSA-Level%203-success?style=flat-square&logo=slsa&logoColor=white" alt="SLSA Build Level 3" /></a>&nbsp;&nbsp;
+  <a href="RELEASING.md"><img src="https://img.shields.io/badge/SBOM-CycloneDX-success?style=flat-square&logo=cyclonedx&logoColor=white" alt="CycloneDX SBOM" /></a>&nbsp;&nbsp;
+  <a href="RELEASING.md"><img src="https://img.shields.io/badge/Sigstore-signed-success?style=flat-square&logo=sigstore&logoColor=white" alt="Sigstore signed" /></a>&nbsp;&nbsp;
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue?style=flat-square" alt="License Apache-2.0" /></a>
+</p>
+<!-- BADGES_END -->
+
 ShorSighted is a read-only CLI that finds the TLS and SSH endpoints that will
 break, or are already exposed, as the Web PKI and SSH move to post-quantum
 cryptography. Give it hostnames, a file of targets, a cloud account or your AI
