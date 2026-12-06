@@ -1,0 +1,3 @@
+www.example.com
+shop.example.com
+checkout.example.com:8443

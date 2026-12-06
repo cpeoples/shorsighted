@@ -1,0 +1,53 @@
+# Test servers for tests/integration (pytest -m docker).
+#   docker compose -f docker/docker-compose.yml up -d --build --wait
+services:
+  pq:
+    build: .
+    command: ["openssl", "s_server", "-accept", "4433", "-cert", "cert.pem", "-key", "key.pem",
+              "-groups", "X25519MLKEM768:X25519", "-www"]
+    ports: ["127.0.0.1:14443:4433"]
+  classical:
+    build: .
+    command: ["openssl", "s_server", "-accept", "4433", "-cert", "cert.pem", "-key", "key.pem",
+              "-groups", "X25519:P-256", "-www"]
+    ports: ["127.0.0.1:14444:4433"]
+  tls12:
+    build: .
+    command: ["openssl", "s_server", "-accept", "4433", "-cert", "cert.pem", "-key", "key.pem",
+              "-tls1_2", "-www"]
+    ports: ["127.0.0.1:14445:4433"]
+  ssh-pq:
+    build: {context: ., dockerfile: sshd.Dockerfile}
+    ports: ["127.0.0.1:12222:22"]
+  ssh-classical:
+    build: {context: ., dockerfile: sshd.Dockerfile}
+    command: ["-o", "KexAlgorithms=curve25519-sha256,diffie-hellman-group14-sha1"]
+    ports: ["127.0.0.1:12223:22"]
+
+  # Real Postfix 3.10 / Dovecot 2.4 on OpenSSL 3.5 (tests/integration/test_docker_mail.py).
+  # The healthcheck lets `up --wait` block until the daemon accepts connections.
+  postfix-default: &postfix  # stock config: classical, despite OpenSSL 3.5
+    build: {context: ., dockerfile: mail.Dockerfile}
+    ports: ["127.0.0.1:12525:25"]
+    healthcheck: {test: ["CMD", "nc", "-z", "127.0.0.1", "25"], interval: 1s, retries: 30}
+  postfix-pq:                # ML-KEM added to tls_eecdh_auto_curves
+    <<: *postfix
+    command: ["sh", "-c", "postconf -e 'tls_eecdh_auto_curves=X25519MLKEM768 X25519 prime256v1 secp384r1' && exec postfix start-fg"]
+    ports: ["127.0.0.1:12526:25"]
+  postfix-plaintext:         # no STARTTLS at all
+    <<: *postfix
+    command: ["sh", "-c", "postconf -e 'smtpd_tls_security_level=none' && exec postfix start-fg"]
+    ports: ["127.0.0.1:12527:25"]
+  dovecot-default: &dovecot  # stock 2.4: PQ on IMAP, POP3 and IMAPS
+    build: {context: ., dockerfile: mail.Dockerfile}
+    command: ["dovecot", "-F"]
+    ports: ["127.0.0.1:11143:143", "127.0.0.1:11110:110", "127.0.0.1:11993:993"]
+    healthcheck: {test: ["CMD", "nc", "-z", "127.0.0.1", "143"], interval: 1s, retries: 30}
+  dovecot-classical:         # ssl_curve_list pinned to classical groups
+    <<: *dovecot
+    command: ["sh", "-c", "echo 'ssl_curve_list = X25519:prime256v1' >> /etc/dovecot/dovecot.conf && exec dovecot -F"]
+    ports: ["127.0.0.1:11144:143"]
+  dovecot-plaintext:         # ssl = no: no STARTTLS capability
+    <<: *dovecot
+    command: ["sh", "-c", "sed -i 's/^ssl = yes/ssl = no/; s/^auth_allow_cleartext = no/auth_allow_cleartext = yes/' /etc/dovecot/dovecot.conf && exec dovecot -F"]
+    ports: ["127.0.0.1:11145:143"]

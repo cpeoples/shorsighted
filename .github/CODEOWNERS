@@ -1,0 +1,5 @@
+# Every PR needs a code-owner review (branch protection: "Require review from
+# Code Owners"; see RELEASING.md). When co-maintainers join, give the
+# security-sensitive paths their own lines: sources/cloud/, sources/aws/,
+# mcp_server.py, probe/, data/, .github/, action.yml, docs/iam-policy.json.
+* @cpeoples

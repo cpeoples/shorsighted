@@ -1,0 +1,54 @@
+name: Deadline sources
+
+# Weekly: re-check that every source_url in deadlines.yaml still resolves, so a
+# moved or retracted announcement gets noticed (dates are still reviewed by a human).
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write # open or comment on the broken-links issue
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: "3.12"}
+      - run: pip install "pyyaml==6.0.4"
+      - id: check
+        run: |
+          python - <<'PY' > broken.txt
+          import urllib.request, yaml
+          data = yaml.safe_load(open("src/shorsighted/data/deadlines.yaml"))
+          for d in data["deadlines"]:
+              url = d.get("source_url")
+              if not url:
+                  continue
+              try:
+                  req = urllib.request.Request(url, method="GET", headers={"User-Agent": "shorsighted-link-check"})
+                  urllib.request.urlopen(req, timeout=20)
+              except Exception as e:  # noqa: BLE001
+                  print(f"- `{d['id']}`: {url} ({e})")
+          PY
+          if [ -s broken.txt ]; then echo "broken=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.check.outputs.broken == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # One open issue at a time: comment on it rather than filing a new one each week.
+          title="Deadline source links need review"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --repo "$GITHUB_REPOSITORY" --body-file broken.txt
+          else
+            gh label create deadlines --repo "$GITHUB_REPOSITORY" --color 8b5cf6 2>/dev/null || true
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file broken.txt --label deadlines
+          fi

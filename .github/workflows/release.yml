@@ -1,0 +1,300 @@
+name: Release
+
+# Publishes shorsighted to TestPyPI and PyPI with Trusted Publishing (OIDC, no
+# stored API token), signs everything with Sigstore and attaches SLSA Build L3
+# provenance.
+#
+# Release flow:
+#
+#   1. Merge to main. The version comes from the tag (hatch-vcs), so there is
+#      nothing to bump in pyproject.toml.
+#   2. git tag -a v0.1.0 -m "Release 0.1.0" && git push origin v0.1.0
+#   3. GitHub -> Releases -> Draft a new release -> pick the tag -> Publish.
+#   4. Pipeline (release event):
+#        check + build -> publish-testpypi -> smoke-test -> publish-pypi
+#                                                        -> sign-and-attest
+#              build -> provenance (SLSA L3, slsa-github-generator)
+#      A TestPyPI or smoke-test failure stops production. The `pypi`
+#      environment requires reviewer approval (Settings -> Environments).
+#
+# Dry run: workflow_dispatch publishes to TestPyPI only unless
+# publish_pypi=true. Only a published release signs and attaches artifacts.
+#
+# PyPI / TestPyPI trusted-publisher form:
+#   Project: shorsighted   Owner: cpeoples   Repository: shorsighted
+#   Workflow: release.yml  Environment: pypi (and `testpypi` on TestPyPI)
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      publish_pypi:
+        description: "Publish to production PyPI (false = TestPyPI dry run only)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint, type-check and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # hatch-vcs needs tags
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: ruff format --check .
+      - run: ruff check .
+      - run: mypy
+      - run: pytest tests/unit
+
+  build:
+    name: Build distribution
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      hashes: ${{ steps.hash.outputs.hashes }}
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # hatch-vcs resolves the version from the tag
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install build frontend (hash-pinned)
+        run: pip install --require-hashes -r .github/buildfrontend.txt
+
+      - name: Build sdist and wheel
+        run: python -m build
+
+      - name: Validate distribution metadata
+        run: twine check --strict dist/*
+
+      - name: Check the version matches the release tag
+        id: version
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          set -euo pipefail
+          whl=$(ls dist/*.whl)
+          v=$(basename "$whl" | cut -d- -f2)
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          if [ -n "${RELEASE_TAG}" ] && [ "v$v" != "${RELEASE_TAG}" ]; then
+            echo "built $v but the release tag is ${RELEASE_TAG}"; exit 1
+          fi
+
+      - name: Generate CycloneDX SBOM
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          python -m venv /tmp/sbom-venv
+          /tmp/sbom-venv/bin/pip install --quiet dist/*.whl
+          mkdir -p sbom
+          python -m cyclonedx_py environment --of JSON --output-reproducible \
+            --pyproject pyproject.toml --mc-type application \
+            -o "sbom/shorsighted-${VERSION}.cdx.json" /tmp/sbom-venv
+
+      - name: sha256 subjects for SLSA provenance
+        id: hash
+        run: |
+          cd dist
+          echo "hashes=$(sha256sum -- *.tar.gz *.whl | base64 -w0)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist
+          path: dist/*
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sbom
+          path: sbom/*.cdx.json
+          if-no-files-found: error
+
+  publish-testpypi:
+    name: Publish to TestPyPI
+    needs: [check, build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: testpypi
+      url: https://test.pypi.org/p/shorsighted
+    permissions:
+      id-token: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          repository-url: https://test.pypi.org/legacy/
+          skip-existing: true # idempotent retries
+
+  smoke-test:
+    name: Smoke test from TestPyPI
+    needs: [build, publish-testpypi]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.14"] # oldest and newest supported
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install from TestPyPI (dependencies from PyPI)
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          # Only ShorSighted comes from TestPyPI. Mixing indexes would let anyone
+          # publish a higher-versioned dependency name there and get it installed.
+          # TestPyPI's index can lag a few seconds behind the upload.
+          for i in 1 2 3 4 5 6; do
+            if python -m pip install --no-deps --index-url https://test.pypi.org/simple/ \
+              "shorsighted==${VERSION}"; then
+              python - > deps.txt <<'PY'
+          from importlib.metadata import requires
+          print("\n".join(r for r in requires("shorsighted") or () if "extra ==" not in r))
+          PY
+              python -m pip install --index-url https://pypi.org/simple/ -r deps.txt && exit 0
+            fi
+            echo "attempt $i failed; retrying in 10s"; sleep 10
+          done
+          exit 1
+      - name: Entry points and version
+        env:
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          set -euo pipefail
+          test "$(shorsighted --version)" = "shorsighted ${VERSION}"
+          shor --version
+      - name: Bundled data and offline commands
+        run: |
+          set -euo pipefail
+          shorsighted deadlines list > /dev/null
+          shorsighted explain SSD-KEX | grep -q X25519MLKEM768
+          shorsighted explain kex.classical-only | grep -q ssl_ecdh_curve
+          python - <<'PY'
+          from importlib.resources import files
+          d = files("shorsighted.data")
+          for name in ("deadlines.yaml", "remediations.yaml"):
+              assert d.joinpath(name).is_file(), name
+          print("bundled data OK")
+          PY
+      - name: Every report format renders
+        run: |
+          set -euo pipefail
+          # Unroutable TEST-NET address: exercises the full pipeline and every
+          # formatter offline, with an error-status target.
+          for f in table json jsonl csv sarif markdown html; do
+            shorsighted scan url 192.0.2.1 --timeout 1 -q -f "$f" -o "/tmp/out.$f" || true
+            test -s "/tmp/out.$f" || { echo "format $f produced no output"; exit 1; }
+          done
+
+  publish-pypi:
+    name: Publish to PyPI
+    needs: smoke-test
+    if: >-
+      github.event_name == 'release' ||
+      (github.event_name == 'workflow_dispatch' && inputs.publish_pypi)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/p/shorsighted
+    permissions:
+      id-token: write # Trusted Publishing; also produces PEP 740 attestations
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+
+  provenance:
+    name: SLSA L3 provenance
+    needs: [check, build] # don't attach provenance for a build that failed its checks
+    if: github.event_name == 'release'
+    permissions:
+      actions: read
+      id-token: write
+      contents: write
+    # Pinned by tag, not SHA, by design: slsa-verifier checks the trusted
+    # builder identity against this tag in the OIDC claim.
+    uses: slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@v2.1.0
+    with:
+      base64-subjects: ${{ needs.build.outputs.hashes }}
+      provenance-name: shorsighted-${{ needs.build.outputs.version }}.intoto.jsonl
+      upload-assets: true
+
+  sign-and-attest:
+    name: Sign and attach release artifacts
+    needs: publish-pypi
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      id-token: write
+      contents: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist/
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: sbom
+          path: sbom/
+      - name: Sign with Sigstore
+        uses: sigstore/gh-action-sigstore-python@790bc6befb9d733738f18d8f895854b453640ec9 # v3.5.0
+        with:
+          inputs: ./dist/*.tar.gz ./dist/*.whl ./sbom/*.cdx.json
+      - name: Attach to the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release upload "${RELEASE_TAG}" dist/* sbom/* --clobber

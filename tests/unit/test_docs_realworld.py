@@ -1,0 +1,124 @@
+"""The docs site generator: remote text must not become markup, pages render."""
+
+from __future__ import annotations
+
+import importlib.util
+import json
+from pathlib import Path
+from types import ModuleType
+from typing import Any
+
+import pytest
+
+SCRIPT = Path(__file__).resolve().parents[2] / ".hugo" / "scripts" / "build_docs.py"
+
+
+@pytest.fixture
+def build_docs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> ModuleType:
+    spec = importlib.util.spec_from_file_location("build_docs", SCRIPT)
+    assert spec and spec.loader
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    monkeypatch.setattr(mod, "DOCS", tmp_path / "docs")
+    monkeypatch.setattr(mod, "CONTENT", tmp_path / "content")
+    (tmp_path / "docs").mkdir()
+    return mod
+
+
+def _summary(**row: object) -> dict[str, Any]:
+    base = {
+        "target": "example.com",
+        "category": "web",
+        "why": "test",
+        "grade": "B",
+        "kex": "pq_hybrid",
+        "group": "X25519MLKEM768",
+        "result": "agree",
+        "notes": [],
+    }
+    return {
+        "generated_at": "2026-12-06T00:00:00+00:00",
+        "tool_version": "1.0.0",
+        "oracles": {"pq": "OpenSSL 3.5.10"},
+        "probed_from": "test",
+        "totals": {"targets": 1, "agree": 1, "disagree": 0, "unreachable": 0, "flaky": 0},
+        "targets": [{**base, **row}],
+    }
+
+
+def test_remote_text_is_escaped(build_docs: ModuleType, tmp_path: Path) -> None:
+    hostile = '<img src=x onerror="alert(1)">|'
+    data = _summary(result="disagree", notes=[hostile], group=hostile, why=hostile)
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = (tmp_path / "content" / "realworld.md").read_text()
+    assert "<img" not in page
+    assert "&lt;img src=x onerror=&quot;alert(1)&quot;&gt;&#124;" in page
+
+
+def test_intercepted_targets_are_not_counted(build_docs: ModuleType, tmp_path: Path) -> None:
+    data = _summary()
+    data["targets"].append({**data["targets"][0], "target": "claude.ai", "result": "intercepted"})
+    data["totals"].update(targets=2, intercepted=1)
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = (tmp_path / "content" / "realworld.md").read_text()
+    assert "1 of 1 measured endpoints negotiated post-quantum" in page
+    assert "**1 targets were not measured**" in page
+    assert ">web</a> | 2 | 1 (100%) | 0 | 0 | 1 | 0 |" in page
+
+
+def test_page_skipped_without_summary(build_docs: ModuleType, tmp_path: Path) -> None:
+    build_docs.gen_realworld()
+    assert not (tmp_path / "content" / "realworld.md").exists()
+
+
+def test_committed_summary_renders(build_docs: ModuleType, tmp_path: Path) -> None:
+    committed = SCRIPT.parents[2] / "docs" / "realworld.json"
+    data = json.loads(committed.read_text())
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = (tmp_path / "content" / "realworld.md").read_text()
+    assert f"**{data['totals']['targets']} targets**" in page
+    assert page.count("<tr data-cat=") == len(data["targets"])
+
+
+def test_grade_rules_link_to_catalog(build_docs: ModuleType, tmp_path: Path) -> None:
+    data = _summary(grade="C", grade_rules=["tls.legacy-enabled"])
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = (tmp_path / "content" / "realworld.md").read_text()
+    assert '<a class="rw-rule" href="/rules/#tls-legacy-enabled">tls.legacy-enabled</a>' in page
+    assert '<td data-sort="C"><span class="chip chip-grade-C">C</span></td>' in page
+
+
+def test_group_glossary_matches_probe_registry(build_docs: ModuleType) -> None:
+    from shorsighted.checks.ssh import MLKEM_KEX, SNTRUP_KEX
+    from shorsighted.probe.groups import ALL_GROUPS
+
+    tls = {name: code for name, proto, code, *_ in build_docs.KEX_GROUPS if proto == "TLS"}
+    assert tls == {g.name: g.code for g in ALL_GROUPS}
+    ssh = {name for name, proto, *_ in build_docs.KEX_GROUPS if proto == "SSH"}
+    assert ssh == MLKEM_KEX | {n for n in SNTRUP_KEX if "@" not in n}
+
+
+def test_every_published_group_is_explained(build_docs: ModuleType) -> None:
+    committed = SCRIPT.parents[2] / "docs" / "realworld.json"
+    seen = {r["group"] for r in json.loads(committed.read_text())["targets"] if r["group"]}
+    assert seen <= {g[0] for g in build_docs.KEX_GROUPS}
+
+
+def test_grade_a_lists_no_driving_rules(build_docs: ModuleType, tmp_path: Path) -> None:
+    data = _summary(grade="A", grade_rules=["chain.quantum-vulnerable-auth"])
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = (tmp_path / "content" / "realworld.md").read_text()
+    assert 'href="/rules/#chain-quantum-vulnerable-auth"' not in page
+
+
+def test_overview_hero_replaces_whole_picture_block(build_docs: ModuleType, tmp_path: Path) -> None:
+    build_docs.copy_prose()
+    page = (tmp_path / "content" / "overview.md").read_text()
+    assert "{{< brandhero >}}" in page
+    assert "<picture>" not in page
+    assert '<p align="center">' not in page  # would nest the shortcode's <p>

@@ -1,0 +1,56 @@
+# Example shorsighted.yaml. Run with: shorsighted scan --config examples/shorsighted.yaml
+# Precedence: command-line flags > this file > built-in defaults.
+
+defaults:
+  ports: [443]
+  timeout: 5
+  concurrency: 20
+  per_host: 2
+  # rate: 10            # new connections per second, across the whole run
+  format: table
+  fail_on: high
+  trust_store: bundled  # bundled (Mozilla via certifi) | system
+  # ca_bundle: corp-roots.pem
+  # deadlines: my-deadlines.yaml
+  expiry_warn_days: 30
+
+targets:
+  - example.com
+  - host: api.example.com
+    port: 8443
+    tags: [api]
+
+groups:
+  storefront:
+    owner: web-team
+    tags: [prod, pci]
+    file: storefront.txt      # relative to this file; txt/csv/yaml/json
+  ssh:
+    owner: platform
+    targets:
+      - ssh://bastion.example.com
+      - host: git.example.com
+        protocol: ssh
+
+sources:
+  aws:
+    profiles: [prod, staging]
+    regions: [us-east-1, eu-west-1]
+    services: [route53, elb, cloudfront, apigw, acm, ec2]
+    # assume_role: arn:aws:iam::123456789012:role/ShorSightedReadOnly
+    # accounts_file: accounts.yaml
+    include_private: false
+    no_probe: false
+  # Each source below takes services, include_private and no_probe like aws.
+  # azure:
+  #   subscriptions: []   # default: every subscription the credential can read
+  #   services: [dns, frontdoor, appgw, appservice, nsg]
+  # gcp:
+  #   projects: []        # default: every active project the credential can read
+  #   services: [dns, lb, certs, firewall]
+  # mcp:                  # remote MCP servers your AI clients use (only scheme/host/port are read)
+  #   files: []           # extra client configs, relative to this file
+  #   project: .          # also read .cursor/mcp.json, .mcp.json, .vscode/mcp.json here
+  #   use_defaults: true  # user-level Cursor/Claude/VS Code/Windsurf/Gemini configs
+  #   follow_oauth: true  # fetch /.well-known/oauth-protected-resource
+  #   no_probe: false

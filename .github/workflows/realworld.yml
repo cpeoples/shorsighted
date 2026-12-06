@@ -1,0 +1,51 @@
+name: Real-world
+
+# The differential suite: ShorSighted vs OpenSSL/OpenSSH on every target in
+# tests/realworld/targets.yaml. The run summary is uploaded as an artifact and
+# rendered on the docs site's "Real-world results" page (docs.yml picks up the
+# latest one). Weekly, so the third-party endpoints aren't probed every night.
+
+on:
+  schedule:
+    - cron: "23 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: realworld
+  cancel-in-progress: false
+
+jobs:
+  differential:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # Ubuntu 24.04 ships OpenSSL 3.0; the oracle needs 3.5+ for ML-KEM groups.
+    container: python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+    steps:
+      - name: Install oracles
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends git openssl openssh-client ca-certificates
+          openssl version
+          ssh -V
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0 # hatch-vcs needs tags for the version shown on the page
+      - name: Install ShorSighted
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python -m pip install --quiet -e .
+      - name: Run differential suite
+        env:
+          SHORSIGHTED_REALWORLD_FROM: GitHub Actions (ubuntu-latest, Azure US)
+        run: python -m tests.realworld --summary realworld.json
+      - name: Upload summary
+        if: always() && hashFiles('realworld.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: realworld-summary
+          path: realworld.json
+          retention-days: 90

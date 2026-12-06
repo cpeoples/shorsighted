@@ -1,0 +1,8 @@
+{{- /*
+  Homepage brand-mark hero. relURL keeps the paths correct under the GitHub
+  Pages subpath (/shorsighted/); root-absolute /assets/... would 404 there.
+*/ -}}
+<p class="brand-hero" align="center">
+  <img class="brand-hero-dark" src="{{ "assets/brand-mark.svg" | relURL }}" alt="ShorSighted" width="480" />
+  <img class="brand-hero-light" src="{{ "assets/brand-mark-light.svg" | relURL }}" alt="ShorSighted" width="480" />
+</p>

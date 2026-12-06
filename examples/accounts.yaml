@@ -1,0 +1,11 @@
+# Accounts for `shorsighted scan aws --accounts-file examples/accounts.yaml`.
+# Each role needs only docs/iam-policy.json (read-only).
+accounts:
+  - name: prod
+    role_arn: arn:aws:iam::111111111111:role/ShorSightedReadOnly
+    regions: [us-east-1, us-west-2]
+  - name: payments
+    role_arn: arn:aws:iam::222222222222:role/ShorSightedReadOnly
+    external_id: shorsighted
+  - name: sandbox
+    profile: sandbox

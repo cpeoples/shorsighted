@@ -1,0 +1,28 @@
+# Example remediation overrides (shorsighted scan --remediations FILE, or
+# `defaults: {remediations: FILE}` in shorsighted.yaml). See docs/remediations.md.
+#
+# Keys are rule ids; list them with `shorsighted explain --rules`.
+remediations:
+  kex.classical-only:
+    # Replaces the finding's fix text in every output format.
+    remediation: Follow the PQ TLS rollout runbook and open a NETOPS change.
+    runbook: https://wiki.example.com/runbooks/pq-tls
+    # Added to the bundled snippets and references.
+    snippets:
+      f5: "tmsh modify ltm profile client-ssl <profile> cipher-group <pq-group>"
+    references:
+      - https://wiki.example.com/pq-tls-faq
+
+  life.expired:
+    remediation: Page the PKI on-call (#pki-oncall); certificates are issued by Vault.
+    runbook: https://wiki.example.com/runbooks/cert-renewal
+
+  ssh.classical-only:
+    # replace: true swaps out the bundled steps/snippets/references instead of extending them.
+    replace: true
+    steps:
+      - Rebuild from the current golden image (OpenSSH 10).
+
+  chain.quantum-vulnerable-auth:
+    # Treat this as a scan note instead of a planning item.
+    kind: note

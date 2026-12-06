@@ -1,0 +1,353 @@
+# ShorSighted deadline data.
+#
+# Every date the tool reports comes from this file. The only copies are the
+# fallbacks in checks/config_common.py, used in remediation text when a user
+# file replaces these entries.
+#
+# Rules for contributors:
+#   * `verified: true` only when `source_url` points to a PRIMARY source
+#     (the standards body, vendor, regulator or government publication itself).
+#   * Unverified entries are shown with an "(unverified)" marker and never
+#     count towards `--fail-on` unless `--include-unverified` is passed.
+#   * `kind: announcement` entries are context only and are never attached
+#     to findings.
+#   * `kind: milestone` entries are vendor/program roadmap targets ("MTCs in
+#     Q1 2027"). Nothing breaks on that date, so they are listed by
+#     `deadlines list` but never attached to findings or used for escalation.
+#   * Quarter-only targets ("Q1 2027") use the LAST day of the quarter and
+#     say so in `notes`.
+#
+# Last reviewed: 2026-12-05.
+
+# CA/B Forum
+- id: cabf-lifetime-200d
+  org: CA/Browser Forum
+  title: Max TLS leaf validity 200 days (Ballot SC-081v3)
+  date: 2026-03-15
+  applies_to: leaf_lifetime
+  rule: { max_validity_days: 200 }
+  severity_before: medium
+  severity_after: high
+  source_url: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+  verified: true
+  notes: >-
+    Applies by issuance date: certificates issued on or after 2026-03-15 and
+    before 2027-03-15 MUST NOT exceed 200 days (TLS BR 6.3.2).
+
+- id: cabf-lifetime-100d
+  org: CA/Browser Forum
+  title: Max TLS leaf validity 100 days (Ballot SC-081v3)
+  date: 2027-03-15
+  applies_to: leaf_lifetime
+  rule: { max_validity_days: 100 }
+  severity_before: medium
+  severity_after: high
+  source_url: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+  verified: true
+  notes: Certificates issued on or after 2027-03-15 and before 2029-03-15.
+
+- id: cabf-lifetime-47d
+  org: CA/Browser Forum
+  title: Max TLS leaf validity 47 days (Ballot SC-081v3)
+  date: 2029-03-15
+  applies_to: leaf_lifetime
+  rule: { max_validity_days: 47 }
+  severity_before: low
+  severity_after: high
+  source_url: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+  verified: true
+  notes: Certificates issued on or after 2029-03-15.
+
+# Browsers: P-256 CA distrust
+- id: chrome-p256-ca-distrust
+  org: Google Chrome Root Program
+  title: Chrome stops trusting chains with an ECDSA P-256 CA key
+  date: 2027-03-15
+  applies_to: ca_key_algo
+  rule:
+    key_type: ec
+    curve: secp256r1
+    # Computed consequence (not a separate deadline): a leaf of N days issued
+    # from an affected CA on or after (date - N) outlives the distrust date.
+    cutoff_lifetimes_days: [47, 90, 100, 200]
+  severity_before: high
+  severity_after: critical
+  source_url: https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o
+  verified: true
+  notes: >-
+    Chrome Root Program announcement (2026-12-03): from 00:00:00 UTC on
+    2027-03-15 (Chrome 164+), Chrome blocks TLS server certificates whose chain
+    to a Chrome Root Store root contains any CA certificate (root,
+    subordinate or cross-certificate) with an ECDSA P-256 key, regardless of
+    issuance date. Leaf P-256 keys are not affected at this time. Also
+    announced at https://blog.google/security/keeping-https-connections-safe-in-chrome/.
+    Chrome notes the date may move earlier.
+
+- id: edge-p256-ca-distrust
+  org: Microsoft Edge / Microsoft Trusted Root Program
+  title: Edge (and WebView2) stops trusting chains with an ECDSA P-256 CA key
+  date: 2027-03-15
+  applies_to: ca_key_algo
+  rule:
+    key_type: ec
+    curve: secp256r1
+    cutoff_lifetimes_days: [47, 90, 100, 200]
+  severity_before: high
+  severity_after: critical
+  source_url: https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+  verified: true
+  notes: >-
+    "Post-quantum certificate changes coming to Microsoft Edge" (2026-12-04).
+    Applies to CA certificates in the chain including the root, and to apps
+    using Microsoft WebView2.
+
+# US federal
+- id: us-eo14412-key-establishment
+  org: US Federal Government (EO 14412)
+  title: Federal HVAs/high-impact systems use PQC for key establishment
+  date: 2030-12-31
+  applies_to: kex
+  severity_before: low
+  severity_after: high
+  source_url: https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks
+  verified: true
+  notes: >-
+    Executive Order 14412 "Securing the Nation Against Advanced Cryptographic
+    Attacks", signed 2026-06-22, FR Doc. 2026-12909. Operationalized by OMB
+    M-26-15. Secondary write-up: https://blog.cloudflare.com/post-quantum-eo-2026/
+
+- id: us-eo14412-signatures
+  org: US Federal Government (EO 14412)
+  title: Federal HVAs/high-impact systems use PQC digital signatures
+  date: 2031-12-31
+  applies_to: signature_algo
+  severity_before: info
+  severity_after: high
+  source_url: https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks
+  verified: true
+  notes: Executive Order 14412, FR Doc. 2026-12909.
+
+- id: us-eo14412-contractors
+  org: US Federal Government (EO 14412)
+  title: Federal contractors comply with PQC FIPS
+  date: 2030-12-31
+  applies_to: policy
+  severity_before: low
+  severity_after: medium
+  source_url: https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks
+  verified: false
+  notes: >-
+    The contractor date has not been matched to a section of the EO text;
+    unverified until it is.
+
+- id: us-federal-tls13
+  org: US Federal Government (EO 14306 / OMB M-26-15)
+  title: Federal agencies support TLS 1.3
+  date: 2030-01-02
+  applies_to: kex
+  rule: { requires: tls13 }
+  severity_before: low
+  severity_after: high
+  source_url: https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
+  verified: true
+  notes: >-
+    NIST IR 8547 (final) section 4: agencies are required by EO 14306 and OMB
+    M-26-15 to support TLS 1.3 no later than 2030-01-02. Only attached to
+    no-TLS-1.3 findings.
+
+- id: nist-ir8547-deprecated
+  org: NIST
+  title: Quantum-vulnerable public-key algorithms deprecated (after 2030)
+  date: 2030-12-31
+  applies_to: signature_algo
+  severity_before: info
+  severity_after: medium
+  source_url: https://csrc.nist.gov/pubs/ir/8547/final
+  verified: true
+  notes: >-
+    NIST IR 8547 (final, 2026-10-27): RSA, ECDSA, EdDSA, (EC)DH and MQV are
+    deprecated after 2030. IR 8547 is informative; binding federal dates come
+    from EO 14412 / M-26-15.
+
+- id: nist-ir8547-disallowed
+  org: NIST
+  title: Quantum-vulnerable public-key algorithms disallowed (after 2035)
+  date: 2035-12-31
+  applies_to: signature_algo
+  severity_before: info
+  severity_after: high
+  source_url: https://csrc.nist.gov/pubs/ir/8547/final
+  verified: true
+
+- id: nsa-cnsa2-new-nss
+  org: NSA (CNSSP 15 / CNSA 2.0)
+  title: New National Security Systems acquisitions must support CNSA 2.0
+  date: 2027-01-01
+  applies_to: policy
+  severity_before: low
+  severity_after: medium
+  source_url: https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF
+  verified: true
+  notes: >-
+    NSA CNSA 2.0 FAQ v2.2 (Oct 2026). CNSA 2.0 key establishment is
+    ML-KEM-1024; X25519MLKEM768 does not satisfy it.
+
+# EU / UK
+- id: eu-pqc-high-risk
+  org: EU NIS Cooperation Group
+  title: EU roadmap - PQC transition of high-risk use cases complete
+  date: 2030-12-31
+  applies_to: kex
+  severity_before: low
+  severity_after: high
+  source_url: https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography
+  verified: true
+  notes: >-
+    "A Coordinated Implementation Roadmap for the Transition to Post-Quantum
+    Cryptography": high-risk use cases transitioned no later than end of 2030.
+
+- id: uk-ncsc-high-priority
+  org: UK NCSC
+  title: UK NCSC - highest-priority PQC migrations complete
+  date: 2031-12-31
+  applies_to: policy
+  severity_before: low
+  severity_after: medium
+  source_url: https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+  verified: true
+  notes: Guidance says "by 2031"; modeled as end of 2031. Full migration by 2035.
+
+# Industry roadmaps
+- id: chrome-mtc-phase2
+  org: Google Chrome
+  title: Chrome MTC Phase 2 - CT log operators bootstrap public MTCs
+  date: 2027-03-31
+  applies_to: signature_algo
+  severity_before: info
+  severity_after: low
+  kind: milestone
+  source_url: https://security.googleblog.com/2026/02/
+  verified: true
+  notes: >-
+    Google Security Blog 2026-02-27 "Cultivating a robust and efficient
+    quantum-safe HTTPS". Target Q1 2027 (modeled as quarter end). Chrome has no
+    immediate plan to add PQ X.509 certificates to the current Chrome Root Store.
+
+- id: chrome-cqrs-phase3
+  org: Google Chrome
+  title: Chrome MTC Phase 3 - Chrome Quantum-resistant Root Store
+  date: 2027-09-30
+  applies_to: signature_algo
+  severity_before: info
+  severity_after: low
+  kind: milestone
+  source_url: https://googlechrome.github.io/chromerootprogram/cqrp/faq/
+  verified: true
+  notes: Target Q3 2027 (modeled as quarter end). MTC-only root store.
+
+- id: cloudflare-mtc-issuance
+  org: Cloudflare
+  title: Cloudflare ready to issue post-quantum MTCs
+  date: 2027-03-31
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  kind: milestone
+  source_url: https://blog.cloudflare.com/project-quantum-leap/
+  verified: true
+  notes: Target Q1 2027 (modeled as quarter end).
+
+- id: cloudflare-fully-pq
+  org: Cloudflare
+  title: Cloudflare fully post-quantum, including authentication
+  date: 2027-12-31
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  kind: milestone
+  source_url: https://blog.cloudflare.com/project-quantum-leap/
+  verified: true
+  notes: >-
+    Cloudflare's April 2026 roadmap (https://blog.cloudflare.com/post-quantum-roadmap/)
+    targeted 2029. On 2026-12-03 ("Project Quantum Leap") Cloudflare moved the
+    target forward to end of 2027.
+
+- id: letsencrypt-mtc-production
+  org: Let's Encrypt
+  title: Let's Encrypt MTCs generally available (target)
+  date: 2027-02-01
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  kind: milestone
+  source_url: https://letsencrypt.org/2026/12/03/crypto-algorithms/
+  verified: true
+  notes: >-
+    Aiming for "early February 2027"; explicitly not a committed date. Modeled
+    as 2027-02-01. Earlier plan (2026-06-03) said "2027 for a production-ready
+    environment".
+
+- id: google-pqc-2029
+  org: Google
+  title: Google post-quantum migration target
+  date: 2029-12-31
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  kind: milestone
+  source_url: https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/
+  verified: true
+  notes: Google says it "accelerated our timeline to 2029". Modeled as end of 2029.
+
+- id: microsoft-qsp-2029
+  org: Microsoft
+  title: Microsoft Quantum Safe Program - products and services on PQC
+  date: 2029-12-31
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  kind: milestone
+  source_url: https://www.microsoft.com/en-us/security/blog/2026/06/30/microsoft-advances-quantum-safe-security-as-the-risk-timeline-shifts/
+  verified: true
+  notes: Accelerated from 2033 to 2029 (2026-06-30). Modeled as end of 2029.
+
+# Announcements (context only)
+- id: nsa-pq-advisory-2026-12
+  org: NSA
+  title: NSA advises immediate transition to PQC
+  date: 2026-12-02
+  kind: announcement
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  source_url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+  verified: true
+  notes: Press release and advisory "Immediate Actions to Push Toward Post-Quantum".
+
+- id: industry-pq-joint-statement-2026-12
+  org: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle
+  title: Joint industry statement on the transition to PQC
+  date: 2026-12-02
+  kind: announcement
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  source_url: https://openai.com/index/joint-statement-post-quantum-cryptography/
+  verified: true
+  notes: >-
+    Also published by Google:
+    https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/
+
+- id: mozilla-pq-acceleration-2026-12
+  org: Mozilla
+  title: Mozilla accelerates its post-quantum transition
+  date: 2026-12-03
+  kind: announcement
+  applies_to: policy
+  severity_before: info
+  severity_after: info
+  source_url: https://blog.mozilla.org/en/mozilla/post-quantum-transition/
+  verified: true
+  notes: >-
+    Mozilla is evaluating interim measures against P-256 in the Web PKI but has
+    not published a date. Add a ca_key_algo deadline here when it does.

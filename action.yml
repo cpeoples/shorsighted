@@ -1,0 +1,160 @@
+name: ShorSighted
+description: >-
+  Find TLS and SSH endpoints that will break, or are already exposed, as the
+  Web PKI moves to post-quantum cryptography. Uploads SARIF to code scanning.
+author: ShorSighted contributors
+branding:
+  icon: shield
+  color: purple
+
+inputs:
+  targets:
+    description: Targets file (txt/csv/yaml/json). Ignored if `config` or `urls` is set.
+    required: false
+    default: ""
+  urls:
+    description: Space-separated hosts/URLs to scan.
+    required: false
+    default: ""
+  config:
+    description: >-
+      Path to a shorsighted.yaml (targets, groups, defaults and cloud/MCP sources).
+      `args` and `deadlines` can't be combined with it; set them in the file's `defaults`.
+    required: false
+    default: ""
+  fail-on:
+    description: Fail the step on findings at/above this severity (critical|high|medium|low|info|none).
+    required: false
+    default: high
+  include-unverified:
+    description: Let unverified deadlines count toward fail-on.
+    required: false
+    default: "false"
+  deadlines:
+    description: Optional deadline override YAML.
+    required: false
+    default: ""
+  sarif:
+    description: "Upload SARIF to GitHub code scanning (requires the security-events: write permission)."
+    required: false
+    default: "true"
+  args:
+    description: Extra CLI arguments for `targets` or `urls` scans, e.g. "--ports 443,8443 --timeout 8".
+    required: false
+    default: ""
+  version:
+    description: ShorSighted version to install from PyPI. Default is to install this action's own checkout.
+    required: false
+    default: ""
+
+outputs:
+  sarif-file:
+    description: Path to the SARIF report.
+    value: ${{ steps.scan.outputs.sarif }}
+  json-file:
+    description: Path to the JSON report.
+    value: ${{ steps.scan.outputs.json }}
+  exit-code:
+    description: 0 = no findings at or above fail-on, 1 = findings at or above it. Exit 2 (usage or config error) and 3 (internal error) fail the step before outputs are set.
+    value: ${{ steps.scan.outputs.exit_code }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      with:
+        python-version: "3.12"
+
+    - name: Install ShorSighted
+      shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+        ACTION_REF: ${{ github.action_ref }}
+      run: |
+        if [ -n "$VERSION" ]; then
+          python -m pip install --disable-pip-version-check "shorsighted==$VERSION"
+        else
+          # The action checkout has no .git, so hatch-vcs can't read the tag;
+          # pass it on when the action is used at a release tag.
+          if [[ "$ACTION_REF" =~ ^v([0-9]+\.[0-9]+\.[0-9]+.*)$ ]]; then
+            export SETUPTOOLS_SCM_PRETEND_VERSION="${BASH_REMATCH[1]}"
+          fi
+          python -m pip install --disable-pip-version-check "$GITHUB_ACTION_PATH"
+        fi
+
+    - name: Scan
+      id: scan
+      shell: bash
+      env:
+        TARGETS: ${{ inputs.targets }}
+        URLS: ${{ inputs.urls }}
+        CONFIG: ${{ inputs.config }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        INCLUDE_UNVERIFIED: ${{ inputs.include-unverified }}
+        DEADLINES: ${{ inputs.deadlines }}
+        EXTRA: ${{ inputs.args }}
+      run: |
+        set -u
+        set -f  # URLS and EXTRA are split on spaces; never glob them (*.example.com)
+        out="$RUNNER_TEMP/shorsighted"
+        mkdir -p "$out"
+        opts=(-f json -o "$out/report.json" --sarif-output "$out/report.sarif" --fail-on "$FAIL_ON" -q)
+        [ "$INCLUDE_UNVERIFIED" = "true" ] && opts+=(--include-unverified)
+        # Options only the url/file subcommands accept. "${a[@]+...}" keeps
+        # empty arrays safe under `set -u` on macOS runners (bash 3.2).
+        sub=()
+        [ -n "$DEADLINES" ] && sub+=(--deadlines "$DEADLINES")
+        # shellcheck disable=SC2206
+        sub+=($EXTRA)
+        set +e
+        if [ -n "$CONFIG" ]; then
+          if [ ${#sub[@]} -gt 0 ]; then
+            echo "::error::'deadlines' and 'args' can't be combined with 'config'; set them under defaults: in $CONFIG"; exit 2
+          fi
+          shorsighted scan --config "$CONFIG" "${opts[@]}"
+        elif [ -n "$URLS" ]; then
+          # shellcheck disable=SC2086
+          shorsighted scan url $URLS "${opts[@]}" ${sub[@]+"${sub[@]}"}
+        elif [ -n "$TARGETS" ]; then
+          shorsighted scan file "$TARGETS" "${opts[@]}" ${sub[@]+"${sub[@]}"}
+        else
+          echo "::error::set one of: targets, urls, config"; exit 2
+        fi
+        code=$?
+        set -e
+        if [ "$code" -eq 2 ]; then
+          echo "::error::ShorSighted usage/config error (exit 2)"; exit 2
+        fi
+        # Exit 1 should always come with a report; check anyway.
+        if [ "$code" -gt 1 ] || [ ! -s "$out/report.json" ]; then
+          echo "::error::ShorSighted failed (exit $code) without writing a report"; exit "$(( code > 1 ? code : 1 ))"
+        fi
+        echo "sarif=$out/report.sarif" >> "$GITHUB_OUTPUT"
+        echo "json=$out/report.json" >> "$GITHUB_OUTPUT"
+        echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+        {
+          echo "### ShorSighted"
+          python - "$out/report.json" <<'PY'
+        import json, sys
+        r = json.load(open(sys.argv[1], encoding="utf-8"))
+        t, s = r["totals"], r["severity_counts"]
+        print(f"Targets: {sum(t.values())} (pass {t['pass']}, fail {t['fail']}, error {t['error']})  ")
+        print("Findings: " + ", ".join(f"{k} {v}" for k, v in s.items()))
+        PY
+        } >> "$GITHUB_STEP_SUMMARY"
+
+    - name: Upload SARIF
+      if: ${{ always() && inputs.sarif == 'true' && steps.scan.outputs.sarif != '' }}
+      uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+      with:
+        sarif_file: ${{ steps.scan.outputs.sarif }}
+        category: shorsighted
+
+    - name: Enforce fail-on
+      if: ${{ steps.scan.outputs.exit_code == '1' }}
+      shell: bash
+      env:
+        FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        echo "::error::ShorSighted found findings at or above '$FAIL_ON'"
+        exit 1

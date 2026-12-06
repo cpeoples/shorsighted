@@ -1,0 +1,1261 @@
+# serializer version: 1
+# name: test_jsonl_streams
+  '''
+  {"type": "target", "schema_version": 1, "summary": {"target": "shop.example:443", "status": "fail", "grade": "F", "counts": {"critical": 1, "info": 1, "high": 1, "low": 1}, "nearest_deadline": "cabf-lifetime-100d", "nearest_deadline_date": "2027-03-15", "nearest_deadline_days": 100, "tags": ["prod"], "owner": "web", "duration_ms": 120.0, "error": null}, "findings": [{"id": "SSD-CHAIN", "rule": "chain.distrust-in-life", "severity": "critical", "target": "shop.example:443", "title": "Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain)", "detail": "2 CA certificate(s) in the chain use a key that Chrome and Edge stop trusting on 2027-03-15. The deployed certificate is valid until 2027-05-18, so it will stop working mid-life.", "evidence": {"certificates": [{"position": "intermediate", "subject": "CN=Snapshot Issuing CA", "issuer": "CN=Snapshot Root P256", "key": "ECDSA secp256r1", "key_type": "ec", "curve": "secp256r1", "key_size": 256, "signature_algorithm": "ecdsa-with-SHA256", "sha256": "0000000000000000000000000000000000000000000000000000000000000001", "ski": null, "aki": null, "not_after": "2028-12-29T23:59:59+00:00", "from_trust_store": false}, {"position": "root", "subject": "CN=Snapshot Root P256", "issuer": "CN=Snapshot Root P256", "key": "ECDSA secp256r1", "key_type": "ec", "curve": "secp256r1", "key_size": 256, "signature_algorithm": "ecdsa-with-SHA256", "sha256": "0000000000000000000000000000000000000000000000000000000000000002", "ski": null, "aki": null, "not_after": "2029-12-28T23:59:59+00:00", "from_trust_store": true}], "issuance_cutoffs": {"47d": "2027-01-27", "90d": "2026-12-15", "100d": "2026-12-05", "200d": "2026-08-27"}, "deadlines": ["chrome-p256-ca-distrust", "edge-p256-ca-distrust"], "leaf_not_after": "2027-05-18"}, "deadline_id": "chrome-p256-ca-distrust", "applies_to": "ca_key_algo", "remediation": "Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline.", "passed": false, "max_severity": null, "tags": ["prod"], "owner": "web", "base_severity": "high", "deadline_date": "2027-03-15", "days_until": 100, "deadline_verified": true, "deadline_source_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o", "runbook": null}, {"id": "SSD-CHAIN", "rule": "chain.quantum-vulnerable-auth", "severity": "info", "target": "shop.example:443", "title": "Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1)", "detail": "3 of 3 certificates use RSA/ECDSA/EdDSA keys, which a cryptographically relevant quantum computer can forge.", "evidence": {"algorithms": ["ECDSA secp256r1", "ECDSA secp384r1"], "pq_certificates": 0, "chain_length": 3}, "deadline_id": "nist-ir8547-deprecated", "applies_to": "signature_algo", "remediation": "Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available.", "passed": false, "max_severity": null, "tags": ["prod"], "owner": "web", "base_severity": "info", "deadline_date": "2030-12-31", "days_until": 1487, "deadline_verified": true, "deadline_source_url": "https://csrc.nist.gov/pubs/ir/8547/final", "runbook": null}, {"id": "SSD-KEX", "rule": "kex.classical-only", "severity": "high", "target": "shop.example:443", "title": "No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later", "detail": "Observed on 1 of 1 resolved IP(s).", "evidence": {"status": "classical_only", "ips": ["192.0.2.10"], "selected_group": "x25519", "selected_group_code": "0x001d", "tls_version": "TLSv1.3", "hello_retry": false, "tls13": true, "attempts": []}, "deadline_id": "eu-pqc-high-risk", "applies_to": "kex", "remediation": "Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy).", "passed": false, "max_severity": null, "tags": ["prod"], "owner": "web", "base_severity": "high", "deadline_date": "2030-12-31", "days_until": 1487, "deadline_verified": true, "deadline_source_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography", "runbook": null}, {"id": "SSD-LIFE", "rule": "life.next-max-lifetime", "severity": "low", "target": "shop.example:443", "title": "Renewals after 2027-03-15 must be at most 100 days (current: 199)", "detail": "cabf-lifetime-100d: certificates issued on or after 2027-03-15 can be valid for at most 100 days. Your CA enforces this at issuance; the deployed certificate keeps working, but manual renewal processes will not keep up.", "evidence": {"subject": "CN=shop.example", "issuer": "CN=Snapshot Issuing CA", "not_before": "2026-11-01T00:00:00+00:00", "not_after": "2027-05-18T23:59:59+00:00", "validity_days": 199, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "next_max_validity_days": 100}, "deadline_id": "cabf-lifetime-100d", "applies_to": null, "remediation": "Automate issuance and renewal (ACME or ACM) before the limit drops.", "passed": false, "max_severity": "low", "tags": ["prod"], "owner": "web", "base_severity": "low", "deadline_date": "2027-03-15", "days_until": 100, "deadline_verified": true, "deadline_source_url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/", "runbook": null}, {"id": "SSD-TLS", "rule": "tls.tls13", "severity": "info", "target": "shop.example:443", "title": "TLS 1.3 supported", "detail": "", "evidence": {"tls13": true, "tls12": true}, "deadline_id": null, "applies_to": null, "remediation": "None needed.", "passed": true, "max_severity": null, "tags": ["prod"], "owner": "web", "base_severity": "info", "deadline_date": null, "days_until": null, "deadline_verified": null, "deadline_source_url": null, "runbook": null}]}
+  {"type": "target", "schema_version": 1, "summary": {"target": "pq.example:443", "status": "pass", "grade": "A", "counts": {}, "nearest_deadline": null, "nearest_deadline_date": null, "nearest_deadline_days": null, "tags": [], "owner": null, "duration_ms": 80.0, "error": null}, "findings": [{"id": "SSD-KEX", "rule": "kex.pq-hybrid", "severity": "info", "target": "pq.example:443", "title": "Post-quantum hybrid key exchange negotiated (X25519MLKEM768)", "detail": "Observed on 1 of 1 resolved IP(s).", "evidence": {"status": "pq_hybrid", "ips": ["192.0.2.20"], "selected_group": "X25519MLKEM768", "selected_group_code": "0x11ec", "tls_version": "TLSv1.3", "hello_retry": true, "tls13": true, "attempts": []}, "deadline_id": null, "applies_to": null, "remediation": "None needed.", "passed": true, "max_severity": null, "tags": [], "owner": null, "base_severity": "info", "deadline_date": null, "days_until": null, "deadline_verified": null, "deadline_source_url": null, "runbook": null}, {"id": "SSD-TLS", "rule": "tls.tls13", "severity": "info", "target": "pq.example:443", "title": "TLS 1.3 supported", "detail": "", "evidence": {"tls13": true, "tls12": true}, "deadline_id": null, "applies_to": null, "remediation": "None needed.", "passed": true, "max_severity": null, "tags": [], "owner": null, "base_severity": "info", "deadline_date": null, "days_until": null, "deadline_verified": null, "deadline_source_url": null, "runbook": null}]}
+  {"type": "target", "schema_version": 1, "summary": {"target": "gone.example:443", "status": "error", "grade": "-", "counts": {}, "nearest_deadline": null, "nearest_deadline_date": null, "nearest_deadline_days": null, "tags": [], "owner": null, "duration_ms": 0.0, "error": "NXDOMAIN: gone.example does not exist"}, "findings": []}
+  {"type": "target", "schema_version": 1, "summary": {"target": "ssh://git.example:22", "status": "fail", "grade": "B", "counts": {"low": 1, "info": 1}, "nearest_deadline": "eu-pqc-high-risk", "nearest_deadline_date": "2030-12-31", "nearest_deadline_days": 1487, "tags": [], "owner": null, "duration_ms": 40.0, "error": null}, "findings": [{"id": "SSD-SSH", "rule": "ssh.sntrup-only", "severity": "low", "target": "ssh://git.example:22", "title": "Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com)", "detail": "sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST (FIPS 203) algorithm, so it won't satisfy FIPS/CNSA 2.0 requirements.", "evidence": {"banner": "SSH-2.0-OpenSSH_8.9p1", "software": "OpenSSH_8.9p1", "kex_algorithms": ["sntrup761x25519-sha512@openssh.com", "curve25519-sha256"], "host_key_algorithms": ["rsa-sha2-512", "ssh-ed25519"], "ips": ["192.0.2.30"]}, "deadline_id": "eu-pqc-high-risk", "applies_to": "kex", "remediation": "Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default).", "passed": false, "max_severity": null, "tags": [], "owner": null, "base_severity": "low", "deadline_date": "2030-12-31", "days_until": 1487, "deadline_verified": true, "deadline_source_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography", "runbook": null}, {"id": "SSD-SSH", "rule": "ssh.classical-host-keys", "severity": "info", "target": "ssh://git.example:22", "title": "Quantum-vulnerable SSH host keys only", "detail": "All offered host key algorithms are RSA/ECDSA/EdDSA.", "evidence": {"host_key_algorithms": ["rsa-sha2-512", "ssh-ed25519"]}, "deadline_id": "nist-ir8547-deprecated", "applies_to": "signature_algo", "remediation": "Plan for ML-DSA hybrid host keys (e.g. OpenSSH's ssh-mldsa44-ed25519) once your clients support them.", "passed": false, "max_severity": null, "tags": [], "owner": null, "base_severity": "info", "deadline_date": "2030-12-31", "days_until": 1487, "deadline_verified": true, "deadline_source_url": "https://csrc.nist.gov/pubs/ir/8547/final", "runbook": null}]}
+  {"type": "summary", "schema_version": 1, "tool_version": "0.1.0", "generated_at": "2026-12-05T12:00:00Z", "trust_store": "bundled", "deadlines_source": ["bundled"], "findings": [], "totals": {"fail": 2, "pass": 1, "error": 1, "timeout": 0, "skipped": 0}, "severity_counts": {"critical": 1, "high": 1, "medium": 0, "low": 2, "info": 2}, "warnings": [], "slowest": [{"target": "shop.example:443", "duration_ms": 120.0}, {"target": "pq.example:443", "duration_ms": 80.0}, {"target": "ssh://git.example:22", "duration_ms": 40.0}, {"target": "gone.example:443", "duration_ms": 0.0}], "dns_failures": ["gone.example:443"], "tls_failures": [], "remediations": {"chain.distrust-in-life": {"kind": "fix", "title": "Reissue from a chain without the distrusted CA key", "why": "Browsers stop trusting the chain while the deployed certificate is still valid.", "steps": ["Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date."], "snippets": {}, "references": [], "remediation": null, "runbook": null}, "chain.quantum-vulnerable-auth": {"kind": "plan", "title": "Plan for post-quantum certificates", "why": "Signatures only need to resist forgery at connection time, so classical certificates are fine today. Track your CA's ML-DSA / Merkle Tree Certificate roadmap.", "steps": [], "snippets": {}, "references": [], "remediation": null, "runbook": null}, "kex.classical-only": {"kind": "fix", "title": "Enable post-quantum hybrid key exchange (X25519MLKEM768)", "why": "Without it, recorded traffic can be decrypted later by a quantum computer (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker than today.", "steps": ["Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).", "If the server pins a list of groups/curves, put X25519MLKEM768 first.", "Re-run shorsighted to confirm the server picks it."], "snippets": {"nginx": "ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+", "apache": "SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1", "haproxy": "ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section", "openssl.cnf": "Groups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]", "go": "Go 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768.", "aws": "ALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region).", "windows": "Windows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy.", "postgresql": "ssl_groups = 'X25519MLKEM768:X25519:prime256v1'  # PostgreSQL 18+; 17 and older cannot do ML-KEM"}, "references": ["https://datatracker.ietf.org/doc/rfc10024/", "https://go.dev/doc/go1.24", "https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve", "https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd", "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html", "https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later"], "remediation": null, "runbook": null}, "life.next-max-lifetime": {"kind": "plan", "title": "Automate renewal before maximum lifetimes drop", "why": "CA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days. The deployed certificate keeps working; manual renewal processes won't keep up.", "steps": ["Move issuance to ACME (or ACM / a cloud-managed certificate)."], "snippets": {}, "references": ["https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/"], "remediation": null, "runbook": null}, "ssh.classical-host-keys": {"kind": "plan", "title": "Plan for post-quantum SSH host keys", "why": "Host keys only need to resist forgery at connection time, so this is not urgent. ML-DSA hybrid host keys can be adopted once your clients support them.", "steps": [], "snippets": {}, "references": [], "remediation": null, "runbook": null}, "ssh.sntrup-only": {"kind": "fix", "title": "Add mlkem768x25519-sha256 (FIPS 203) key exchange", "why": "sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST algorithm, so it won't satisfy FIPS / CNSA 2.0 requirements.", "steps": ["Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default)."], "snippets": {"sshd_config": "KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256"}, "references": ["https://www.openssh.com/pq.html", "https://www.openssh.com/releasenotes.html"], "remediation": null, "runbook": null}}}
+  
+  '''
+# ---
+# name: test_snapshot[csv]
+  '''
+  target,check,severity,base_severity,title,deadline_id,deadline_date,days_until,deadline_verified,deadline_source_url,remediation,owner,tags,passed,rule,runbook
+  shop.example:443,SSD-CHAIN,critical,high,Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain),chrome-p256-ca-distrust,2027-03-15,100,true,https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o,"Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline.",web,prod,false,chain.distrust-in-life,
+  shop.example:443,SSD-CHAIN,info,info,"Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1)",nist-ir8547-deprecated,2030-12-31,1487,true,https://csrc.nist.gov/pubs/ir/8547/final,Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available.,web,prod,false,chain.quantum-vulnerable-auth,
+  shop.example:443,SSD-KEX,high,high,"No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later",eu-pqc-high-risk,2030-12-31,1487,true,https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography,"Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy).",web,prod,false,kex.classical-only,
+  shop.example:443,SSD-LIFE,low,low,Renewals after 2027-03-15 must be at most 100 days (current: 199),cabf-lifetime-100d,2027-03-15,100,true,https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/,Automate issuance and renewal (ACME or ACM) before the limit drops.,web,prod,false,life.next-max-lifetime,
+  ssh://git.example:22,SSD-SSH,low,low,Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com),eu-pqc-high-risk,2030-12-31,1487,true,https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography,Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default).,,,false,ssh.sntrup-only,
+  ssh://git.example:22,SSD-SSH,info,info,Quantum-vulnerable SSH host keys only,nist-ir8547-deprecated,2030-12-31,1487,true,https://csrc.nist.gov/pubs/ir/8547/final,Plan for ML-DSA hybrid host keys (e.g. OpenSSH's ssh-mldsa44-ed25519) once your clients support them.,,,false,ssh.classical-host-keys,
+  
+  '''
+# ---
+# name: test_snapshot[html]
+  '''
+  <!doctype html>
+  <html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>ShorSighted report</title><style>
+  :root{--bg:#f7f8fa;--fg:#1d2330;--muted:#5d6676;--card:#fff;--line:#e3e6eb;
+  --A:#1f9d55;--B:#6cae2f;--C:#d4a20b;--D:#e8710a;--F:#d0312d;--na:#8a93a3;
+  --critical:#b3141b;--high:#e8710a;--medium:#d4a20b;--low:#2b7bb9;--info:#8a93a3;
+  color-scheme:light}
+  @media (prefers-color-scheme:dark){:root:not(:has(#theme-light:checked)){--bg:#12151b;
+  --fg:#e4e7ec;--muted:#9aa3b2;--card:#1b1f27;--line:#2c323d;color-scheme:dark}}
+  :root:has(#theme-dark:checked){--bg:#12151b;--fg:#e4e7ec;--muted:#9aa3b2;--card:#1b1f27;
+  --line:#2c323d;color-scheme:dark}
+  .theme{position:absolute;top:24px;right:24px;display:flex;border:1px solid var(--line);
+  border-radius:8px;overflow:hidden;background:var(--card);font-size:12px}
+  .theme input{position:absolute;opacity:0;pointer-events:none}
+  .theme label{padding:4px 10px;cursor:pointer;color:var(--muted)}
+  .theme input:checked+label{background:var(--fg);color:var(--bg)}
+  .theme input:focus-visible+label{outline:2px solid var(--low);outline-offset:-2px}
+  header{position:relative;padding-right:200px}
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--bg);color:var(--fg)}
+  main{max-width:1200px;margin:0 auto;padding:24px}
+  h1{margin:0 0 4px;font-size:24px}h2{margin:32px 0 12px;font-size:18px}
+  .meta{color:var(--muted);margin:0}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .card .k{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .card .v{font-size:28px;font-weight:700}
+  .bar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--line);margin:8px 0 6px}
+  .bar span{display:block;height:100%}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:12px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;overflow:hidden}
+  th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--bg)}
+  tr:last-child td{border-bottom:0}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  code{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all}
+  code.id,.sev,.grade{white-space:nowrap;word-break:normal}
+  .grade{display:inline-block;min-width:28px;padding:2px 8px;border-radius:6px;color:#fff;
+  font-weight:700;text-align:center}
+  .sev{display:inline-block;padding:1px 8px;border-radius:10px;color:#fff;font-size:12px;
+  font-weight:600;text-transform:uppercase}
+  .g-A{background:var(--A)}.g-B{background:var(--B)}.g-C{background:var(--C)}
+  .g-D{background:var(--D)}.g-F{background:var(--F)}.g-na{background:var(--na)}
+  .s-critical{background:var(--critical)}.s-high{background:var(--high)}
+  .s-medium{background:var(--medium)}.s-low{background:var(--low)}.s-info{background:var(--info)}
+  .s-pass{background:var(--A)}
+  .zero{color:var(--muted)}
+  details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0}
+  details>summary{cursor:pointer;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  details>summary::marker{color:var(--muted)}
+  details table{border:0;border-top:1px solid var(--line);border-radius:0}
+  .detail{color:var(--muted);font-size:13px}
+  .fix{border-left:4px solid var(--line)}
+  .fixtext{margin:2px 0 4px}
+  .rule{color:var(--muted);font:11px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+  .card .v small{font-size:16px;color:var(--muted);font-weight:600}
+  .card .sub{color:var(--muted);font-size:12px}
+  details.drop{display:block;border:0;background:none;margin:6px 0 0}
+  details.drop>summary{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;
+  border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--fg);
+  background:var(--bg);list-style:none;user-select:none}
+  details.drop>summary::-webkit-details-marker{display:none}
+  details.drop>summary::before{content:"";width:0;height:0;border-style:solid;
+  border-width:4px 0 4px 6px;border-color:transparent transparent transparent currentColor;
+  transition:transform .15s}
+  details.drop[open]>summary::before{transform:rotate(90deg)}
+  details.drop>summary:hover{border-color:var(--muted)}
+  details.drop>summary:focus-visible{outline:2px solid var(--low);outline-offset:1px}
+  details.drop>div{padding:8px 2px 2px}
+  details.drop ol{margin:4px 0;padding-left:20px}
+  ul.targets{list-style:none;margin:6px 0 0;padding:6px;display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:4px 12px;max-height:280px;
+  overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+  ul.targets li{display:flex;gap:8px;align-items:center;min-width:0}
+  ul.targets .grade{min-width:22px;padding:0 5px;font-size:11px}
+  ul.targets a{color:inherit;text-decoration:none;min-width:0}
+  ul.targets a:hover code{text-decoration:underline}
+  .snip{margin:6px 0}.snip span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .snip pre{margin:2px 0 0;padding:8px 10px;background:var(--bg);border:1px solid var(--line);
+  border-radius:6px;overflow:auto;font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap}
+  ul.refs{margin:4px 0;padding-left:18px;font-size:12px}
+  a{color:var(--low)}
+  .muted{color:var(--muted)}
+  ul.plain{margin:0;padding-left:18px}
+  footer{margin-top:40px;color:var(--muted);font-size:12px}
+  </style></head><body><main>
+  <header><h1>ShorSighted report</h1><p class="meta">Generated 2026-12-05T12:00:00+00:00 by ShorSighted 0.1.0 &middot; trust store <code>bundled</code></p><div class="theme" role="radiogroup" aria-label="Color theme"><input type="radio" name="theme" id="theme-auto" checked><label for="theme-auto">Auto</label><input type="radio" name="theme" id="theme-light"><label for="theme-light">Light</label><input type="radio" name="theme" id="theme-dark"><label for="theme-dark">Dark</label></div></header>
+  <section class="cards"><div class="card"><div class="k">Targets</div><div class="v">4</div><div class="sub">3 measured</div></div><div class="card"><div class="k">Post-quantum key exchange</div><div class="v">1<small> / 3</small></div><div class="sub">33% of targets with a key exchange verdict</div></div><div class="card"><div class="k">Grade D or F</div><div class="v">1</div><div class="sub">high or critical findings open</div></div><div class="card"><div class="k">Not measured</div><div class="v">1</div><div class="sub">DNS / connection failures</div></div></section><section class="cards"><div class="card"><div class="k">Grades (3 graded)</div><div class="bar"><span style="width:33.33%;background:var(--A)" title="A: 1"></span><span style="width:33.33%;background:var(--B)" title="B: 1"></span><span style="width:33.33%;background:var(--F)" title="F: 1"></span></div><div class="legend"><span><i style="background:var(--A)"></i>A 1</span><span><i style="background:var(--B)"></i>B 1</span><span><i style="background:var(--C)"></i>C 0</span><span><i style="background:var(--D)"></i>D 0</span><span><i style="background:var(--F)"></i>F 1</span></div></div><div class="card"><div class="k">Open findings (6)</div><div class="bar"><span style="width:16.67%;background:var(--critical)" title="critical: 1"></span><span style="width:16.67%;background:var(--high)" title="high: 1"></span><span style="width:33.33%;background:var(--low)" title="low: 2"></span><span style="width:33.33%;background:var(--info)" title="info: 2"></span></div><div class="legend"><span><i style="background:var(--critical)"></i>critical 1</span><span><i style="background:var(--high)"></i>high 1</span><span><i style="background:var(--medium)"></i>medium 0</span><span><i style="background:var(--low)"></i>low 2</span><span><i style="background:var(--info)"></i>info 2</span></div></div></section>
+  <h2>Fixes, highest impact first</h2><p class="muted">Each row is one remediation and every target it applies to. &ldquo;Raises grade&rdquo; counts the targets whose grade improves with this fix alone.</p><table><thead><tr><th>Severity</th><th>Check</th><th>Fix</th><th>Targets</th><th>Raises grade</th></tr></thead><tbody>
+  <tr class="fix" style="border-left-color:var(--critical)"><td><span class="sev s-critical">critical</span></td><td><code class="id">SSD-CHAIN</code><div class="rule">chain.distrust-in-life</div></td><td><strong>Reissue from a chain without the distrusted CA key</strong><p class="fixtext">Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline.</p><ul class="plain detail"><li>Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain)</li></ul><details class="drop"><summary>How to fix</summary><div><p>Browsers stop trusting the chain while the deployed certificate is still valid.</p><ol><li>Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date.</li></ol></div></details><details class="drop"><summary>1 affected target</summary><ul class="targets"><li><span class="grade g-F">F</span><a href="#t1"><code>shop.example:443</code></a></li></ul></details></td><td class="num">1</td><td class="num">1</td></tr>
+  <tr class="fix" style="border-left-color:var(--high)"><td><span class="sev s-high">high</span></td><td><code class="id">SSD-KEX</code><div class="rule">kex.classical-only</div></td><td><strong>Enable post-quantum hybrid key exchange (X25519MLKEM768)</strong><p class="fixtext">Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy).</p><ul class="plain detail"><li>No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later</li></ul><details class="drop"><summary>How to fix</summary><div><p>Without it, recorded traffic can be decrypted later by a quantum computer (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker than today.</p><ol><li>Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).</li><li>If the server pins a list of groups/curves, put X25519MLKEM768 first.</li><li>Re-run shorsighted to confirm the server picks it.</li></ol><div class="snip"><span>nginx</span><pre>ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+</pre></div><div class="snip"><span>apache</span><pre>SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1</pre></div><div class="snip"><span>haproxy</span><pre>ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section</pre></div><div class="snip"><span>openssl.cnf</span><pre>Groups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]</pre></div><div class="snip"><span>go</span><pre>Go 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768.</pre></div><div class="snip"><span>aws</span><pre>ALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region).</pre></div><div class="snip"><span>windows</span><pre>Windows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy.</pre></div><div class="snip"><span>postgresql</span><pre>ssl_groups = &#x27;X25519MLKEM768:X25519:prime256v1&#x27;  # PostgreSQL 18+; 17 and older cannot do ML-KEM</pre></div><ul class="refs"><li><a href="https://datatracker.ietf.org/doc/rfc10024/" rel="noopener noreferrer">https://datatracker.ietf.org/doc/rfc10024/</a></li><li><a href="https://go.dev/doc/go1.24" rel="noopener noreferrer">https://go.dev/doc/go1.24</a></li><li><a href="https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve" rel="noopener noreferrer">https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve</a></li><li><a href="https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd" rel="noopener noreferrer">https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd</a></li><li><a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html" rel="noopener noreferrer">https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html</a></li><li><a href="https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later" rel="noopener noreferrer">https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later</a></li></ul></div></details><details class="drop"><summary>1 affected target</summary><ul class="targets"><li><span class="grade g-F">F</span><a href="#t1"><code>shop.example:443</code></a></li></ul></details></td><td class="num">1</td><td class="num zero">0</td></tr>
+  <tr class="fix" style="border-left-color:var(--low)"><td><span class="sev s-low">low</span></td><td><code class="id">SSD-SSH</code><div class="rule">ssh.sntrup-only</div></td><td><strong>Add mlkem768x25519-sha256 (FIPS 203) key exchange</strong><p class="fixtext">Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default).</p><ul class="plain detail"><li>Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com)</li></ul><details class="drop"><summary>How to fix</summary><div><p>sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST algorithm, so it won&#x27;t satisfy FIPS / CNSA 2.0 requirements.</p><ol><li>Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default).</li></ol><div class="snip"><span>sshd_config</span><pre>KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256</pre></div><ul class="refs"><li><a href="https://www.openssh.com/pq.html" rel="noopener noreferrer">https://www.openssh.com/pq.html</a></li><li><a href="https://www.openssh.com/releasenotes.html" rel="noopener noreferrer">https://www.openssh.com/releasenotes.html</a></li></ul></div></details><details class="drop"><summary>1 affected target</summary><ul class="targets"><li><span class="grade g-B">B</span><a href="#t2"><code>ssh://git.example:22</code></a></li></ul></details></td><td class="num">1</td><td class="num">1</td></tr>
+  </tbody></table>
+  <h2>Plan and track</h2><p class="muted">Nothing to change today: future algorithm moves, roadmap items and context already scored elsewhere.</p><table><thead><tr><th>Severity</th><th>Check</th><th>Fix</th><th>Targets</th></tr></thead><tbody>
+  <tr class="fix" style="border-left-color:var(--low)"><td><span class="sev s-low">low</span></td><td><code class="id">SSD-LIFE</code><div class="rule">life.next-max-lifetime</div></td><td><strong>Automate renewal before maximum lifetimes drop</strong><p class="fixtext">Automate issuance and renewal (ACME or ACM) before the limit drops.</p><ul class="plain detail"><li>Renewals after 2027-03-15 must be at most 100 days (current: 199)</li></ul><details class="drop"><summary>How to fix</summary><div><p>CA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days. The deployed certificate keeps working; manual renewal processes won&#x27;t keep up.</p><ol><li>Move issuance to ACME (or ACM / a cloud-managed certificate).</li></ol><ul class="refs"><li><a href="https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/" rel="noopener noreferrer">https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/</a></li></ul></div></details><details class="drop"><summary>1 affected target</summary><ul class="targets"><li><span class="grade g-F">F</span><a href="#t1"><code>shop.example:443</code></a></li></ul></details></td><td class="num">1</td></tr>
+  <tr class="fix" style="border-left-color:var(--info)"><td><span class="sev s-info">info</span></td><td><code class="id">SSD-CHAIN</code><div class="rule">chain.quantum-vulnerable-auth</div></td><td><strong>Plan for post-quantum certificates</strong><p class="fixtext">Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available.</p><ul class="plain detail"><li>Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1)</li></ul><details class="drop"><summary>How to fix</summary><div><p>Signatures only need to resist forgery at connection time, so classical certificates are fine today. Track your CA&#x27;s ML-DSA / Merkle Tree Certificate roadmap.</p></div></details><details class="drop"><summary>1 affected target</summary><ul class="targets"><li><span class="grade g-F">F</span><a href="#t1"><code>shop.example:443</code></a></li></ul></details></td><td class="num">1</td></tr>
+  <tr class="fix" style="border-left-color:var(--info)"><td><span class="sev s-info">info</span></td><td><code class="id">SSD-SSH</code><div class="rule">ssh.classical-host-keys</div></td><td><strong>Plan for post-quantum SSH host keys</strong><p class="fixtext">Plan for ML-DSA hybrid host keys (e.g. OpenSSH&#x27;s ssh-mldsa44-ed25519) once your clients support them.</p><ul class="plain detail"><li>Quantum-vulnerable SSH host keys only</li></ul><details class="drop"><summary>How to fix</summary><div><p>Host keys only need to resist forgery at connection time, so this is not urgent. ML-DSA hybrid host keys can be adopted once your clients support them.</p></div></details><details class="drop"><summary>1 affected target</summary><ul class="targets"><li><span class="grade g-B">B</span><a href="#t2"><code>ssh://git.example:22</code></a></li></ul></details></td><td class="num">1</td></tr>
+  </tbody></table>
+  <h2>Targets</h2><table><thead><tr><th>Target</th><th>Grade</th><th>Status</th><th>Crit</th><th>High</th><th>Med</th><th>Low</th><th>Nearest deadline</th><th>Owner</th></tr></thead><tbody>
+  <tr><td><code>shop.example:443</code></td><td><span class="grade g-F">F</span></td><td>fail</td><td class="num">1</td><td class="num">1</td><td class="num zero">0</td><td class="num">1</td><td>cabf-lifetime-100d 2027-03-15 (100d)</td><td>web</td></tr>
+  <tr><td><code>ssh://git.example:22</code></td><td><span class="grade g-B">B</span></td><td>fail</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num">1</td><td>eu-pqc-high-risk 2030-12-31 (1487d)</td><td></td></tr>
+  <tr><td><code>pq.example:443</code></td><td><span class="grade g-A">A</span></td><td>pass</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td></td><td></td></tr>
+  <tr><td><code>gone.example:443</code></td><td><span class="grade g-na">-</span></td><td>error</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td class="num zero">0</td><td></td><td></td></tr>
+  </tbody></table>
+  <h2>Findings by target</h2>
+  <details id="t1" open><summary><span class="grade g-F">F</span> <code>shop.example:443</code><span class="muted">4 open findings</span></summary><table><thead><tr><th>Severity</th><th>Check</th><th>Finding</th><th>Deadline</th><th>Remediation</th></tr></thead><tbody>
+  <tr><td><span class="sev s-critical">critical</span></td><td><code class="id">SSD-CHAIN</code></td><td>Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain)<div class="detail">2 CA certificate(s) in the chain use a key that Chrome and Edge stop trusting on 2027-03-15. The deployed certificate is valid until 2027-05-18, so it will stop working mid-life.</div></td><td><a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o" rel="noopener noreferrer">chrome-p256-ca-distrust 2027-03-15 (in 100d)</a></td><td>Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline.</td></tr>
+  <tr><td><span class="sev s-high">high</span></td><td><code class="id">SSD-KEX</code></td><td>No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later<div class="detail">Observed on 1 of 1 resolved IP(s).</div></td><td><a href="https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography" rel="noopener noreferrer">eu-pqc-high-risk 2030-12-31 (in 1487d)</a></td><td>Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy).</td></tr>
+  <tr><td><span class="sev s-low">low</span></td><td><code class="id">SSD-LIFE</code></td><td>Renewals after 2027-03-15 must be at most 100 days (current: 199)<div class="detail">cabf-lifetime-100d: certificates issued on or after 2027-03-15 can be valid for at most 100 days. Your CA enforces this at issuance; the deployed certificate keeps working, but manual renewal processes will not keep up.</div></td><td><a href="https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/" rel="noopener noreferrer">cabf-lifetime-100d 2027-03-15 (in 100d)</a></td><td>Automate issuance and renewal (ACME or ACM) before the limit drops.</td></tr>
+  <tr><td><span class="sev s-info">info</span></td><td><code class="id">SSD-CHAIN</code></td><td>Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1)<div class="detail">3 of 3 certificates use RSA/ECDSA/EdDSA keys, which a cryptographically relevant quantum computer can forge.</div></td><td><a href="https://csrc.nist.gov/pubs/ir/8547/final" rel="noopener noreferrer">nist-ir8547-deprecated 2030-12-31 (in 1487d)</a></td><td>Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available.</td></tr>
+  </tbody></table></details>
+  <details id="t2"><summary><span class="grade g-B">B</span> <code>ssh://git.example:22</code><span class="muted">2 open findings</span></summary><table><thead><tr><th>Severity</th><th>Check</th><th>Finding</th><th>Deadline</th><th>Remediation</th></tr></thead><tbody>
+  <tr><td><span class="sev s-low">low</span></td><td><code class="id">SSD-SSH</code></td><td>Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com)<div class="detail">sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST (FIPS 203) algorithm, so it won&#x27;t satisfy FIPS/CNSA 2.0 requirements.</div></td><td><a href="https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography" rel="noopener noreferrer">eu-pqc-high-risk 2030-12-31 (in 1487d)</a></td><td>Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default).</td></tr>
+  <tr><td><span class="sev s-info">info</span></td><td><code class="id">SSD-SSH</code></td><td>Quantum-vulnerable SSH host keys only<div class="detail">All offered host key algorithms are RSA/ECDSA/EdDSA.</div></td><td><a href="https://csrc.nist.gov/pubs/ir/8547/final" rel="noopener noreferrer">nist-ir8547-deprecated 2030-12-31 (in 1487d)</a></td><td>Plan for ML-DSA hybrid host keys (e.g. OpenSSH&#x27;s ssh-mldsa44-ed25519) once your clients support them.</td></tr>
+  </tbody></table></details>
+  <h2>DNS failures (1)</h2><ul><li><code>gone.example:443</code></li></ul>
+  <footer>Grades follow the worst open finding: critical F, high D, medium C, low B, info only A. Severities escalate as dated deadlines approach.</footer></main></body></html>
+  
+  '''
+# ---
+# name: test_snapshot[json]
+  '''
+  {
+    "schema_version": 1,
+    "tool_version": "0.1.0",
+    "generated_at": "2026-12-05T12:00:00Z",
+    "trust_store": "bundled",
+    "deadlines_source": [
+      "bundled"
+    ],
+    "targets": [
+      {
+        "target": "shop.example:443",
+        "status": "fail",
+        "grade": "F",
+        "counts": {
+          "critical": 1,
+          "info": 1,
+          "high": 1,
+          "low": 1
+        },
+        "nearest_deadline": "cabf-lifetime-100d",
+        "nearest_deadline_date": "2027-03-15",
+        "nearest_deadline_days": 100,
+        "tags": [
+          "prod"
+        ],
+        "owner": "web",
+        "duration_ms": 120.0,
+        "error": null
+      },
+      {
+        "target": "pq.example:443",
+        "status": "pass",
+        "grade": "A",
+        "counts": {},
+        "nearest_deadline": null,
+        "nearest_deadline_date": null,
+        "nearest_deadline_days": null,
+        "tags": [],
+        "owner": null,
+        "duration_ms": 80.0,
+        "error": null
+      },
+      {
+        "target": "gone.example:443",
+        "status": "error",
+        "grade": "-",
+        "counts": {},
+        "nearest_deadline": null,
+        "nearest_deadline_date": null,
+        "nearest_deadline_days": null,
+        "tags": [],
+        "owner": null,
+        "duration_ms": 0.0,
+        "error": "NXDOMAIN: gone.example does not exist"
+      },
+      {
+        "target": "ssh://git.example:22",
+        "status": "fail",
+        "grade": "B",
+        "counts": {
+          "low": 1,
+          "info": 1
+        },
+        "nearest_deadline": "eu-pqc-high-risk",
+        "nearest_deadline_date": "2030-12-31",
+        "nearest_deadline_days": 1487,
+        "tags": [],
+        "owner": null,
+        "duration_ms": 40.0,
+        "error": null
+      }
+    ],
+    "findings": [
+      {
+        "id": "SSD-CHAIN",
+        "rule": "chain.distrust-in-life",
+        "severity": "critical",
+        "target": "shop.example:443",
+        "title": "Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain)",
+        "detail": "2 CA certificate(s) in the chain use a key that Chrome and Edge stop trusting on 2027-03-15. The deployed certificate is valid until 2027-05-18, so it will stop working mid-life.",
+        "evidence": {
+          "certificates": [
+            {
+              "position": "intermediate",
+              "subject": "CN=Snapshot Issuing CA",
+              "issuer": "CN=Snapshot Root P256",
+              "key": "ECDSA secp256r1",
+              "key_type": "ec",
+              "curve": "secp256r1",
+              "key_size": 256,
+              "signature_algorithm": "ecdsa-with-SHA256",
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000001",
+              "ski": null,
+              "aki": null,
+              "not_after": "2028-12-29T23:59:59+00:00",
+              "from_trust_store": false
+            },
+            {
+              "position": "root",
+              "subject": "CN=Snapshot Root P256",
+              "issuer": "CN=Snapshot Root P256",
+              "key": "ECDSA secp256r1",
+              "key_type": "ec",
+              "curve": "secp256r1",
+              "key_size": 256,
+              "signature_algorithm": "ecdsa-with-SHA256",
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000002",
+              "ski": null,
+              "aki": null,
+              "not_after": "2029-12-28T23:59:59+00:00",
+              "from_trust_store": true
+            }
+          ],
+          "issuance_cutoffs": {
+            "47d": "2027-01-27",
+            "90d": "2026-12-15",
+            "100d": "2026-12-05",
+            "200d": "2026-08-27"
+          },
+          "deadlines": [
+            "chrome-p256-ca-distrust",
+            "edge-p256-ca-distrust"
+          ],
+          "leaf_not_after": "2027-05-18"
+        },
+        "deadline_id": "chrome-p256-ca-distrust",
+        "applies_to": "ca_key_algo",
+        "remediation": "Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline.",
+        "passed": false,
+        "max_severity": null,
+        "tags": [
+          "prod"
+        ],
+        "owner": "web",
+        "base_severity": "high",
+        "deadline_date": "2027-03-15",
+        "days_until": 100,
+        "deadline_verified": true,
+        "deadline_source_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+        "runbook": null
+      },
+      {
+        "id": "SSD-CHAIN",
+        "rule": "chain.quantum-vulnerable-auth",
+        "severity": "info",
+        "target": "shop.example:443",
+        "title": "Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1)",
+        "detail": "3 of 3 certificates use RSA/ECDSA/EdDSA keys, which a cryptographically relevant quantum computer can forge.",
+        "evidence": {
+          "algorithms": [
+            "ECDSA secp256r1",
+            "ECDSA secp384r1"
+          ],
+          "pq_certificates": 0,
+          "chain_length": 3
+        },
+        "deadline_id": "nist-ir8547-deprecated",
+        "applies_to": "signature_algo",
+        "remediation": "Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available.",
+        "passed": false,
+        "max_severity": null,
+        "tags": [
+          "prod"
+        ],
+        "owner": "web",
+        "base_severity": "info",
+        "deadline_date": "2030-12-31",
+        "days_until": 1487,
+        "deadline_verified": true,
+        "deadline_source_url": "https://csrc.nist.gov/pubs/ir/8547/final",
+        "runbook": null
+      },
+      {
+        "id": "SSD-KEX",
+        "rule": "kex.classical-only",
+        "severity": "high",
+        "target": "shop.example:443",
+        "title": "No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later",
+        "detail": "Observed on 1 of 1 resolved IP(s).",
+        "evidence": {
+          "status": "classical_only",
+          "ips": [
+            "192.0.2.10"
+          ],
+          "selected_group": "x25519",
+          "selected_group_code": "0x001d",
+          "tls_version": "TLSv1.3",
+          "hello_retry": false,
+          "tls13": true,
+          "attempts": []
+        },
+        "deadline_id": "eu-pqc-high-risk",
+        "applies_to": "kex",
+        "remediation": "Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy).",
+        "passed": false,
+        "max_severity": null,
+        "tags": [
+          "prod"
+        ],
+        "owner": "web",
+        "base_severity": "high",
+        "deadline_date": "2030-12-31",
+        "days_until": 1487,
+        "deadline_verified": true,
+        "deadline_source_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography",
+        "runbook": null
+      },
+      {
+        "id": "SSD-LIFE",
+        "rule": "life.next-max-lifetime",
+        "severity": "low",
+        "target": "shop.example:443",
+        "title": "Renewals after 2027-03-15 must be at most 100 days (current: 199)",
+        "detail": "cabf-lifetime-100d: certificates issued on or after 2027-03-15 can be valid for at most 100 days. Your CA enforces this at issuance; the deployed certificate keeps working, but manual renewal processes will not keep up.",
+        "evidence": {
+          "subject": "CN=shop.example",
+          "issuer": "CN=Snapshot Issuing CA",
+          "not_before": "2026-11-01T00:00:00+00:00",
+          "not_after": "2027-05-18T23:59:59+00:00",
+          "validity_days": 199,
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "next_max_validity_days": 100
+        },
+        "deadline_id": "cabf-lifetime-100d",
+        "applies_to": null,
+        "remediation": "Automate issuance and renewal (ACME or ACM) before the limit drops.",
+        "passed": false,
+        "max_severity": "low",
+        "tags": [
+          "prod"
+        ],
+        "owner": "web",
+        "base_severity": "low",
+        "deadline_date": "2027-03-15",
+        "days_until": 100,
+        "deadline_verified": true,
+        "deadline_source_url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+        "runbook": null
+      },
+      {
+        "id": "SSD-TLS",
+        "rule": "tls.tls13",
+        "severity": "info",
+        "target": "shop.example:443",
+        "title": "TLS 1.3 supported",
+        "detail": "",
+        "evidence": {
+          "tls13": true,
+          "tls12": true
+        },
+        "deadline_id": null,
+        "applies_to": null,
+        "remediation": "None needed.",
+        "passed": true,
+        "max_severity": null,
+        "tags": [
+          "prod"
+        ],
+        "owner": "web",
+        "base_severity": "info",
+        "deadline_date": null,
+        "days_until": null,
+        "deadline_verified": null,
+        "deadline_source_url": null,
+        "runbook": null
+      },
+      {
+        "id": "SSD-KEX",
+        "rule": "kex.pq-hybrid",
+        "severity": "info",
+        "target": "pq.example:443",
+        "title": "Post-quantum hybrid key exchange negotiated (X25519MLKEM768)",
+        "detail": "Observed on 1 of 1 resolved IP(s).",
+        "evidence": {
+          "status": "pq_hybrid",
+          "ips": [
+            "192.0.2.20"
+          ],
+          "selected_group": "X25519MLKEM768",
+          "selected_group_code": "0x11ec",
+          "tls_version": "TLSv1.3",
+          "hello_retry": true,
+          "tls13": true,
+          "attempts": []
+        },
+        "deadline_id": null,
+        "applies_to": null,
+        "remediation": "None needed.",
+        "passed": true,
+        "max_severity": null,
+        "tags": [],
+        "owner": null,
+        "base_severity": "info",
+        "deadline_date": null,
+        "days_until": null,
+        "deadline_verified": null,
+        "deadline_source_url": null,
+        "runbook": null
+      },
+      {
+        "id": "SSD-TLS",
+        "rule": "tls.tls13",
+        "severity": "info",
+        "target": "pq.example:443",
+        "title": "TLS 1.3 supported",
+        "detail": "",
+        "evidence": {
+          "tls13": true,
+          "tls12": true
+        },
+        "deadline_id": null,
+        "applies_to": null,
+        "remediation": "None needed.",
+        "passed": true,
+        "max_severity": null,
+        "tags": [],
+        "owner": null,
+        "base_severity": "info",
+        "deadline_date": null,
+        "days_until": null,
+        "deadline_verified": null,
+        "deadline_source_url": null,
+        "runbook": null
+      },
+      {
+        "id": "SSD-SSH",
+        "rule": "ssh.sntrup-only",
+        "severity": "low",
+        "target": "ssh://git.example:22",
+        "title": "Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com)",
+        "detail": "sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST (FIPS 203) algorithm, so it won't satisfy FIPS/CNSA 2.0 requirements.",
+        "evidence": {
+          "banner": "SSH-2.0-OpenSSH_8.9p1",
+          "software": "OpenSSH_8.9p1",
+          "kex_algorithms": [
+            "sntrup761x25519-sha512@openssh.com",
+            "curve25519-sha256"
+          ],
+          "host_key_algorithms": [
+            "rsa-sha2-512",
+            "ssh-ed25519"
+          ],
+          "ips": [
+            "192.0.2.30"
+          ]
+        },
+        "deadline_id": "eu-pqc-high-risk",
+        "applies_to": "kex",
+        "remediation": "Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default).",
+        "passed": false,
+        "max_severity": null,
+        "tags": [],
+        "owner": null,
+        "base_severity": "low",
+        "deadline_date": "2030-12-31",
+        "days_until": 1487,
+        "deadline_verified": true,
+        "deadline_source_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography",
+        "runbook": null
+      },
+      {
+        "id": "SSD-SSH",
+        "rule": "ssh.classical-host-keys",
+        "severity": "info",
+        "target": "ssh://git.example:22",
+        "title": "Quantum-vulnerable SSH host keys only",
+        "detail": "All offered host key algorithms are RSA/ECDSA/EdDSA.",
+        "evidence": {
+          "host_key_algorithms": [
+            "rsa-sha2-512",
+            "ssh-ed25519"
+          ]
+        },
+        "deadline_id": "nist-ir8547-deprecated",
+        "applies_to": "signature_algo",
+        "remediation": "Plan for ML-DSA hybrid host keys (e.g. OpenSSH's ssh-mldsa44-ed25519) once your clients support them.",
+        "passed": false,
+        "max_severity": null,
+        "tags": [],
+        "owner": null,
+        "base_severity": "info",
+        "deadline_date": "2030-12-31",
+        "days_until": 1487,
+        "deadline_verified": true,
+        "deadline_source_url": "https://csrc.nist.gov/pubs/ir/8547/final",
+        "runbook": null
+      }
+    ],
+    "totals": {
+      "fail": 2,
+      "pass": 1,
+      "error": 1,
+      "timeout": 0,
+      "skipped": 0
+    },
+    "severity_counts": {
+      "critical": 1,
+      "high": 1,
+      "medium": 0,
+      "low": 2,
+      "info": 2
+    },
+    "warnings": [],
+    "slowest": [
+      {
+        "target": "shop.example:443",
+        "duration_ms": 120.0
+      },
+      {
+        "target": "pq.example:443",
+        "duration_ms": 80.0
+      },
+      {
+        "target": "ssh://git.example:22",
+        "duration_ms": 40.0
+      },
+      {
+        "target": "gone.example:443",
+        "duration_ms": 0.0
+      }
+    ],
+    "dns_failures": [
+      "gone.example:443"
+    ],
+    "tls_failures": [],
+    "remediations": {
+      "chain.distrust-in-life": {
+        "kind": "fix",
+        "title": "Reissue from a chain without the distrusted CA key",
+        "why": "Browsers stop trusting the chain while the deployed certificate is still valid.",
+        "steps": [
+          "Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date."
+        ],
+        "snippets": {},
+        "references": [],
+        "remediation": null,
+        "runbook": null
+      },
+      "chain.quantum-vulnerable-auth": {
+        "kind": "plan",
+        "title": "Plan for post-quantum certificates",
+        "why": "Signatures only need to resist forgery at connection time, so classical certificates are fine today. Track your CA's ML-DSA / Merkle Tree Certificate roadmap.",
+        "steps": [],
+        "snippets": {},
+        "references": [],
+        "remediation": null,
+        "runbook": null
+      },
+      "kex.classical-only": {
+        "kind": "fix",
+        "title": "Enable post-quantum hybrid key exchange (X25519MLKEM768)",
+        "why": "Without it, recorded traffic can be decrypted later by a quantum computer (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker than today.",
+        "steps": [
+          "Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).",
+          "If the server pins a list of groups/curves, put X25519MLKEM768 first.",
+          "Re-run shorsighted to confirm the server picks it."
+        ],
+        "snippets": {
+          "nginx": "ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+",
+          "apache": "SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1",
+          "haproxy": "ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section",
+          "openssl.cnf": "Groups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]",
+          "go": "Go 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768.",
+          "aws": "ALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region).",
+          "windows": "Windows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy.",
+          "postgresql": "ssl_groups = 'X25519MLKEM768:X25519:prime256v1'  # PostgreSQL 18+; 17 and older cannot do ML-KEM"
+        },
+        "references": [
+          "https://datatracker.ietf.org/doc/rfc10024/",
+          "https://go.dev/doc/go1.24",
+          "https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve",
+          "https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd",
+          "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html",
+          "https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later"
+        ],
+        "remediation": null,
+        "runbook": null
+      },
+      "life.next-max-lifetime": {
+        "kind": "plan",
+        "title": "Automate renewal before maximum lifetimes drop",
+        "why": "CA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days. The deployed certificate keeps working; manual renewal processes won't keep up.",
+        "steps": [
+          "Move issuance to ACME (or ACM / a cloud-managed certificate)."
+        ],
+        "snippets": {},
+        "references": [
+          "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/"
+        ],
+        "remediation": null,
+        "runbook": null
+      },
+      "ssh.classical-host-keys": {
+        "kind": "plan",
+        "title": "Plan for post-quantum SSH host keys",
+        "why": "Host keys only need to resist forgery at connection time, so this is not urgent. ML-DSA hybrid host keys can be adopted once your clients support them.",
+        "steps": [],
+        "snippets": {},
+        "references": [],
+        "remediation": null,
+        "runbook": null
+      },
+      "ssh.sntrup-only": {
+        "kind": "fix",
+        "title": "Add mlkem768x25519-sha256 (FIPS 203) key exchange",
+        "why": "sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST algorithm, so it won't satisfy FIPS / CNSA 2.0 requirements.",
+        "steps": [
+          "Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default)."
+        ],
+        "snippets": {
+          "sshd_config": "KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256"
+        },
+        "references": [
+          "https://www.openssh.com/pq.html",
+          "https://www.openssh.com/releasenotes.html"
+        ],
+        "remediation": null,
+        "runbook": null
+      }
+    }
+  }
+  
+  '''
+# ---
+# name: test_snapshot[markdown]
+  '''
+  # ShorSighted report
+  
+  Generated 2026-12-05T12:00:00+00:00 by ShorSighted 0.1.0; trust store: `bundled`.
+  
+  | pass | fail | error | timeout | skipped |
+  |---|---|---|---|---|
+  | 1 | 2 | 1 | 0 | 0 |
+  
+  | critical | high | medium | low | info |
+  |---|---|---|---|---|
+  | 1 | 1 | 0 | 2 | 2 |
+  
+  ## Targets
+  
+  | Target | Grade | Status | Nearest deadline | Owner |
+  |---|---|---|---|---|
+  | `shop.example:443` | F | fail | cabf-lifetime-100d (2027-03-15, 100d) | web |
+  | `pq.example:443` | A | pass |  |  |
+  | `gone.example:443` | - | error |  |  |
+  | `ssh://git.example:22` | B | fail | eu-pqc-high-risk (2030-12-31, 1487d) |  |
+  
+  ## Findings
+  
+  ### `shop.example:443`
+  
+  | Severity | Check | Finding | Deadline | Remediation |
+  |---|---|---|---|---|
+  | critical | SSD-CHAIN | Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain) | [chrome-p256-ca-distrust 2027-03-15 (in 100d)](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o) | Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline. |
+  | high | SSD-KEX | No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later | [eu-pqc-high-risk 2030-12-31 (in 1487d)](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography) | Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy). |
+  | low | SSD-LIFE | Renewals after 2027-03-15 must be at most 100 days (current: 199) | [cabf-lifetime-100d 2027-03-15 (in 100d)](https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/) | Automate issuance and renewal (ACME or ACM) before the limit drops. |
+  | info | SSD-CHAIN | Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1) | [nist-ir8547-deprecated 2030-12-31 (in 1487d)](https://csrc.nist.gov/pubs/ir/8547/final) | Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available. |
+  
+  ### `ssh://git.example:22`
+  
+  | Severity | Check | Finding | Deadline | Remediation |
+  |---|---|---|---|---|
+  | low | SSD-SSH | Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com) | [eu-pqc-high-risk 2030-12-31 (in 1487d)](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography) | Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default). |
+  | info | SSD-SSH | Quantum-vulnerable SSH host keys only | [nist-ir8547-deprecated 2030-12-31 (in 1487d)](https://csrc.nist.gov/pubs/ir/8547/final) | Plan for ML-DSA hybrid host keys (e.g. OpenSSH's ssh-mldsa44-ed25519) once your clients support them. |
+  
+  ## How to fix
+  
+  ### `chain.distrust-in-life`: Reissue from a chain without the distrusted CA key
+  
+  Browsers stop trusting the chain while the deployed certificate is still valid.
+  
+  1. Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date.
+  
+  ### `kex.classical-only`: Enable post-quantum hybrid key exchange (X25519MLKEM768)
+  
+  Without it, recorded traffic can be decrypted later by a quantum computer (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker than today.
+  
+  1. Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).
+  2. If the server pins a list of groups/curves, put X25519MLKEM768 first.
+  3. Re-run shorsighted to confirm the server picks it.
+  
+  nginx:
+  
+  ```
+  ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+
+  ```
+  
+  apache:
+  
+  ```
+  SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1
+  ```
+  
+  haproxy:
+  
+  ```
+  ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section
+  ```
+  
+  openssl.cnf:
+  
+  ```
+  Groups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]
+  ```
+  
+  go:
+  
+  ```
+  Go 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768.
+  ```
+  
+  aws:
+  
+  ```
+  ALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region).
+  ```
+  
+  windows:
+  
+  ```
+  Windows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy.
+  ```
+  
+  postgresql:
+  
+  ```
+  ssl_groups = 'X25519MLKEM768:X25519:prime256v1'  # PostgreSQL 18+; 17 and older cannot do ML-KEM
+  ```
+  
+  - <https://datatracker.ietf.org/doc/rfc10024/>
+  - <https://go.dev/doc/go1.24>
+  - <https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve>
+  - <https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd>
+  - <https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html>
+  - <https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later>
+  
+  ### `ssh.sntrup-only`: Add mlkem768x25519-sha256 (FIPS 203) key exchange
+  
+  sntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST algorithm, so it won't satisfy FIPS / CNSA 2.0 requirements.
+  
+  1. Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default).
+  
+  sshd_config:
+  
+  ```
+  KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256
+  ```
+  
+  - <https://www.openssh.com/pq.html>
+  - <https://www.openssh.com/releasenotes.html>
+  
+  ### `chain.quantum-vulnerable-auth`: Plan for post-quantum certificates
+  
+  Signatures only need to resist forgery at connection time, so classical certificates are fine today. Track your CA's ML-DSA / Merkle Tree Certificate roadmap.
+  
+  ### `life.next-max-lifetime`: Automate renewal before maximum lifetimes drop
+  
+  CA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days. The deployed certificate keeps working; manual renewal processes won't keep up.
+  
+  1. Move issuance to ACME (or ACM / a cloud-managed certificate).
+  
+  - <https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/>
+  
+  ### `ssh.classical-host-keys`: Plan for post-quantum SSH host keys
+  
+  Host keys only need to resist forgery at connection time, so this is not urgent. ML-DSA hybrid host keys can be adopted once your clients support them.
+  
+  ## DNS failures
+  
+  - `gone.example:443`
+  
+  
+  '''
+# ---
+# name: test_snapshot[sarif]
+  '''
+  {
+    "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+    "version": "2.1.0",
+    "runs": [
+      {
+        "tool": {
+          "driver": {
+            "name": "ShorSighted",
+            "version": "0.1.0",
+            "semanticVersion": "0.1.0",
+            "informationUri": "https://github.com/cpeoples/shorsighted",
+            "rules": [
+              {
+                "id": "SSD-CHAIN",
+                "name": "SSDCHAIN",
+                "shortDescription": {
+                  "text": "Certificate chain algorithms"
+                },
+                "fullDescription": {
+                  "text": "Flags CA keys facing distrust deadlines, weak keys, SHA-1, and quantum-vulnerable signatures."
+                },
+                "helpUri": "https://github.com/cpeoples/shorsighted/blob/main/docs/checks/SSD-CHAIN.md",
+                "help": {
+                  "text": "Flags CA keys facing distrust deadlines, weak keys, SHA-1, and quantum-vulnerable signatures.\n\nchain.distrust-in-life: Reissue from a chain without the distrusted CA key\nBrowsers stop trusting the chain while the deployed certificate is still valid.\n1. Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date.\n\nchain.quantum-vulnerable-auth: Plan for post-quantum certificates\nSignatures only need to resist forgery at connection time, so classical certificates are fine today. Track your CA's ML-DSA / Merkle Tree Certificate roadmap.",
+                  "markdown": "Flags CA keys facing distrust deadlines, weak keys, SHA-1, and quantum-vulnerable signatures.\n\n### `chain.distrust-in-life`: Reissue from a chain without the distrusted CA key\n\nBrowsers stop trusting the chain while the deployed certificate is still valid.\n\n1. Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date.\n\n### `chain.quantum-vulnerable-auth`: Plan for post-quantum certificates\n\nSignatures only need to resist forgery at connection time, so classical certificates are fine today. Track your CA's ML-DSA / Merkle Tree Certificate roadmap."
+                },
+                "properties": {
+                  "tags": [
+                    "security",
+                    "cryptography",
+                    "post-quantum"
+                  ]
+                }
+              },
+              {
+                "id": "SSD-KEX",
+                "name": "SSDKEX",
+                "shortDescription": {
+                  "text": "Post-quantum key exchange"
+                },
+                "fullDescription": {
+                  "text": "Raw ClientHello probe of every resolved IP to see whether X25519MLKEM768 is negotiated."
+                },
+                "helpUri": "https://github.com/cpeoples/shorsighted/blob/main/docs/checks/SSD-KEX.md",
+                "help": {
+                  "text": "Raw ClientHello probe of every resolved IP to see whether X25519MLKEM768 is negotiated.\n\nkex.classical-only: Enable post-quantum hybrid key exchange (X25519MLKEM768)\nWithout it, recorded traffic can be decrypted later by a quantum computer (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker than today.\n1. Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).\n2. If the server pins a list of groups/curves, put X25519MLKEM768 first.\n3. Re-run shorsighted to confirm the server picks it.\nnginx: ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+\napache: SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1\nhaproxy: ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section\nopenssl.cnf: Groups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]\ngo: Go 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768.\naws: ALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region).\nwindows: Windows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy.\npostgresql: ssl_groups = 'X25519MLKEM768:X25519:prime256v1'  # PostgreSQL 18+; 17 and older cannot do ML-KEM\nhttps://datatracker.ietf.org/doc/rfc10024/\nhttps://go.dev/doc/go1.24\nhttps://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve\nhttps://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd\nhttps://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html\nhttps://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later",
+                  "markdown": "Raw ClientHello probe of every resolved IP to see whether X25519MLKEM768 is negotiated.\n\n### `kex.classical-only`: Enable post-quantum hybrid key exchange (X25519MLKEM768)\n\nWithout it, recorded traffic can be decrypted later by a quantum computer (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker than today.\n\n1. Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).\n2. If the server pins a list of groups/curves, put X25519MLKEM768 first.\n3. Re-run shorsighted to confirm the server picks it.\n\nnginx:\n\n```\nssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+\n```\n\napache:\n\n```\nSSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1\n```\n\nhaproxy:\n\n```\nssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section\n```\n\nopenssl.cnf:\n\n```\nGroups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]\n```\n\ngo:\n\n```\nGo 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768.\n```\n\naws:\n\n```\nALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region).\n```\n\nwindows:\n\n```\nWindows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy.\n```\n\npostgresql:\n\n```\nssl_groups = 'X25519MLKEM768:X25519:prime256v1'  # PostgreSQL 18+; 17 and older cannot do ML-KEM\n```\n\n- <https://datatracker.ietf.org/doc/rfc10024/>\n- <https://go.dev/doc/go1.24>\n- <https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve>\n- <https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd>\n- <https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html>\n- <https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later>"
+                },
+                "properties": {
+                  "tags": [
+                    "security",
+                    "cryptography",
+                    "post-quantum"
+                  ]
+                }
+              },
+              {
+                "id": "SSD-LIFE",
+                "name": "SSDLIFE",
+                "shortDescription": {
+                  "text": "Certificate lifetime and expiry"
+                },
+                "fullDescription": {
+                  "text": "Compares the leaf's lifetime and expiry to the CA/B Forum schedule and distrust dates."
+                },
+                "helpUri": "https://github.com/cpeoples/shorsighted/blob/main/docs/checks/SSD-LIFE.md",
+                "help": {
+                  "text": "Compares the leaf's lifetime and expiry to the CA/B Forum schedule and distrust dates.\n\nlife.next-max-lifetime: Automate renewal before maximum lifetimes drop\nCA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days. The deployed certificate keeps working; manual renewal processes won't keep up.\n1. Move issuance to ACME (or ACM / a cloud-managed certificate).\nhttps://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+                  "markdown": "Compares the leaf's lifetime and expiry to the CA/B Forum schedule and distrust dates.\n\n### `life.next-max-lifetime`: Automate renewal before maximum lifetimes drop\n\nCA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days. The deployed certificate keeps working; manual renewal processes won't keep up.\n\n1. Move issuance to ACME (or ACM / a cloud-managed certificate).\n\n- <https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/>"
+                },
+                "properties": {
+                  "tags": [
+                    "security",
+                    "cryptography",
+                    "post-quantum"
+                  ]
+                }
+              },
+              {
+                "id": "SSD-SSH",
+                "name": "SSDSSH",
+                "shortDescription": {
+                  "text": "SSH post-quantum readiness"
+                },
+                "fullDescription": {
+                  "text": "Reads the SSH server's KEXINIT to see whether ML-KEM hybrid key exchange is offered."
+                },
+                "helpUri": "https://github.com/cpeoples/shorsighted/blob/main/docs/checks/SSD-SSH.md",
+                "help": {
+                  "text": "Reads the SSH server's KEXINIT to see whether ML-KEM hybrid key exchange is offered.\n\nssh.sntrup-only: Add mlkem768x25519-sha256 (FIPS 203) key exchange\nsntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST algorithm, so it won't satisfy FIPS / CNSA 2.0 requirements.\n1. Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default).\nsshd_config: KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256\nhttps://www.openssh.com/pq.html\nhttps://www.openssh.com/releasenotes.html\n\nssh.classical-host-keys: Plan for post-quantum SSH host keys\nHost keys only need to resist forgery at connection time, so this is not urgent. ML-DSA hybrid host keys can be adopted once your clients support them.",
+                  "markdown": "Reads the SSH server's KEXINIT to see whether ML-KEM hybrid key exchange is offered.\n\n### `ssh.sntrup-only`: Add mlkem768x25519-sha256 (FIPS 203) key exchange\n\nsntrup761x25519 protects against harvest-now, decrypt-later, but it is not a NIST algorithm, so it won't satisfy FIPS / CNSA 2.0 requirements.\n\n1. Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default).\n\nsshd_config:\n\n```\nKexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256\n```\n\n- <https://www.openssh.com/pq.html>\n- <https://www.openssh.com/releasenotes.html>\n\n### `ssh.classical-host-keys`: Plan for post-quantum SSH host keys\n\nHost keys only need to resist forgery at connection time, so this is not urgent. ML-DSA hybrid host keys can be adopted once your clients support them."
+                },
+                "properties": {
+                  "tags": [
+                    "security",
+                    "cryptography",
+                    "post-quantum"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "results": [
+          {
+            "ruleId": "SSD-CHAIN",
+            "ruleIndex": 0,
+            "level": "error",
+            "message": {
+              "text": "shop.example:443: Certificate will be rejected by Chrome and Edge on 2027-03-15 (ECDSA secp256r1 CA in chain) [deadline: chrome-p256-ca-distrust 2027-03-15 (in 100d)]. Remediation: Reissue from a CA whose whole chain avoids this key type (P-384 or RSA-3072+, CNSA 1.0 aligned) and deploy before the deadline."
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "targets.txt"
+                  },
+                  "region": {
+                    "startLine": 1
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "name": "shop.example:443",
+                    "kind": "resource"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "shorsighted/v1": "f869d80778497e6902d3c3d141de3952"
+            },
+            "properties": {
+              "security-severity": "9.5",
+              "severity": "critical",
+              "rule": "chain.distrust-in-life",
+              "runbook": null,
+              "target": "shop.example:443",
+              "deadline_id": "chrome-p256-ca-distrust",
+              "deadline_date": "2027-03-15",
+              "days_until": 100,
+              "deadline_verified": true,
+              "deadline_source_url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o",
+              "tags": [
+                "prod"
+              ],
+              "owner": "web"
+            }
+          },
+          {
+            "ruleId": "SSD-CHAIN",
+            "ruleIndex": 0,
+            "level": "note",
+            "message": {
+              "text": "shop.example:443: Quantum-vulnerable authentication (ECDSA secp256r1, ECDSA secp384r1) [deadline: nist-ir8547-deprecated 2030-12-31 (in 1487d)]. Remediation: Plan for post-quantum certificates (Merkle Tree Certificates / ML-DSA) as your CA makes them available."
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "targets.txt"
+                  },
+                  "region": {
+                    "startLine": 1
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "name": "shop.example:443",
+                    "kind": "resource"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "shorsighted/v1": "88d28542149383a5b5f765d76112ce54"
+            },
+            "properties": {
+              "security-severity": "0.0",
+              "severity": "info",
+              "rule": "chain.quantum-vulnerable-auth",
+              "runbook": null,
+              "target": "shop.example:443",
+              "deadline_id": "nist-ir8547-deprecated",
+              "deadline_date": "2030-12-31",
+              "days_until": 1487,
+              "deadline_verified": true,
+              "deadline_source_url": "https://csrc.nist.gov/pubs/ir/8547/final",
+              "tags": [
+                "prod"
+              ],
+              "owner": "web"
+            }
+          },
+          {
+            "ruleId": "SSD-KEX",
+            "ruleIndex": 1,
+            "level": "error",
+            "message": {
+              "text": "shop.example:443: No post-quantum key exchange: traffic is exposed to harvest-now, decrypt-later [deadline: eu-pqc-high-risk 2030-12-31 (in 1487d)]. Remediation: Enable X25519MLKEM768 (OpenSSL 3.5+, BoringSSL, Go 1.24+, rustls, or a PQ load balancer/CDN policy)."
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "targets.txt"
+                  },
+                  "region": {
+                    "startLine": 1
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "name": "shop.example:443",
+                    "kind": "resource"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "shorsighted/v1": "0f078f2643b6f3c13ea817f08ab0bbb5"
+            },
+            "properties": {
+              "security-severity": "8.0",
+              "severity": "high",
+              "rule": "kex.classical-only",
+              "runbook": null,
+              "target": "shop.example:443",
+              "deadline_id": "eu-pqc-high-risk",
+              "deadline_date": "2030-12-31",
+              "days_until": 1487,
+              "deadline_verified": true,
+              "deadline_source_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography",
+              "tags": [
+                "prod"
+              ],
+              "owner": "web"
+            }
+          },
+          {
+            "ruleId": "SSD-LIFE",
+            "ruleIndex": 2,
+            "level": "note",
+            "message": {
+              "text": "shop.example:443: Renewals after 2027-03-15 must be at most 100 days (current: 199) [deadline: cabf-lifetime-100d 2027-03-15 (in 100d)]. Remediation: Automate issuance and renewal (ACME or ACM) before the limit drops."
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "targets.txt"
+                  },
+                  "region": {
+                    "startLine": 1
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "name": "shop.example:443",
+                    "kind": "resource"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "shorsighted/v1": "3dff7d37804ef957d4316e056dc4e767"
+            },
+            "properties": {
+              "security-severity": "3.0",
+              "severity": "low",
+              "rule": "life.next-max-lifetime",
+              "runbook": null,
+              "target": "shop.example:443",
+              "deadline_id": "cabf-lifetime-100d",
+              "deadline_date": "2027-03-15",
+              "days_until": 100,
+              "deadline_verified": true,
+              "deadline_source_url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+              "tags": [
+                "prod"
+              ],
+              "owner": "web"
+            }
+          },
+          {
+            "ruleId": "SSD-SSH",
+            "ruleIndex": 3,
+            "level": "note",
+            "message": {
+              "text": "ssh://git.example:22: Post-quantum key exchange via NTRU Prime only (sntrup761x25519-sha512@openssh.com) [deadline: eu-pqc-high-risk 2030-12-31 (in 1487d)]. Remediation: Upgrade to OpenSSH 9.9+ (10.0+ makes mlkem768x25519-sha256 the default)."
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "targets.txt"
+                  },
+                  "region": {
+                    "startLine": 1
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "name": "ssh://git.example:22",
+                    "kind": "resource"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "shorsighted/v1": "6c5df553028926462d695d3b6453587d"
+            },
+            "properties": {
+              "security-severity": "3.0",
+              "severity": "low",
+              "rule": "ssh.sntrup-only",
+              "runbook": null,
+              "target": "ssh://git.example:22",
+              "deadline_id": "eu-pqc-high-risk",
+              "deadline_date": "2030-12-31",
+              "days_until": 1487,
+              "deadline_verified": true,
+              "deadline_source_url": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography",
+              "tags": [],
+              "owner": null
+            }
+          },
+          {
+            "ruleId": "SSD-SSH",
+            "ruleIndex": 3,
+            "level": "note",
+            "message": {
+              "text": "ssh://git.example:22: Quantum-vulnerable SSH host keys only [deadline: nist-ir8547-deprecated 2030-12-31 (in 1487d)]. Remediation: Plan for ML-DSA hybrid host keys (e.g. OpenSSH's ssh-mldsa44-ed25519) once your clients support them."
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "targets.txt"
+                  },
+                  "region": {
+                    "startLine": 1
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "name": "ssh://git.example:22",
+                    "kind": "resource"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "shorsighted/v1": "54ce3cabf4aeb893bf70b0f4fa506267"
+            },
+            "properties": {
+              "security-severity": "0.0",
+              "severity": "info",
+              "rule": "ssh.classical-host-keys",
+              "runbook": null,
+              "target": "ssh://git.example:22",
+              "deadline_id": "nist-ir8547-deprecated",
+              "deadline_date": "2030-12-31",
+              "days_until": 1487,
+              "deadline_verified": true,
+              "deadline_source_url": "https://csrc.nist.gov/pubs/ir/8547/final",
+              "tags": [],
+              "owner": null
+            }
+          }
+        ],
+        "invocations": [
+          {
+            "executionSuccessful": true,
+            "endTimeUtc": "2026-12-05T12:00:00Z"
+          }
+        ],
+        "properties": {
+          "trust_store": "bundled",
+          "totals": {
+            "fail": 2,
+            "pass": 1,
+            "error": 1,
+            "timeout": 0,
+            "skipped": 0
+          }
+        }
+      }
+    ]
+  }
+  
+  '''
+# ---
+# name: test_snapshot[table]
+  '''
+                                                   Targets                                                  
+  +--------------------------------------------------------------------------------------------------------+
+  | Target               | Grade | Status | Crit | High | Med | Low | Nearest deadline                     |
+  |----------------------+-------+--------+------+------+-----+-----+--------------------------------------|
+  | shop.example:443     | F     | fail   | 1    | 1    | 0   | 1   | cabf-lifetime-100d 2027-03-15 (100d) |
+  | pq.example:443       | A     | pass   | 0    | 0    | 0   | 0   |                                      |
+  | gone.example:443     | -     | error  | 0    | 0    | 0   | 0   |                                      |
+  | ssh://git.example:22 | B     | fail   | 0    | 0    | 0   | 1   | eu-pqc-high-risk 2030-12-31 (1487d)  |
+  +--------------------------------------------------------------------------------------------------------+
+                                                                                                  Findings                                                                                                
+  +------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+  | Severity | Check                                  | Target               | Finding                                | Deadline                                | Remediation                            |
+  |----------+----------------------------------------+----------------------+----------------------------------------+-----------------------------------------+----------------------------------------|
+  | CRITICAL | SSD-CHAIN chain.distrust-in-life       | shop.example:443     | Certificate will be rejected by Chrome | chrome-p256-ca-distrust 2027-03-15 (in  | Reissue from a CA whose whole chain    |
+  |          |                                        |                      | and Edge on 2027-03-15 (ECDSA          | 100d)                                   | avoids this key type (P-384 or         |
+  |          |                                        |                      | secp256r1 CA in chain)                 |                                         | RSA-3072+, CNSA 1.0 aligned) and       |
+  |          |                                        |                      |                                        |                                         | deploy before the deadline.            |
+  | HIGH     | SSD-KEX kex.classical-only             | shop.example:443     | No post-quantum key exchange: traffic  | eu-pqc-high-risk 2030-12-31 (in 1487d)  | Enable X25519MLKEM768 (OpenSSL 3.5+,   |
+  |          |                                        |                      | is exposed to harvest-now,             |                                         | BoringSSL, Go 1.24+, rustls, or a PQ   |
+  |          |                                        |                      | decrypt-later                          |                                         | load balancer/CDN policy).             |
+  | LOW      | SSD-LIFE life.next-max-lifetime        | shop.example:443     | Renewals after 2027-03-15 must be at   | cabf-lifetime-100d 2027-03-15 (in 100d) | Automate issuance and renewal (ACME or |
+  |          |                                        |                      | most 100 days (current: 199)           |                                         | ACM) before the limit drops.           |
+  | LOW      | SSD-SSH ssh.sntrup-only                | ssh://git.example:22 | Post-quantum key exchange via NTRU     | eu-pqc-high-risk 2030-12-31 (in 1487d)  | Upgrade to OpenSSH 9.9+ (10.0+ makes   |
+  |          |                                        |                      | Prime only                             |                                         | mlkem768x25519-sha256 the default).    |
+  |          |                                        |                      | (sntrup761x25519-sha512@openssh.com)   |                                         |                                        |
+  | INFO     | SSD-CHAIN                              | shop.example:443     | Quantum-vulnerable authentication      | nist-ir8547-deprecated 2030-12-31 (in   | Plan for post-quantum certificates     |
+  |          | chain.quantum-vulnerable-auth          |                      | (ECDSA secp256r1, ECDSA secp384r1)     | 1487d)                                  | (Merkle Tree Certificates / ML-DSA) as |
+  |          |                                        |                      |                                        |                                         | your CA makes them available.          |
+  | INFO     | SSD-SSH ssh.classical-host-keys        | ssh://git.example:22 | Quantum-vulnerable SSH host keys only  | nist-ir8547-deprecated 2030-12-31 (in   | Plan for ML-DSA hybrid host keys (e.g. |
+  |          |                                        |                      |                                        | 1487d)                                  | OpenSSH's ssh-mldsa44-ed25519) once    |
+  |          |                                        |                      |                                        |                                         | your clients support them.             |
+  +------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+  Step-by-step fixes and config snippets: shorsighted explain <rule> (chain.distrust-in-life, kex.classical-only, life.next-max-lifetime, ssh.sntrup-only)
+  Targets: 4  pass 1  fail 2  error 1  timeout 0  skipped 0
+  Findings: critical 1  high 1  medium 0  low 2  info 2
+  Trust store: bundled
+  Slowest: shop.example:443 (120 ms), pq.example:443 (80 ms), ssh://git.example:22 (40 ms), gone.example:443 (0 ms)
+  DNS failures (1): gone.example:443
+  
+  '''
+# ---

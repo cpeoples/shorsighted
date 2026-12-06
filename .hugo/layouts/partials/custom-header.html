@@ -1,0 +1,38 @@
+{{- /*
+  Custom header: favicon, the brand-color CSS override, and SEO/social
+  metadata.
+*/ -}}
+<link rel="icon" href="{{ "images/favicon.svg" | relURL }}" type="image/svg+xml" />
+
+{{- /* Content hash in the URL so browsers drop a cached copy after a deploy. */}}
+{{- $customCSS := "css/custom.css" }}
+<link href="{{ $customCSS | relURL }}?v={{ readFile (printf "static/%s" $customCSS) | md5 | truncate 10 "" }}" rel="stylesheet">
+
+{{- $ogImage := printf "%sassets/og-image.png" site.BaseURL }}
+<meta property="og:image" content="{{ $ogImage }}" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="ShorSighted: post-quantum TLS and SSH readiness" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{{ $ogImage }}" />
+<meta name="twitter:image:alt" content="ShorSighted: post-quantum TLS and SSH readiness" />
+
+{{- if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ShorSighted",
+  "description": "Read-only CLI that finds the TLS and SSH endpoints that will break, or are already exposed, as the Web PKI and SSH move to post-quantum cryptography. Every finding is tied to a dated, sourced deadline.",
+  "url": "{{ site.BaseURL }}",
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "SecurityApplication",
+  "operatingSystem": "Linux, macOS, Windows",
+  "programmingLanguage": "Python",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "codeRepository": "https://github.com/cpeoples/shorsighted",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+{{- end }}

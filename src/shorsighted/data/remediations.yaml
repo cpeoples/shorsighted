@@ -1,0 +1,609 @@
+# ShorSighted remediation catalog.
+#
+# One entry per rule id (Finding.rule). The finding's own `remediation` text
+# stays the headline because it is specific to what was seen (detected
+# software, the exact AWS policy to switch to). This file adds what a report
+# can't derive from one scan: the kind of item, how-to steps, config snippets
+# and references.
+#
+#   kind: fix    something the service owner should change
+#         plan   no action yet; track it (future algorithms, roadmap items)
+#         note   about the scan itself or context; not a change to the target
+#         pass   a passing check
+#
+# Users can override or extend entries with --remediations FILE (or
+# `remediations:` in shorsighted.yaml). See docs/remediations.md.
+#
+# Rules for contributors: every rule id emitted by a check must have an entry
+# (tests enforce it), snippets must be copy-pasteable, and references must be
+# primary sources (vendor docs, RFCs, standards bodies).
+
+# --- SSD-KEX ---------------------------------------------------------------
+
+kex.pq-hybrid:
+  kind: pass
+  title: Post-quantum hybrid key exchange
+
+kex.classical-only:
+  kind: fix
+  title: Enable post-quantum hybrid key exchange (X25519MLKEM768)
+  why: >-
+    Without it, recorded traffic can be decrypted later by a quantum computer
+    (harvest now, decrypt later). The hybrid keeps X25519, so it is never weaker
+    than today.
+  steps:
+    - Upgrade the TLS library to one with ML-KEM (OpenSSL 3.5+, BoringSSL, AWS-LC, Go 1.24+, rustls 0.23.27+).
+    - If the server pins a list of groups/curves, put X25519MLKEM768 first.
+    - Re-run shorsighted to confirm the server picks it.
+  snippets:
+    nginx: "ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;  # OpenSSL 3.5+"
+    apache: "SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1"
+    haproxy: "ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256  # global section"
+    openssl.cnf: "Groups = X25519MLKEM768:secp384r1:X25519:secp256r1  # [system_default_sect]"
+    go: "Go 1.24+ offers X25519MLKEM768 by default: leave tls.Config.CurvePreferences unset, or include tls.X25519MLKEM768."
+    aws: "ALB/NLB: switch the listener to an ELBSecurityPolicy-TLS13-*-PQ-* policy (AWS recommends ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09; shorsighted scan aws names the newest one in your region)."
+    windows: "Windows Server 2025 with KB5099536+ (IIS, Exchange): Enable-TlsEccCurve -Name X25519_MLKEM768 -Position 0, then reboot. Older releases: terminate TLS on a PQ-capable proxy."
+    postgresql: "ssl_groups = 'X25519MLKEM768:X25519:prime256v1'  # PostgreSQL 18+; 17 and older cannot do ML-KEM"
+  references:
+    - https://datatracker.ietf.org/doc/rfc10024/
+    - https://go.dev/doc/go1.24
+    - https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_ecdh_curve
+    - https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslopensslconfcmd
+    - https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html
+    - https://learn.microsoft.com/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later
+
+kex.legacy-draft-pq:
+  kind: fix
+  title: Move from the draft Kyber hybrid to X25519MLKEM768
+  why: >-
+    X25519Kyber768Draft00 predates FIPS 203. Clients have removed it, so they
+    fall back to classical key exchange.
+  steps:
+    - Upgrade the TLS library and replace X25519Kyber768Draft00 with X25519MLKEM768 in the groups list.
+  snippets:
+    nginx: "ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;"
+    apache: "SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1"
+  references:
+    - https://datatracker.ietf.org/doc/rfc10024/
+
+kex.no-tls13:
+  kind: fix
+  title: Enable TLS 1.3, then post-quantum key exchange
+  why: Hybrid ML-KEM key exchange exists only in TLS 1.3.
+  steps:
+    - Enable TLS 1.3 alongside TLS 1.2.
+    - Then enable X25519MLKEM768 (see kex.classical-only).
+  snippets:
+    nginx: "ssl_protocols TLSv1.2 TLSv1.3;"
+    apache: "SSLProtocol -all +TLSv1.2 +TLSv1.3"
+    haproxy: "ssl-default-bind-options ssl-min-ver TLSv1.2  # TLS 1.3 is on by default with OpenSSL 1.1.1+"
+    aws: "ALB/NLB: use an ELBSecurityPolicy-TLS13-* policy."
+  references:
+    - https://www.rfc-editor.org/rfc/rfc8446
+    - https://ssl-config.mozilla.org/
+
+kex.p256-fallback:
+  kind: plan
+  title: Prefer P-384 over P-256 for classical key exchange
+  why: >-
+    Context, not a verdict. NSA's December 2026 advisory asks organisations to
+    inventory elliptic curves other than P-384 or P-521, and Mozilla now ranks
+    P-384 ahead of X25519 and P-256 when hybrid post-quantum key exchange is
+    unavailable. Reports that P-256 itself is weakened are unconfirmed: no
+    attack, cost estimate or official statement naming it has been published.
+    ShorSighted will change the severity only if one is.
+  steps:
+    - Enable X25519MLKEM768 first; that removes the dependence on the classical curve.
+    - For the fallback, list secp384r1 ahead of X25519 and P-256.
+  snippets:
+    nginx: "ssl_ecdh_curve X25519MLKEM768:secp384r1:X25519:prime256v1;"
+    apache: "SSLOpenSSLConfCmd Groups X25519MLKEM768:secp384r1:X25519:prime256v1"
+    haproxy: "ssl-default-bind-curves X25519MLKEM768:P-384:X25519:P-256"
+  references:
+    - https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+    - https://blog.mozilla.org/en/mozilla/post-quantum-transition/
+
+kex.inconsistent:
+  kind: fix
+  title: Make key exchange consistent across server IPs
+  why: >-
+    Some nodes behind this name negotiate post-quantum key exchange and others
+    don't, so protection depends on which node a client reaches.
+  steps:
+    - Roll the same TLS library and group configuration out to every node / listener.
+
+kex.inconclusive:
+  kind: note
+  title: Key exchange probe inconclusive
+  why: >-
+    The probe got no usable answer from some address. Often a timeout or a
+    middlebox that drops large (post-quantum) ClientHellos.
+  steps:
+    - Rerun with a longer --timeout. If it persists, check firewalls/IPS in front of the server for drops of ClientHellos over ~1.2 KB.
+
+kex.unreachable-ips:
+  kind: note
+  title: Addresses unreachable from the scanner
+  why: The scanner couldn't reach these addresses (commonly IPv6 from a network without IPv6 routing).
+  steps:
+    - Scan from a host with IPv6 connectivity, or pass --ipv4-only.
+
+# --- SSD-TLS ---------------------------------------------------------------
+
+tls.plaintext:
+  kind: fix
+  title: Enable TLS on this service
+  why: >-
+    Everything on the connection, including credentials, is readable on the
+    network today. Post-quantum key exchange is moot until TLS is on.
+  steps:
+    - Install a certificate and enable STARTTLS (or the implicit-TLS port).
+    - Require TLS for authentication where the protocol allows it.
+  snippets:
+    postfix: "postconf -e 'smtpd_tls_security_level = may' 'smtpd_tls_chain_files = /etc/ssl/private/mail.pem' && postfix reload"
+    dovecot: "ssl = required"
+    postgres: "ssl = on  # postgresql.conf; use hostssl lines in pg_hba.conf"
+  references:
+    - https://www.postfix.org/TLS_README.html
+    - https://www.postgresql.org/docs/current/ssl-tcp.html
+
+tls.starttls-offered:
+  kind: pass
+  title: STARTTLS offered
+
+tls.legacy-only:
+  kind: fix
+  title: Upgrade the TLS stack (TLS 1.2 and 1.3)
+  why: >-
+    Current browsers and most API clients refuse TLS 1.0/1.1 (RFC 8996), so
+    they can't connect at all.
+  steps:
+    - Upgrade the server or its TLS library to one that supports TLS 1.2 and 1.3.
+  references:
+    - https://www.rfc-editor.org/rfc/rfc8996
+
+tls.weak-cipher:
+  kind: fix
+  title: Remove NULL, RC4 and 3DES cipher suites
+  steps:
+    - Allow only AEAD suites (AES-GCM, ChaCha20-Poly1305) with ECDHE. The Mozilla "intermediate" profile is a safe default.
+  snippets:
+    nginx: "ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305;"
+    apache: "SSLCipherSuite ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305"
+  references:
+    - https://ssl-config.mozilla.org/
+    - https://www.rfc-editor.org/rfc/rfc7465
+
+tls.legacy-enabled:
+  kind: fix
+  title: Disable TLS 1.0 and 1.1
+  why: Deprecated by RFC 8996; no supported client needs them.
+  snippets:
+    nginx: "ssl_protocols TLSv1.2 TLSv1.3;"
+    apache: "SSLProtocol -all +TLSv1.2 +TLSv1.3"
+    haproxy: "ssl-default-bind-options ssl-min-ver TLSv1.2"
+    postfix: "postconf -e 'smtpd_tls_protocols = >=TLSv1.2' 'smtpd_tls_mandatory_protocols = >=TLSv1.2'"
+    dovecot: "ssl_min_protocol = TLSv1.2"
+    aws: "ALB/NLB: use an ELBSecurityPolicy-TLS13-1-2-* policy; CloudFront: TLSv1.2_2021 or newer."
+  references:
+    - https://www.rfc-editor.org/rfc/rfc8996
+    - https://ssl-config.mozilla.org/
+
+tls.tls13:
+  kind: pass
+  title: TLS 1.3 supported
+
+tls.no-tls13:
+  kind: fix
+  title: Enable TLS 1.3
+  why: Required for post-quantum hybrid key exchange; when SSD-KEX already reports it, this finding is info-only context.
+  snippets:
+    nginx: "ssl_protocols TLSv1.2 TLSv1.3;"
+    apache: "SSLProtocol -all +TLSv1.2 +TLSv1.3"
+  references:
+    - https://www.rfc-editor.org/rfc/rfc8446
+
+tls.sni-required:
+  kind: note
+  title: Server requires SNI
+  why: Handshakes without server_name fail. Every modern client sends SNI, so this only matters for legacy clients.
+
+# --- SSD-SSH ---------------------------------------------------------------
+
+ssh.inconclusive:
+  kind: note
+  title: SSH probe inconclusive
+  steps:
+    - Check that the port speaks SSH and isn't filtered; rerun with a longer --timeout.
+
+ssh.mlkem:
+  kind: pass
+  title: ML-KEM hybrid SSH key exchange
+
+ssh.sntrup-only:
+  kind: fix
+  title: Add mlkem768x25519-sha256 (FIPS 203) key exchange
+  why: >-
+    sntrup761x25519 protects against harvest-now, decrypt-later, but it is not
+    a NIST algorithm, so it won't satisfy FIPS / CNSA 2.0 requirements.
+  steps:
+    - Upgrade to OpenSSH 9.9+ (10.0 makes mlkem768x25519-sha256 the default).
+  snippets:
+    sshd_config: "KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256"
+  references:
+    - https://www.openssh.com/pq.html
+    - https://www.openssh.com/releasenotes.html
+
+ssh.classical-only:
+  kind: fix
+  title: Enable post-quantum SSH key exchange
+  why: Recorded SSH sessions can be decrypted later by a quantum computer (harvest now, decrypt later).
+  steps:
+    - Upgrade to OpenSSH 10.0+ (or 9.9+ and enable it explicitly).
+    - If KexAlgorithms is pinned, add mlkem768x25519-sha256 first.
+  snippets:
+    sshd_config: "KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256"
+  references:
+    - https://www.openssh.com/pq.html
+
+ssh.sha1-kex:
+  kind: fix
+  title: Remove SHA-1 Diffie-Hellman key exchange
+  snippets:
+    sshd_config: "KexAlgorithms -diffie-hellman-group1-sha1,diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1"
+  references:
+    - https://man.openbsd.org/sshd_config#KexAlgorithms
+
+ssh.weak-cipher:
+  kind: fix
+  title: Allow only AEAD and CTR SSH ciphers
+  snippets:
+    sshd_config: "Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr"
+  references:
+    - https://man.openbsd.org/sshd_config#Ciphers
+
+ssh.weak-host-key:
+  kind: fix
+  title: Remove weak SSH host key algorithms
+  steps:
+    - Remove the algorithm from HostKeyAlgorithms and delete the matching HostKey line (DSA keys especially).
+  snippets:
+    sshd_config: "HostKeyAlgorithms -ssh-dss,ssh-rsa"
+  references:
+    - https://man.openbsd.org/sshd_config#HostKeyAlgorithms
+
+ssh.pq-host-key:
+  kind: pass
+  title: Post-quantum SSH host key
+
+ssh.classical-host-keys:
+  kind: plan
+  title: Plan for post-quantum SSH host keys
+  why: >-
+    Host keys only need to resist forgery at connection time, so this is not
+    urgent. ML-DSA hybrid host keys can be adopted once your clients support them.
+
+ssh.inconsistent:
+  kind: fix
+  title: Make sshd configuration consistent across IPs
+  steps:
+    - Apply the same sshd configuration on every node behind this name.
+
+# --- SSD-LIFE --------------------------------------------------------------
+
+life.expired:
+  kind: fix
+  title: Renew the expired certificate
+  why: >-
+    Clients that validate certificates refuse the connection; any that still
+    connect have certificate checking turned off.
+  steps:
+    - Renew now, then automate renewal (ACME client, cert-manager, or a managed certificate).
+  snippets:
+    certbot: "certbot renew && systemctl reload nginx"
+    cert-manager: "cmctl renew <certificate> -n <namespace>"
+  references:
+    - https://letsencrypt.org/docs/
+    - https://cert-manager.io/docs/
+
+life.expiring:
+  kind: fix
+  title: Renew the certificate (renewal is overdue)
+  steps:
+    - Renew now and check why automated renewal didn't run (timer, DNS/HTTP challenge, rate limits).
+  snippets:
+    certbot: "certbot renew --dry-run  # shows why renewal fails"
+
+life.not-yet-valid:
+  kind: fix
+  title: Fix the server clock or certificate dates
+  steps:
+    - Check NTP on the server and the certificate's notBefore date.
+
+life.hostname-mismatch:
+  kind: fix
+  title: Serve a certificate that covers this hostname
+  steps:
+    - Reissue with the hostname in subjectAltName, or fix the virtual host / SNI mapping so the right certificate is served.
+
+life.no-san:
+  kind: fix
+  title: Reissue with subjectAltName
+  why: Clients ignore the subject CN; the hostname must be in subjectAltName (RFC 6125).
+
+life.over-max-lifetime:
+  kind: fix
+  title: Reissue within the CA/B Forum maximum lifetime
+  why: Publicly trusted CAs can't issue this, so it is likely private or will be rejected by browsers.
+
+life.next-max-lifetime:
+  kind: plan
+  title: Automate renewal before maximum lifetimes drop
+  why: >-
+    CA/B Forum ballot SC-081 cuts maximum lifetimes to 200, 100 and then 47 days.
+    The deployed certificate keeps working; manual renewal processes won't keep up.
+  steps:
+    - Move issuance to ACME (or ACM / a cloud-managed certificate).
+  references:
+    - https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+
+# --- SSD-CHAIN -------------------------------------------------------------
+
+chain.rsa-weak:
+  kind: fix
+  title: Replace the sub-2048-bit RSA key
+  steps:
+    - Generate an ECDSA P-384 or RSA-3072+ key and reissue.
+  snippets:
+    openssl: "openssl req -new -newkey ec -pkeyopt ec_paramgen_curve:P-384 -nodes -keyout server.key -out server.csr"
+
+chain.sha1:
+  kind: fix
+  title: Reissue with a SHA-256 signature
+  references:
+    - https://cabforum.org/working-groups/server/baseline-requirements/
+
+chain.pq-auth:
+  kind: pass
+  title: Post-quantum authentication
+
+chain.quantum-vulnerable-auth:
+  kind: plan
+  title: Plan for post-quantum certificates
+  why: >-
+    Signatures only need to resist forgery at connection time, so classical
+    certificates are fine today. Track your CA's ML-DSA / Merkle Tree
+    Certificate roadmap.
+
+chain.leaf-only:
+  kind: fix
+  title: Serve the intermediate certificate
+  why: Browsers may fetch it themselves (AIA), but curl, OpenSSL, mobile apps and most API clients fail.
+  steps:
+    - Configure the full chain file (leaf followed by intermediates), not just the leaf.
+  snippets:
+    nginx: "ssl_certificate /etc/ssl/fullchain.pem;  # leaf + intermediates, not cert.pem"
+    apache: "SSLCertificateFile /etc/ssl/fullchain.pem  # Apache 2.4.8+"
+    certbot: "Point the server at live/<name>/fullchain.pem."
+
+chain.untrusted:
+  kind: fix
+  title: Use a publicly trusted certificate chain
+  steps:
+    - Serve a certificate from a publicly trusted CA with its full chain, or distribute your private CA to every client that connects.
+
+chain.node-untrusted:
+  kind: fix
+  title: Deploy the same certificate chain to every node
+  why: Clients that reach the failing IPs get certificate errors.
+
+chain.node-different:
+  kind: note
+  title: Different certificates across IPs
+  why: Common during staged renewals or across CDN regions.
+
+chain.intercepted:
+  kind: note
+  title: TLS interception by a middlebox
+  why: >-
+    A proxy or DNS filter on the scanning network answered instead of the
+    server, so nothing about the server was measured.
+  steps:
+    - Re-run from a network without TLS inspection or DNS filtering, or ask for a bypass for this host.
+
+chain.distrust-in-life:
+  kind: fix
+  title: Reissue from a chain without the distrusted CA key
+  why: Browsers stop trusting the chain while the deployed certificate is still valid.
+  steps:
+    - Ask your CA for a P-384 or RSA-3072+ chain, reissue and deploy before the date.
+
+chain.distrust-renewal:
+  kind: fix
+  title: Make sure the next renewal uses a newer chain
+  why: The deployed certificate expires before the distrust date; only its replacement is affected.
+
+chain.distrust-non-web:
+  kind: plan
+  title: Expect a new CA chain at your next renewal
+  why: A browser rule that doesn't apply to this protocol, but CAs stop issuing from these CAs.
+
+# --- SSD-AWS-CONFIG --------------------------------------------------------
+
+aws.listener-pq:
+  kind: pass
+  title: Listener uses a post-quantum SSL policy
+
+aws.listener-not-pq:
+  kind: fix
+  title: Switch the listener to a post-quantum SSL policy
+  snippets:
+    aws-cli: "aws elbv2 modify-listener --listener-arn <arn> --ssl-policy <ELBSecurityPolicy-...-PQ-...>"
+  references:
+    - https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html
+
+aws.classic-elb:
+  kind: fix
+  title: Migrate off the Classic Load Balancer
+  why: Classic Load Balancers have no post-quantum SSL policies.
+  references:
+    - https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/migrate-classic-load-balancer.html
+
+aws.cloudfront-legacy-tls:
+  kind: fix
+  title: Raise the CloudFront minimum protocol version
+  steps:
+    - Set the distribution's security policy to TLSv1.2_2021 or newer.
+  references:
+    - https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html
+
+aws.cloudfront-info:
+  kind: note
+  title: CloudFront viewer certificate settings
+
+aws.apigw-legacy-tls:
+  kind: fix
+  title: Raise the API Gateway domain security policy
+  steps:
+    - Set the custom domain's security policy to TLS_1_2 or newer.
+
+aws.apigw-info:
+  kind: note
+  title: API Gateway domain security policy
+
+aws.ssh-open:
+  kind: fix
+  title: Restrict SSH exposure
+  steps:
+    - Limit port 22 to known ranges, or use SSM Session Manager instead of inbound SSH.
+
+aws.private-zone:
+  kind: note
+  title: Private hosted zone (not probed)
+  steps:
+    - Run shorsighted from inside the VPC to probe these names.
+
+aws.acm-imported:
+  kind: fix
+  title: Replace the imported certificate with an ACM-issued one
+  why: Imported certificates never auto-renew.
+
+aws.acm-expired:
+  kind: fix
+  title: Renew or replace the expired ACM certificate
+
+aws.acm-expiring:
+  kind: fix
+  title: Check ACM renewal status
+  steps:
+    - Make sure the DNS validation CNAME records still exist so ACM can renew.
+
+aws.acm-not-eligible:
+  kind: fix
+  title: Restore ACM managed renewal
+  steps:
+    - Check DNS validation records so ACM can renew the certificate.
+
+aws.acm-rsa-weak:
+  kind: fix
+  title: Reissue with EC_secp384r1 or RSA_3072+
+
+aws.acm-p256:
+  kind: plan
+  title: Prefer EC_secp384r1 keys
+
+aws.acm-unused:
+  kind: note
+  title: Unused ACM certificate
+  steps:
+    - Delete it if it's no longer needed.
+
+# --- SSD-CLOUD-CONFIG ------------------------------------------------------
+
+cloud.frontdoor-legacy-tls:
+  kind: fix
+  title: Set the Front Door minimum TLS version to 1.2
+
+cloud.appgw-legacy-tls:
+  kind: fix
+  title: Use a TLS 1.2+ Application Gateway SSL policy
+  references:
+    - https://learn.microsoft.com/azure/application-gateway/application-gateway-ssl-policy-overview
+
+cloud.appservice-legacy-tls:
+  kind: fix
+  title: Set the App Service minimum TLS version to 1.2
+
+cloud.appservice-http:
+  kind: fix
+  title: Enable HTTPS Only
+
+cloud.lb-legacy-tls:
+  kind: fix
+  title: Attach a TLS 1.2+ SSL policy (MODERN or RESTRICTED)
+  references:
+    - https://cloud.google.com/load-balancing/docs/ssl-policies-concepts
+
+cloud.lb-compatible:
+  kind: fix
+  title: Move off the COMPATIBLE SSL policy profile
+  references:
+    - https://cloud.google.com/load-balancing/docs/ssl-policies-concepts
+
+cloud.ssh-open:
+  kind: fix
+  title: Restrict SSH exposure
+  steps:
+    - Limit port 22 to known ranges, or use Azure Bastion / IAP TCP forwarding.
+
+cloud.private-zone:
+  kind: note
+  title: Private DNS zone (not probed)
+
+cloud.cert-no-renew:
+  kind: fix
+  title: Use a managed certificate or automate renewal
+
+cloud.cert-expired:
+  kind: fix
+  title: Renew or replace the expired certificate
+
+cloud.cert-expiring:
+  kind: fix
+  title: Renew the certificate
+
+cloud.cert-inactive:
+  kind: fix
+  title: Fix managed certificate provisioning
+  steps:
+    - Check DNS authorization and that the domains point at the load balancer.
+
+# --- SSD-MCP ---------------------------------------------------------------
+
+mcp.local:
+  kind: note
+  title: Local MCP server
+
+mcp.plaintext:
+  kind: fix
+  title: Use an https:// MCP server URL
+  why: Tool calls, results and any bearer token cross the network unencrypted.
+
+mcp.credential-in-url:
+  kind: fix
+  title: Move the credential out of the MCP URL
+  why: URLs end up in logs, shell history and shared config files.
+
+mcp.stdio:
+  kind: note
+  title: Local stdio MCP server
+
+mcp.auth-server:
+  kind: note
+  title: MCP OAuth authorization server (probed as a target)
+
+mcp.auth-plaintext:
+  kind: fix
+  title: Use an https:// authorization server
+  references:
+    - https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization

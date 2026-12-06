@@ -1,0 +1,177 @@
+/* ShorSighted Relearn theme overrides: brand-color variables, a themed
+   sidebar, and a homepage brand-mark hero that replaces the redundant
+   front-matter H1. Brand colors: violet #8b5cf6 to cyan #22d3ee. */
+
+:root,
+:root[data-r-theme-variant="relearn-dark"],
+:root[data-r-theme-variant="relearn-light"],
+:root[data-r-theme-variant="relearn-bright"],
+:root[data-r-theme-variant="zen-dark"],
+:root[data-r-theme-variant="zen-light"] {
+  --PRIMARY-color: #8b5cf6 !important;
+  --PRIMARY-HOVER-color: #22d3ee !important;
+  --SECONDARY-color: #8b5cf6 !important;
+  --SECONDARY-HOVER-color: #22d3ee !important;
+  --ACCENT-color: #8b5cf6 !important;
+  --ACCENT-HOVER-color: #22d3ee !important;
+  --CODE-INLINE-color: #a78bfa !important;
+  /* Relearn caps content at 81.25rem; give data-heavy tables room. */
+  --MAIN-WIDTH-MAX: 110rem;
+}
+
+/* Tables: use the full width, scroll sideways rather than squash. */
+#R-body-inner table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+#R-body-inner th,
+#R-body-inner td {
+  vertical-align: middle;
+}
+/* Never break chips, dates or identifiers mid-token in any table. */
+#R-body-inner td:has(.chip),
+#R-body-inner td:has(> code:only-child) {
+  white-space: nowrap;
+}
+/* Generated data tables (deadlines, real-world results) are one line per cell. */
+.nowrap-table th,
+.nowrap-table td {
+  white-space: nowrap;
+}
+
+.logo-title {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em;
+}
+
+.R-sidebarmenu li.active > a {
+  color: #22d3ee !important;
+  font-weight: 700 !important;
+}
+
+/* Homepage hero: dark art in dark variants, light art in light variants. */
+.brand-hero {
+  margin: 0.5rem 0 1.5rem;
+}
+.brand-hero img {
+  max-width: 100%;
+  height: auto;
+}
+.brand-hero-light {
+  display: none !important;
+}
+:root[data-r-theme-variant="relearn-light"] .brand-hero-dark,
+:root[data-r-theme-variant="relearn-bright"] .brand-hero-dark,
+:root[data-r-theme-variant="zen-light"] .brand-hero-dark {
+  display: none !important;
+}
+:root[data-r-theme-variant="relearn-light"] .brand-hero-light,
+:root[data-r-theme-variant="relearn-bright"] .brand-hero-light,
+:root[data-r-theme-variant="zen-light"] .brand-hero-light {
+  display: inline-block !important;
+}
+#R-body-inner > .flex-block-wrapper article:has(.brand-hero) > h1:first-of-type {
+  display: none;
+}
+
+/* Severity, kind and grade chips on the generated pages. */
+.chip {
+  display: inline-block;
+  padding: 0 0.45em;
+  border-radius: 0.35em;
+  font-size: 0.85em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.chip-critical { background: #7f1d1d; color: #fecaca; }
+.chip-high { background: #9a3412; color: #fed7aa; }
+.chip-medium { background: #854d0e; color: #fef08a; }
+.chip-low { background: #1e3a8a; color: #bfdbfe; }
+.chip-info { background: #334155; color: #e2e8f0; }
+.chip-fix { background: #5b21b6; color: #ede9fe; }
+.chip-plan { background: #155e75; color: #cffafe; }
+.chip-note { background: #334155; color: #e2e8f0; }
+.chip-pass { background: #14532d; color: #bbf7d0; }
+/* Grades: the HTML report's scale (report/html.py --A..--F), A green to F red. */
+.chip-grade-A { background: #1f9d55; color: #fff; }
+.chip-grade-B { background: #6cae2f; color: #fff; }
+.chip-grade-C { background: #d4a20b; color: #1a1a1a; }
+.chip-grade-D { background: #e8710a; color: #fff; }
+.chip-grade-F { background: #d0312d; color: #fff; }
+
+/* Real-world results page: filter controls and sortable headers. */
+.rw-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 0.5rem 0 1rem;
+}
+.rw-filter {
+  flex: 1 1 20rem;
+  max-width: 32rem;
+  padding: 0.4em 0.7em;
+  border: 1px solid var(--INTERNAL-MAIN-TEXT-color, #888);
+  border-radius: 0.4em;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.rw-select {
+  flex: 0 1 14rem;
+}
+.rw-select option {
+  background: var(--INTERNAL-MAIN-BG-color, #fff);
+  color: var(--INTERNAL-MAIN-TEXT-color, #000);
+}
+.rw-count {
+  opacity: 0.75;
+  font-size: 0.9em;
+}
+.rw-sortable th button {
+  all: unset;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.rw-sortable th button:focus-visible {
+  outline: 2px solid var(--PRIMARY-color);
+  outline-offset: 2px;
+}
+.rw-sortable th button::after {
+  content: " \2195";
+  opacity: 0.35;
+}
+.rw-sortable th[aria-sort="ascending"] button::after {
+  content: " \2191";
+  opacity: 1;
+}
+.rw-sortable th[aria-sort="descending"] button::after {
+  content: " \2193";
+  opacity: 1;
+}
+/* Long free-text columns wrap instead of widening the table past the page
+   (real-world targets and the key-exchange group glossary). */
+#R-body-inner td.rw-wrap {
+  white-space: normal;
+  min-width: 14rem;
+  max-width: 22rem;
+}
+/* One long hostname shouldn't size the column for every row: break after dots. */
+#R-body-inner .rw-sortable td.rw-target {
+  white-space: normal;
+  max-width: 18rem;
+}
+#R-body-inner .rw-sortable .rw-none {
+  opacity: 0.45;
+  cursor: help;
+}
+/* Grade rules: one per line, in the theme's code font. */
+#R-body-inner .rw-sortable a.rw-rule {
+  display: block;
+  font-family: var(--INTERNAL-CODE-font, monospace);
+  font-size: 0.85em;
+  line-height: 1.6;
+}

@@ -1,0 +1,127 @@
+[build-system]
+requires = ["hatchling>=1.24", "hatch-vcs>=0.5.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shorsighted"
+dynamic = ["version"]
+description = "Read-only CLI that finds public endpoints that will break, or are already exposed, as the Web PKI moves to post-quantum cryptography."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "ShorSighted contributors" }]
+keywords = ["post-quantum", "tls", "pki", "ml-kem", "aws", "security", "certificates"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security :: Cryptography",
+]
+dependencies = [
+  "typer>=0.12",
+  "rich>=13.7",
+  "cryptography>=43",
+  "boto3>=1.34",
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+  "certifi>=2024.2.2",
+  "dnspython>=2.6",
+  "idna>=3.7",
+]
+
+[project.optional-dependencies]
+# Dev tools are pinned exactly: lint, type checks, the generated CLI docs
+# (typer) and report snapshots (rich) are byte-for-byte checks, so a floating
+# release could fail CI on a PR that changed nothing. Dependabot bumps these.
+dev = [
+  "pytest==9.2.0",
+  "pytest-asyncio==1.5.0",
+  "pytest-cov==7.1.0",
+  "moto[acm,apigateway,apigatewayv2,cloudfront,ec2,elb,elbv2,route53,sts]==5.2.6",
+  "freezegun==1.5.5",
+  "syrupy==7.0.3",
+  "hypothesis==6.170.28",
+  "jsonschema==4.26.0",
+  "ruff==0.17.6",
+  "mypy==2.4.1",
+  "boto3-stubs[essential,route53,elbv2,elb,cloudfront,apigateway,apigatewayv2,acm,sts,ec2]==1.44.19",
+  "types-PyYAML==6.0.12.20261122",
+  "types-jsonschema==4.26.0.20261006",
+  # Runtime floors are ranges; pin the two whose output the docs/snapshot tests compare.
+  "typer==0.29.3",
+  "rich==15.0.0",
+]
+
+[project.scripts]
+shorsighted = "shorsighted.cli:main"
+shor = "shorsighted.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/cpeoples/shorsighted"
+Issues = "https://github.com/cpeoples/shorsighted/issues"
+
+# Version comes from the git tag via hatch-vcs: tag releases `vX.Y.Z`.
+[tool.hatch.version]
+source = "vcs"
+raw-options = { tag_regex = '^v(?P<version>[0-9]+\.[0-9]+\.[0-9]+(?:[.\-][a-zA-Z0-9]+)*)$', fallback_version = "0.0.0", local_scheme = "no-local-version" }
+
+[tool.hatch.build.hooks.vcs]
+version-file = "src/shorsighted/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shorsighted"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/shorsighted", "tests", "docs", "examples", "README.md", "LICENSE", "SECURITY.md", "CONTRIBUTING.md", "RELEASING.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+  "docker: integration tests that need docker compose and OpenSSL 3.5+ test servers (opt-in)",
+  "network: live probes against public hosts (opt-in, nightly)",
+  "realworld: differential tests vs OpenSSL/OpenSSH on live public targets (opt-in, manual)",
+  "perf: synthetic large-batch tests",
+]
+addopts = "-m 'not docker and not network and not realworld' --strict-markers"
+filterwarnings = ["error::pytest.PytestUnraisableExceptionWarning"]
+
+[tool.coverage.run]
+source = ["src/shorsighted"]
+branch = true
+
+[tool.coverage.report]
+# Measured at 89% (branch coverage); the floor catches large untested additions.
+fail_under = 88
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+extend-exclude = [".hugo/themes"]  # vendored Relearn submodule
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "S", "PTH"]
+ignore = ["S101", "B008", "RUF012", "E501"]  # line length is enforced by `ruff format`
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "PTH", "B017", "RUF001"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src/shorsighted", "tests/realworld"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["dns.*", "certifi", "idna"]
+ignore_missing_imports = true
