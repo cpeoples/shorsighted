@@ -318,23 +318,36 @@ RESULT_LABEL = {
 }
 
 
+BADGE_LOGO = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">'
+    '<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/>'
+    '<stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>'
+    '<path d="M1.5 12S5.5 4.5 12 4.5 22.5 12 22.5 12 18.5 19.5 12 19.5 1.5 12 1.5 12Z" '
+    'fill="none" stroke="url(#g)" stroke-width="2"/>'
+    '<circle cx="12" cy="12" r="4" fill="url(#g)"/>'
+    '<circle cx="12" cy="12" r="1.6" fill="#0c0b1f"/></svg>'
+)
+# Lowest share (percent) of endpoints negotiating ML-KEM for each color.
+BADGE_COLORS = (
+    (85, "brightgreen"),
+    (70, "green"),
+    (55, "yellowgreen"),
+    (40, "yellow"),
+    (20, "orange"),
+)
+
+
 def write_realworld_badge(pq: int, measured: int) -> None:
     """shields.io endpoint JSON for the README's Real-world badge."""
     pct = round(100 * pq / measured) if measured else 0
-    color = (
-        "brightgreen"
-        if pct >= 80
-        else "green"
-        if pct >= 60
-        else "yellow"
-        if pct >= 40
-        else "orange"
-    )
+    color = next((c for floor, c in BADGE_COLORS if pct >= floor), "red")
     badge = {
         "schemaVersion": 1,
-        "label": "real-world PQ",
+        "label": "Real World PQ",
         "message": f"{pq}/{measured} ({pct}%)",
         "color": color,
+        "labelColor": "#1b1640",
+        "logoSvg": BADGE_LOGO,
     }
     out = HUGO_DIR / "static" / "badges" / "realworld.json"
     out.parent.mkdir(parents=True, exist_ok=True)

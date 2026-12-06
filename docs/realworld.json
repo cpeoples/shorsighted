@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-06T12:44:50+00:00",
- "tool_version": "0.0.1.dev2",
+ "generated_at": "2026-12-06T14:29:45+00:00",
+ "tool_version": "0.0.1.dev7",
  "oracles": {
-  "pq": "OpenSSL 4.0.3",
-  "weak": "LibreSSL 3.3.6",
-  "ssh": "OpenSSH_10.5p1"
+  "pq": "OpenSSL 3.5.10",
+  "ssh": "OpenSSH_10.0p2 Debian-7+deb13u4"
  },
- "probed_from": "a maintainer's machine (behind Cisco Secure Access)",
+ "probed_from": "GitHub Actions (ubuntu-latest, Azure US)",
  "totals": {
   "targets": 970,
-  "agree": 933,
-  "disagree": 1,
-  "unreachable": 3,
-  "intercepted": 33,
-  "flaky": 0
+  "agree": 968,
+  "disagree": 0,
+  "unreachable": 2,
+  "intercepted": 0,
+  "flaky": 1
  },
  "targets": [
   {
@@ -76,9 +75,7 @@
    "category": "web",
    "why": "Azure Front Door; picks SecP256r1MLKEM768 first",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "SecP256r1MLKEM768",
    "result": "agree",
@@ -102,9 +99,7 @@
    "category": "web",
    "why": "Fastly, 30-day certificates (expiry window)",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -128,10 +123,7 @@
    "category": "web",
    "why": "PQ, RSA chain",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -142,9 +134,7 @@
    "category": "web",
    "why": "PQ, ECDSA chain",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -168,10 +158,7 @@
    "category": "web",
    "why": "US government, PQ",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -195,9 +182,7 @@
    "category": "web",
    "why": "self-hosted Apache, PQ",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -208,9 +193,7 @@
    "category": "web",
    "why": "CloudFront, PQ",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -383,10 +366,8 @@
    ],
    "kex": "pq_hybrid",
    "group": "SecP256r1MLKEM768",
-   "result": "disagree",
-   "notes": [
-    "FALSE POSITIVE pq: tool='pq_hybrid' oracle=False (tool group SecP256r1MLKEM768)"
-   ]
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "tls-v1-0.badssl.com:1010",
@@ -452,7 +433,7 @@
    ],
    "kex": "no_tls13",
    "group": "",
-   "result": "unreachable",
+   "result": "agree",
    "notes": []
   },
   {
@@ -1626,10 +1607,7 @@
    "category": "crypto",
    "why": "hardware wallet",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -1666,10 +1644,7 @@
    "category": "crypto",
    "why": "Bitcoin explorer / API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -1771,10 +1746,7 @@
    "category": "investing",
    "why": "brokerage",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -1836,14 +1808,14 @@
    "target": "public.com",
    "category": "investing",
    "why": "brokerage",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "B",
+   "grade_rules": [
+    "life.next-max-lifetime"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "merrilledge.com",
@@ -1876,10 +1848,7 @@
    "category": "investing",
    "why": "robo-advisor",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -1903,9 +1872,7 @@
    "category": "investing",
    "why": "market data",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -1955,9 +1922,7 @@
    "category": "investing",
    "why": "exchange operator",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2150,9 +2115,7 @@
    "category": "investing",
    "why": "Australia",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2176,9 +2139,7 @@
    "category": "investing",
    "why": "US clearing and settlement",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2228,10 +2189,7 @@
    "category": "investing",
    "why": "central bank",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2388,9 +2346,7 @@
    "category": "investing",
    "why": "market-data API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2532,9 +2488,7 @@
    "category": "banks",
    "why": "Spanish bank",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2611,10 +2565,7 @@
    "category": "banks",
    "why": "neobank",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2686,35 +2637,6 @@
    "notes": []
   },
   {
-   "target": "ssa.gov",
-   "category": "banks",
-   "why": "one IP serves leaf-only chain (verify 21 in OpenSSL too)",
-   "grade": "D",
-   "grade_rules": [
-    "chain.leaf-only",
-    "kex.no-tls13",
-    "life.expiring"
-   ],
-   "kex": "no_tls13",
-   "group": "",
-   "result": "agree",
-   "notes": []
-  },
-  {
-   "target": "login.gov",
-   "category": "banks",
-   "why": "US government identity",
-   "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
-   "kex": "pq_hybrid",
-   "group": "X25519MLKEM768",
-   "result": "agree",
-   "notes": []
-  },
-  {
    "target": "instagram.com",
    "category": "social",
    "why": "Meta, 91-day certs renewed late",
@@ -2745,10 +2667,7 @@
    "category": "social",
    "why": "social",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2863,9 +2782,7 @@
    "category": "social",
    "why": "self-hosted fediverse",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2876,9 +2793,7 @@
    "category": "social",
    "why": "Automattic",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -2889,10 +2804,7 @@
    "category": "social",
    "why": "Q&A",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3072,9 +2984,7 @@
    "category": "shopping",
    "why": "warehouse retail",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3098,9 +3008,7 @@
    "category": "shopping",
    "why": "furniture",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3333,8 +3241,7 @@
    "why": "China",
    "grade": "D",
    "grade_rules": [
-    "kex.classical-only",
-    "life.expiring"
+    "kex.classical-only"
    ],
    "kex": "classical_only",
    "group": "x25519",
@@ -3411,10 +3318,7 @@
    "category": "food_delivery",
    "why": "delivery",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3451,10 +3355,7 @@
    "category": "food_delivery",
    "why": "UK delivery",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3517,10 +3418,7 @@
    "category": "food_delivery",
    "why": "reservations",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3571,10 +3469,7 @@
    "category": "video",
    "why": "subscription",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -3624,9 +3519,7 @@
    "category": "video",
    "why": "subscription",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4017,9 +3910,7 @@
    "category": "media_servers",
    "why": "Jellyfin project",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4108,9 +3999,7 @@
    "category": "media_servers",
    "why": "devices",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4121,9 +4010,7 @@
    "category": "gaming",
    "why": "Valve",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4160,9 +4047,7 @@
    "category": "gaming",
    "why": "Microsoft",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "SecP256r1MLKEM768",
    "result": "agree",
@@ -4394,9 +4279,7 @@
    "category": "news",
    "why": "France",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4485,9 +4368,7 @@
    "category": "travel",
    "why": "airline",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4550,10 +4431,7 @@
    "category": "travel",
    "why": "airline",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4694,10 +4572,7 @@
    "category": "travel",
    "why": "stays",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4708,10 +4583,7 @@
    "category": "travel",
    "why": "booking",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4735,9 +4607,7 @@
    "category": "travel",
    "why": "search",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4892,9 +4762,7 @@
    "category": "travel",
    "why": "carpool",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -4931,9 +4799,7 @@
    "category": "travel",
    "why": "car rental",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5100,14 +4966,14 @@
    "target": "notion.so",
    "category": "productivity",
    "why": "notes",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "trello.com",
@@ -5127,9 +4993,7 @@
    "category": "productivity",
    "why": "tasks",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5139,14 +5003,14 @@
    "target": "canva.com",
    "category": "productivity",
    "why": "design",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "B",
+   "grade_rules": [
+    "life.next-max-lifetime"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "figma.com",
@@ -5192,9 +5056,7 @@
    "category": "productivity",
    "why": "passwords",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5205,9 +5067,7 @@
    "category": "productivity",
    "why": "passwords",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5218,9 +5078,7 @@
    "category": "productivity",
    "why": "privacy mail",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5401,9 +5259,7 @@
    "category": "credit_tax",
    "why": "credit scores",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5557,9 +5413,7 @@
    "category": "smart_home",
    "why": "lighting",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5596,9 +5450,7 @@
    "category": "education",
    "why": "university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5741,9 +5593,7 @@
    "category": "education",
    "why": "university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5754,9 +5604,7 @@
    "category": "education",
    "why": "university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5821,10 +5669,7 @@
    "category": "education",
    "why": "university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5861,9 +5706,7 @@
    "category": "education",
    "why": "UK university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5874,9 +5717,7 @@
    "category": "education",
    "why": "UK university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5939,9 +5780,7 @@
    "category": "education",
    "why": "Canadian university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5952,10 +5791,7 @@
    "category": "education",
    "why": "Australian university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5979,9 +5815,7 @@
    "category": "education",
    "why": "Chinese university (apex has no A record)",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -5992,9 +5826,7 @@
    "category": "education",
    "why": "Singapore university",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6018,9 +5850,7 @@
    "category": "education",
    "why": "preprints",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6070,9 +5900,7 @@
    "category": "education",
    "why": "publisher",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6123,9 +5951,7 @@
    "category": "education",
    "why": "academic federation (SAML)",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6162,9 +5988,7 @@
    "category": "education",
    "why": "Canvas LMS",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6252,14 +6076,14 @@
    "target": "chegg.com",
    "category": "education",
    "why": "student services",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "D",
+   "grade_rules": [
+    "kex.classical-only"
+   ],
+   "kex": "classical_only",
+   "group": "x25519",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "quizlet.com",
@@ -6397,10 +6221,7 @@
    "category": "healthcare",
    "why": "hospital",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6411,9 +6232,7 @@
    "category": "healthcare",
    "why": "hospital",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6710,9 +6529,7 @@
    "category": "healthcare",
    "why": "insurer",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -6801,9 +6618,7 @@
    "category": "healthcare",
    "why": "clearinghouse",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7022,9 +6837,7 @@
    "category": "pharma",
    "why": "pharma",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7100,10 +6913,7 @@
    "category": "pharma",
    "why": "UK pharma",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7153,9 +6963,7 @@
    "category": "pharma",
    "why": "pharma",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7244,9 +7052,7 @@
    "category": "pharma",
    "why": "distributor",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7414,9 +7220,7 @@
    "category": "pharma",
    "why": "dispensary operator",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7454,9 +7258,7 @@
    "category": "government",
    "why": "federal",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7480,10 +7282,7 @@
    "category": "government",
    "why": "passports and visas",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7624,9 +7423,7 @@
    "category": "government",
    "why": "space agency",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7651,9 +7448,7 @@
    "category": "government",
    "why": "CNSA 2.0 author",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7682,6 +7477,32 @@
    ],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
+  },
+  {
+   "target": "login.gov",
+   "category": "government",
+   "why": "US government identity",
+   "grade": "A",
+   "grade_rules": [],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
+  },
+  {
+   "target": "ssa.gov",
+   "category": "government",
+   "why": "one IP serves leaf-only chain (verify 21 in OpenSSL too)",
+   "grade": "D",
+   "grade_rules": [
+    "chain.leaf-only",
+    "kex.no-tls13",
+    "life.expiring"
+   ],
+   "kex": "no_tls13",
+   "group": "",
    "result": "agree",
    "notes": []
   },
@@ -7716,9 +7537,7 @@
    "category": "government",
    "why": "military; apex has no A record",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7729,9 +7548,7 @@
    "category": "government",
    "why": "military; apex has no A record",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7807,9 +7624,7 @@
    "category": "government",
    "why": "defense contractor",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7834,9 +7649,7 @@
    "category": "government",
    "why": "defense contractor",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -7965,9 +7778,7 @@
    "category": "government",
    "why": "Chicago",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8043,9 +7854,7 @@
    "category": "government",
    "why": "Australia",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8056,9 +7865,7 @@
    "category": "government",
    "why": "Australian ASD",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8213,9 +8020,7 @@
    "category": "energy_utilities",
    "why": "utility",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8252,9 +8057,7 @@
    "category": "energy_utilities",
    "why": "utility",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8304,9 +8107,7 @@
    "category": "energy_utilities",
    "why": "UK / US grid",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8317,9 +8118,7 @@
    "category": "energy_utilities",
    "why": "UK supplier",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8382,10 +8181,7 @@
    "category": "energy_utilities",
    "why": "water utility",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8396,9 +8192,7 @@
    "category": "energy_utilities",
    "why": "Texas grid operator",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8462,10 +8256,7 @@
    "category": "energy_utilities",
    "why": "energy regulator",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8528,10 +8319,7 @@
    "category": "energy_utilities",
    "why": "oil and gas",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8869,10 +8657,7 @@
    "category": "insurance",
    "why": "supplemental",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8909,10 +8694,7 @@
    "category": "insurance",
    "why": "French insurer",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8923,9 +8705,7 @@
    "category": "insurance",
    "why": "Swiss insurer",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -8962,10 +8742,7 @@
    "category": "automotive",
    "why": "EV",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9055,10 +8832,7 @@
    "category": "automotive",
    "why": "OEM",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9109,10 +8883,7 @@
    "category": "automotive",
    "why": "OEM",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9228,9 +8999,7 @@
    "category": "automotive",
    "why": "connected-car API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9267,10 +9036,7 @@
    "category": "automotive",
    "why": "dealer",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9294,10 +9060,7 @@
    "category": "automotive",
    "why": "marketplace",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9308,10 +9071,7 @@
    "category": "automotive",
    "why": "pricing",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9347,79 +9107,76 @@
    "target": "chatgpt.com",
    "category": "ai",
    "why": "assistant",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.openai.com",
    "category": "ai",
    "why": "OpenAI API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "anthropic.com",
    "category": "ai",
    "why": "AI lab",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "claude.ai",
    "category": "ai",
    "why": "assistant",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.anthropic.com",
    "category": "ai",
    "why": "Anthropic API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "gemini.google.com",
    "category": "ai",
    "why": "assistant",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal",
+    "tls.legacy-enabled"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "generativelanguage.googleapis.com",
@@ -9453,209 +9210,207 @@
    "target": "copilot.microsoft.com",
    "category": "ai",
    "why": "assistant",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "tls.legacy-enabled"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.githubcopilot.com",
    "category": "ai",
    "why": "Copilot API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "D",
+   "grade_rules": [
+    "kex.classical-only"
+   ],
+   "kex": "classical_only",
+   "group": "x25519",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "x.ai",
    "category": "ai",
    "why": "AI lab",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.x.ai",
    "category": "ai",
    "why": "xAI API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "grok.com",
    "category": "ai",
    "why": "assistant",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "meta.ai",
    "category": "ai",
    "why": "assistant",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "D",
+   "grade_rules": [
+    "life.expiring"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "mistral.ai",
    "category": "ai",
    "why": "AI lab",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.mistral.ai",
    "category": "ai",
    "why": "Mistral API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "cohere.com",
    "category": "ai",
    "why": "AI lab; EOF on hello from some networks (OpenSSL too)",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "perplexity.ai",
    "category": "ai",
    "why": "search assistant",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.perplexity.ai",
    "category": "ai",
    "why": "Perplexity API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "deepseek.com",
    "category": "ai",
    "why": "AI lab (China); EOF on hello from some networks (OpenSSL too)",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "B",
+   "grade_rules": [
+    "life.next-max-lifetime"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.deepseek.com",
    "category": "ai",
    "why": "DeepSeek API",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "B",
+   "grade_rules": [
+    "life.next-max-lifetime"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "huggingface.co",
    "category": "ai",
    "why": "model hub",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "B",
+   "grade_rules": [
+    "life.next-max-lifetime"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "cdn-lfs.hf.co",
    "category": "ai",
    "why": "model weights CDN",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "D",
+   "grade_rules": [
+    "kex.classical-only"
+   ],
+   "kex": "classical_only",
+   "group": "x25519",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "replicate.com",
    "category": "ai",
    "why": "inference",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "api.together.xyz",
@@ -9687,14 +9442,12 @@
    "target": "api.fireworks.ai",
    "category": "ai",
    "why": "inference",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "openrouter.ai",
@@ -9713,75 +9466,68 @@
    "target": "ollama.com",
    "category": "ai",
    "why": "local models registry",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "midjourney.com",
    "category": "ai",
    "why": "image generation",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "runwayml.com",
    "category": "ai",
    "why": "video generation",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "elevenlabs.io",
    "category": "ai",
    "why": "voice",
-   "grade": "-",
+   "grade": "A",
    "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "character.ai",
    "category": "ai",
    "why": "chat",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal",
+    "tls.legacy-enabled"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "pinecone.io",
    "category": "ai",
    "why": "vector DB",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9792,10 +9538,7 @@
    "category": "ai",
    "why": "ML ops",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9806,9 +9549,7 @@
    "category": "ai",
    "why": "MCP server registry",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9818,24 +9559,21 @@
    "target": "mcp.notion.com",
    "category": "ai",
    "why": "hosted MCP server",
-   "grade": "-",
-   "grade_rules": [],
-   "kex": "-",
-   "group": "",
-   "result": "intercepted",
-   "notes": [
-    "TLS interception by Cisco Secure Access / Umbrella"
-   ]
+   "grade": "C",
+   "grade_rules": [
+    "chain.distrust-renewal"
+   ],
+   "kex": "pq_hybrid",
+   "group": "X25519MLKEM768",
+   "result": "agree",
+   "notes": []
   },
   {
    "target": "mcp.linear.app",
    "category": "ai",
    "why": "hosted MCP server",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -9898,9 +9636,7 @@
    "category": "telecom",
    "why": "Germany",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10055,9 +9791,7 @@
    "category": "telecom",
    "why": "Singapore",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10134,9 +9868,7 @@
    "category": "telecom",
    "why": "Africa",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10185,12 +9917,12 @@
    "target": "spectrum.com",
    "category": "telecom",
    "why": "US ISP",
-   "grade": "B",
+   "grade": "D",
    "grade_rules": [
-    "life.next-max-lifetime"
+    "kex.classical-only"
    ],
-   "kex": "pq_hybrid",
-   "group": "X25519MLKEM768",
+   "kex": "classical_only",
+   "group": "x25519",
    "result": "agree",
    "notes": []
   },
@@ -10199,9 +9931,7 @@
    "category": "telecom",
    "why": "satellite ISP",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10303,9 +10033,7 @@
    "category": "telecom",
    "why": "Starlink API, separate stack from the marketing site",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10420,9 +10148,7 @@
    "category": "legal_real_estate",
    "why": "consumer legal",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10472,9 +10198,7 @@
    "category": "legal_real_estate",
    "why": "law firm",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10747,9 +10471,7 @@
    "category": "legal_real_estate",
    "why": "escrow",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10787,10 +10509,7 @@
    "category": "legal_real_estate",
    "why": "property management",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10945,9 +10664,7 @@
    "category": "nonprofits",
    "why": "food banks",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -10997,9 +10714,7 @@
    "category": "nonprofits",
    "why": "human rights",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11023,9 +10738,7 @@
    "category": "nonprofits",
    "why": "civil liberties",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11063,9 +10776,7 @@
    "category": "nonprofits",
    "why": "open-source foundation",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11076,9 +10787,7 @@
    "category": "nonprofits",
    "why": "open-source foundation",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11089,9 +10798,7 @@
    "category": "nonprofits",
    "why": "privacy",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11154,9 +10861,7 @@
    "category": "nonprofits",
    "why": "ratings",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11338,9 +11043,7 @@
    "category": "software",
    "why": ".NET",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "SecP256r1MLKEM768",
    "result": "agree",
@@ -11351,9 +11054,7 @@
    "category": "software",
    "why": "PHP",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11364,9 +11065,7 @@
    "category": "software",
    "why": "Homebrew",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11456,9 +11155,7 @@
    "category": "software",
    "why": "install scripts",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11469,9 +11166,7 @@
    "category": "software",
    "why": "GitHub release assets",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11536,9 +11231,7 @@
    "category": "software",
    "why": "Debian mirrors (Fastly)",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11562,9 +11255,7 @@
    "category": "software",
    "why": "Alpine",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11601,9 +11292,7 @@
    "category": "software",
    "why": "Kubernetes binaries",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11627,9 +11316,7 @@
    "category": "software",
    "why": "VS Code updates",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "SecP256r1MLKEM768",
    "result": "agree",
@@ -11653,9 +11340,7 @@
    "category": "software",
    "why": "Open VSX extensions",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11679,9 +11364,7 @@
    "category": "software",
    "why": "Cursor",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11692,9 +11375,7 @@
    "category": "software",
    "why": "Firefox",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11719,9 +11400,7 @@
    "category": "software",
    "why": "macOS updates",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11731,14 +11410,16 @@
    "target": "download.windowsupdate.com",
    "category": "software",
    "why": "Windows Update",
-   "grade": "D",
+   "grade": "B",
    "grade_rules": [
-    "life.hostname-mismatch"
+    "kex.inconclusive"
    ],
-   "kex": "pq_hybrid",
-   "group": "X25519MLKEM768",
+   "kex": "error",
+   "group": "",
    "result": "agree",
-   "notes": []
+   "notes": [
+    "flaky: FALSE INCONCLUSIVE inconclusive: tool='unexpected response: internal_error' oracle='no_tls13' (oracle reached a verdict on the same IP)"
+   ]
   },
   {
    "target": "login.microsoftonline.com",
@@ -11798,9 +11479,7 @@
    "category": "software",
    "why": "Azure portal",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "SecP256r1MLKEM768",
    "result": "agree",
@@ -11838,10 +11517,7 @@
    "category": "software",
    "why": "IdP",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11878,9 +11554,7 @@
    "category": "software",
    "why": "PaaS",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11904,9 +11578,7 @@
    "category": "software",
    "why": "PaaS",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -11943,9 +11615,7 @@
    "category": "software",
    "why": "BaaS",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12048,10 +11718,7 @@
    "category": "software",
    "why": "support",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12075,9 +11742,7 @@
    "category": "software",
    "why": "HR",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12166,10 +11831,7 @@
    "category": "software",
    "why": "downloads",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12380,9 +12042,7 @@
    "category": "infra_apis",
    "why": "Fastly API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12432,10 +12092,7 @@
    "category": "infra_apis",
    "why": "Akamai/Linode API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12459,10 +12116,7 @@
    "category": "infra_apis",
    "why": "Hetzner Cloud API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth",
-    "tls.sni-required"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12486,9 +12140,7 @@
    "category": "infra_apis",
    "why": "Vercel API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12512,9 +12164,7 @@
    "category": "infra_apis",
    "why": "New Relic API",
    "grade": "A",
-   "grade_rules": [
-    "chain.quantum-vulnerable-auth"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "X25519MLKEM768",
    "result": "agree",
@@ -12669,9 +12319,7 @@
    "category": "ssh",
    "why": "OpenSSH, PQ",
    "grade": "A",
-   "grade_rules": [
-    "ssh.classical-host-keys"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "mlkem768x25519-sha256",
    "result": "agree",
@@ -12682,9 +12330,7 @@
    "category": "ssh",
    "why": "OpenSSH, PQ",
    "grade": "A",
-   "grade_rules": [
-    "ssh.classical-host-keys"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "mlkem768x25519-sha256",
    "result": "agree",
@@ -12723,9 +12369,7 @@
    "category": "ssh",
    "why": "public shell host",
    "grade": "A",
-   "grade_rules": [
-    "ssh.classical-host-keys"
-   ],
+   "grade_rules": [],
    "kex": "pq_hybrid",
    "group": "mlkem768x25519-sha256",
    "result": "agree",
