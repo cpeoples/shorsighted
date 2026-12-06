@@ -53,6 +53,7 @@ PROSE_PAGES = [
     (DOCS / "cli.md", "cli", "CLI reference", 20),
     (DOCS / "remediations.md", "remediations", "Remediation catalog", 45),
     (DOCS / "architecture.md", "architecture", "Architecture", 60),
+    (DOCS / "threat-model.md", "threat-model", "Threat model", 65),
 ]
 
 # Repo paths that have a page on the site. Anything else relative goes to GitHub.
@@ -61,6 +62,7 @@ SITE_LINKS = {
     "docs/cli.md": "/cli/",
     "docs/remediations.md": "/remediations/",
     "docs/architecture.md": "/architecture/",
+    "docs/threat-model.md": "/threat-model/",
     "docs/report.schema.json": "/report-schema/",
     "docs/realworld.json": "/realworld/",
     "src/shorsighted/data/deadlines.yaml": "/deadlines/",

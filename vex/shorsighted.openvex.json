@@ -1,0 +1,8 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/cpeoples/shorsighted/blob/main/vex/shorsighted.openvex.json",
+  "author": "ShorSighted maintainers",
+  "timestamp": "2026-12-06T00:00:00Z",
+  "version": 1,
+  "statements": []
+}
