@@ -29,6 +29,7 @@ htmlcov/
 /.hugo/static/images/
 /.hugo/static/llms.txt
 /.hugo/static/badges/
+/.hugo/static/data/
 
 # hatch-vcs writes this at build time from the git tag
 src/shorsighted/_version.py

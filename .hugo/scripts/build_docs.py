@@ -327,28 +327,18 @@ BADGE_LOGO = (
     '<circle cx="12" cy="12" r="4" fill="url(#g)"/>'
     '<circle cx="12" cy="12" r="1.6" fill="#0c0b1f"/></svg>'
 )
-# Lowest share (percent) of endpoints negotiating ML-KEM for each color.
-BADGE_COLORS = (
-    (85, "brightgreen"),
-    (70, "green"),
-    (55, "yellowgreen"),
-    (40, "yellow"),
-    (20, "orange"),
+# Grade chip colors by post-quantum share; below 70% is an F.
+SHARE_COLORS = (
+    (90, "#1f9d55"),  # A
+    (80, "#6cae2f"),  # B
+    (70, "#d4a20b"),  # C
 )
-# Hex values for the badge colors, used by the page gauge.
-GAUGE_HEX = {
-    "brightgreen": "#1f9d55",
-    "green": "#6cae2f",
-    "yellowgreen": "#a3b21c",
-    "yellow": "#d4a20b",
-    "orange": "#e8710a",
-    "red": "#d0312d",
-}
+FAIL_COLOR = "#d0312d"  # F
 
 
 def share_color(pct: int) -> str:
-    """Badge color for a post-quantum share."""
-    return next((c for floor, c in BADGE_COLORS if pct >= floor), "red")
+    """Badge and gauge color for a post-quantum share."""
+    return next((c for floor, c in SHARE_COLORS if pct >= floor), FAIL_COLOR)
 
 
 def pct(n: int, total: int) -> int:
@@ -392,7 +382,7 @@ def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> s
     at_risk = sum(r["grade"] in ("D", "F") for r in measured)
     not_measured = len(rows) - len(measured)
     gauge = (
-        f'<div class="rw-gauge" style="--p:{share};--c:{GAUGE_HEX[share_color(share)]}" '
+        f'<div class="rw-gauge" style="--p:{share};--c:{share_color(share)}" '
         f'role="img" aria-label="{share}% post-quantum"><span>{share}%</span></div>'
     )
     cards = [
@@ -545,12 +535,7 @@ def gen_realworld() -> None:
         "|---|---|---|---|---|---|---|---|",
     ]
 
-    # Highest post-quantum share first.
-    def pq_share(items: list[dict]) -> float:
-        ok = [r for r in items if r["result"] in ("agree", "disagree")]
-        return sum(r["kex"] == "pq_hybrid" for r in ok) / len(ok) if ok else -1
-
-    for cat, items in sorted(by_cat.items(), key=lambda kv: -pq_share(kv[1])):
+    for cat, items in sorted(by_cat.items()):
         ok = [r for r in items if r["result"] in ("agree", "disagree")]
 
         def n(kex: str, ok: list[dict] = ok) -> int:
@@ -580,7 +565,7 @@ def gen_realworld() -> None:
         "",
         rw_controls(sorted(by_cat)),
         "",
-        rw_table(rows),
+        rw_table_slot(rw_table(rows)),
         "",
         f'<script src="{site_base()}js/realworld.js?v={asset_hash("js/realworld.js")}" defer>'
         "</script>",
@@ -748,6 +733,25 @@ def rw_controls(categories: list[str]) -> str:
         f'<option value="">All categories</option>{options}</select>'
         '<span id="rw-count" class="rw-count" aria-live="polite"></span>'
         "</div>"
+    )
+
+
+TABLE_FILE = HUGO_DIR / "static" / "data" / "realworld-table.html"
+
+
+def rw_table_slot(table: str) -> str:
+    """Write the table to its own file and return the placeholder that loads it.
+
+    Relearn renders the sidebar after the content, so a large inline table
+    delays the menu.
+    """
+    TABLE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    TABLE_FILE.write_text(table + "\n", encoding="utf-8")
+    digest = hashlib.sha256(table.encode()).hexdigest()[:10]
+    src = f"{site_base()}data/realworld-table.html?v={digest}"
+    return (
+        f'<div id="rw-table-slot" data-src="{src}"><p class="rw-loading">Loading targets...</p>'
+        f'<noscript><a href="{src}">Open the targets table</a></noscript></div>'
     )
 
 

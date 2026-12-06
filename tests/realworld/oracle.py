@@ -194,6 +194,11 @@ def tls(ip: str, port: int, sni: str, starttls: str | None) -> Oracle:
 
     for name, flag in (("tls12", "-tls1_2"), ("tls11", "-tls1_1"), ("tls10", "-tls1")):
         setattr(o, name, _ok(_s_client(pq_bin, ip, port, sni, starttls, flag, *LEGACY)))
+    if not (o.pq or o.tls13 or o.tls12 or o.tls11 or o.tls10):
+        # Every version refused (quantumxchange.com: alert 40 to all of them).
+        o.reachable = False
+        o.limits.append("no handshake completed at any TLS version")
+        return o
 
     full = _s_client(
         pq_bin,
