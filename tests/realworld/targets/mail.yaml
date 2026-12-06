@@ -1,0 +1,13 @@
+- {target: "smtp.gmail.com:587", why: "SMTP STARTTLS, PQ"}
+- {target: "smtp.gmail.com:465", why: "SMTPS, PQ"}
+- {target: "imap.gmail.com:993", why: "IMAPS, PQ"}
+- {target: "pop.gmail.com:995", why: "POP3S, PQ"}
+- {target: "smtp.office365.com:587", why: "silent close on PQ-only hello; secp384r1 only"}
+- {target: "outlook.office365.com:993", why: "IMAPS, HRR to secp384r1"}
+- {target: "imap.mail.yahoo.com:993", why: "alert unexpected_message on PQ-only hello"}
+- {target: "smtp.mail.yahoo.com:465", why: "SMTPS, PQ"}
+- {target: "smtp.fastmail.com:587", why: "SMTP STARTTLS, PQ"}
+- {target: "imap.fastmail.com:993", why: "IMAPS, PQ"}
+- {target: "smtp.mail.me.com:587", why: "iCloud, classical"}
+- {target: "imap.gmx.net:993", why: "GMX, classical"}
+- {target: "imap.zoho.com:993", why: "Zoho, classical, TLS 1.0 enabled"}

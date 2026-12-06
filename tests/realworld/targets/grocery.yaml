@@ -1,0 +1,58 @@
+- {target: kroger.com, why: "US"}
+- {target: albertsons.com, why: "US"}
+- {target: safeway.com, why: "US"}
+- {target: publix.com, why: "US"}
+- {target: wholefoodsmarket.com, why: "US, Amazon"}
+- {target: traderjoes.com, why: "US"}
+- {target: aldi.us, why: "US"}
+- {target: heb.com, why: "US"}
+- {target: wegmans.com, why: "US"}
+- {target: meijer.com, why: "US"}
+- {target: shipt.com, why: "US, delivery"}
+- {target: gopuff.com, why: "US, delivery"}
+- {target: hellofresh.com, why: "meal kits"}
+- {target: lidl.com, why: "Europe"}
+- {target: sainsburys.co.uk, why: "UK"}
+- {target: asda.com, why: "UK"}
+- {target: carrefour.fr, why: "France"}
+- {target: rewe.de, why: "Germany"}
+- {target: woolworths.com.au, why: "Australia"}
+- {target: loblaws.ca, why: "Canada"}
+- {target: api.kroger.com, why: "Kroger public API"}
+- {target: connect.instacart.com, why: "Instacart Connect API"}
+- {target: openapi.doordash.com, why: "DoorDash Drive API"}
+- {target: hy-vee.com, why: "grocery chain"}
+- {target: foodlion.com, why: "Ahold Delhaize"}
+- {target: stopandshop.com, why: "Ahold Delhaize"}
+- {target: giantfood.com, why: "Ahold Delhaize"}
+- {target: harristeeter.com, why: "Kroger banner"}
+- {target: sprouts.com, why: "grocery chain"}
+- {target: www.winco.com, why: "grocery chain"}
+- {target: shoprite.com, why: "grocery chain"}
+- {target: vons.com, why: "Albertsons banner"}
+- {target: jewelosco.com, why: "Albertsons banner"}
+- {target: ralphs.com, why: "Kroger banner"}
+- {target: fredmeyer.com, why: "Kroger banner"}
+- {target: kingsoopers.com, why: "Kroger banner"}
+- {target: smithsfoodanddrug.com, why: "Kroger banner"}
+- {target: frysfood.com, why: "Kroger banner"}
+- {target: qfc.com, why: "Kroger banner"}
+- {target: marianos.com, why: "Kroger banner"}
+- {target: freshdirect.com, why: "grocery delivery"}
+- {target: thrivemarket.com, why: "online grocery"}
+- {target: misfitsmarket.com, why: "online grocery"}
+- {target: weee.com, why: "Asian grocery delivery"}
+- {target: blueapron.com, why: "meal kit"}
+- {target: factor75.com, why: "meal kit"}
+- {target: homechef.com, why: "meal kit"}
+- {target: morrisons.com, why: "UK"}
+- {target: ocado.com, why: "UK online grocery"}
+- {target: waitrose.com, why: "UK"}
+- {target: metro.ca, why: "Canada"}
+- {target: sobeys.com, why: "Canada"}
+- {target: coles.com.au, why: "Australia"}
+- {target: edeka.de, why: "Germany"}
+- {target: ah.nl, why: "Netherlands, Ahold Delhaize"}
+- {target: walmart.ca, why: "Canada"}
+- {target: savealot.com, why: "grocery chain"}
+- {target: winn-dixie.com, why: "grocery chain"}

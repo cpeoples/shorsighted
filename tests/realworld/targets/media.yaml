@@ -1,0 +1,12 @@
+# Self-hosted media stacks phone home to these for auth, discovery and relay.
+- {target: plex.tv, why: "Plex account and discovery"}
+- {target: app.plex.tv, why: "Plex web app"}
+- {target: clients.plex.tv, why: "Plex client API"}
+- {target: jellyfin.org, why: "Jellyfin project"}
+- {target: repo.jellyfin.org, why: "Jellyfin packages"}
+- {target: emby.media, why: "Emby"}
+- {target: kodi.tv, why: "Kodi"}
+- {target: trakt.tv, why: "watch tracking API"}
+- {target: api.themoviedb.org, why: "metadata API used by Plex/Jellyfin/*arr"}
+- {target: roku.com, why: "devices"}
+- {target: sonos.com, why: "devices"}

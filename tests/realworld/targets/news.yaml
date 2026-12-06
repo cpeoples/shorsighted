@@ -1,0 +1,14 @@
+- {target: nytimes.com, why: "Fastly media"}
+- {target: bbc.co.uk, why: "UK media"}
+- {target: washingtonpost.com, why: "US news"}
+- {target: wsj.com, why: "US news"}
+- {target: theguardian.com, why: "UK news"}
+- {target: reuters.com, why: "wire"}
+- {target: apnews.com, why: "wire"}
+- {target: bloomberg.com, why: "finance news"}
+- {target: espn.com, why: "sports"}
+- {target: npr.org, why: "public radio"}
+- {target: aljazeera.com, why: "Middle East"}
+- {target: lemonde.fr, why: "France"}
+- {target: spiegel.de, why: "Germany"}
+- {target: weather.com, why: "weather"}

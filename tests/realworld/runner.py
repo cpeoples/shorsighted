@@ -26,7 +26,7 @@ from shorsighted.targets.normalize import normalize
 from tests.realworld import oracle as O
 from tests.realworld.compare import Disagreement, compare, observe
 
-TARGETS_FILE = Path(__file__).with_name("targets.yaml")
+TARGETS_DIR = Path(__file__).with_name("targets")
 
 
 @dataclass
@@ -47,17 +47,27 @@ class Outcome:
     unreachable: bool = False
 
 
-def load_entries(path: Path = TARGETS_FILE) -> list[Entry]:
-    data = yaml.safe_load(path.read_text()) or {}
+def load_groups(path: Path = TARGETS_DIR) -> dict[str, list[dict]]:
+    """Category -> entries. A directory holds one list per file, named for its
+    category; a single file maps categories to lists."""
+    if path.is_dir():
+        return {
+            p.stem: yaml.safe_load(p.read_text(encoding="utf-8")) or []
+            for p in sorted(path.glob("*.yaml"))
+        }
+    return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+
+
+def load_entries(path: Path = TARGETS_DIR) -> list[Entry]:
     out = [
         Entry(str(item["target"]), group, item.get("why", ""))
-        for group, items in data.items()
+        for group, items in load_groups(path).items()
         for item in items or []
     ]
     extra = os.environ.get("SHORSIGHTED_REALWORLD_TARGETS")
     if extra:
         p = Path(extra)
-        if p.suffix in (".yaml", ".yml"):
+        if p.is_dir() or p.suffix in (".yaml", ".yml"):
             out += load_entries(p)
         else:
             for line in p.read_text().splitlines():

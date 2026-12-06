@@ -1,0 +1,31 @@
+- {target: archive.org, why: "Internet Archive, self-hosted"}
+- {target: redcross.org, why: "disaster relief"}
+- {target: icrc.org, why: "international Red Cross"}
+- {target: unicef.org, why: "UN children's fund"}
+- {target: msf.org, why: "Doctors Without Borders"}
+- {target: savethechildren.org, why: "charity"}
+- {target: worldwildlife.org, why: "conservation"}
+- {target: salvationarmyusa.org, why: "charity"}
+- {target: habitat.org, why: "housing"}
+- {target: feedingamerica.org, why: "food banks"}
+- {target: stjude.org, why: "children's hospital charity"}
+- {target: gatesfoundation.org, why: "foundation"}
+- {target: amnesty.org, why: "human rights"}
+- {target: hrw.org, why: "human rights"}
+- {target: eff.org, why: "digital rights"}
+- {target: aclu.org, why: "civil liberties"}
+- {target: wikimedia.org, why: "Wikipedia foundation"}
+- {target: mozillafoundation.org, why: "foundation"}
+- {target: apache.org, why: "open-source foundation"}
+- {target: linuxfoundation.org, why: "open-source foundation"}
+- {target: torproject.org, why: "privacy"}
+- {target: gofundme.com, why: "crowdfunding"}
+- {target: kickstarter.com, why: "crowdfunding"}
+- {target: patreon.com, why: "creator funding"}
+- {target: givedirectly.org, why: "cash transfers"}
+- {target: charitynavigator.org, why: "ratings"}
+- {target: candid.org, why: "GuideStar"}
+- {target: donorbox.org, why: "donations platform"}
+- {target: blackbaud.com, why: "nonprofit CRM (2020 ransomware)"}
+- {target: actblue.com, why: "political donations"}
+- {target: winred.com, why: "political donations"}

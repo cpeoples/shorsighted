@@ -1,0 +1,20 @@
+- {target: indeed.com, why: "job board"}
+- {target: glassdoor.com, why: "job board, reviews"}
+- {target: ziprecruiter.com, why: "job board"}
+- {target: monster.com, why: "job board"}
+- {target: careerbuilder.com, why: "job board"}
+- {target: dice.com, why: "tech jobs"}
+- {target: wellfound.com, why: "startup jobs"}
+- {target: handshake.com, why: "student jobs"}
+- {target: upwork.com, why: "freelance"}
+- {target: fiverr.com, why: "freelance"}
+- {target: seek.com.au, why: "Australia"}
+- {target: reed.co.uk, why: "UK"}
+- {target: stepstone.de, why: "Germany"}
+- {target: naukri.com, why: "India"}
+# applicant tracking systems
+- {target: boards.greenhouse.io, why: "Greenhouse job boards"}
+- {target: jobs.lever.co, why: "Lever job boards"}
+- {target: nvidia.wd5.myworkdayjobs.com, why: "Workday career site (NVIDIA)"}
+- {target: smartrecruiters.com, why: "ATS"}
+- {target: icims.com, why: "ATS"}

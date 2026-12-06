@@ -1,0 +1,22 @@
+# real estate, title and escrow (wire-fraud targets)
+- {target: realtor.com, why: "listings"}
+- {target: trulia.com, why: "listings"}
+- {target: apartments.com, why: "rentals"}
+- {target: compass.com, why: "brokerage"}
+- {target: kw.com, why: "brokerage"}
+- {target: opendoor.com, why: "iBuyer"}
+- {target: rocketmortgage.com, why: "mortgage"}
+- {target: fanniemae.com, why: "mortgage GSE"}
+- {target: freddiemac.com, why: "mortgage GSE"}
+- {target: firstam.com, why: "title (2019 records exposure)"}
+- {target: fnf.com, why: "title (2023 ransomware)"}
+- {target: stewart.com, why: "title"}
+- {target: oldrepublictitle.com, why: "title"}
+- {target: qualia.com, why: "closing platform"}
+- {target: certifid.com, why: "wire-fraud prevention"}
+- {target: escrow.com, why: "escrow"}
+- {target: docusign.net, why: "DocuSign signing host"}
+- {target: appfolio.com, why: "property management"}
+- {target: buildium.com, why: "property management"}
+- {target: zillow.com, why: "real estate listings"}
+- {target: redfin.com, why: "real estate listings"}

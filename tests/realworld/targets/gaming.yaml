@@ -1,0 +1,13 @@
+- {target: store.steampowered.com, why: "Valve"}
+- {target: epicgames.com, why: "Epic"}
+- {target: roblox.com, why: "Roblox"}
+- {target: minecraft.net, why: "Microsoft"}
+- {target: xbox.com, why: "Azure Front Door: rejects random X25519 key shares (bug: was 'illegal_parameter, no verdict')"}
+- {target: playstation.com, why: "Sony"}
+- {target: nintendo.com, why: "Nintendo"}
+- {target: ea.com, why: "EA"}
+- {target: blizzard.com, why: "Blizzard"}
+- {target: riotgames.com, why: "Riot"}
+- {target: ubisoft.com, why: "Ubisoft"}
+- {target: gog.com, why: "GOG"}
+- {target: itch.io, why: "indie"}

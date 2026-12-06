@@ -1,0 +1,13 @@
+- {target: nfl.com, why: "NFL"}
+- {target: nba.com, why: "NBA"}
+- {target: mlb.com, why: "MLB"}
+- {target: nhl.com, why: "NHL"}
+- {target: fifa.com, why: "FIFA"}
+- {target: uefa.com, why: "UEFA"}
+- {target: olympics.com, why: "IOC"}
+- {target: ticketmaster.com, why: "tickets"}
+- {target: livenation.com, why: "concerts"}
+- {target: stubhub.com, why: "resale"}
+- {target: seatgeek.com, why: "tickets"}
+- {target: eventbrite.com, why: "events"}
+- {target: axs.com, why: "tickets"}

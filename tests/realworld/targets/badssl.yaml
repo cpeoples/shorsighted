@@ -1,0 +1,15 @@
+- {target: "tls-v1-0.badssl.com:1010", why: "TLS 1.0 only"}
+- {target: "tls-v1-1.badssl.com:1011", why: "TLS 1.1 only"}
+- {target: "tls-v1-2.badssl.com:1012", why: "TLS 1.2 only"}
+- {target: dh2048.badssl.com, why: "DHE-only; we used to offer no DHE suite"}
+- {target: 3des.badssl.com, why: "3DES only; needs a weak-capable oracle"}
+- {target: rc4.badssl.com, why: "RC4 only"}
+- {target: rc4-md5.badssl.com, why: "RC4-MD5 only"}
+- {target: null.badssl.com, why: "NULL cipher (no encryption)"}
+- {target: expired.badssl.com, why: "expired, chain to removed AddTrust root"}
+- {target: self-signed.badssl.com, why: "self-signed"}
+- {target: untrusted-root.badssl.com, why: "untrusted root"}
+- {target: wrong.host.badssl.com, why: "hostname mismatch"}
+- {target: incomplete-chain.badssl.com, why: "missing intermediate"}
+- {target: ecc384.badssl.com, why: "P-384 leaf"}
+- {target: rsa4096.badssl.com, why: "RSA-4096 leaf"}

@@ -1,0 +1,50 @@
+- {target: openai.com, why: "AI lab"}
+- {target: chatgpt.com, why: "assistant"}
+- {target: api.openai.com, why: "OpenAI API"}
+- {target: anthropic.com, why: "AI lab"}
+- {target: claude.ai, why: "assistant"}
+- {target: api.anthropic.com, why: "Anthropic API"}
+- {target: gemini.google.com, why: "assistant"}
+- {target: generativelanguage.googleapis.com, why: "Gemini API"}
+- {target: aistudio.google.com, why: "Google AI Studio"}
+- {target: copilot.microsoft.com, why: "assistant"}
+- {target: api.githubcopilot.com, why: "Copilot API"}
+- {target: x.ai, why: "AI lab"}
+- {target: api.x.ai, why: "xAI API"}
+- {target: grok.com, why: "assistant"}
+- {target: meta.ai, why: "assistant"}
+- {target: mistral.ai, why: "AI lab"}
+- {target: api.mistral.ai, why: "Mistral API"}
+- {target: cohere.com, why: "AI lab; EOF on hello from some networks (OpenSSL too)"}
+- {target: perplexity.ai, why: "search assistant"}
+- {target: api.perplexity.ai, why: "Perplexity API"}
+- {target: deepseek.com, why: "AI lab (China); EOF on hello from some networks (OpenSSL too)"}
+- {target: api.deepseek.com, why: "DeepSeek API"}
+- {target: huggingface.co, why: "model hub"}
+- {target: cdn-lfs.hf.co, why: "model weights CDN"}
+- {target: replicate.com, why: "inference"}
+- {target: api.together.xyz, why: "inference"}
+- {target: api.groq.com, why: "inference"}
+- {target: api.fireworks.ai, why: "inference"}
+- {target: openrouter.ai, why: "model router"}
+- {target: ollama.com, why: "local models registry"}
+- {target: midjourney.com, why: "image generation"}
+- {target: runwayml.com, why: "video generation"}
+- {target: elevenlabs.io, why: "voice"}
+- {target: character.ai, why: "chat"}
+- {target: pinecone.io, why: "vector DB"}
+- {target: wandb.ai, why: "ML ops"}
+- {target: smithery.ai, why: "MCP server registry"}
+- {target: mcp.notion.com, why: "hosted MCP server"}
+- {target: mcp.linear.app, why: "hosted MCP server"}
+- {target: api.cohere.com, why: "Cohere API"}
+- {target: router.huggingface.co, why: "Hugging Face inference"}
+- {target: api.replicate.com, why: "Replicate API"}
+- {target: api.elevenlabs.io, why: "ElevenLabs API"}
+- {target: api.stability.ai, why: "Stability API"}
+- {target: api.assemblyai.com, why: "AssemblyAI API"}
+- {target: api.deepgram.com, why: "Deepgram API"}
+- {target: api.pinecone.io, why: "Pinecone API"}
+- {target: api.firecrawl.dev, why: "Firecrawl API"}
+- {target: api.exa.ai, why: "Exa API"}
+- {target: api.tavily.com, why: "Tavily API"}

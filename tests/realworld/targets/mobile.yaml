@@ -1,0 +1,141 @@
+# hosts phone apps call, often not the company website
+- {target: i.instagram.com, why: "Instagram app"}
+- {target: graph.instagram.com, why: "Instagram API"}
+- {target: api16-normal-c-useast1a.tiktokv.com, why: "TikTok app"}
+- {target: api.tiktokv.com, why: "TikTok app"}
+- {target: app.snapchat.com, why: "Snapchat app"}
+- {target: oauth.reddit.com, why: "Reddit app"}
+- {target: gql.reddit.com, why: "Reddit app"}
+- {target: api.pinterest.com, why: "Pinterest app"}
+- {target: gql.twitch.tv, why: "Twitch app"}
+- {target: gateway.discord.gg, why: "Discord gateway"}
+- {target: chat.signal.org, why: "Signal service"}
+- {target: mmg.whatsapp.net, why: "WhatsApp media"}
+- {target: api.gotinder.com, why: "Tinder app"}
+- {target: prod-api.hingeaws.net, why: "Hinge app"}
+- {target: youtubei.googleapis.com, why: "YouTube app"}
+- {target: android.clients.google.com, why: "Google Play services"}
+- {target: play.googleapis.com, why: "Google Play"}
+- {target: android.googleapis.com, why: "Android device API"}
+- {target: firebaseinstallations.googleapis.com, why: "Firebase SDK"}
+- {target: firebaselogging-pa.googleapis.com, why: "Firebase SDK"}
+- {target: firebase-settings.crashlytics.com, why: "Crashlytics SDK"}
+- {target: identitytoolkit.googleapis.com, why: "Firebase Auth"}
+- {target: securetoken.googleapis.com, why: "Firebase Auth"}
+- {target: app-measurement.com, why: "Google Analytics for Firebase"}
+- {target: gateway.icloud.com, why: "iCloud"}
+- {target: gsa.apple.com, why: "Apple ID auth"}
+- {target: init.itunes.apple.com, why: "App Store"}
+- {target: amp-api.music.apple.com, why: "Apple Music app"}
+- {target: mesu.apple.com, why: "iOS update catalog"}
+- {target: spclient.wg.spotify.com, why: "Spotify app"}
+- {target: apresolve.spotify.com, why: "Spotify app"}
+- {target: api-global.netflix.com, why: "Netflix app"}
+- {target: android.prod.cloud.netflix.com, why: "Netflix app"}
+- {target: disney.api.edge.bamgrid.com, why: "Disney+ app"}
+- {target: global.edge.bamgrid.com, why: "Disney+ app"}
+- {target: discover.hulu.com, why: "Hulu app"}
+- {target: play.hulu.com, why: "Hulu app"}
+- {target: default.any-any.prd.api.max.com, why: "Max app"}
+- {target: api.uber.com, why: "Uber API"}
+- {target: cn-geo1.uber.com, why: "Uber app"}
+- {target: api.lyft.com, why: "Lyft app"}
+- {target: consumer-mobile-bff.doordash.com, why: "DoorDash app"}
+- {target: api-gtm.grubhub.com, why: "Grubhub app"}
+- {target: api.instacart.com, why: "Instacart app"}
+- {target: openapi.starbucks.com, why: "Starbucks app"}
+- {target: us-prod.api.mcd.com, why: "McDonald's app"}
+- {target: api.airbnb.com, why: "Airbnb app"}
+- {target: iphone-xml.booking.com, why: "Booking.com app"}
+- {target: api.robinhood.com, why: "Robinhood app"}
+- {target: api.venmo.com, why: "Venmo app"}
+- {target: api.paypal.com, why: "PayPal API"}
+- {target: api.cash.app, why: "Cash App"}
+- {target: api.revenuecat.com, why: "in-app purchases SDK"}
+- {target: api.onesignal.com, why: "push SDK"}
+- {target: api2.branch.io, why: "deep link SDK"}
+- {target: app.adjust.com, why: "attribution SDK"}
+- {target: inapps.appsflyer.com, why: "attribution SDK"}
+- {target: api.fitbit.com, why: "Fitbit app"}
+- {target: android-api.fitbit.com, why: "Fitbit app"}
+- {target: www.strava.com, why: "Strava app"}
+- {target: api.onepeloton.com, why: "Peloton app"}
+- {target: api.ring.com, why: "Ring app"}
+- {target: fleet-api.prd.na.vn.cloud.tesla.com, why: "Tesla fleet API"}
+- {target: api-cloudfront.life360.com, why: "Life360 app"}
+- {target: ios-api-2.duolingo.com, why: "Duolingo app"}
+- {target: api.duolingo.com, why: "Duolingo app"}
+- {target: redsky.target.com, why: "Target app"}
+- {target: api.target.com, why: "Target app"}
+- {target: api.mobile.walmart.com, why: "Walmart app"}
+- {target: api.etsy.com, why: "Etsy app"}
+- {target: mobile.southwest.com, why: "Southwest app"}
+- {target: api.delta.com, why: "Delta app"}
+- {target: api.waze.com, why: "Waze app"}
+- {target: mobilemaps.googleapis.com, why: "Google Maps app"}
+- {target: clientservices.googleapis.com, why: "Chrome and Android"}
+- {target: outlook.office.com, why: "Outlook app"}
+- {target: mobile.events.data.microsoft.com, why: "Microsoft app telemetry"}
+- {target: api.dropbox.com, why: "Dropbox app"}
+- {target: app.ticketmaster.com, why: "Ticketmaster app"}
+- {target: api.weather.com, why: "Weather Channel app"}
+- {target: api.nytimes.com, why: "NYT app"}
+- {target: api.espn.com, why: "ESPN app"}
+- {target: site.api.espn.com, why: "ESPN app"}
+- {target: api.draftkings.com, why: "DraftKings app"}
+- {target: sportsbook-us-nj.draftkings.com, why: "DraftKings app"}
+- {target: api.fanduel.com, why: "FanDuel app"}
+- {target: api.audible.com, why: "Audible app"}
+- {target: api.amazonalexa.com, why: "Alexa"}
+- {target: msh.amazon.com, why: "Amazon app"}
+- {target: api.wellsfargo.com, why: "Wells Fargo API"}
+- {target: api.americanexpress.com, why: "Amex API"}
+- {target: api.capitalone.com, why: "Capital One API"}
+- {target: api.citi.com, why: "Citi API"}
+- {target: api.usbank.com, why: "U.S. Bank API"}
+- {target: api.schwab.com, why: "Schwab API"}
+- {target: api.us-west-1.saucelabs.com, why: "Sauce Labs device cloud API"}
+- {target: ondemand.us-west-1.saucelabs.com, why: "Sauce Labs WebDriver endpoint"}
+- {target: api.clevertap.com, why: "CleverTap API"}
+- {target: wzrkt.com, why: "CleverTap SDK events"}
+- {target: api.appfigures.com, why: "Appfigures API"}
+- {target: api.apptweak.com, why: "AppTweak API"}
+- {target: api.apptimize.com, why: "Apptimize API"}
+- {target: api.adalo.com, why: "Adalo API"}
+- {target: api.appery.io, why: "Appery.io API"}
+- {target: draftbit.com, why: "Draftbit"}
+- {target: appsheet.com, why: "AppSheet (Google)"}
+- {target: api.branch.io, why: "Branch API"}
+- {target: sdk.iad-01.braze.com, why: "Braze SDK endpoint"}
+- {target: rest.iad-01.braze.com, why: "Braze REST API"}
+- {target: api2.amplitude.com, why: "Amplitude HTTP API"}
+- {target: cdn.segment.com, why: "Segment SDK settings"}
+- {target: sessions.bugsnag.com, why: "Bugsnag sessions"}
+- {target: notify.bugsnag.com, why: "Bugsnag errors"}
+- {target: api.instabug.com, why: "Instabug API"}
+- {target: api.raygun.com, why: "Raygun API"}
+- {target: mobile-collector.newrelic.com, why: "New Relic mobile agent"}
+- {target: bam.nr-data.net, why: "New Relic browser agent"}
+- {target: mobile.launchdarkly.com, why: "LaunchDarkly mobile SDK"}
+- {target: clientstream.launchdarkly.com, why: "LaunchDarkly streaming"}
+- {target: api.statsig.com, why: "Statsig API"}
+- {target: featureassets.org, why: "Statsig SDK config"}
+- {target: api.optimizely.com, why: "Optimizely API"}
+- {target: cdn.optimizely.com, why: "Optimizely SDK datafiles"}
+- {target: api.mparticle.com, why: "mParticle API"}
+- {target: nativesdks.mparticle.com, why: "mParticle SDK"}
+- {target: api.kochava.com, why: "Kochava API"}
+- {target: control.kochava.com, why: "Kochava SDK"}
+- {target: api.singular.net, why: "Singular API"}
+- {target: sdk-api-v1.singular.net, why: "Singular SDK"}
+- {target: device-api.urbanairship.com, why: "Airship device API"}
+- {target: api.iterable.com, why: "Iterable API"}
+- {target: api.leanplum.com, why: "Leanplum API"}
+- {target: api.expo.dev, why: "Expo API"}
+- {target: exp.host, why: "Expo push and updates"}
+- {target: u.expo.dev, why: "Expo updates"}
+- {target: api.appcenter.ms, why: "App Center API"}
+- {target: api.bitrise.io, why: "Bitrise API"}
+- {target: api.codemagic.io, why: "Codemagic API"}
+- {target: api.emergetools.com, why: "Emerge Tools API"}
+- {target: api.dynatrace.com, why: "Dynatrace API"}

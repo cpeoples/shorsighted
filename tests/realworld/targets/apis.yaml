@@ -1,0 +1,151 @@
+# Provider APIs that hold infrastructure credentials; often a different
+# stack from the provider's marketing site listed elsewhere.
+- {target: api.cloudflare.com, why: "Cloudflare API"}
+- {target: api.fastly.com, why: "Fastly API"}
+- {target: api.digitalocean.com, why: "DigitalOcean API"}
+- {target: api.heroku.com, why: "Heroku API"}
+- {target: graph.microsoft.com, why: "Microsoft Graph (Entra, M365)"}
+- {target: api.linode.com, why: "Akamai/Linode API"}
+- {target: api.vultr.com, why: "Vultr API"}
+- {target: api.hetzner.cloud, why: "Hetzner Cloud API"}
+- {target: api.netlify.com, why: "Netlify API"}
+- {target: api.vercel.com, why: "Vercel API"}
+- {target: api.datadoghq.com, why: "Datadog intake"}
+- {target: api.newrelic.com, why: "New Relic API"}
+- {target: api.honeycomb.io, why: "Honeycomb API, TLS 1.2 only"}
+- {target: graph.facebook.com, why: "Meta Graph API"}
+- {target: api.linkedin.com, why: "LinkedIn API"}
+- {target: api.x.com, why: "X API"}
+- {target: api.twitter.com, why: "X API (legacy host)"}
+- {target: api.slack.com, why: "Slack API"}
+- {target: api.zoom.us, why: "Zoom API"}
+- {target: api.atlassian.com, why: "Atlassian API"}
+- {target: jira.atlassian.com, why: "Atlassian Cloud Jira"}
+- {target: api.adobe.io, why: "Adobe API"}
+- {target: api.dropboxapi.com, why: "Dropbox API"}
+- {target: content.dropboxapi.com, why: "Dropbox files"}
+- {target: api.box.com, why: "Box API"}
+- {target: api.notion.com, why: "Notion API"}
+- {target: api.airtable.com, why: "Airtable API"}
+- {target: api.figma.com, why: "Figma API"}
+- {target: api.hubapi.com, why: "HubSpot API"}
+- {target: api.mapbox.com, why: "Mapbox API"}
+- {target: maps.googleapis.com, why: "Google Maps API"}
+- {target: www.googleapis.com, why: "Google APIs"}
+- {target: fcm.googleapis.com, why: "Firebase push"}
+- {target: api.push.apple.com, why: "Apple push"}
+- {target: connect.squareup.com, why: "Square API"}
+- {target: api.shopify.com, why: "Shopify API"}
+- {target: api.ebay.com, why: "eBay API"}
+- {target: api.amazon.com, why: "Login with Amazon API"}
+- {target: sellingpartnerapi-na.amazon.com, why: "Amazon seller API"}
+- {target: api.intuit.com, why: "Intuit API"}
+- {target: quickbooks.api.intuit.com, why: "QuickBooks API"}
+- {target: api.zendesk.com, why: "Zendesk API"}
+- {target: api.intercom.io, why: "Intercom API"}
+- {target: api.mailchimp.com, why: "Mailchimp API"}
+- {target: api.docusign.net, why: "DocuSign API"}
+- {target: api.gitlab.com, why: "GitLab API"}
+- {target: api.bitbucket.org, why: "Bitbucket API"}
+- {target: registry.terraform.io, why: "Terraform registry"}
+- {target: api.segment.io, why: "Segment API"}
+- {target: api.mixpanel.com, why: "Mixpanel API"}
+- {target: api.amplitude.com, why: "Amplitude API"}
+- {target: o1.ingest.sentry.io, why: "Sentry ingest"}
+- {target: api.lookout.com, why: "Lookout API"}
+- {target: api.crowdstrike.com, why: "CrowdStrike Falcon API"}
+- {target: api.securitycenter.microsoft.com, why: "Defender for Endpoint API"}
+- {target: api.shodan.io, why: "Shodan API"}
+- {target: api.telegram.org, why: "Telegram Bot API"}
+- {target: api.openweathermap.org, why: "OpenWeather API"}
+- {target: api.nasa.gov, why: "NASA API"}
+- {target: api.resend.com, why: "Resend API"}
+- {target: api.sparkpost.com, why: "SparkPost API"}
+- {target: api.brevo.com, why: "Brevo API"}
+- {target: email.us-east-1.amazonaws.com, why: "AWS SES"}
+- {target: api.nexmo.com, why: "Vonage API"}
+- {target: api.plivo.com, why: "Plivo API"}
+- {target: api.telnyx.com, why: "Telnyx API"}
+- {target: rest.messagebird.com, why: "MessageBird API"}
+- {target: verify.twilio.com, why: "Twilio Verify"}
+- {target: uploads.github.com, why: "GitHub uploads"}
+- {target: api.trello.com, why: "Trello API"}
+- {target: app.asana.com, why: "Asana API"}
+- {target: api.clickup.com, why: "ClickUp API"}
+- {target: api.monday.com, why: "monday.com API"}
+- {target: api.linear.app, why: "Linear API"}
+- {target: api.todoist.com, why: "Todoist API"}
+- {target: api.calendly.com, why: "Calendly API"}
+- {target: api.typeform.com, why: "Typeform API"}
+- {target: api.surveymonkey.com, why: "SurveyMonkey API"}
+- {target: api.pipedrive.com, why: "Pipedrive API"}
+- {target: api.helpscout.net, why: "Help Scout API"}
+- {target: api.freshservice.com, why: "Freshservice API"}
+- {target: api.opsgenie.com, why: "Opsgenie API"}
+- {target: http-intake.logs.datadoghq.com, why: "Datadog logs intake"}
+- {target: api.circleci.com, why: "CircleCI API"}
+- {target: api.buildkite.com, why: "Buildkite API"}
+- {target: hub.docker.com, why: "Docker Hub API"}
+- {target: api.snyk.io, why: "Snyk API"}
+- {target: api.bigcommerce.com, why: "BigCommerce API"}
+- {target: www.wixapis.com, why: "Wix API"}
+- {target: api.squarespace.com, why: "Squarespace API"}
+- {target: api.gumroad.com, why: "Gumroad API"}
+- {target: apis.fedex.com, why: "FedEx API"}
+- {target: onlinetools.ups.com, why: "UPS API"}
+- {target: apis.usps.com, why: "USPS API"}
+- {target: api-eu.dhl.com, why: "DHL API"}
+- {target: api.easypost.com, why: "EasyPost API"}
+- {target: api.shipengine.com, why: "ShipEngine API"}
+- {target: api.goshippo.com, why: "Shippo API"}
+- {target: api.tomtom.com, why: "TomTom API"}
+- {target: router.hereapi.com, why: "HERE API"}
+- {target: nominatim.openstreetmap.org, why: "OpenStreetMap geocoding"}
+- {target: api.vimeo.com, why: "Vimeo API"}
+- {target: api.giphy.com, why: "Giphy API"}
+- {target: api.unsplash.com, why: "Unsplash API"}
+- {target: api.imgur.com, why: "Imgur API"}
+- {target: api.cloudinary.com, why: "Cloudinary API"}
+- {target: api.mux.com, why: "Mux API"}
+- {target: api.tomorrow.io, why: "Tomorrow.io API"}
+- {target: api.weatherapi.com, why: "WeatherAPI"}
+- {target: api.census.gov, why: "Census API"}
+- {target: api.data.gov, why: "api.data.gov"}
+- {target: api.fda.gov, why: "openFDA"}
+- {target: api.worldbank.org, why: "World Bank API"}
+- {target: api.duffel.com, why: "Duffel travel API"}
+- {target: api.pushover.net, why: "Pushover API"}
+- {target: ntfy.sh, why: "ntfy push"}
+- {target: rest.ably.io, why: "Ably API"}
+- {target: api.appstoreconnect.apple.com, why: "App Store Connect API"}
+- {target: androidpublisher.googleapis.com, why: "Google Play publisher API"}
+- {target: sheets.googleapis.com, why: "Google Sheets API"}
+- {target: gmail.googleapis.com, why: "Gmail API"}
+- {target: api.hubspot.com, why: "HubSpot API"}
+- {target: appexchange.salesforce.com, why: "Salesforce AppExchange"}
+- {target: apps.shopify.com, why: "Shopify App Store"}
+- {target: marketplace.atlassian.com, why: "Atlassian Marketplace"}
+- {target: appsource.microsoft.com, why: "Microsoft AppSource"}
+- {target: azuremarketplace.microsoft.com, why: "Azure Marketplace"}
+- {target: marketplace.zoom.us, why: "Zoom App Marketplace"}
+- {target: ecosystem.hubspot.com, why: "HubSpot App Marketplace"}
+- {target: apps.intuit.com, why: "Intuit app marketplace"}
+- {target: apps.xero.com, why: "Xero App Store"}
+- {target: store.servicenow.com, why: "ServiceNow Store"}
+- {target: marketplace.zendesk.com, why: "Zendesk Marketplace"}
+- {target: zapier.com, why: "Zapier integrations"}
+- {target: api.zapier.com, why: "Zapier API"}
+- {target: hooks.zapier.com, why: "Zapier webhooks"}
+- {target: www.make.com, why: "Make integrations"}
+- {target: hook.us1.make.com, why: "Make webhooks"}
+- {target: n8n.io, why: "n8n integrations"}
+- {target: ifttt.com, why: "IFTTT"}
+- {target: apps.apple.com, why: "App Store web"}
+- {target: play.google.com, why: "Google Play web"}
+- {target: chromewebstore.google.com, why: "Chrome Web Store"}
+- {target: addons.mozilla.org, why: "Firefox add-ons"}
+- {target: marketplace.digitalocean.com, why: "DigitalOcean Marketplace"}
+- {target: marketplace.okta.com, why: "Okta Integration Network"}
+- {target: www.g2.com, why: "G2 software reviews"}
+- {target: www.capterra.com, why: "Capterra software directory"}
+- {target: unify.apideck.com, why: "Apideck unified API"}

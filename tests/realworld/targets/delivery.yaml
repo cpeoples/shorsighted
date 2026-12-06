@@ -1,0 +1,19 @@
+- {target: doordash.com, why: "delivery"}
+- {target: instacart.com, why: "grocery delivery"}
+- {target: ubereats.com, why: "delivery"}
+- {target: grubhub.com, why: "delivery"}
+- {target: deliveroo.co.uk, why: "UK delivery"}
+- {target: just-eat.co.uk, why: "UK delivery"}
+- {target: starbucks.com, why: "app ordering"}
+- {target: mcdonalds.com, why: "app ordering"}
+- {target: dominos.com, why: "online ordering"}
+- {target: chipotle.com, why: "online ordering"}
+- {target: opentable.com, why: "reservations"}
+- {target: yelp.com, why: "reviews"}
+- {target: wolt.com, why: "Europe, delivery"}
+- {target: glovoapp.com, why: "Europe, delivery"}
+- {target: zomato.com, why: "India, delivery"}
+- {target: swiggy.com, why: "India, delivery"}
+- {target: menulog.com.au, why: "Australia, delivery"}
+- {target: skipthedishes.com, why: "Canada, delivery"}
+- {target: seamless.com, why: "Grubhub brand"}

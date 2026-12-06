@@ -1,0 +1,10 @@
+# cloud backends for home cameras, locks and thermostats
+- {target: ring.com, why: "doorbells, cameras"}
+- {target: nest.com, why: "thermostats, cameras"}
+- {target: arlo.com, why: "cameras"}
+- {target: wyze.com, why: "cameras"}
+- {target: simplisafe.com, why: "home security"}
+- {target: ecobee.com, why: "thermostats"}
+- {target: philips-hue.com, why: "lighting"}
+- {target: smartthings.com, why: "hub"}
+- {target: tp-link.com, why: "routers, smart plugs"}

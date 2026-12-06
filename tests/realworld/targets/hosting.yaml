@@ -1,0 +1,15 @@
+- {target: godaddy.com, why: "domains"}
+- {target: namecheap.com, why: "domains"}
+- {target: porkbun.com, why: "domains"}
+- {target: squarespace.com, why: "site builder"}
+- {target: wix.com, why: "site builder"}
+- {target: wordpress.com, why: "site builder"}
+- {target: webflow.com, why: "site builder"}
+- {target: bluehost.com, why: "hosting"}
+- {target: hostgator.com, why: "hosting"}
+- {target: ionos.com, why: "hosting"}
+- {target: hostinger.com, why: "hosting"}
+- {target: dreamhost.com, why: "hosting"}
+- {target: wpengine.com, why: "WordPress hosting"}
+- {target: bunny.net, why: "CDN"}
+- {target: gcore.com, why: "CDN"}

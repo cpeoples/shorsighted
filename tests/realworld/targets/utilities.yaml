@@ -1,0 +1,37 @@
+# Critical infrastructure: long-lived OT and often the oldest stacks.
+- {target: duke-energy.com, why: "electric utility"}
+- {target: pge.com, why: "electric / gas utility"}
+- {target: sce.com, why: "electric utility"}
+- {target: coned.com, why: "electric / gas utility"}
+- {target: dominionenergy.com, why: "utility"}
+- {target: nexteraenergy.com, why: "utility"}
+- {target: fpl.com, why: "electric utility"}
+- {target: southerncompany.com, why: "utility"}
+- {target: www.exeloncorp.com, why: "utility; apex refuses 443"}
+- {target: xcelenergy.com, why: "utility"}
+- {target: aep.com, why: "utility"}
+- {target: nationalgrid.com, why: "UK / US grid"}
+- {target: octopus.energy, why: "UK supplier"}
+- {target: edf.fr, why: "French utility"}
+- {target: eon.com, why: "German utility"}
+- {target: iberdrola.com, why: "Spanish utility"}
+- {target: www.tepco.co.jp, why: "Japanese utility; apex has no A record"}
+- {target: amwater.com, why: "water utility"}
+- {target: ercot.com, why: "Texas grid operator"}
+- {target: pjm.com, why: "grid operator"}
+- {target: www.caiso.com, why: "California grid operator; apex has no A record"}
+- {target: misoenergy.org, why: "grid operator"}
+- {target: nerc.com, why: "grid reliability regulator"}
+- {target: ferc.gov, why: "energy regulator"}
+- {target: exxonmobil.com, why: "oil and gas"}
+- {target: chevron.com, why: "oil and gas"}
+- {target: shell.com, why: "oil and gas"}
+- {target: bp.com, why: "oil and gas"}
+- {target: totalenergies.com, why: "oil and gas"}
+- {target: aramco.com, why: "oil and gas"}
+- {target: kindermorgan.com, why: "pipelines"}
+- {target: colpipe.com, why: "Colonial Pipeline (2021 ransomware)"}
+- {target: westinghousenuclear.com, why: "nuclear"}
+- {target: siemens-energy.com, why: "grid equipment"}
+- {target: se.com, why: "Schneider Electric, ICS vendor"}
+- {target: enphase.com, why: "solar inverters (cloud-managed)"}

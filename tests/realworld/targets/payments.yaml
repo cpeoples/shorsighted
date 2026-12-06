@@ -1,0 +1,47 @@
+# Payment processors, wallets and card networks: API edges are as exposed
+# to harvest-now, decrypt-later as the marketing sites.
+- {target: stripe.com, why: "payments, classical"}
+- {target: api.stripe.com, why: "payments API, classical"}
+- {target: mcp.stripe.com, why: "MCP server; OAuth via access.stripe.com"}
+- {target: paypal.com, why: "payments"}
+- {target: api-m.paypal.com, why: "PayPal REST API"}
+- {target: braintreegateway.com, why: "Global Accelerator: answers PQ-only hello with TLS 1.2 (bug: was 'unexpected response')"}
+- {target: api.braintreegateway.com, why: "PQ via HRR"}
+- {target: squareup.com, why: "payments"}
+- {target: checkout-test.adyen.com, why: "PQ on some IPs only (inconsistent nodes)"}
+- {target: live.adyen.com, why: "half the IPs PQ, half classical (OpenSSL-verified per IP)"}
+- {target: klarna.com, why: "BNPL"}
+- {target: wise.com, why: "fintech"}
+- {target: revolut.com, why: "fintech"}
+- {target: visa.com, why: "P-256 CA, cert valid past 2027-03-15 (critical distrust)"}
+- {target: authorize.net, why: "P-256 CA, cert valid past 2027-03-15 (critical distrust)"}
+- {target: mastercard.com, why: "card network"}
+- {target: americanexpress.com, why: "card network"}
+- {target: secure.worldpay.com, why: "acquirer"}
+- {target: api.checkout.com, why: "acquirer API"}
+- {target: razorpay.com, why: "India payments"}
+- {target: payu.in, why: "India payments, 397-day cert near expiry"}
+- {target: production.plaid.com, why: "bank-data API"}
+- {target: alipay.com, why: "China payments"}
+- {target: mercadopago.com, why: "LatAm payments"}
+- {target: api.paystack.co, why: "Africa payments"}
+- {target: trustly.com, why: "EU open-banking payments"}
+- {target: venmo.com, why: "P2P"}
+- {target: cash.app, why: "P2P"}
+- {target: zellepay.com, why: "P2P, bank network"}
+- {target: affirm.com, why: "BNPL"}
+- {target: afterpay.com, why: "BNPL"}
+- {target: api.wise.com, why: "Wise API"}
+- {target: api.paddle.com, why: "Paddle API"}
+- {target: api.lemonsqueezy.com, why: "Lemon Squeezy API"}
+- {target: api.gocardless.com, why: "GoCardless API"}
+- {target: api.mollie.com, why: "Mollie API"}
+- {target: api.razorpay.com, why: "Razorpay API"}
+- {target: api.klarna.com, why: "Klarna API"}
+- {target: api.affirm.com, why: "Affirm API"}
+- {target: api.dwolla.com, why: "Dwolla API"}
+- {target: api.moov.io, why: "Moov API"}
+- {target: api.marqeta.com, why: "Marqeta API"}
+- {target: api.chargebee.com, why: "Chargebee"}
+- {target: api.recurly.com, why: "Recurly API"}
+- {target: api.authorize.net, why: "Authorize.net API"}

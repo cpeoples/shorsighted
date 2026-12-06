@@ -1,0 +1,20 @@
+- {target: login.live.com, why: "Microsoft account sign-in"}
+- {target: idmsa.apple.com, why: "Apple sign-in"}
+- {target: www.facebook.com, why: "Meta sign-in"}
+- {target: login.salesforce.com, why: "Salesforce sign-in"}
+- {target: console.aws.amazon.com, why: "AWS console"}
+- {target: id.atlassian.com, why: "Atlassian sign-in"}
+- {target: auth.atlassian.com, why: "Atlassian OAuth"}
+- {target: ims-na1.adobelogin.com, why: "Adobe sign-in"}
+- {target: account.adobe.com, why: "Adobe account"}
+- {target: login.yahoo.com, why: "Yahoo sign-in"}
+- {target: login.okta.com, why: "Okta sign-in"}
+- {target: sso.godaddy.com, why: "GoDaddy sign-in"}
+- {target: account.proton.me, why: "Proton sign-in"}
+- {target: my.1password.com, why: "1Password web"}
+- {target: vault.bitwarden.com, why: "Bitwarden web vault"}
+- {target: api.duosecurity.com, why: "Duo API"}
+- {target: secure.login.gov, why: "login.gov app"}
+- {target: clerk.com, why: "auth API"}
+- {target: workos.com, why: "auth API"}
+- {target: stytch.com, why: "auth API"}

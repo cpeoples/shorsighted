@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download one icon per company in targets.yaml into .hugo/static/icons/.
+"""Download one icon per company in tests/realworld/targets/ into .hugo/static/icons/.
 
 Run before build_docs.py. The docs site serves the icons itself. Icons
 already on disk are skipped; CI caches the directory.
@@ -22,7 +22,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_docs
 
-TARGETS = build_docs.REPO / "tests" / "realworld" / "targets.yaml"
+TARGETS = build_docs.REPO / "tests" / "realworld" / "targets"
 MAX_BYTES = 500_000  # download limit
 SIZE = 32
 TIMEOUT = 8
@@ -106,9 +106,12 @@ def shrink(data: bytes) -> bytes | None:
 
 
 def main() -> int:
-    targets = yaml.safe_load(TARGETS.read_text(encoding="utf-8"))
     domains = sorted(
-        {build_docs.company(str(e["target"]))[1] for items in targets.values() for e in items}
+        {
+            build_docs.company(str(e["target"]))[1]
+            for p in TARGETS.glob("*.yaml")
+            for e in yaml.safe_load(p.read_text(encoding="utf-8")) or []
+        }
     )
     domains = [d for d in domains if not d.replace(".", "").isdigit()]
     build_docs.ICON_DIR.mkdir(parents=True, exist_ok=True)

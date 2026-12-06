@@ -1,0 +1,12 @@
+- {target: strava.com, why: "activity"}
+- {target: onepeloton.com, why: "fitness"}
+- {target: fitbit.com, why: "Google"}
+- {target: myfitnesspal.com, why: "nutrition"}
+- {target: garmin.com, why: "wearables"}
+- {target: connect.garmin.com, why: "Garmin Connect"}
+- {target: whoop.com, why: "wearables"}
+- {target: ouraring.com, why: "wearables"}
+- {target: noom.com, why: "health coaching"}
+- {target: headspace.com, why: "meditation"}
+- {target: calm.com, why: "meditation"}
+- {target: planetfitness.com, why: "gyms"}

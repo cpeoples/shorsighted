@@ -1,0 +1,8 @@
+# Where alerting and webhook payloads go, often carrying tokens in the URL.
+- {target: hooks.slack.com, why: "Slack incoming webhooks"}
+- {target: api.twilio.com, why: "Twilio API"}
+- {target: api.sendgrid.com, why: "SendGrid API"}
+- {target: api.mailgun.net, why: "Mailgun API, TLS 1.2 only"}
+- {target: api.postmarkapp.com, why: "Postmark API"}
+- {target: api.pagerduty.com, why: "PagerDuty REST API"}
+- {target: events.pagerduty.com, why: "PagerDuty Events API"}

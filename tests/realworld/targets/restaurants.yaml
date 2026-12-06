@@ -1,0 +1,85 @@
+- {target: subway.com, why: "fast food"}
+- {target: bk.com, why: "fast food"}
+- {target: wendys.com, why: "fast food"}
+- {target: tacobell.com, why: "fast food"}
+- {target: kfc.com, why: "fast food"}
+- {target: pizzahut.com, why: "pizza"}
+- {target: papajohns.com, why: "pizza"}
+- {target: dunkindonuts.com, why: "coffee"}
+- {target: wingstop.com, why: "fast casual"}
+- {target: olivegarden.com, why: "casual dining"}
+- {target: dennys.com, why: "casual dining"}
+- {target: resy.com, why: "reservations"}
+- {target: toasttab.com, why: "restaurant POS"}
+- {target: burgerking.com, why: "restaurant chain"}
+- {target: littlecaesars.com, why: "restaurant chain"}
+- {target: www.panerabread.com, why: "restaurant chain"}
+- {target: dunkin.com, why: "restaurant chain"}
+- {target: sonicdrivein.com, why: "restaurant chain"}
+- {target: arbys.com, why: "restaurant chain"}
+- {target: popeyes.com, why: "restaurant chain"}
+- {target: jackinthebox.com, why: "restaurant chain"}
+- {target: whataburger.com, why: "restaurant chain"}
+- {target: in-n-out.com, why: "restaurant chain"}
+- {target: fiveguys.com, why: "restaurant chain"}
+- {target: shakeshack.com, why: "restaurant chain"}
+- {target: raisingcanes.com, why: "restaurant chain"}
+- {target: culvers.com, why: "restaurant chain"}
+- {target: zaxbys.com, why: "restaurant chain"}
+- {target: jimmyjohns.com, why: "restaurant chain"}
+- {target: jerseymikes.com, why: "restaurant chain"}
+- {target: firehousesubs.com, why: "restaurant chain"}
+- {target: qdoba.com, why: "restaurant chain"}
+- {target: moes.com, why: "restaurant chain"}
+- {target: pandaexpress.com, why: "restaurant chain"}
+- {target: applebees.com, why: "restaurant chain"}
+- {target: chilis.com, why: "restaurant chain"}
+- {target: tgifridays.com, why: "restaurant chain"}
+- {target: redlobster.com, why: "restaurant chain"}
+- {target: outback.com, why: "restaurant chain"}
+- {target: texasroadhouse.com, why: "restaurant chain"}
+- {target: crackerbarrel.com, why: "restaurant chain"}
+- {target: ihop.com, why: "restaurant chain"}
+- {target: wafflehouse.com, why: "restaurant chain"}
+- {target: buffalowildwings.com, why: "restaurant chain"}
+- {target: thecheesecakefactory.com, why: "restaurant chain"}
+- {target: redrobin.com, why: "restaurant chain"}
+- {target: longhornsteakhouse.com, why: "restaurant chain"}
+- {target: darden.com, why: "Olive Garden parent"}
+- {target: yum.com, why: "KFC, Taco Bell parent"}
+- {target: inspirebrands.com, why: "Arby's, Dunkin' parent"}
+- {target: sweetgreen.com, why: "restaurant chain"}
+- {target: cava.com, why: "restaurant chain"}
+- {target: dutchbros.com, why: "restaurant chain"}
+- {target: timhortons.com, why: "Canada"}
+- {target: krispykreme.com, why: "restaurant chain"}
+- {target: baskinrobbins.com, why: "restaurant chain"}
+- {target: dairyqueen.com, why: "restaurant chain"}
+- {target: olo.com, why: "online ordering API"}
+- {target: sevenrooms.com, why: "reservations"}
+- {target: exploretock.com, why: "reservations"}
+- {target: ezcater.com, why: "catering orders"}
+- {target: chownow.com, why: "online ordering"}
+- {target: slicelife.com, why: "pizza ordering"}
+- {target: www.chick-fil-a.com, why: "restaurant chain"}
+# APIs restaurant apps use: places, menus, nutrition, reservations, POS
+- {target: places.googleapis.com, why: "Google Places API"}
+- {target: api.yelp.com, why: "Yelp Places API"}
+- {target: places-api.foursquare.com, why: "Foursquare Places API"}
+- {target: api.foursquare.com, why: "Foursquare API"}
+- {target: api.documenu.com, why: "Documenu menu API"}
+- {target: trackapi.nutritionix.com, why: "Nutritionix API"}
+- {target: api.edamam.com, why: "Edamam nutrition API"}
+- {target: api.spoonacular.com, why: "Spoonacular food API"}
+- {target: rapidapi.com, why: "RapidAPI marketplace"}
+- {target: platform.opentable.com, why: "OpenTable API"}
+- {target: api.thefork.com, why: "TheFork API"}
+- {target: ws-api.toasttab.com, why: "Toast POS API"}
+- {target: api.clover.com, why: "Clover POS API"}
+- {target: apisandbox.dev.clover.com, why: "Clover sandbox"}
+- {target: api.orderout.co, why: "OrderOut delivery middleware"}
+- {target: api.deliverect.com, why: "Deliverect POS middleware"}
+- {target: api.lightspeedapp.com, why: "Lightspeed POS API"}
+- {target: api.revelsystems.com, why: "Revel POS API"}
+- {target: api.resy.com, why: "Resy app API"}
+- {target: api.sevenrooms.com, why: "SevenRooms API"}

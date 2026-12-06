@@ -1,0 +1,12 @@
+- {target: updates.cdn-apple.com, why: "Apple updates CDN"}
+- {target: archive.mozilla.org, why: "Firefox archive"}
+- {target: download.microsoft.com, why: "Microsoft downloads"}
+- {target: go.microsoft.com, why: "Microsoft redirects"}
+- {target: archive.ubuntu.com, why: "Ubuntu packages"}
+- {target: mirrors.kernel.org, why: "Linux mirrors"}
+- {target: nodejs.org, why: "Node.js"}
+- {target: python.org, why: "Python"}
+- {target: go.dev, why: "Go"}
+- {target: rustup.rs, why: "Rust installer"}
+- {target: download.visualstudio.microsoft.com, why: "Visual Studio"}
+- {target: repo.maven.apache.org, why: "Maven Central"}

@@ -1,0 +1,40 @@
+# The endpoints ShorSighted's own collectors call (sources/aws, azure.py,
+# gcp.py, cloud/auth.py): the credentials of every cloud scan cross these.
+- {target: sts.amazonaws.com, why: "AWS STS global"}
+- {target: sts.us-east-1.amazonaws.com, why: "AWS STS regional"}
+- {target: ec2.us-east-1.amazonaws.com, why: "AWS EC2 API"}
+- {target: elasticloadbalancing.us-east-1.amazonaws.com, why: "AWS ELB API"}
+- {target: acm.us-east-1.amazonaws.com, why: "AWS ACM API"}
+- {target: apigateway.us-east-1.amazonaws.com, why: "AWS API Gateway API"}
+- {target: route53.amazonaws.com, why: "AWS Route 53 API"}
+- {target: cloudfront.amazonaws.com, why: "AWS CloudFront API"}
+- {target: management.azure.com, why: "Azure Resource Manager"}
+- {target: compute.googleapis.com, why: "GCP Compute API"}
+- {target: dns.googleapis.com, why: "GCP Cloud DNS API"}
+- {target: cloudresourcemanager.googleapis.com, why: "GCP Resource Manager"}
+- {target: certificatemanager.googleapis.com, why: "GCP Certificate Manager"}
+- {target: oauth2.googleapis.com, why: "GCP token endpoint"}
+- {target: s3.amazonaws.com, why: "AWS S3"}
+- {target: s3.us-east-1.amazonaws.com, why: "AWS S3 regional"}
+- {target: kms.us-east-1.amazonaws.com, why: "AWS KMS"}
+- {target: secretsmanager.us-east-1.amazonaws.com, why: "AWS Secrets Manager"}
+- {target: iam.amazonaws.com, why: "AWS IAM"}
+- {target: dynamodb.us-east-1.amazonaws.com, why: "AWS DynamoDB"}
+- {target: lambda.us-east-1.amazonaws.com, why: "AWS Lambda"}
+- {target: cognito-idp.us-east-1.amazonaws.com, why: "AWS Cognito"}
+- {target: bedrock-runtime.us-east-1.amazonaws.com, why: "AWS Bedrock"}
+- {target: sqs.us-east-1.amazonaws.com, why: "AWS SQS"}
+- {target: sns.us-east-1.amazonaws.com, why: "AWS SNS"}
+- {target: storage.googleapis.com, why: "Google Cloud Storage"}
+- {target: bigquery.googleapis.com, why: "BigQuery"}
+- {target: pubsub.googleapis.com, why: "Pub/Sub"}
+- {target: cloudkms.googleapis.com, why: "Google Cloud KMS"}
+- {target: secretmanager.googleapis.com, why: "Google Secret Manager"}
+- {target: firestore.googleapis.com, why: "Firestore"}
+- {target: api.fly.io, why: "Fly.io API"}
+- {target: backboard.railway.app, why: "Railway API"}
+- {target: api.render.com, why: "Render API"}
+- {target: api.supabase.com, why: "Supabase API"}
+- {target: api.planetscale.com, why: "PlanetScale API"}
+- {target: cloud.mongodb.com, why: "MongoDB Atlas"}
+- {target: accounts.cloud.databricks.com, why: "Databricks"}

@@ -1,0 +1,25 @@
+- {target: geico.com, why: "auto"}
+- {target: progressive.com, why: "auto"}
+- {target: statefarm.com, why: "auto / home"}
+- {target: allstate.com, why: "auto / home"}
+- {target: libertymutual.com, why: "auto / home"}
+- {target: usaa.com, why: "military members, insurance and banking"}
+- {target: farmers.com, why: "auto / home"}
+- {target: nationwide.com, why: "auto / home"}
+- {target: travelers.com, why: "commercial"}
+- {target: thehartford.com, why: "commercial"}
+- {target: chubb.com, why: "commercial"}
+- {target: aig.com, why: "commercial"}
+- {target: lemonade.com, why: "insurtech"}
+- {target: root.com, why: "insurtech"}
+- {target: metlife.com, why: "life"}
+- {target: prudential.com, why: "life"}
+- {target: newyorklife.com, why: "life"}
+- {target: northwesternmutual.com, why: "life"}
+- {target: aflac.com, why: "supplemental"}
+- {target: www.lloyds.com, why: "Lloyd's of London; SecP256r1MLKEM768, apex times out"}
+- {target: allianz.com, why: "German insurer"}
+- {target: axa.com, why: "French insurer"}
+- {target: zurich.com, why: "Swiss insurer"}
+- {target: swissre.com, why: "reinsurer"}
+- {target: munichre.com, why: "reinsurer"}

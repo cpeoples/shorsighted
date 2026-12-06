@@ -42,6 +42,7 @@ DOCS = REPO / "docs"
 DATA = REPO / "src" / "shorsighted" / "data"
 GH = "https://github.com/cpeoples/shorsighted/blob/main"
 SITE_URL = "https://cpeoples.github.io/shorsighted/"
+TARGETS_URL = "https://github.com/cpeoples/shorsighted/tree/main/tests/realworld/targets"
 TAGLINE = (
     "Find the TLS and SSH endpoints that will break, or are already exposed, "
     "as the Web PKI and SSH move to post-quantum cryptography."
@@ -462,8 +463,8 @@ def gen_realworld() -> None:
 
     lines = [
         front_matter("Real-world results", 35),
-        "Every target in [`targets.yaml`]"
-        f"({GH}/tests/realworld/targets.yaml) is scanned by ShorSighted and, on "
+        f"Every target in [`tests/realworld/targets/`]({TARGETS_URL}) is scanned by "
+        "ShorSighted and, on "
         "the same IP, by an independent implementation (OpenSSL 3.5+, LibreSSL, "
         "OpenSSH). **Agree** means both saw the same key exchange, protocol "
         "versions, certificate and trust result. A **disagree** is a bug in one "
@@ -734,7 +735,7 @@ CATEGORY_LABELS = {
 
 
 def cat_label(key: str) -> str:
-    """targets.yaml category key as shown on the page: grocery -> Grocery."""
+    """Category (targets/ file name) as shown on the page: grocery -> Grocery."""
     return CATEGORY_LABELS.get(key, key.capitalize())
 
 

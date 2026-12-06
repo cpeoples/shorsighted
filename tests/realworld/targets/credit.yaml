@@ -1,0 +1,7 @@
+# credit bureaus and scores
+- {target: experian.com, why: "credit bureau"}
+- {target: equifax.com, why: "credit bureau"}
+- {target: transunion.com, why: "credit bureau"}
+- {target: myfico.com, why: "credit scores"}
+- {target: creditkarma.com, why: "credit scores"}
+- {target: nerdwallet.com, why: "personal finance"}

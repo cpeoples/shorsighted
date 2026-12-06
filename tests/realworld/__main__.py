@@ -1,6 +1,6 @@
 """Ad-hoc differential run: ``python -m tests.realworld [--json F] [--summary F] [host ...]``.
 
-With no arguments it runs the curated targets.yaml. Exit code 1 if any target
+With no arguments it runs the curated targets/ directory. Exit code 1 if any target
 disagrees with the independent implementation (after one retry).
 
 ``--summary F`` writes the small per-target record the docs site publishes

@@ -1,0 +1,18 @@
+- {target: youtube.com, why: "Google video"}
+- {target: hulu.com, why: "subscription"}
+- {target: disneyplus.com, why: "subscription"}
+- {target: max.com, why: "subscription"}
+- {target: primevideo.com, why: "subscription"}
+- {target: peacocktv.com, why: "subscription"}
+- {target: paramountplus.com, why: "subscription"}
+- {target: tv.apple.com, why: "subscription"}
+- {target: crunchyroll.com, why: "anime"}
+- {target: tubitv.com, why: "free, ad-supported"}
+- {target: pluto.tv, why: "free, ad-supported"}
+- {target: fubo.tv, why: "live TV"}
+- {target: sling.com, why: "live TV"}
+- {target: dazn.com, why: "sports"}
+- {target: vimeo.com, why: "hosting"}
+- {target: twitch.tv, why: "live"}
+- {target: kick.com, why: "live"}
+- {target: dailymotion.com, why: "video hosting"}

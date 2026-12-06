@@ -1,0 +1,64 @@
+- {target: schwab.com, why: "brokerage"}
+- {target: fidelity.com, why: "brokerage"}
+- {target: vanguard.com, why: "brokerage"}
+- {target: robinhood.com, why: "brokerage, crypto"}
+- {target: etrade.com, why: "brokerage"}
+- {target: interactivebrokers.com, why: "brokerage"}
+- {target: webull.com, why: "brokerage"}
+- {target: public.com, why: "brokerage"}
+- {target: merrilledge.com, why: "brokerage"}
+- {target: wealthfront.com, why: "robo-advisor"}
+- {target: betterment.com, why: "robo-advisor"}
+- {target: tradingview.com, why: "charts"}
+- {target: finance.yahoo.com, why: "market data"}
+- {target: morningstar.com, why: "research"}
+- {target: sec.gov, why: "regulator, EDGAR"}
+- {target: treasurydirect.gov, why: "US Treasury"}
+# exchanges
+- {target: nasdaq.com, why: "exchange operator"}
+- {target: nyse.com, why: "exchange operator (ICE)"}
+- {target: theice.com, why: "ICE futures / exchange"}
+- {target: cmegroup.com, why: "futures exchange"}
+- {target: cboe.com, why: "options exchange"}
+- {target: londonstockexchange.com, why: "LSE"}
+- {target: deutsche-boerse.com, why: "Frankfurt"}
+- {target: euronext.com, why: "EU exchange"}
+- {target: six-group.com, why: "Swiss exchange"}
+- {target: www.jpx.co.jp, why: "Japan Exchange (apex has no A record)"}
+- {target: www.hkex.com.hk, why: "Hong Kong (apex times out)"}
+- {target: www.sse.com.cn, why: "Shanghai (apex has no A record)"}
+- {target: nseindia.com, why: "India NSE"}
+- {target: bseindia.com, why: "India BSE"}
+- {target: tmx.com, why: "Toronto"}
+- {target: asx.com.au, why: "Australia"}
+- {target: b3.com.br, why: "Brazil"}
+# clearing, settlement and regulators
+- {target: dtcc.com, why: "US clearing and settlement"}
+- {target: theocc.com, why: "options clearing"}
+- {target: finra.org, why: "self-regulator"}
+- {target: cftc.gov, why: "futures regulator"}
+- {target: federalreserve.gov, why: "central bank"}
+- {target: swift.com, why: "interbank messaging"}
+- {target: ecb.europa.eu, why: "ECB"}
+- {target: bankofengland.co.uk, why: "BoE"}
+# market data and ratings
+- {target: lseg.com, why: "Refinitiv / LSEG data"}
+- {target: factset.com, why: "market data"}
+- {target: spglobal.com, why: "ratings / indices"}
+- {target: moodys.com, why: "ratings"}
+- {target: msci.com, why: "indices"}
+- {target: marketwatch.com, why: "news"}
+- {target: seekingalpha.com, why: "research"}
+- {target: stocktwits.com, why: "social trading"}
+# trading and market-data APIs
+- {target: api.polygon.io, why: "market-data API"}
+- {target: api.alpaca.markets, why: "trading API"}
+- {target: api.schwabapi.com, why: "Schwab trading API"}
+- {target: www.alphavantage.co, why: "market-data API"}
+- {target: api.tiingo.com, why: "market-data API"}
+- {target: query1.finance.yahoo.com, why: "Yahoo Finance API"}
+- {target: finnhub.io, why: "Finnhub market data"}
+- {target: paper-api.alpaca.markets, why: "Alpaca paper trading"}
+- {target: data.sec.gov, why: "SEC EDGAR API"}
+- {target: api.stlouisfed.org, why: "FRED API"}
+- {target: api.tradier.com, why: "Tradier API"}

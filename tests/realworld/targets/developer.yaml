@@ -1,0 +1,23 @@
+- {target: gitlab.com, why: "Git hosting"}
+- {target: bitbucket.org, why: "Git hosting"}
+- {target: atlassian.com, why: "Jira, Confluence"}
+- {target: newrelic.com, why: "monitoring"}
+- {target: grafana.com, why: "monitoring"}
+- {target: railway.com, why: "PaaS"}
+- {target: linode.com, why: "cloud"}
+- {target: vultr.com, why: "cloud"}
+- {target: hetzner.com, why: "cloud"}
+- {target: ovhcloud.com, why: "cloud"}
+- {target: scaleway.com, why: "cloud"}
+- {target: ibm.com, why: "cloud"}
+- {target: mongodb.com, why: "database"}
+- {target: snowflake.com, why: "data warehouse"}
+- {target: databricks.com, why: "data platform"}
+- {target: firebase.google.com, why: "Firebase"}
+- {target: stackoverflow.com, why: "Q&A"}
+- {target: circleci.com, why: "CI"}
+- {target: travis-ci.com, why: "CI"}
+- {target: postman.com, why: "API tools"}
+- {target: terraform.io, why: "IaC"}
+- {target: kubernetes.io, why: "Kubernetes"}
+- {target: docker.com, why: "Docker"}

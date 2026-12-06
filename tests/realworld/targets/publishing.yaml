@@ -1,0 +1,11 @@
+- {target: medium.com, why: "blogs"}
+- {target: goodreads.com, why: "books"}
+- {target: scribd.com, why: "documents"}
+- {target: gutenberg.org, why: "ebooks"}
+- {target: barnesandnoble.com, why: "books"}
+- {target: kobo.com, why: "ebooks"}
+- {target: flickr.com, why: "photos"}
+- {target: unsplash.com, why: "photos"}
+- {target: shutterstock.com, why: "stock media"}
+- {target: gettyimages.com, why: "stock media"}
+- {target: pexels.com, why: "photos"}

@@ -1,0 +1,18 @@
+- {target: zoom.us, why: "video"}
+- {target: office.com, why: "Microsoft 365"}
+- {target: outlook.com, why: "mail"}
+- {target: icloud.com, why: "Apple"}
+- {target: docs.google.com, why: "Google Workspace"}
+- {target: yahoo.com, why: "Yahoo edge"}
+- {target: dropbox.com, why: "storage"}
+- {target: box.com, why: "storage"}
+- {target: notion.so, why: "notes"}
+- {target: trello.com, why: "Atlassian"}
+- {target: asana.com, why: "tasks"}
+- {target: canva.com, why: "design"}
+- {target: figma.com, why: "design"}
+- {target: docusign.com, why: "e-signature"}
+- {target: webex.com, why: "video"}
+- {target: 1password.com, why: "passwords"}
+- {target: bitwarden.com, why: "passwords"}
+- {target: protonmail.com, why: "privacy mail"}

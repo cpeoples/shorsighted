@@ -1,0 +1,9 @@
+- {target: "github.com:22", why: "mlkem768x25519, ssh-rsa still offered"}
+- {target: "gitlab.com:22", why: "real 1024-bit DSA host key (verified with paramiko)"}
+- {target: "bitbucket.org:22", why: "diffie-hellman-group1-sha1 offered"}
+- {target: "git.sr.ht:22", why: "OpenSSH, PQ"}
+- {target: "codeberg.org:22", why: "OpenSSH, PQ"}
+- {target: "ssh://ssh.github.com:443", why: "SSH on port 443 (needs ssh://, or 443 means TLS)"}
+- {target: "git.launchpad.net:22", why: "3des-cbc, blowfish-cbc, cast128-cbc, SHA-1 DH offered"}
+- {target: "sdf.org:22", why: "public shell host"}
+- {target: "test.rebex.net:22", why: "non-OpenSSH (Rebex) server"}
