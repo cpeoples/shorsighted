@@ -3,11 +3,13 @@ name: Real-world
 # The differential suite: ShorSighted vs OpenSSL/OpenSSH on every target in
 # tests/realworld/targets.yaml. The run summary is uploaded as an artifact and
 # rendered on the docs site's "Real-world results" page (docs.yml picks up the
-# latest one). Weekly, so the third-party endpoints aren't probed every night.
+# latest one, and a completed run triggers a docs redeploy). Daily, so the
+# page tracks sites as they switch to post-quantum key exchange; about one
+# handshake set per site per day.
 
 on:
   schedule:
-    - cron: "23 7 * * 1"
+    - cron: "23 7 * * *"
   workflow_dispatch:
 
 permissions:

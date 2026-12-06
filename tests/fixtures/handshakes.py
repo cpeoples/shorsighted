@@ -14,6 +14,9 @@ from shorsighted.probe.parser import HRR_RANDOM
 X25519 = 0x001D
 X25519MLKEM768 = 0x11EC
 KYBER_DRAFT = 0x6399
+# respond() result: read the hello, then neither answer nor close (CloudFront
+# with a hello that has no classical key share).
+HANG = b"\x00hang"
 
 
 def _u16(n: int) -> bytes:
@@ -102,12 +105,13 @@ class FakeServerConfig:
     tls13: bool = True
     legacy_versions: tuple[int, ...] = (0x0303,)  # versions accepted without supported_versions
     drop_large_hello: int | None = None  # close if ClientHello exceeds this many bytes
+    hang_on_drop: bool = False  # with drop_large_hello / no_pq_response: hold, don't close
     require_sni: bool = False
     reject_http_alpn: bool = False  # like Dovecot 2.4: alert 120 if only h2/http1.1 offered
     silent: bool = False
     accept_first_flight: bool = True
-    # Real-world misbehaviour (Office 365 SMTP, Yahoo IMAP, Yandex):
-    #   "close" | "unexpected_message" -> how to answer a hello with no classical group
+    # Real-world misbehaviour (Office 365 SMTP, Yahoo IMAP, Yandex, CloudFront):
+    #   "close" | "unexpected_message" | "hang" -> how to answer a hello with no classical group
     no_pq_response: str | None = None
     # Pre-1.3: suites the server will pick from, in its preference order (DHE-only,
     # RC4-only, ...). None = pick the first suite the client offers.
@@ -129,7 +133,7 @@ def respond(cfg: FakeServerConfig, raw: bytes) -> bytes | None:
         return alert(50)
     cfg.hellos.append(hello)
     if cfg.drop_large_hello is not None and len(raw) > cfg.drop_large_hello:
-        return None
+        return HANG if cfg.hang_on_drop else None
     if cfg.require_sni and not hello.server_name:
         return alert(112)
     if cfg.reject_http_alpn and hello.alpn:
@@ -160,6 +164,8 @@ def respond(cfg: FakeServerConfig, raw: bytes) -> bytes | None:
         return server_hello(group=X25519, hrr=True)
     if cfg.no_pq_response == "close":
         return None
+    if cfg.no_pq_response == "hang":
+        return HANG
     if cfg.no_pq_response == "unexpected_message":
         return alert(UNEXPECTED_MESSAGE)
     return alert(HANDSHAKE_FAILURE)
@@ -186,6 +192,9 @@ class FakeTlsServer:
                 await asyncio.wait_for(reader.read(), 10)  # until the client gives up
                 return
             out = respond(self.cfg, raw)
+            if out is HANG:
+                await asyncio.wait_for(reader.read(), 10)
+                return
             if out:
                 writer.write(out)
                 await writer.drain()

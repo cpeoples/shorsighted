@@ -36,6 +36,7 @@ from tests.fixtures.handshakes import X25519MLKEM768, fake_server
 from tests.fixtures.starttls_server import starttls_server
 
 OPTS = ProbeOptions(timeout=2.0)
+FAST = ProbeOptions(timeout=0.5)  # for fakes that hang until the client gives up
 
 DHE_RSA_AES128_GCM = 0x009E
 RC4_SHA = 0x0005
@@ -49,11 +50,14 @@ ECDHE_NULL = 0xC010
     [
         "close",  # smtp.office365.com:587 - silent close on a hello with no classical group
         "unexpected_message",  # imap.mail.yahoo.com:993 - alert 10 instead of 40
+        "hang",  # cdn-lfs.hf.co (CloudFront) - reads the hello, never answers
     ],
 )
 async def test_nonstandard_pq_refusal_is_classical_after_size_control(behaviour: str) -> None:
     async with fake_server(no_pq_response=behaviour) as srv:
-        k = await probe_kex("127.0.0.1", srv.port, "example.com", OPTS)
+        k = await probe_kex(
+            "127.0.0.1", srv.port, "example.com", FAST if behaviour == "hang" else OPTS
+        )
     assert k.status == KexStatus.CLASSICAL_ONLY, k
     assert "same size" in (k.error or "")
     assert [a["attempt"] for a in k.attempts] == ["hrr_friendly", "pq_first_flight", "size_control"]
@@ -81,6 +85,19 @@ async def test_path_that_drops_all_large_hellos_stays_inconclusive() -> None:
         ("hrr_friendly", None),
         ("pq_first_flight", "closed"),
         ("size_control", "closed"),
+    ]
+
+
+async def test_path_that_hangs_on_all_large_hellos_stays_inconclusive() -> None:
+    """Running the size control after a timeout must not hide a size-based drop."""
+    async with fake_server(drop_large_hello=1000, hang_on_drop=True) as srv:
+        k = await probe_kex("127.0.0.1", srv.port, "example.com", FAST)
+    assert k.status == KexStatus.ERROR and k.error_kind == "timeout"
+    assert "padded to the same size also failed" in (k.error or "")
+    assert [(a["attempt"], a.get("error_kind")) for a in k.attempts] == [
+        ("hrr_friendly", None),
+        ("pq_first_flight", "timeout"),
+        ("size_control", "timeout"),
     ]
 
 
