@@ -1095,6 +1095,171 @@ messaging_webhooks:
   - {target: api.pagerduty.com, why: "PagerDuty REST API"}
   - {target: events.pagerduty.com, why: "PagerDuty Events API"}
 
+security:
+  # Vendors that sell or advise on security, including PQ readiness.
+  # endpoint, XDR, firewall and SASE
+  - {target: crowdstrike.com, why: "EDR"}
+  - {target: sentinelone.com, why: "EDR"}
+  - {target: paloaltonetworks.com, why: "firewall, SASE"}
+  - {target: fortinet.com, why: "firewall"}
+  - {target: checkpoint.com, why: "firewall"}
+  - {target: cisco.com, why: "network security"}
+  - {target: zscaler.com, why: "SASE, TLS inspection"}
+  - {target: sophos.com, why: "endpoint, firewall"}
+  - {target: trendmicro.com, why: "endpoint"}
+  - {target: proofpoint.com, why: "email security"}
+  # consumer antivirus
+  - {target: norton.com, why: "antivirus"}
+  - {target: mcafee.com, why: "antivirus"}
+  - {target: kaspersky.com, why: "antivirus"}
+  - {target: bitdefender.com, why: "antivirus"}
+  - {target: malwarebytes.com, why: "antivirus"}
+  - {target: eset.com, why: "antivirus"}
+  - {target: avast.com, why: "antivirus"}
+  - {target: webroot.com, why: "antivirus"}
+  # password managers, VPNs and hardware keys
+  - {target: lastpass.com, why: "password manager"}
+  - {target: dashlane.com, why: "password manager"}
+  - {target: keepersecurity.com, why: "password manager"}
+  - {target: nordpass.com, why: "password manager"}
+  - {target: proton.me, why: "encrypted mail, VPN"}
+  - {target: nordvpn.com, why: "VPN"}
+  - {target: expressvpn.com, why: "VPN"}
+  - {target: mullvad.net, why: "VPN"}
+  - {target: surfshark.com, why: "VPN"}
+  - {target: yubico.com, why: "hardware keys"}
+  # identity and certificate authorities
+  - {target: cyberark.com, why: "privileged access"}
+  - {target: pingidentity.com, why: "identity"}
+  - {target: digicert.com, why: "CA"}
+  - {target: sectigo.com, why: "CA"}
+  - {target: globalsign.com, why: "CA"}
+  - {target: entrust.com, why: "CA"}
+  # research, scanning and vulnerability data
+  - {target: mandiant.com, why: "incident response (Google)"}
+  - {target: rapid7.com, why: "vulnerability management"}
+  - {target: tenable.com, why: "vulnerability management"}
+  - {target: wiz.io, why: "cloud security"}
+  - {target: snyk.io, why: "supply chain"}
+  - {target: virustotal.com, why: "malware scanning (Google)"}
+  - {target: haveibeenpwned.com, why: "breach data"}
+  - {target: hackerone.com, why: "bug bounty"}
+  - {target: bugcrowd.com, why: "bug bounty"}
+  - {target: sans.org, why: "training, ISC"}
+  - {target: nvd.nist.gov, why: "CVE database"}
+  - {target: cve.org, why: "CVE program"}
+  - {target: first.org, why: "CVSS, incident response"}
+  - {target: owasp.org, why: "OWASP"}
+  - {target: openssf.org, why: "OpenSSF"}
+  # vulnerability databases, weakness catalogs and security standards
+  - {target: cve.mitre.org, why: "CVE (legacy site)"}
+  - {target: cwe.mitre.org, why: "CWE"}
+  - {target: capec.mitre.org, why: "CAPEC attack patterns"}
+  - {target: attack.mitre.org, why: "MITRE ATT&CK"}
+  - {target: mitre.org, why: "MITRE"}
+  - {target: services.nvd.nist.gov, why: "NVD API"}
+  - {target: csrc.nist.gov, why: "NIST FIPS 203/204/205, SP 800 series"}
+  - {target: mas.owasp.org, why: "OWASP MASVS and MASTG"}
+  - {target: osv.dev, why: "OSV"}
+  - {target: api.osv.dev, why: "OSV API"}
+  - {target: advisories.gitlab.com, why: "GitLab advisory database"}
+  - {target: security.snyk.io, why: "Snyk vulnerability database"}
+  - {target: vulncheck.com, why: "exploit intelligence"}
+  - {target: vuldb.com, why: "vulnerability database"}
+  - {target: opencve.io, why: "CVE alerts"}
+  - {target: cvedetails.com, why: "CVE search"}
+  - {target: www.exploit-db.com, why: "exploit archive"}
+  - {target: kb.cert.org, why: "CERT/CC vulnerability notes"}
+  - {target: msrc.microsoft.com, why: "Microsoft security response"}
+  - {target: access.redhat.com, why: "Red Hat CVE database"}
+  - {target: security-tracker.debian.org, why: "Debian security tracker"}
+  - {target: ubuntu.com, why: "Ubuntu security notices"}
+  - {target: jvn.jp, why: "Japan vulnerability notes"}
+  - {target: cert.europa.eu, why: "EU institutions CERT"}
+  - {target: www.cert-in.org.in, why: "India CERT"}
+  # mobile security and device management
+  - {target: lookout.com, why: "mobile threat defense"}
+  - {target: zimperium.com, why: "mobile threat defense"}
+  - {target: jamf.com, why: "Apple device management"}
+  - {target: kandji.io, why: "Apple device management"}
+  - {target: iverify.io, why: "mobile spyware detection"}
+  - {target: nowsecure.com, why: "mobile app testing"}
+  - {target: guardsquare.com, why: "mobile app hardening"}
+  - {target: appdome.com, why: "mobile app hardening"}
+  # post-quantum cryptography vendors
+  - {target: pqshield.com, why: "PQC vendor"}
+  - {target: sandboxaq.com, why: "PQC vendor"}
+  - {target: keyfactor.com, why: "PKI, PQC migration"}
+  - {target: quantinuum.com, why: "quantum computing"}
+  - {target: qrypt.com, why: "quantum-safe keys"}
+  - {target: quantumxchange.com, why: "quantum-safe networking"}
+  # more endpoint, network and email security
+  - {target: trellix.com, why: "endpoint"}
+  - {target: gendigital.com, why: "Norton, Avast parent"}
+  - {target: avira.com, why: "antivirus"}
+  - {target: f-secure.com, why: "antivirus"}
+  - {target: withsecure.com, why: "endpoint"}
+  - {target: gdata-software.com, why: "antivirus"}
+  - {target: huntress.com, why: "managed EDR"}
+  - {target: arcticwolf.com, why: "managed detection"}
+  - {target: darktrace.com, why: "network detection"}
+  - {target: secureworks.com, why: "managed detection"}
+  - {target: netskope.com, why: "SASE"}
+  - {target: f5.com, why: "load balancers, WAF"}
+  - {target: imperva.com, why: "WAF"}
+  - {target: sonicwall.com, why: "firewall"}
+  - {target: watchguard.com, why: "firewall"}
+  - {target: barracuda.com, why: "firewall, email"}
+  - {target: forcepoint.com, why: "data loss prevention"}
+  - {target: ivanti.com, why: "VPN, device management"}
+  - {target: mimecast.com, why: "email security"}
+  - {target: abnormalsecurity.com, why: "email security"}
+  - {target: knowbe4.com, why: "security training"}
+  - {target: varonis.com, why: "data security"}
+  - {target: qualys.com, why: "vulnerability management"}
+  - {target: recordedfuture.com, why: "threat intelligence"}
+  - {target: securityscorecard.com, why: "security ratings"}
+  # VPNs, secure messaging and secrets
+  - {target: tailscale.com, why: "WireGuard VPN"}
+  - {target: wireguard.com, why: "VPN protocol"}
+  - {target: openvpn.net, why: "VPN"}
+  - {target: wire.com, why: "secure messaging"}
+  - {target: threema.ch, why: "secure messaging"}
+  - {target: hashicorp.com, why: "Vault"}
+  - {target: elastic.co, why: "SIEM"}
+  # internet scanning, threat feeds and protective DNS
+  - {target: shodan.io, why: "internet scanning"}
+  - {target: censys.io, why: "internet scanning"}
+  - {target: urlscan.io, why: "URL scanning"}
+  - {target: abuse.ch, why: "threat feeds"}
+  - {target: spamhaus.org, why: "blocklists"}
+  - {target: quad9.net, why: "protective DNS"}
+  - {target: nextdns.io, why: "protective DNS"}
+  - {target: enisa.europa.eu, why: "EU cybersecurity agency"}
+
+top_sites:
+  # Most-visited sites not covered by another category.
+  - {target: bing.com, why: "Microsoft search"}
+  - {target: msn.com, why: "Microsoft portal"}
+  - {target: live.com, why: "Microsoft accounts and Outlook"}
+  - {target: duckduckgo.com, why: "search"}
+  - {target: mail.google.com, why: "Gmail"}
+  - {target: maps.google.com, why: "Google Maps"}
+  - {target: news.google.com, why: "Google News"}
+  - {target: cnn.com, why: "news"}
+  - {target: imdb.com, why: "Amazon"}
+  - {target: fandom.com, why: "wikis"}
+  - {target: samsung.com, why: "electronics"}
+  - {target: shopify.com, why: "commerce platform"}
+  - {target: indeed.com, why: "jobs"}
+  - {target: bilibili.com, why: "China, video"}
+  - {target: douyin.com, why: "China, ByteDance"}
+  - {target: mail.ru, why: "Russia, portal"}
+  - {target: dzen.ru, why: "Russia, news"}
+  - {target: globo.com, why: "Brazil, news"}
+  - {target: uol.com.br, why: "Brazil, portal"}
+  - {target: news.yahoo.co.jp, why: "Japan, news"}
+
 ssh:
   - {target: "github.com:22", why: "mlkem768x25519, ssh-rsa still offered"}
   - {target: "gitlab.com:22", why: "real 1024-bit DSA host key (verified with paramiko)"}

@@ -337,6 +337,81 @@ BADGE_COLORS = (
 )
 
 
+def pct(n: int, total: int) -> int:
+    return round(100 * n / total) if total else 0
+
+
+def rw_bar(parts: list[tuple[str, int, str]], *, legend: bool = True, thin: bool = False) -> str:
+    """Stacked bar like the HTML report's: (label, count, css class suffix)."""
+    total = sum(n for _, n, _ in parts) or 1
+    spans = "".join(
+        f'<span class="rw-c-{cls}" style="width:{100 * n / total:.2f}%" '
+        f'title="{esc(label)}: {n}"></span>'
+        for label, n, cls in parts
+        if n
+    )
+    out = f'<span class="rw-bar{" rw-bar-thin" if thin else ""}">{spans}</span>'
+    if legend:
+        out += (
+            '<div class="rw-legend">'
+            + "".join(
+                f'<span><i class="rw-c-{cls}"></i>{esc(label)} <b>{n}</b></span>'
+                for label, n, cls in parts
+            )
+            + "</div>"
+        )
+    return out
+
+
+def kex_parts(rows: list[dict]) -> list[tuple[str, int, str]]:
+    return [
+        (KEX_LABEL[k][1], sum(r["kex"] == k for r in rows), k)
+        for k in ("pq_hybrid", "legacy_draft_pq", "classical_only", "no_tls13")
+    ]
+
+
+def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> str:
+    """Summary cards and bars at the top of the real-world page."""
+    pq = sum(r["kex"] == "pq_hybrid" for r in measured)
+    share = pct(pq, len(measured))
+    agree = t.get("agree", 0)
+    at_risk = sum(r["grade"] in ("D", "F") for r in measured)
+    not_measured = len(rows) - len(measured)
+    gauge = (
+        f'<div class="rw-gauge" style="--p:{share}" role="img" '
+        f'aria-label="{share}% post-quantum"><span>{share}%</span></div>'
+    )
+    cards = [
+        (
+            "Post-quantum key exchange",
+            f"{pq}<small> / {len(measured)}</small>",
+            "measured endpoints negotiating ML-KEM",
+            gauge,
+        ),
+        ("Targets", str(len(rows)), f"{len(measured)} measured, {not_measured} not", ""),
+        (
+            "Oracle agreement",
+            f"{pct(agree, len(measured))}%",
+            f"{agree} agree, {t.get('disagree', 0)} disagree",
+            "",
+        ),
+        ("Grade D or F", str(at_risk), "high or critical finding open", ""),
+    ]
+    html_cards = "".join(
+        f'<div class="rw-card{" rw-card-hero" if extra else ""}">{extra}<div>'
+        f'<div class="rw-k">{k}</div><div class="rw-v">{v}</div>'
+        f'<div class="rw-sub">{sub}</div></div></div>'
+        for k, v, sub, extra in cards
+    )
+    grades = [(g, sum(r["grade"] == g for r in measured), f"grade-{g}") for g in GRADES]
+    bars = (
+        f'<div class="rw-card"><div><div class="rw-k">Key exchange ({len(measured)} measured)'
+        f"</div>{rw_bar(kex_parts(measured))}</div></div>"
+        f'<div class="rw-card"><div><div class="rw-k">Grades</div>{rw_bar(grades)}</div></div>'
+    )
+    return f'<div class="rw-cards">{html_cards}</div><div class="rw-cards rw-cards-2">{bars}</div>'
+
+
 def write_realworld_badge(pq: int, measured: int) -> None:
     """shields.io endpoint JSON for the README's Real-world badge."""
     pct = round(100 * pq / measured) if measured else 0
@@ -390,6 +465,7 @@ def gen_realworld() -> None:
         "change their configuration.\n",
         f"Run {esc(data['generated_at'])} · ShorSighted {esc(data['tool_version'])} · "
         f"oracles: {oracles} · from {esc(data['probed_from'])}.\n",
+        rw_dashboard(rows, measured, t) + "\n",
         f"**{t['targets']} targets**: "
         + ", ".join(f"{t.get(r, 0)} {chip_label(RESULT_LABEL[r], r)}" for r in RESULT_LABEL)
         + (f", {t['flaky']} flaky once and agreed on retry" if t.get("flaky") else "")
@@ -438,19 +514,27 @@ def gen_realworld() -> None:
         "",
         "## By category\n",
         '<div class="nowrap-table">\n',
-        "| Category | Targets | Post-quantum | Classical | No TLS 1.3 | Not measured | Disagree |",
-        "|---|---|---|---|---|---|---|",
+        "| Category | Targets | Post-quantum | Mix | Classical | No TLS 1.3 | Not measured "
+        "| Disagree |",
+        "|---|---|---|---|---|---|---|---|",
     ]
-    for cat, items in by_cat.items():
+
+    # Best post-quantum share first, so the table reads leaders to laggards.
+    def pq_share(items: list[dict]) -> float:
+        ok = [r for r in items if r["result"] in ("agree", "disagree")]
+        return sum(r["kex"] == "pq_hybrid" for r in ok) / len(ok) if ok else -1
+
+    for cat, items in sorted(by_cat.items(), key=lambda kv: -pq_share(kv[1])):
         ok = [r for r in items if r["result"] in ("agree", "disagree")]
 
         def n(kex: str, ok: list[dict] = ok) -> int:
             return sum(r["kex"] == kex for r in ok)
 
-        share = f"{round(100 * n('pq_hybrid') / len(ok))}%" if ok else "-"
+        share = f"{pct(n('pq_hybrid'), len(ok))}%" if ok else "-"
         lines.append(
             f'| <a href="#all-targets" data-rw-cat="{esc(cat)}">{esc(cat)}</a> '
             f"| {len(items)} | {n('pq_hybrid')} ({share}) "
+            f"| {rw_bar(kex_parts(ok), legend=False, thin=True)} "
             f"| {n('classical_only')} | {n('no_tls13')} | {len(items) - len(ok)} "
             f"| {sum(r['result'] == 'disagree' for r in items)} |"
         )
