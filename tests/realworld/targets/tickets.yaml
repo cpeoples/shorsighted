@@ -1,0 +1,29 @@
+- {target: ticketmaster.com, why: "tickets"}
+- {target: ticketmaster.co.uk, why: "Ticketmaster UK"}
+- {target: ticketweb.com, why: "Ticketmaster for small venues"}
+- {target: livenation.com, why: "concerts"}
+- {target: stubhub.com, why: "resale"}
+- {target: seatgeek.com, why: "tickets"}
+- {target: api.seatgeek.com, why: "SeatGeek API"}
+- {target: vividseats.com, why: "resale"}
+- {target: gametime.co, why: "resale"}
+- {target: tickpick.com, why: "resale"}
+- {target: axs.com, why: "tickets"}
+- {target: eventbrite.com, why: "events"}
+- {target: www.eventbriteapi.com, why: "Eventbrite API"}
+- {target: dice.fm, why: "concerts"}
+- {target: tixr.com, why: "tickets"}
+- {target: seetickets.us, why: "tickets"}
+- {target: etix.com, why: "tickets"}
+- {target: universe.com, why: "events"}
+- {target: showclix.com, why: "tickets"}
+- {target: tickets.com, why: "tickets"}
+- {target: ticketsatwork.com, why: "employee discounts"}
+- {target: ticketek.com.au, why: "Australia"}
+- {target: eventim.de, why: "Germany"}
+- {target: sistic.com.sg, why: "Singapore"}
+- {target: fandango.com, why: "movie tickets"}
+- {target: atomtickets.com, why: "movie tickets"}
+- {target: amctheatres.com, why: "AMC"}
+- {target: regmovies.com, why: "Regal"}
+- {target: cinemark.com, why: "Cinemark"}
