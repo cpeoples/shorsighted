@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-import shorsighted.probe.kexprobe as kexprobe
+import shorsighted.probe
 from shorsighted.models import KexStatus, ProbeStatus, Target
 from shorsighted.probe.kexprobe import (
     ProbeOptions,
@@ -134,7 +134,7 @@ async def test_kex_never_touches_ssl(monkeypatch: pytest.MonkeyPatch) -> None:
     "module", ["kexprobe", "clienthello", "parser", "groups", "starttls", "net"]
 )
 def test_kex_modules_do_not_import_ssl(module: str) -> None:
-    src = Path(kexprobe.__file__).with_name(f"{module}.py").read_text(encoding="utf-8")
+    src = Path(shorsighted.probe.__file__).with_name(f"{module}.py").read_text(encoding="utf-8")
     for node in ast.walk(ast.parse(src)):
         if isinstance(node, ast.Import):
             assert all(a.name.split(".")[0] != "ssl" for a in node.names)

@@ -7,7 +7,7 @@ from pathlib import Path
 import boto3
 import pytest
 
-from shorsighted.sources.aws.collect import AwsOptions, collect, link_aliases
+from shorsighted.sources.aws.collect import REGIONAL_STEPS, AwsOptions, collect, link_aliases
 from shorsighted.sources.aws.session import ReadOnlyViolation, client, is_read_only
 from shorsighted.sources.errors import SourceError
 from shorsighted.sources.inventory import Inventory
@@ -119,16 +119,14 @@ def test_is_read_only(op: str, ok: bool) -> None:
 def test_access_denied_is_a_warning(aws, monkeypatch) -> None:  # type: ignore[no-untyped-def]
     from botocore.exceptions import ClientError
 
-    import shorsighted.sources.aws.collect as mod
-
     def denied(*_a: object, **_k: object) -> Inventory:
         raise ClientError(
             {"Error": {"Code": "AccessDenied", "Message": "nope"}}, "ListCertificates"
         )
 
-    monkeypatch.setattr(mod, "collect_acm", denied)
-    steps = tuple((s, label, denied if s == "acm" else fn) for s, label, fn in mod.REGIONAL_STEPS)
-    monkeypatch.setattr(mod, "REGIONAL_STEPS", steps)
+    monkeypatch.setattr("shorsighted.sources.aws.collect.collect_acm", denied)
+    steps = tuple((s, label, denied if s == "acm" else fn) for s, label, fn in REGIONAL_STEPS)
+    monkeypatch.setattr("shorsighted.sources.aws.collect.REGIONAL_STEPS", steps)
     inv = run(aws, services={"acm", "ec2"})
     assert any("acm: access denied" in w for w in inv.warnings)
 

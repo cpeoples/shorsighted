@@ -111,7 +111,9 @@ jobs:
         with:
           urls: cloudflare.com github.com ssh://github.com
           fail-on: none
-          sarif: ${{ github.event_name != 'pull_request' && 'true' || 'false' }}
+          # Check the SARIF is written, but keep third-party findings out of
+          # this repo's code scanning.
+          sarif: "false"
       - env:
           SARIF: ${{ steps.scan.outputs.sarif-file }}
         run: test -s "$SARIF"
