@@ -27,6 +27,8 @@ from tests.fixtures.certs import NOW
 from tests.fixtures.handshakes import KYBER_DRAFT, X25519MLKEM768, fake_server
 
 OPTS = ProbeOptions(timeout=2.0)
+# Windows retries a refused localhost connect for ~2s before reporting it.
+REFUSED_TIMEOUT = 10.0
 
 
 @pytest.mark.parametrize(
@@ -62,7 +64,7 @@ async def test_hrr_path_uses_single_connection() -> None:
 async def test_refused_is_error() -> None:
     async with fake_server() as srv:
         port = srv.port
-    k = await probe_kex("127.0.0.1", port, "example.com", OPTS)
+    k = await probe_kex("127.0.0.1", port, "example.com", ProbeOptions(timeout=REFUSED_TIMEOUT))
     assert k.status == KexStatus.ERROR and k.error_kind == "refused"
 
 
@@ -177,7 +179,7 @@ async def test_probe_target_unreachable() -> None:
         port = srv.port
     r = await probe_target(
         Target(host="127.0.0.1", port=port),
-        TargetProbeConfig(timeout=0.5),
+        TargetProbeConfig(timeout=REFUSED_TIMEOUT),
         load_trust_store(),
         NOW,
     )

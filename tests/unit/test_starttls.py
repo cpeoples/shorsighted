@@ -354,7 +354,8 @@ async def test_starttls_connect_errors_use_shared_mapping() -> None:
     port = srv.sockets[0].getsockname()[1]
     srv.close()
     await srv.wait_closed()
-    fetched = await fetch_chain("127.0.0.1", port, DOMAIN, 1.0, "smtp", DOMAIN)
+    # Windows retries a refused connect for ~2s.
+    fetched = await fetch_chain("127.0.0.1", port, DOMAIN, 10.0, "smtp", DOMAIN)
     assert fetched.error_kind == "refused"
     assert fetched.error == "connection refused"
 

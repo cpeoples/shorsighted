@@ -430,9 +430,11 @@ def test_jsonc_trailing_commas_comments_and_strings() -> None:
     assert json.loads(mcp._strip_jsonc(text)) == {"a": "x, ]", "b": [1, 2], "c": "//not a comment"}
 
 
-def test_deeply_nested_config_is_a_warning(tmp_path: Path) -> None:
+def test_deeply_nested_config_is_handled(tmp_path: Path) -> None:
+    # Before 3.14 json recurses per level and fails; 3.14 parses it. Either way, no crash.
     servers, warns = mcp.parse_config("[" * 100_000 + "]" * 100_000, _loc(tmp_path))
-    assert servers == [] and warns and "not valid JSON" in warns[0]
+    assert servers == []
+    assert all("not valid JSON" in w for w in warns)
 
 
 def test_non_utf8_config_is_a_warning(tmp_path: Path) -> None:

@@ -140,7 +140,7 @@ async def test_probe_timeout_and_refused() -> None:
     port = srv.sockets[0].getsockname()[1]
     srv.close()
     await srv.wait_closed()
-    p = await probe_ssh("127.0.0.1", port, 1.0)
+    p = await probe_ssh("127.0.0.1", port, 10.0)  # Windows retries a refused connect for ~2s
     assert p.error_kind == "refused"
 
 
