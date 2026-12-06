@@ -50,7 +50,7 @@
   });
   q.addEventListener("input", filter);
   cat.addEventListener("change", filter);
-  // Clear button: shown only while there is text; Escape clears too.
+  // Clear button, also bound to Escape.
   var clear = document.getElementById("rw-q-clear");
   function syncClear() { clear.hidden = !q.value; }
   clear.addEventListener("click", function () {
@@ -63,9 +63,8 @@
   q.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && q.value) clear.click();
   });
-  // Category names in the summary table jump here pre-filtered. The theme
-  // scrolls inside its own container, so scroll explicitly instead of relying
-  // on the #all-targets anchor.
+  // Category links filter the table and scroll to it. The theme scrolls
+  // #R-body-inner, so the anchor alone doesn't move the page.
   var heading = document.getElementById("all-targets");
   document.querySelectorAll("[data-rw-cat]").forEach(function (a) {
     a.addEventListener("click", function (e) {

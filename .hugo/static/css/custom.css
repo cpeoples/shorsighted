@@ -126,7 +126,7 @@
   -webkit-appearance: none;
   padding-right: 2.2em;
   cursor: pointer;
-  /* Chevron drawn in the text color, inset from the right edge. */
+  /* Chevron in the text color. */
   background-image:
     linear-gradient(45deg, transparent 50%, currentColor 50%),
     linear-gradient(135deg, currentColor 50%, transparent 50%);
@@ -151,7 +151,7 @@
   max-width: none;
   padding-right: 2.2em;
 }
-/* Hide the browser's own clear control so there is only one. */
+/* .rw-clear replaces WebKit's clear button. */
 .rw-search input::-webkit-search-cancel-button {
   -webkit-appearance: none;
 }
@@ -231,8 +231,7 @@
   font-size: 0.85em;
   line-height: 1.6;
 }
-/* Real-world dashboard: summary cards and stacked bars, styled after the
-   HTML report. Colors come from the theme so light and dark both work. */
+/* Real-world dashboard: cards and stacked bars. */
 .rw-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));

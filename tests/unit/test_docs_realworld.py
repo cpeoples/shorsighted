@@ -21,6 +21,7 @@ def build_docs(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> ModuleType:
     spec.loader.exec_module(mod)
     monkeypatch.setattr(mod, "DOCS", tmp_path / "docs")
     monkeypatch.setattr(mod, "CONTENT", tmp_path / "content")
+    monkeypatch.setattr(mod, "BADGE_FILE", tmp_path / "badges" / "realworld.json")
     (tmp_path / "docs").mkdir()
     return mod
 
