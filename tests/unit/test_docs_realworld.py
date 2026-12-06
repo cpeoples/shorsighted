@@ -187,3 +187,14 @@ def test_company_cell_icon_only_when_fetched(build_docs: ModuleType) -> None:
     with_icon = build_docs.company_cell("api.venmo.com", {"paypal.com": "paypal.com.png"})
     assert 'icons/paypal.com.png"' in with_icon and 'data-rw-co="PayPal"' in with_icon
     assert "<img" not in build_docs.company_cell("api.venmo.com", {})
+
+
+def test_fetch_icons_accepts_images_only(build_docs: ModuleType) -> None:
+    pytest.importorskip("PIL")
+    spec = importlib.util.spec_from_file_location("fetch_icons", SCRIPT.parent / "fetch_icons.py")
+    assert spec and spec.loader
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    assert mod._image(b"\x89PNG\r\n\x1a\n")
+    assert not mod._image(b"<!doctype html>")
+    assert not mod._image(b"<svg xmlns=")

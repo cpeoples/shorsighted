@@ -57,12 +57,9 @@ def _get(url: str, limit: int) -> tuple[bytes, str] | None:
         return None
 
 
-def _image(data: bytes) -> str | None:
-    if len(data) > MAX_BYTES:
-        return None
-    return next(
-        (ext for magic, ext in build_docs.ICON_TYPES.items() if data.startswith(magic)), None
-    )
+def _image(data: bytes) -> bool:
+    """Raster image under the size limit, not an HTML error page or SVG."""
+    return len(data) <= MAX_BYTES and data.startswith(build_docs.ICON_MAGIC)
 
 
 def candidates(domain: str) -> list[str]:
