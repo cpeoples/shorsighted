@@ -122,6 +122,19 @@
 }
 .rw-select {
   flex: 0 1 14rem;
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.2em;
+  cursor: pointer;
+  /* Chevron drawn in the text color, inset from the right edge. */
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position:
+    right 1.05em center,
+    right 0.75em center;
+  background-size: 0.3em 0.3em;
+  background-repeat: no-repeat;
 }
 .rw-select option {
   background: var(--INTERNAL-MAIN-BG-color, #fff);
@@ -175,3 +188,122 @@
   font-size: 0.85em;
   line-height: 1.6;
 }
+/* Real-world dashboard: summary cards and stacked bars, styled after the
+   HTML report. Colors come from the theme so light and dark both work. */
+.rw-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+.rw-cards-2 {
+  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+}
+.rw-card {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 18%, transparent);
+  border-radius: 0.7rem;
+  background: color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 4%, transparent);
+}
+.rw-card > div:last-child {
+  flex: 1;
+  min-width: 0;
+}
+.rw-card-hero {
+  grid-column: span 2;
+  border-color: color-mix(in srgb, #a78bfa 55%, transparent);
+  background: linear-gradient(
+    120deg,
+    color-mix(in srgb, #a78bfa 14%, transparent),
+    color-mix(in srgb, #22d3ee 10%, transparent)
+  );
+}
+@media (max-width: 40rem) {
+  .rw-card-hero { grid-column: auto; }
+}
+.rw-k {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+}
+.rw-v {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.rw-v small {
+  font-size: 1rem;
+  font-weight: 600;
+  opacity: 0.6;
+}
+.rw-sub {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+/* Ring gauge for the post-quantum share. */
+.rw-gauge {
+  --p: 0;
+  flex: none;
+  width: 5.2rem;
+  height: 5.2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(closest-side, var(--INTERNAL-MAIN-BG-color, #fff) 74%, transparent 75%),
+    conic-gradient(#a78bfa, #22d3ee calc(var(--p) * 1%),
+      color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 14%, transparent) 0);
+}
+.rw-gauge span {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.rw-bar {
+  display: flex;
+  height: 0.85rem;
+  margin: 0.5rem 0 0.4rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 12%, transparent);
+}
+.rw-bar span {
+  display: block;
+  height: 100%;
+}
+.rw-bar-thin {
+  height: 0.55rem;
+  min-width: 8rem;
+  margin: 0.35rem 0;
+}
+.rw-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+}
+.rw-legend span {
+  opacity: 0.85;
+}
+.rw-legend i {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  margin-right: 0.3rem;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
+/* Same scale as the HTML report and the grade chips. */
+.rw-c-pq_hybrid { background: #1f9d55; }
+.rw-c-legacy_draft_pq { background: #d4a20b; }
+.rw-c-classical_only { background: #e8710a; }
+.rw-c-no_tls13 { background: #d0312d; }
+.rw-c-grade-A { background: #1f9d55; }
+.rw-c-grade-B { background: #6cae2f; }
+.rw-c-grade-C { background: #d4a20b; }
+.rw-c-grade-D { background: #e8710a; }
+.rw-c-grade-F { background: #d0312d; }
