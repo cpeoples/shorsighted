@@ -48,8 +48,8 @@ _DOVECOT_HINT = (
 )
 _PROTOCOL_HINTS: dict[str, str] = {
     "smtp": (
-        " Postfix (3.10, verified) stays classical even on OpenSSL 3.5: its default "
-        f"tls_eecdh_auto_curves has no ML-KEM group. Run {_POSTFIX_FIX}. "
+        " Postfix 3.11+ offers X25519MLKEM768 by default on OpenSSL 3.5+; 3.10 and "
+        f"older (verified on 3.10) stay classical. Run {_POSTFIX_FIX}. "
         "Other MTAs: make sure the configured group/curve list includes X25519MLKEM768."
     ),
     "imap": _DOVECOT_HINT,
@@ -70,9 +70,10 @@ _PROTOCOL_HINTS: dict[str, str] = {
 # Keyed on the product detected from the greeting; wins over the protocol hint.
 _SOFTWARE_HINTS: dict[str, str] = {
     "postfix": (
-        " Detected Postfix: its default tls_eecdh_auto_curves (X25519 X448 prime256v1 "
-        "secp384r1 secp521r1) has no ML-KEM group, so it stays classical even on "
-        "OpenSSL 3.5 (verified on 3.10). Fix: "
+        " Detected Postfix. 3.11+ defaults tls_eecdh_auto_curves to "
+        "?X25519MLKEM768:DEFAULT (verified on 3.11), so a classical result means the "
+        "setting was overridden or OpenSSL is older than 3.5. 3.10 and older default "
+        "to classical groups only. Fix: "
         f"{_POSTFIX_FIX} and "
         "postfix reload (needs OpenSSL 3.5+)."
     ),

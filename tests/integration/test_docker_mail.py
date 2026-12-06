@@ -1,9 +1,9 @@
-"""STARTTLS against real Postfix 3.10 and Dovecot 2.4 on OpenSSL 3.5 (pytest -m docker).
+"""STARTTLS against real Postfix 3.11 and Dovecot 2.4 on OpenSSL 3.5 (pytest -m docker).
 
     docker compose -f docker/docker-compose.yml up -d --build
 
 These caught two things the in-process fakes could not:
-  * stock Postfix stays classical on OpenSSL 3.5 (tls_eecdh_auto_curves)
+  * Postfix 3.10 stayed classical on OpenSSL 3.5 (tls_eecdh_auto_curves); 3.11 does not
   * Dovecot 2.4 aborts handshakes that offer only HTTP ALPN protocols
 """
 
@@ -53,7 +53,8 @@ def _findings(r: ProbeResult):  # type: ignore[no-untyped-def]
     ("port", "protocol", "expected", "legacy_tls"),
     [
         # Postfix keeps smtpd_tls_protocols = >=TLSv1 for opportunistic TLS.
-        (12525, "smtp", KexStatus.CLASSICAL_ONLY, True),  # Postfix default
+        (12525, "smtp", KexStatus.PQ_HYBRID, True),  # Postfix 3.11 default
+        (12528, "smtp", KexStatus.CLASSICAL_ONLY, True),  # Postfix 3.10 groups
         (12526, "smtp", KexStatus.PQ_HYBRID, True),  # Postfix + X25519MLKEM768
         # Dovecot defaults to ssl_min_protocol = TLSv1.2.
         (11143, "imap", KexStatus.PQ_HYBRID, False),  # Dovecot default
@@ -81,8 +82,8 @@ async def test_postfix_legacy_tls_fix_is_postfix_specific() -> None:
     assert "smtpd_tls_protocols" in legacy.remediation
 
 
-async def test_postfix_default_gets_the_verified_fix() -> None:
-    r = await _target(12525, "smtp")
+async def test_classical_postfix_gets_the_verified_fix() -> None:
+    r = await _target(12528, "smtp")
     assert r.starttls is not None and r.starttls.software == "postfix"
     [kex] = [f for f in _findings(r) if f.id == "SSD-KEX"]
     assert kex.severity.value != "info"

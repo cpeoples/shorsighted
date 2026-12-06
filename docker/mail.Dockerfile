@@ -1,4 +1,4 @@
-# Real Postfix 3.10 + Dovecot 2.4 on OpenSSL 3.5 for tests/integration/test_docker_mail.py.
+# Real Postfix 3.11 + Dovecot 2.4 on OpenSSL 3.5 for tests/integration/test_docker_mail.py.
 # One image; each compose service picks the daemon and its TLS configuration.
 FROM alpine:3.24
 

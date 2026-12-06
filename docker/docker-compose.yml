@@ -24,9 +24,9 @@ services:
     command: ["-o", "KexAlgorithms=curve25519-sha256,diffie-hellman-group14-sha1"]
     ports: ["127.0.0.1:12223:22"]
 
-  # Real Postfix 3.10 / Dovecot 2.4 on OpenSSL 3.5 (tests/integration/test_docker_mail.py).
+  # Real Postfix 3.11 / Dovecot 2.4 on OpenSSL 3.5 (tests/integration/test_docker_mail.py).
   # The healthcheck lets `up --wait` block until the daemon accepts connections.
-  postfix-default: &postfix  # stock config: classical, despite OpenSSL 3.5
+  postfix-default: &postfix  # stock 3.11 config: X25519MLKEM768 first
     build: {context: ., dockerfile: mail.Dockerfile}
     ports: ["127.0.0.1:12525:25"]
     healthcheck: {test: ["CMD", "nc", "-z", "127.0.0.1", "25"], interval: 1s, retries: 30}
@@ -34,6 +34,10 @@ services:
     <<: *postfix
     command: ["sh", "-c", "postconf -e 'tls_eecdh_auto_curves=X25519MLKEM768 X25519 prime256v1 secp384r1' && exec postfix start-fg"]
     ports: ["127.0.0.1:12526:25"]
+  postfix-classical:         # 3.10's default group list, without ML-KEM
+    <<: *postfix
+    command: ["sh", "-c", "postconf -e 'tls_eecdh_auto_curves=X25519 X448 prime256v1 secp384r1 secp521r1' && exec postfix start-fg"]
+    ports: ["127.0.0.1:12528:25"]
   postfix-plaintext:         # no STARTTLS at all
     <<: *postfix
     command: ["sh", "-c", "postconf -e 'smtpd_tls_security_level=none' && exec postfix start-fg"]

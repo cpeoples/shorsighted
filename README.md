@@ -118,11 +118,12 @@ Most home networks and cloud providers block outbound port 25, so MX probes
 from a laptop or a default VPC usually time out. The timeout is reported with
 a hint, not as a verdict.
 
-Tested against real daemons (Alpine 3.22, OpenSSL 3.5):
+Tested against real daemons (Alpine 3.24, OpenSSL 3.5):
 
 | Server | Default | Fix |
 |---|---|---|
-| Postfix 3.10 | classical: `tls_eecdh_auto_curves` has no ML-KEM group | `postconf -e 'tls_eecdh_auto_curves = X25519MLKEM768 X25519 prime256v1 secp384r1'` |
+| Postfix 3.11 | `X25519MLKEM768` (`tls_eecdh_auto_curves = ?X25519MLKEM768:DEFAULT`) | leave `tls_eecdh_auto_curves` at its default, or include `X25519MLKEM768` |
+| Postfix 3.10 and older | classical: `tls_eecdh_auto_curves` has no ML-KEM group | `postconf -e 'tls_eecdh_auto_curves = X25519MLKEM768 X25519 prime256v1 secp384r1'` |
 | Dovecot 2.4 | `X25519MLKEM768` on IMAP, POP3 and IMAPS | leave `ssl_curve_list` empty, or include `X25519MLKEM768` |
 
 ## Deadlines
