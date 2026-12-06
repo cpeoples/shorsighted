@@ -47,3 +47,12 @@ removed when someone steps down or has been inactive for twelve months.
 
 The maintainer decides, in public issues or pull requests. Changes to this
 file go through a pull request like any other change.
+
+## Review
+
+Branch protection on `main` requires an approving review from a code owner
+other than the pull request's author. While the project has one maintainer,
+the maintainer merges their own pull requests with an admin override, which
+GitHub logs on the pull request. When a second maintainer joins, both are
+listed in `.github/CODEOWNERS` and the override stops being used for normal
+changes.
