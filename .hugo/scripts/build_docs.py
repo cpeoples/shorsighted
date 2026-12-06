@@ -723,8 +723,11 @@ def rw_controls(categories: list[str]) -> str:
     options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in categories)
     return (
         '<div class="rw-controls">'
+        '<span class="rw-search">'
         '<input id="rw-q" class="rw-filter" type="search" '
         'placeholder="Filter by target, rule, group..." aria-label="Filter targets">'
+        '<button type="button" id="rw-q-clear" class="rw-clear" aria-label="Clear filter" '
+        'title="Clear (Esc)" hidden>&times;</button></span>'
         '<select id="rw-cat" class="rw-filter rw-select" aria-label="Category">'
         f'<option value="">All categories</option>{options}</select>'
         '<span id="rw-count" class="rw-count" aria-live="polite"></span>'
