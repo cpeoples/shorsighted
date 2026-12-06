@@ -6,3 +6,36 @@
 - {target: api.postmarkapp.com, why: "Postmark API"}
 - {target: api.pagerduty.com, why: "PagerDuty REST API"}
 - {target: events.pagerduty.com, why: "PagerDuty Events API"}
+# Hosts that receive webhook POSTs, and relays and testing tools
+- {target: discordapp.com, why: "Discord webhooks, legacy host"}
+- {target: chat.googleapis.com, why: "Google Chat incoming webhooks"}
+- {target: prod-00.westus.logic.azure.com, why: "Teams Workflows webhooks (Power Automate)"}
+- {target: maker.ifttt.com, why: "IFTTT webhooks"}
+- {target: hook.eu1.make.com, why: "Make webhooks, EU"}
+- {target: hook.eu2.make.com, why: "Make webhooks, EU"}
+- {target: hook.us2.make.com, why: "Make webhooks, US"}
+- {target: pipedream.com, why: "Pipedream"}
+- {target: api.pipedream.com, why: "Pipedream API"}
+- {target: eo1.m.pipedream.net, why: "Pipedream HTTP trigger host"}
+- {target: app.n8n.cloud, why: "n8n Cloud webhooks"}
+- {target: webhook.site, why: "webhook testing"}
+- {target: smee.io, why: "GitHub webhook relay"}
+- {target: beeceptor.com, why: "webhook mock server"}
+- {target: api.hookdeck.com, why: "Hookdeck API"}
+- {target: events.hookdeck.com, why: "Hookdeck event ingestion"}
+- {target: hkdk.events, why: "Hookdeck source URLs"}
+- {target: api.svix.com, why: "Svix webhooks API"}
+- {target: api.eu.svix.com, why: "Svix EU"}
+- {target: getconvoy.io, why: "Convoy webhooks gateway"}
+- {target: api.ngrok.com, why: "ngrok API"}
+- {target: connect.ngrok-agent.com, why: "ngrok agent tunnels"}
+- {target: open.rocket.chat, why: "Rocket.Chat"}
+- {target: ngrok-free.app, why: "ngrok free tunnel edge (*.ngrok-free.app)"}
+- {target: ngrok.app, why: "ngrok paid tunnel edge (*.ngrok.app)"}
+- {target: api.powerplatform.com, why: "Power Platform, behind Teams Workflows webhooks"}
+# APIs that register and list webhooks
+- {target: events.eu.pagerduty.com, why: "PagerDuty Events API, EU"}
+- {target: api.frame.io, why: "Frame.io webhooks API"}
+- {target: api.outreach.io, why: "Outreach webhooks API"}
+- {target: api.easyship.com, why: "Easyship webhooks API"}
+- {target: api.blueink.com, why: "Blueink webhooks API"}
