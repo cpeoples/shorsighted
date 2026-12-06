@@ -140,6 +140,49 @@
   background: var(--INTERNAL-MAIN-BG-color, #fff);
   color: var(--INTERNAL-MAIN-TEXT-color, #000);
 }
+.rw-search {
+  position: relative;
+  display: flex;
+  flex: 1 1 20rem;
+  max-width: 32rem;
+}
+.rw-search .rw-filter {
+  flex: 1;
+  max-width: none;
+  padding-right: 2.2em;
+}
+/* Hide the browser's own clear control so there is only one. */
+.rw-search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+.rw-clear {
+  position: absolute;
+  top: 50%;
+  right: 0.4em;
+  transform: translateY(-50%);
+  width: 1.6em;
+  height: 1.6em;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 1.1em;
+  line-height: 1;
+  opacity: 0.6;
+  cursor: pointer;
+}
+.rw-clear[hidden] {
+  display: none;
+}
+.rw-clear:hover {
+  opacity: 1;
+  background: color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 14%, transparent);
+}
+.rw-clear:focus-visible {
+  opacity: 1;
+  outline: 2px solid var(--PRIMARY-color);
+}
 .rw-count {
   opacity: 0.75;
   font-size: 0.9em;
