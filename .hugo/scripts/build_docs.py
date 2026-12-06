@@ -487,11 +487,11 @@ def gen_realworld() -> None:
             else []
         ),
         "## Reading the tables\n",
-        "**Key exchange** is the post-quantum question on its own: "
-        f"{chip_label('pass', 'post-quantum')} means the server negotiated an ML-KEM "
-        f"hybrid (`X25519MLKEM768` and friends); {chip_label('high', 'classical')} means "
-        f"TLS 1.3 without one; {chip_label('critical', 'no TLS 1.3')} means hybrids "
-        "can't be negotiated at all.\n",
+        "**Key exchange** answers the post-quantum question on its own:\n",
+        f"- {chip_label('pass', 'post-quantum')}: the server negotiated an ML-KEM hybrid "
+        "(`X25519MLKEM768` and friends)",
+        f"- {chip_label('high', 'classical')}: TLS 1.3, but no hybrid",
+        f"- {chip_label('critical', 'no TLS 1.3')}: hybrids can't be negotiated at all\n",
         "**Grade** covers everything ShorSighted checks on the endpoint (key exchange, "
         "certificate chain and lifetimes, protocol versions and ciphers, SSH "
         "algorithms), and is set by the single worst finding after "
