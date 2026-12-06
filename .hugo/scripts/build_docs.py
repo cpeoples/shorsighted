@@ -562,7 +562,7 @@ def gen_realworld() -> None:
         "",
         "Click a column header to sort (again to reverse). Filter by text or category.",
         "",
-        rw_controls(list(by_cat)),
+        rw_controls(sorted(by_cat)),
         "",
         rw_table(rows),
         "",
