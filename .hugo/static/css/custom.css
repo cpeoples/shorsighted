@@ -291,6 +291,7 @@
 /* Ring gauge for the post-quantum share. */
 .rw-gauge {
   --p: 0;
+  --c: #a78bfa;
   flex: none;
   width: 5.2rem;
   height: 5.2rem;
@@ -299,10 +300,11 @@
   place-items: center;
   background:
     radial-gradient(closest-side, var(--INTERNAL-MAIN-BG-color, #fff) 74%, transparent 75%),
-    conic-gradient(#a78bfa, #22d3ee calc(var(--p) * 1%),
+    conic-gradient(var(--c) calc(var(--p) * 1%),
       color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 14%, transparent) 0);
 }
 .rw-gauge span {
+  color: var(--c);
   font-weight: 700;
   font-size: 1.1rem;
 }

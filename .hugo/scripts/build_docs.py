@@ -335,6 +335,20 @@ BADGE_COLORS = (
     (40, "yellow"),
     (20, "orange"),
 )
+# Page colors for the badge steps, on the HTML report's green-to-red scale.
+GAUGE_HEX = {
+    "brightgreen": "#1f9d55",
+    "green": "#6cae2f",
+    "yellowgreen": "#a3b21c",
+    "yellow": "#d4a20b",
+    "orange": "#e8710a",
+    "red": "#d0312d",
+}
+
+
+def share_color(pct: int) -> str:
+    """Badge color for a post-quantum share; the page gauge uses the same step."""
+    return next((c for floor, c in BADGE_COLORS if pct >= floor), "red")
 
 
 def pct(n: int, total: int) -> int:
@@ -378,8 +392,8 @@ def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> s
     at_risk = sum(r["grade"] in ("D", "F") for r in measured)
     not_measured = len(rows) - len(measured)
     gauge = (
-        f'<div class="rw-gauge" style="--p:{share}" role="img" '
-        f'aria-label="{share}% post-quantum"><span>{share}%</span></div>'
+        f'<div class="rw-gauge" style="--p:{share};--c:{GAUGE_HEX[share_color(share)]}" '
+        f'role="img" aria-label="{share}% post-quantum"><span>{share}%</span></div>'
     )
     cards = [
         (
@@ -415,7 +429,7 @@ def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> s
 def write_realworld_badge(pq: int, measured: int) -> None:
     """shields.io endpoint JSON for the README's Real-world badge."""
     pct = round(100 * pq / measured) if measured else 0
-    color = next((c for floor, c in BADGE_COLORS if pct >= floor), "red")
+    color = share_color(pct)
     badge = {
         "schemaVersion": 1,
         "label": "Real World PQ",
