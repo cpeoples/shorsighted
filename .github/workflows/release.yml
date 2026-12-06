@@ -63,6 +63,13 @@ jobs:
       - run: ruff check .
       - run: mypy
       - run: pytest tests/unit
+      # Blocks a release on a known-vulnerable runtime dependency. A finding
+      # marked not_affected in vex/shorsighted.openvex.json gets an
+      # --ignore-vuln flag here.
+      - name: Audit runtime dependencies
+        run: |
+          pip install pip-audit==2.10.1
+          pip-audit --strict --desc on .
 
   build:
     name: Build distribution

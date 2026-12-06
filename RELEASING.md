@@ -13,12 +13,15 @@ git push origin v0.1.0
 ```
 
 Then on GitHub: **Releases → Draft a new release**, pick the tag, generate
-notes, **Publish release**. Publishing triggers
+notes, and edit them so they start with a `## Changelog` section listing the
+functional changes and, separately, any security fixes (with advisory links)
+and any version that stops receiving security updates (see
+[SECURITY.md](SECURITY.md#supported-versions)). **Publish release**. Publishing triggers
 [`.github/workflows/release.yml`](.github/workflows/release.yml):
 
 | Job | What it does |
 | --- | --- |
-| `check` | ruff, mypy, unit tests |
+| `check` | ruff, mypy, unit tests, `pip-audit` of the runtime dependencies |
 | `build` | sdist + wheel with a hash-pinned build frontend, `twine check --strict`, checks the built version equals the tag, CycloneDX SBOM |
 | `publish-testpypi` | Trusted Publishing to TestPyPI |
 | `smoke-test` | installs that exact version from TestPyPI on Python 3.11 and 3.14; checks entry points, bundled data, `explain`, and that every report format renders |

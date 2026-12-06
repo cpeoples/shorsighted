@@ -78,7 +78,7 @@ version-file = "src/shorsighted/_version.py"
 packages = ["src/shorsighted"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/shorsighted", "tests", "docs", "examples", "README.md", "LICENSE", "SECURITY.md", "CONTRIBUTING.md", "RELEASING.md"]
+include = ["src/shorsighted", "tests", "docs", "examples", "README.md", "LICENSE", "SECURITY.md", "CONTRIBUTING.md", "RELEASING.md", "GOVERNANCE.md", "vex"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
