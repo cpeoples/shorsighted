@@ -562,7 +562,7 @@ def gen_realworld() -> None:
     lines += [
         "## All targets",
         "",
-        "Click a column header to sort (again to reverse). Filter by text or category, "
+        "Click a column header to sort (again to reverse). Filter by text or category,",
         "or click a company to show only its targets.",
         "",
         rw_controls(sorted(by_cat, key=cat_label)),
