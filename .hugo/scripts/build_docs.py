@@ -514,8 +514,18 @@ def gen_realworld() -> None:
         "",
         "## By category\n",
         '<div class="nowrap-table">\n',
-        "| Category | Targets | Post-quantum | Mix | Classical | No TLS 1.3 | Not measured "
-        "| Disagree |",
+        " | ".join(
+            (
+                "| Category",
+                "Targets",
+                "Post-quantum",
+                "Mix",
+                "Classical",
+                "No TLS 1.3",
+                "Not measured",
+                "Disagree |",
+            )
+        ),
         "|---|---|---|---|---|---|---|---|",
     ]
 
