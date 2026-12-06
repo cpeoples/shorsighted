@@ -1,0 +1,64 @@
+# Universities run their own stacks (F5, NetScaler, self-hosted Apache) far
+# more than consumer sites do, plus research data with long secrecy lifetimes.
+# US universities
+- {target: harvard.edu, why: "university"}
+- {target: mit.edu, why: "university"}
+- {target: stanford.edu, why: "university"}
+- {target: berkeley.edu, why: "university"}
+- {target: caltech.edu, why: "university"}
+- {target: princeton.edu, why: "university"}
+- {target: yale.edu, why: "university"}
+- {target: columbia.edu, why: "university"}
+- {target: uchicago.edu, why: "university"}
+- {target: cmu.edu, why: "university"}
+- {target: umich.edu, why: "university"}
+- {target: utexas.edu, why: "university"}
+- {target: gatech.edu, why: "university"}
+- {target: illinois.edu, why: "university"}
+- {target: washington.edu, why: "university"}
+- {target: ucla.edu, why: "university"}
+- {target: nyu.edu, why: "university"}
+- {target: asu.edu, why: "university"}
+- {target: psu.edu, why: "university"}
+- {target: osu.edu, why: "university"}
+# international universities
+- {target: ox.ac.uk, why: "UK university"}
+- {target: cam.ac.uk, why: "UK university"}
+- {target: imperial.ac.uk, why: "UK university"}
+- {target: ethz.ch, why: "Swiss university"}
+- {target: epfl.ch, why: "Swiss university"}
+- {target: tum.de, why: "German university"}
+- {target: utoronto.ca, why: "Canadian university"}
+- {target: unimelb.edu.au, why: "Australian university"}
+- {target: www.u-tokyo.ac.jp, why: "Japanese university (apex has no A record)"}
+- {target: www.tsinghua.edu.cn, why: "Chinese university (apex has no A record)"}
+- {target: nus.edu.sg, why: "Singapore university"}
+- {target: iitb.ac.in, why: "Indian university"}
+# research and academic infrastructure
+- {target: arxiv.org, why: "preprints"}
+- {target: doi.org, why: "DOI resolver"}
+- {target: orcid.org, why: "researcher identity"}
+- {target: jstor.org, why: "journals"}
+- {target: nature.com, why: "publisher"}
+- {target: sciencedirect.com, why: "Elsevier"}
+- {target: scholar.google.com, why: "search"}
+- {target: pubmed.ncbi.nlm.nih.gov, why: "NIH literature"}
+- {target: incommon.org, why: "academic federation (SAML)"}
+- {target: eduroam.org, why: "academic Wi-Fi roaming"}
+- {target: internet2.edu, why: "research network"}
+# learning platforms and student services
+- {target: instructure.com, why: "Canvas LMS"}
+- {target: blackboard.com, why: "LMS"}
+- {target: moodle.org, why: "LMS"}
+- {target: coursera.org, why: "MOOC"}
+- {target: edx.org, why: "MOOC"}
+- {target: khanacademy.org, why: "learning"}
+- {target: duolingo.com, why: "learning"}
+- {target: chegg.com, why: "student services"}
+- {target: quizlet.com, why: "study tools"}
+- {target: turnitin.com, why: "plagiarism"}
+- {target: collegeboard.org, why: "SAT / AP"}
+- {target: commonapp.org, why: "admissions"}
+- {target: studentaid.gov, why: "FAFSA"}
+- {target: powerschool.com, why: "K-12 SIS (2024 breach)"}
+- {target: classroom.google.com, why: "K-12"}

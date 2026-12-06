@@ -24,6 +24,9 @@ yaml or txt file of targets to the curated list, `SHORSIGHTED_REALWORLD_IPV6=1`
 enables IPv6 and `SHORSIGHTED_REALWORLD_TIMEOUT` sets the per-connection
 timeout. `python -m tests.realworld host ...` runs the same comparison ad hoc.
 
+The curated targets live in `tests/realworld/targets/`, one file per category.
+See the README there for the format.
+
 ## Building
 
 ShorSighted is pure Python. Building needs Python 3.11 or newer and pip; the

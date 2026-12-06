@@ -1,0 +1,16 @@
+- {target: spotify.com, why: "music"}
+- {target: api.spotify.com, why: "Spotify Web API"}
+- {target: music.apple.com, why: "music"}
+- {target: music.youtube.com, why: "music"}
+- {target: music.amazon.com, why: "music"}
+- {target: tidal.com, why: "music"}
+- {target: pandora.com, why: "radio"}
+- {target: siriusxm.com, why: "radio"}
+- {target: iheart.com, why: "radio"}
+- {target: soundcloud.com, why: "music"}
+- {target: deezer.com, why: "music"}
+- {target: bandcamp.com, why: "music"}
+- {target: last.fm, why: "scrobbling"}
+- {target: shazam.com, why: "recognition"}
+- {target: audible.com, why: "audiobooks"}
+- {target: pocketcasts.com, why: "podcasts"}

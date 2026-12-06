@@ -1,0 +1,14 @@
+- {target: dell.com, why: "PCs"}
+- {target: hp.com, why: "PCs"}
+- {target: lenovo.com, why: "PCs"}
+- {target: intel.com, why: "chips"}
+- {target: amd.com, why: "chips"}
+- {target: nvidia.com, why: "chips"}
+- {target: qualcomm.com, why: "chips"}
+- {target: arm.com, why: "chips"}
+- {target: logitech.com, why: "peripherals"}
+- {target: sony.com, why: "electronics"}
+- {target: lg.com, why: "electronics"}
+- {target: asus.com, why: "PCs"}
+- {target: acer.com, why: "PCs"}
+- {target: microcenter.com, why: "retail"}

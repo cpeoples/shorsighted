@@ -1,7 +1,7 @@
 name: Real-world
 
 # The differential suite: ShorSighted vs OpenSSL/OpenSSH on every target in
-# tests/realworld/targets.yaml. The run summary is uploaded as an artifact and
+# tests/realworld/targets/. The run summary is uploaded as an artifact and
 # rendered on the docs site's "Real-world results" page (docs.yml picks up the
 # latest one, and a completed run triggers a docs redeploy). Daily, so the
 # page tracks sites as they switch to post-quantum key exchange; about one

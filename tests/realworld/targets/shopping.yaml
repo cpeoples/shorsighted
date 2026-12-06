@@ -1,0 +1,92 @@
+- {target: ebay.com, why: "marketplace"}
+- {target: walmart.com, why: "retail"}
+- {target: target.com, why: "retail"}
+- {target: bestbuy.com, why: "electronics"}
+- {target: etsy.com, why: "marketplace"}
+- {target: costco.com, why: "warehouse retail"}
+- {target: homedepot.com, why: "home improvement"}
+- {target: wayfair.com, why: "furniture"}
+- {target: ikea.com, why: "furniture"}
+- {target: nike.com, why: "apparel"}
+- {target: zara.com, why: "apparel"}
+- {target: shein.com, why: "fast fashion"}
+- {target: temu.com, why: "marketplace"}
+- {target: newegg.com, why: "electronics"}
+- {target: chewy.com, why: "pets"}
+- {target: sephora.com, why: "beauty"}
+- {target: cvs.com, why: "pharmacy"}
+- {target: walgreens.com, why: "pharmacy"}
+- {target: amazon.co.uk, why: "Amazon UK"}
+- {target: amazon.co.jp, why: "Amazon Japan"}
+- {target: zalando.de, why: "EU fashion"}
+- {target: tesco.com, why: "UK grocery"}
+- {target: flipkart.com, why: "India"}
+- {target: aliexpress.com, why: "China cross-border"}
+- {target: taobao.com, why: "China"}
+- {target: jd.com, why: "China"}
+- {target: mercadolibre.com, why: "LatAm"}
+- {target: coupang.com, why: "Korea"}
+- {target: craigslist.org, why: "classifieds"}
+- {target: alibaba.com, why: "China, wholesale"}
+- {target: macys.com, why: "retail"}
+- {target: nordstrom.com, why: "retail"}
+- {target: kohls.com, why: "retail"}
+- {target: tjmaxx.tjx.com, why: "retail"}
+- {target: gap.com, why: "retail"}
+- {target: oldnavy.gap.com, why: "retail"}
+- {target: adidas.com, why: "retail"}
+- {target: hm.com, why: "retail"}
+- {target: uniqlo.com, why: "retail"}
+- {target: ulta.com, why: "retail"}
+- {target: petco.com, why: "pet"}
+- {target: petsmart.com, why: "pet"}
+- {target: overstock.com, why: "retail"}
+- {target: bhphotovideo.com, why: "retail"}
+- {target: wish.com, why: "retail"}
+- {target: rakuten.com, why: "cashback"}
+- {target: zalando.com, why: "Europe, fashion"}
+- {target: asos.com, why: "UK, fashion"}
+- {target: otto.de, why: "Germany"}
+- {target: allegro.pl, why: "Poland"}
+- {target: shopee.com, why: "Southeast Asia"}
+- {target: lazada.com, why: "Southeast Asia"}
+- {target: poshmark.com, why: "resale"}
+- {target: depop.com, why: "resale"}
+- {target: vinted.com, why: "resale"}
+- {target: mercari.com, why: "resale"}
+- {target: offerup.com, why: "local resale"}
+- {target: stockx.com, why: "sneaker resale"}
+- {target: goat.com, why: "sneaker resale"}
+- {target: rei.com, why: "retail"}
+- {target: dickssportinggoods.com, why: "retail"}
+- {target: academy.com, why: "retail"}
+- {target: williams-sonoma.com, why: "retail"}
+- {target: potterybarn.com, why: "retail"}
+- {target: crateandbarrel.com, why: "retail"}
+- {target: bedbathandbeyond.com, why: "retail"}
+- {target: dollargeneral.com, why: "dollar store"}
+- {target: dollartree.com, why: "dollar store"}
+- {target: fivebelow.com, why: "discount"}
+- {target: samsclub.com, why: "warehouse club"}
+- {target: bjs.com, why: "warehouse club"}
+- {target: qvc.com, why: "TV shopping"}
+- {target: hsn.com, why: "TV shopping"}
+- {target: zappos.com, why: "retail"}
+- {target: lululemon.com, why: "retail"}
+- {target: victoriassecret.com, why: "retail"}
+- {target: bathandbodyworks.com, why: "retail"}
+- {target: ae.com, why: "retail"}
+- {target: abercrombie.com, why: "retail"}
+- {target: jcpenney.com, why: "retail"}
+- {target: belk.com, why: "retail"}
+- {target: dillards.com, why: "retail"}
+- {target: saksfifthavenue.com, why: "retail"}
+- {target: neimanmarcus.com, why: "retail"}
+- {target: farfetch.com, why: "retail"}
+- {target: ssense.com, why: "retail"}
+- {target: groupon.com, why: "deals"}
+- {target: joinhoney.com, why: "coupons"}
+- {target: retailmenot.com, why: "coupons"}
+- {target: shop.app, why: "Shopify checkout"}
+- {target: bigcommerce.com, why: "store platform"}
+- {target: woocommerce.com, why: "store platform"}

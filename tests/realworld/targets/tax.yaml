@@ -1,0 +1,13 @@
+# tax filing, accounting and tax authorities
+- {target: turbotax.intuit.com, why: "tax filing"}
+- {target: hrblock.com, why: "tax filing"}
+- {target: freetaxusa.com, why: "tax filing"}
+- {target: intuit.com, why: "TurboTax, QuickBooks parent"}
+- {target: quickbooks.intuit.com, why: "accounting"}
+- {target: taxact.com, why: "tax filing"}
+- {target: taxslayer.com, why: "tax filing"}
+- {target: jacksonhewitt.com, why: "tax preparation"}
+- {target: avalara.com, why: "sales tax API"}
+- {target: taxjar.com, why: "sales tax API"}
+- {target: hmrc.gov.uk, why: "UK tax authority"}
+- {target: ato.gov.au, why: "Australia tax authority"}

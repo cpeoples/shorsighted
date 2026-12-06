@@ -1,0 +1,37 @@
+# Drug makers, distributors and pharmacies: trial data and formulations are
+# trade secrets with long lifetimes.
+- {target: pfizer.com, why: "pharma"}
+- {target: jnj.com, why: "pharma"}
+- {target: merck.com, why: "pharma"}
+- {target: lilly.com, why: "pharma"}
+- {target: abbvie.com, why: "pharma"}
+- {target: novartis.com, why: "Swiss pharma"}
+- {target: roche.com, why: "Swiss pharma"}
+- {target: astrazeneca.com, why: "UK pharma"}
+- {target: gsk.com, why: "UK pharma"}
+- {target: sanofi.com, why: "French pharma"}
+- {target: novonordisk.com, why: "Danish pharma"}
+- {target: bayer.com, why: "German pharma"}
+- {target: bms.com, why: "pharma"}
+- {target: amgen.com, why: "biotech"}
+- {target: gilead.com, why: "biotech"}
+- {target: modernatx.com, why: "biotech"}
+- {target: regeneron.com, why: "biotech"}
+- {target: takeda.com, why: "Japanese pharma"}
+- {target: tevapharm.com, why: "generics"}
+- {target: mckesson.com, why: "distributor"}
+- {target: cencora.com, why: "distributor"}
+- {target: cardinalhealth.com, why: "distributor"}
+- {target: riteaid.com, why: "pharmacy"}
+- {target: costplusdrugs.com, why: "online pharmacy"}
+- {target: pharmacy.amazon.com, why: "online pharmacy"}
+- {target: clinicaltrials.gov, why: "trial registry"}
+- {target: ema.europa.eu, why: "EU regulator"}
+- {target: who.int, why: "WHO"}
+# medical cannabis
+- {target: leafly.com, why: "cannabis directory"}
+- {target: weedmaps.com, why: "cannabis marketplace"}
+- {target: dutchie.com, why: "dispensary e-commerce"}
+- {target: eaze.com, why: "cannabis delivery"}
+- {target: curaleaf.com, why: "dispensary operator"}
+- {target: trulieve.com, why: "dispensary operator"}

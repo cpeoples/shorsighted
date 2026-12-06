@@ -1,0 +1,32 @@
+- {target: bankofamerica.com, why: "US bank"}
+- {target: citi.com, why: "US bank"}
+- {target: capitalone.com, why: "US bank"}
+- {target: hsbc.com, why: "UK bank; one IP times out"}
+- {target: barclays.co.uk, why: "UK bank"}
+- {target: db.com, why: "German bank"}
+- {target: santander.com, why: "Spanish bank"}
+- {target: ubs.com, why: "Swiss bank"}
+- {target: commbank.com.au, why: "Australian bank"}
+- {target: sbi.co.in, why: "Indian bank, cert within 30 days of expiry"}
+- {target: icicibank.com, why: "Indian bank"}
+- {target: icbc.com.cn, why: "Chinese bank"}
+- {target: chime.com, why: "neobank"}
+- {target: sofi.com, why: "neobank"}
+- {target: ally.com, why: "online bank"}
+- {target: discover.com, why: "bank / card"}
+- {target: usbank.com, why: "US bank"}
+- {target: pnc.com, why: "US bank"}
+- {target: td.com, why: "Canada, US"}
+- {target: truist.com, why: "US"}
+- {target: navyfederal.org, why: "US, credit union"}
+- {target: lloydsbank.com, why: "UK"}
+- {target: natwest.com, why: "UK"}
+- {target: monzo.com, why: "UK, online"}
+- {target: bnpparibas.com, why: "France"}
+- {target: deutsche-bank.de, why: "Germany"}
+- {target: ing.com, why: "Netherlands"}
+- {target: rbc.com, why: "Canada"}
+- {target: dbs.com.sg, why: "Singapore"}
+- {target: hdfcbank.com, why: "India"}
+- {target: itau.com.br, why: "Brazil"}
+- {target: nubank.com.br, why: "Brazil, online"}

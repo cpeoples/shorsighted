@@ -1,0 +1,31 @@
+- {target: teams.microsoft.com, why: "Microsoft Teams"}
+- {target: meet.google.com, why: "Google Meet"}
+- {target: ringcentral.com, why: "business phone"}
+- {target: dialpad.com, why: "business phone"}
+- {target: "8x8.com", why: "business phone"}
+- {target: vonage.com, why: "business phone"}
+- {target: nextiva.com, why: "business phone"}
+- {target: goto.com, why: "GoTo Meeting"}
+- {target: gotomeeting.com, why: "GoTo Meeting"}
+- {target: skype.com, why: "Skype"}
+- {target: web.telegram.org, why: "Telegram web"}
+- {target: web.whatsapp.com, why: "WhatsApp web"}
+- {target: viber.com, why: "messaging"}
+- {target: wechat.com, why: "messaging, China"}
+- {target: kakaocorp.com, why: "messaging, Korea"}
+- {target: element.io, why: "Matrix"}
+- {target: matrix.org, why: "Matrix"}
+- {target: mattermost.com, why: "team chat"}
+- {target: rocket.chat, why: "team chat"}
+- {target: chime.aws, why: "Amazon Chime"}
+- {target: jitsi.org, why: "video calls"}
+- {target: whereby.com, why: "video calls"}
+- {target: textnow.com, why: "phone service"}
+- {target: voice.google.com, why: "Google Voice"}
+- {target: messagebird.com, why: "communications API"}
+- {target: sinch.com, why: "communications API"}
+- {target: plivo.com, why: "communications API"}
+- {target: telnyx.com, why: "communications API"}
+- {target: bandwidth.com, why: "communications API"}
+- {target: pusher.com, why: "realtime API"}
+- {target: ably.com, why: "realtime API"}

@@ -1,0 +1,17 @@
+- {target: intercom.com, why: "support"}
+- {target: mailchimp.com, why: "email marketing"}
+- {target: pandadoc.com, why: "e-signature"}
+- {target: wetransfer.com, why: "file sharing"}
+- {target: netsuite.com, why: "ERP"}
+- {target: monday.com, why: "projects"}
+- {target: clickup.com, why: "projects"}
+- {target: airtable.com, why: "databases"}
+- {target: calendly.com, why: "scheduling"}
+- {target: typeform.com, why: "forms"}
+- {target: surveymonkey.com, why: "surveys"}
+- {target: xero.com, why: "accounting"}
+- {target: freshbooks.com, why: "accounting"}
+- {target: expensify.com, why: "expenses"}
+- {target: brex.com, why: "corporate cards"}
+- {target: ramp.com, why: "corporate cards"}
+- {target: bill.com, why: "payables"}

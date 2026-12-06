@@ -1,0 +1,20 @@
+# high-traffic sites not in another category
+- {target: bing.com, why: "Microsoft search"}
+- {target: msn.com, why: "Microsoft portal"}
+- {target: live.com, why: "Microsoft accounts and Outlook"}
+- {target: duckduckgo.com, why: "search"}
+- {target: mail.google.com, why: "Gmail"}
+- {target: maps.google.com, why: "Google Maps"}
+- {target: news.google.com, why: "Google News"}
+- {target: cnn.com, why: "news"}
+- {target: imdb.com, why: "Amazon"}
+- {target: fandom.com, why: "wikis"}
+- {target: samsung.com, why: "electronics"}
+- {target: shopify.com, why: "commerce platform"}
+- {target: bilibili.com, why: "China, video"}
+- {target: douyin.com, why: "China, ByteDance"}
+- {target: mail.ru, why: "Russia, portal"}
+- {target: dzen.ru, why: "Russia, news"}
+- {target: globo.com, why: "Brazil, news"}
+- {target: uol.com.br, why: "Brazil, portal"}
+- {target: news.yahoo.co.jp, why: "Japan, news"}

@@ -1,0 +1,42 @@
+- {target: adp.com, why: "payroll"}
+- {target: workforcenow.adp.com, why: "ADP employee portal"}
+- {target: paychex.com, why: "payroll"}
+- {target: gusto.com, why: "payroll"}
+- {target: rippling.com, why: "payroll, HR"}
+- {target: paylocity.com, why: "payroll"}
+- {target: paycom.com, why: "payroll"}
+- {target: paycor.com, why: "payroll"}
+- {target: ukg.com, why: "payroll, HR"}
+- {target: trinet.com, why: "PEO"}
+- {target: justworks.com, why: "PEO"}
+- {target: deel.com, why: "global payroll"}
+- {target: remote.com, why: "global payroll"}
+- {target: bamboohr.com, why: "HR"}
+- {target: namely.com, why: "HR"}
+- {target: apps.adp.com, why: "ADP Marketplace"}
+- {target: marketplace.adp.com, why: "ADP Marketplace"}
+- {target: api.adp.com, why: "ADP API"}
+- {target: accounts.adp.com, why: "ADP API OAuth"}
+- {target: online.adp.com, why: "ADP sign-in"}
+- {target: login.adp.com, why: "ADP sign-in"}
+- {target: my.adp.com, why: "ADP employee app"}
+- {target: runpayroll.adp.com, why: "ADP RUN small business payroll"}
+- {target: myapps.paychex.com, why: "Paychex Flex sign-in"}
+- {target: api.paychex.com, why: "Paychex API"}
+- {target: wd5.myworkday.com, why: "Workday tenant host"}
+- {target: wd1.myworkday.com, why: "Workday tenant host"}
+- {target: marketplace.workday.com, why: "Workday Marketplace"}
+- {target: app.gusto.com, why: "Gusto app"}
+- {target: api.gusto.com, why: "Gusto API"}
+- {target: app.rippling.com, why: "Rippling app"}
+- {target: api.rippling.com, why: "Rippling API"}
+- {target: access.paylocity.com, why: "Paylocity sign-in"}
+- {target: api.paylocity.com, why: "Paylocity API"}
+- {target: www.paycomonline.net, why: "Paycom sign-in"}
+- {target: www.dayforcehcm.com, why: "Dayforce sign-in"}
+- {target: app.deel.com, why: "Deel app"}
+- {target: api.letsdeel.com, why: "Deel API"}
+- {target: api.bamboohr.com, why: "BambooHR API"}
+- {target: api.oysterhr.com, why: "Oyster API"}
+- {target: app.namely.com, why: "Namely app"}
+- {target: api.zenefits.com, why: "Zenefits API"}

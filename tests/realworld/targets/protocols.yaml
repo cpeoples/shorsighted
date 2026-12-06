@@ -1,0 +1,6 @@
+- {target: "ftp://test.rebex.net", why: "FTP AUTH TLS; multi-line 220 banner with free-text lines"}
+- {target: "ftp://ftp.gnu.org", why: "FTP without AUTH TLS (plaintext-only)"}
+- {target: "ldap://ldap.forumsys.com", why: "LDAP StartTLS, TLS 1.0/1.1 only, cert expired 2015 (raw-chain fallback)"}
+- {target: "xmpp://jabber.org", why: "XMPP STARTTLS; oracle needs -xmpphost"}
+- {target: "xmpp://jabber.de", why: "XMPP STARTTLS, PQ"}
+- {target: "xmpp://conversations.im", why: "XMPP STARTTLS, TLS 1.0 enabled"}

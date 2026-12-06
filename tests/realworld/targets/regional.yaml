@@ -1,0 +1,10 @@
+- {target: naver.com, why: "Korea, PQ with TLS 1.0 still on"}
+- {target: qq.com, why: "China, no TLS 1.3"}
+- {target: rakuten.co.jp, why: "Japan, classical"}
+- {target: canada.ca, why: "government, no TLS 1.3"}
+- {target: gov.uk, why: "government, PQ, 397-day cert"}
+- {target: www.fortinet.com, why: "security vendor, classical"}
+- {target: www.f5.com, why: "F5, PQ"}
+- {target: fly.io, why: "PaaS edge, classical"}
+- {target: "smtps://smtp.yandex.com:465", why: "SMTPS negotiating secp256r1"}
+- {target: "smtp://smtp.aol.com:587", why: "SMTP STARTTLS, PQ"}

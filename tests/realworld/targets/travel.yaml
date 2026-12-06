@@ -1,0 +1,66 @@
+# airlines
+- {target: www.delta.com, why: "airline (apex delta.com refuses 443)"}
+- {target: united.com, why: "airline"}
+- {target: aa.com, why: "airline"}
+- {target: southwest.com, why: "airline"}
+- {target: jetblue.com, why: "airline"}
+- {target: alaskaair.com, why: "airline"}
+- {target: aircanada.com, why: "airline"}
+- {target: britishairways.com, why: "airline"}
+- {target: lufthansa.com, why: "airline"}
+- {target: airfrance.com, why: "airline"}
+- {target: emirates.com, why: "airline"}
+- {target: qatarairways.com, why: "airline"}
+- {target: singaporeair.com, why: "airline"}
+- {target: ana.co.jp, why: "airline"}
+- {target: qantas.com, why: "airline"}
+- {target: ryanair.com, why: "airline"}
+- {target: easyjet.com, why: "airline"}
+- {target: tsa.gov, why: "US government"}
+# booking and hotels
+- {target: booking.com, why: "booking"}
+- {target: airbnb.com, why: "stays"}
+- {target: vrbo.com, why: "stays"}
+- {target: expedia.com, why: "booking"}
+- {target: tripadvisor.com, why: "reviews"}
+- {target: kayak.com, why: "search"}
+- {target: skyscanner.net, why: "search"}
+- {target: agoda.com, why: "Asia booking"}
+- {target: trip.com, why: "China booking"}
+- {target: marriott.com, why: "hotel"}
+- {target: hilton.com, why: "hotel"}
+- {target: hyatt.com, why: "hotel"}
+- {target: ihg.com, why: "hotel"}
+# ground: rideshare, rail, rental
+- {target: uber.com, why: "rideshare"}
+- {target: lyft.com, why: "rideshare"}
+- {target: bolt.eu, why: "EU rideshare"}
+- {target: grab.com, why: "SE Asia rideshare"}
+- {target: blablacar.com, why: "carpool"}
+- {target: lime.bike, why: "scooters"}
+- {target: turo.com, why: "car sharing"}
+- {target: hertz.com, why: "car rental"}
+- {target: enterprise.com, why: "car rental"}
+- {target: amtrak.com, why: "US rail"}
+- {target: trainline.com, why: "EU rail"}
+- {target: flightaware.com, why: "flight tracking"}
+- {target: accor.com, why: "hotels"}
+- {target: wyndhamhotels.com, why: "hotels"}
+- {target: choicehotels.com, why: "hotels"}
+- {target: bestwestern.com, why: "hotels"}
+- {target: fourseasons.com, why: "hotels"}
+- {target: radissonhotels.com, why: "hotels"}
+- {target: hotels.com, why: "booking"}
+- {target: carnival.com, why: "cruise"}
+- {target: royalcaribbean.com, why: "cruise"}
+- {target: ncl.com, why: "cruise"}
+- {target: avis.com, why: "car rental"}
+- {target: eurostar.com, why: "rail"}
+- {target: sncf-connect.com, why: "rail, France"}
+- {target: bahn.de, why: "rail, Germany"}
+- {target: turkishairlines.com, why: "airline"}
+- {target: klm.com, why: "airline"}
+- {target: cathaypacific.com, why: "airline"}
+- {target: latamairlines.com, why: "airline"}
+- {target: nps.gov, why: "US national parks"}
+- {target: recreation.gov, why: "US park reservations"}

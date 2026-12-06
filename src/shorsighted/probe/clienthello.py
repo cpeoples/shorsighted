@@ -46,8 +46,14 @@ TLS12_SUITES = (
     0xC030,
     0xCCA9,
     0xCCA8,  # ECDHE AEAD
+    0xC009,
+    0xC00A,
     0xC013,
     0xC014,
+    0xC023,
+    0xC024,
+    0xC027,
+    0xC028,  # ECDHE CBC: planetfitness.com takes only 0xC009 at TLS 1.2
     0x009E,
     0x009F,
     0xCCAA,  # DHE AEAD (finite-field-only servers and old appliances)

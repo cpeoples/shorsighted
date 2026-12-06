@@ -1,8 +1,8 @@
 """Differential tests: ShorSighted vs. OpenSSL/OpenSSH on live public targets.
 
 Opt-in: ``pytest -m realworld`` (needs network and OpenSSL 3.5+). Add targets
-with ``SHORSIGHTED_REALWORLD_TARGETS=path`` (YAML like targets.yaml, or one
-target per line).
+with ``SHORSIGHTED_REALWORLD_TARGETS=path`` (a YAML file mapping
+categories to target lists, a directory like targets/, or one target per line).
 """
 
 from __future__ import annotations

@@ -1,0 +1,22 @@
+- {target: instagram.com, why: "Meta, 91-day certs renewed late"}
+- {target: whatsapp.com, why: "Meta, 91-day certs renewed late"}
+- {target: x.com, why: "social"}
+- {target: linkedin.com, why: "Microsoft edge"}
+- {target: reddit.com, why: "Fastly"}
+- {target: tiktok.com, why: "ByteDance edge"}
+- {target: discord.com, why: "Cloudflare"}
+- {target: pinterest.com, why: "social"}
+- {target: snapchat.com, why: "social"}
+- {target: threads.net, why: "Meta"}
+- {target: bsky.app, why: "Bluesky"}
+- {target: mastodon.social, why: "self-hosted fediverse"}
+- {target: tumblr.com, why: "Automattic"}
+- {target: quora.com, why: "Q&A"}
+- {target: substack.com, why: "newsletters"}
+- {target: nextdoor.com, why: "local social"}
+- {target: telegram.org, why: "messaging"}
+- {target: signal.org, why: "messaging"}
+- {target: weibo.com, why: "China"}
+- {target: line.me, why: "Japan / Taiwan messaging"}
+- {target: kakao.com, why: "Korea messaging"}
+- {target: vk.com, why: "Russia"}

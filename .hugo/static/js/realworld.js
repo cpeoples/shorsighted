@@ -9,6 +9,8 @@
   var table = null;
   var tbody = null;
   var rows = [];
+  var co = "";
+  var chip = document.getElementById("rw-co-chip");
 
   function key(tr, i) {
     var td = tr.cells[i];
@@ -38,12 +40,21 @@
     var shown = 0;
     rows.forEach(function (tr) {
       var ok = (!c || tr.getAttribute("data-cat") === c) &&
+        (!co || tr.getAttribute("data-co") === co) &&
         (!text || tr.textContent.toLowerCase().indexOf(text) !== -1);
       tr.hidden = !ok;
       shown += ok ? 1 : 0;
     });
     count.textContent = shown + " of " + rows.length;
   }
+
+  function showCompany(name) {
+    co = name;
+    chip.hidden = !co;
+    chip.textContent = co ? co + " \u00d7" : "";
+    filter();
+  }
+  chip.addEventListener("click", function () { showCompany(""); });
 
   q.addEventListener("input", filter);
   cat.addEventListener("change", filter);
@@ -68,6 +79,8 @@
       e.preventDefault();
       cat.value = a.getAttribute("data-rw-cat");
       q.value = "";
+      co = "";
+      chip.hidden = true;
       syncClear();
       filter();
       (heading || slot).scrollIntoView({ behavior: "smooth", block: "start" });
@@ -91,6 +104,10 @@
         btn.addEventListener("click", function () {
           sortBy(btn.parentElement, i, btn.getAttribute("data-type"));
         });
+      });
+      tbody.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-rw-co]");
+        if (b) showCompany(b.getAttribute("data-rw-co"));
       });
       filter();
     })

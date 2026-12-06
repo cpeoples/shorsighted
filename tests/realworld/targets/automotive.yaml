@@ -1,0 +1,29 @@
+# Connected cars talk to these backends for unlock, start and OTA updates.
+- {target: tesla.com, why: "EV"}
+- {target: owner-api.teslamotors.com, why: "Tesla vehicle API"}
+- {target: ford.com, why: "OEM"}
+- {target: gm.com, why: "OEM"}
+- {target: chevrolet.com, why: "OEM brand"}
+- {target: toyota.com, why: "OEM"}
+- {target: honda.com, why: "OEM"}
+- {target: nissanusa.com, why: "OEM"}
+- {target: hyundaiusa.com, why: "OEM"}
+- {target: kia.com, why: "OEM"}
+- {target: bmw.com, why: "OEM"}
+- {target: mercedes-benz.com, why: "OEM"}
+- {target: vw.com, why: "OEM"}
+- {target: stellantis.com, why: "OEM"}
+- {target: subaru.com, why: "OEM"}
+- {target: rivian.com, why: "EV"}
+- {target: lucidmotors.com, why: "EV"}
+- {target: polestar.com, why: "EV"}
+- {target: byd.com, why: "EV"}
+- {target: onstar.com, why: "GM telematics"}
+- {target: smartcar.com, why: "connected-car API"}
+- {target: chargepoint.com, why: "EV charging"}
+- {target: electrifyamerica.com, why: "EV charging"}
+- {target: carvana.com, why: "dealer"}
+- {target: carmax.com, why: "dealer"}
+- {target: autotrader.com, why: "marketplace"}
+- {target: kbb.com, why: "pricing"}
+- {target: nhtsa.gov, why: "recalls"}

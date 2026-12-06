@@ -1,0 +1,56 @@
+# Medical records are sensitive for decades: long-horizon harvest-now,
+# decrypt-later exposure, regardless of when a CRQC arrives.
+# hospitals and health systems
+- {target: kaiserpermanente.org, why: "integrated health system"}
+- {target: mayoclinic.org, why: "hospital"}
+- {target: clevelandclinic.org, why: "hospital"}
+- {target: hopkinsmedicine.org, why: "hospital"}
+- {target: massgeneralbrigham.org, why: "hospital"}
+- {target: nyulangone.org, why: "hospital"}
+- {target: mountsinai.org, why: "hospital"}
+- {target: hcahealthcare.com, why: "hospital operator"}
+- {target: commonspirit.org, why: "hospital operator"}
+- {target: providence.org, why: "health system"}
+- {target: nhs.uk, why: "UK national health service"}
+# patient portals and EHR vendors
+- {target: mychart.org, why: "Epic MyChart"}
+- {target: epic.com, why: "EHR vendor"}
+- {target: open.epic.com, why: "Epic FHIR developer portal"}
+- {target: cerner.com, why: "Oracle Health (Cerner)"}
+- {target: athenahealth.com, why: "EHR vendor"}
+- {target: www.followmyhealth.com, why: "patient portal (apex has no A record)"}
+- {target: zocdoc.com, why: "appointments"}
+# insurers
+- {target: unitedhealthgroup.com, why: "insurer"}
+- {target: uhc.com, why: "insurer member site"}
+- {target: anthem.com, why: "insurer (Elevance)"}
+- {target: aetna.com, why: "insurer (CVS)"}
+- {target: cigna.com, why: "insurer"}
+- {target: www.humana.com, why: "insurer (apex refuses 443)"}
+- {target: bcbs.com, why: "Blue Cross Blue Shield"}
+- {target: centene.com, why: "insurer"}
+- {target: molinahealthcare.com, why: "Medicaid insurer"}
+- {target: oscarhealth.com, why: "insurer"}
+- {target: delta-dental.com, why: "dental"}
+- {target: vsp.com, why: "vision"}
+- {target: healthcare.gov, why: "ACA marketplace"}
+- {target: medicare.gov, why: "Medicare"}
+- {target: cms.gov, why: "CMS"}
+# claims clearinghouses and pharmacy benefit managers
+- {target: changehealthcare.com, why: "clearinghouse (2024 breach)"}
+- {target: availity.com, why: "clearinghouse"}
+- {target: optum.com, why: "PBM / services"}
+- {target: expressscripts.com, why: "PBM"}
+- {target: caremark.com, why: "PBM"}
+# pharmacy, labs, telehealth, consumer health
+- {target: goodrx.com, why: "drug pricing"}
+- {target: questdiagnostics.com, why: "lab results"}
+- {target: labcorp.com, why: "lab results"}
+- {target: teladoc.com, why: "telehealth"}
+- {target: hims.com, why: "telehealth"}
+- {target: onemedical.com, why: "Amazon primary care"}
+- {target: 23andme.com, why: "genetic data"}
+- {target: ancestry.com, why: "genetic data"}
+- {target: webmd.com, why: "health info"}
+- {target: cdc.gov, why: "public health"}
+- {target: fda.gov, why: "regulator"}

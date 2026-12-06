@@ -1,0 +1,40 @@
+# Exchanges, wallets and chain infrastructure. Custody keys and API traffic
+# are long-lived secrets: the textbook harvest-now, decrypt-later target.
+- {target: coinbase.com, why: "US exchange"}
+- {target: api.coinbase.com, why: "Coinbase API"}
+- {target: binance.com, why: "global exchange"}
+- {target: api.binance.com, why: "Binance API"}
+- {target: binance.us, why: "US exchange"}
+- {target: kraken.com, why: "exchange"}
+- {target: api.kraken.com, why: "Kraken API"}
+- {target: gemini.com, why: "exchange"}
+- {target: crypto.com, why: "exchange"}
+- {target: bitstamp.net, why: "exchange"}
+- {target: okx.com, why: "exchange"}
+- {target: bybit.com, why: "exchange"}
+- {target: kucoin.com, why: "exchange"}
+- {target: bitfinex.com, why: "exchange"}
+- {target: upbit.com, why: "Korea exchange"}
+- {target: bitflyer.com, why: "Japan exchange"}
+- {target: blockchain.com, why: "wallet / explorer"}
+- {target: metamask.io, why: "wallet"}
+- {target: ledger.com, why: "hardware wallet"}
+- {target: trezor.io, why: "hardware wallet"}
+- {target: etherscan.io, why: "Ethereum explorer"}
+- {target: mempool.space, why: "Bitcoin explorer"}
+- {target: blockstream.info, why: "Bitcoin explorer / API"}
+- {target: mainnet.infura.io, why: "Ethereum RPC"}
+- {target: alchemy.com, why: "chain RPC"}
+- {target: app.uniswap.org, why: "DEX front end"}
+- {target: opensea.io, why: "NFT marketplace"}
+- {target: bitcoin.org, why: "project site"}
+- {target: api.exchange.coinbase.com, why: "Coinbase Exchange API"}
+- {target: api.gemini.com, why: "Gemini exchange API"}
+- {target: www.okx.com, why: "OKX"}
+- {target: api.bybit.com, why: "Bybit API"}
+- {target: api.kucoin.com, why: "KuCoin API"}
+- {target: blockchain.info, why: "Blockchain.com API"}
+- {target: api.etherscan.io, why: "Etherscan API"}
+- {target: eth-mainnet.g.alchemy.com, why: "Alchemy Ethereum node"}
+- {target: api.mainnet-beta.solana.com, why: "Solana RPC"}
+- {target: api.coingecko.com, why: "CoinGecko API"}

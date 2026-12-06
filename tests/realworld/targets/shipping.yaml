@@ -1,0 +1,11 @@
+# parcel carriers and postal services
+- {target: usps.com, why: "US postal service"}
+- {target: ups.com, why: "parcel"}
+- {target: fedex.com, why: "parcel"}
+- {target: dhl.com, why: "parcel"}
+- {target: ontrac.com, why: "US regional parcel"}
+- {target: dpd.com, why: "EU parcel"}
+- {target: royalmail.com, why: "UK post"}
+- {target: canadapost-postescanada.ca, why: "Canada post"}
+- {target: purolator.com, why: "Canada parcel"}
+- {target: auspost.com.au, why: "Australia post"}

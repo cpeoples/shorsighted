@@ -1,0 +1,9 @@
+- {target: accuweather.com, why: "weather"}
+- {target: weather.gov, why: "NWS"}
+- {target: api.weather.gov, why: "NWS API"}
+- {target: windy.com, why: "weather"}
+- {target: wunderground.com, why: "weather"}
+- {target: waze.com, why: "navigation"}
+- {target: openstreetmap.org, why: "maps"}
+- {target: mapbox.com, why: "maps API"}
+- {target: here.com, why: "maps"}

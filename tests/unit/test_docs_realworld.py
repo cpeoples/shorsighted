@@ -74,7 +74,7 @@ def test_intercepted_targets_are_not_counted(build_docs: ModuleType, tmp_path: P
     page = _page(tmp_path)
     assert "1 of 1 measured endpoints negotiated post-quantum" in page
     assert "**1 targets were not measured**" in page
-    assert '>web</a> | 2 | 1 (100%) | <span class="rw-bar rw-bar-thin">' in page
+    assert '>Web</a> | 2 | 1 (100%) | <span class="rw-bar rw-bar-thin">' in page
     assert "</span> | 0 | 0 | 1 | 0 |" in page
     # Dashboard counts measured endpoints only.
     assert 'aria-label="100% post-quantum"' in page
@@ -150,7 +150,9 @@ def test_overview_hero_replaces_whole_picture_block(build_docs: ModuleType, tmp_
         (89, "#6cae2f"),
         (80, "#6cae2f"),
         (70, "#d4a20b"),
-        (69, "#d0312d"),
+        (69, "#e8710a"),
+        (60, "#e8710a"),
+        (59, "#d0312d"),
         (0, "#d0312d"),
     ],
 )
@@ -159,7 +161,40 @@ def test_share_color_uses_grade_cutoffs(build_docs: ModuleType, pct: int, color:
 
 
 def test_badge_matches_gauge(build_docs: ModuleType, tmp_path: Path) -> None:
-    build_docs.write_realworld_badge(69, 100)
+    build_docs.write_realworld_badge(59, 100)
     badge = json.loads((tmp_path / "badges" / "realworld.json").read_text())
-    assert badge["message"] == "69/100 (69%)"
+    assert badge["message"] == "59/100 (59%)"
     assert badge["color"] == "#d0312d"
+
+
+@pytest.mark.parametrize(
+    ("target", "name", "icon"),
+    [
+        ("api16-normal-c-useast1a.tiktokv.com", "tiktokv.com", "tiktokv.com"),
+        ("www.sainsburys.co.uk", "sainsburys.co.uk", "sainsburys.co.uk"),
+        ("smtps://smtp.yandex.com:465", "yandex.com", "yandex.com"),
+        ("firebaseinstallations.googleapis.com", "Google", "google.com"),
+        ("smtp.gmail.com:587", "Google", "google.com"),
+        ("api.venmo.com", "PayPal", "paypal.com"),
+        ("one.one.one.one", "Cloudflare", "cloudflare.com"),
+    ],
+)
+def test_company_groups_domains(build_docs: ModuleType, target: str, name: str, icon: str) -> None:
+    assert build_docs.company(target) == (name, icon)
+
+
+def test_company_cell_icon_only_when_fetched(build_docs: ModuleType) -> None:
+    with_icon = build_docs.company_cell("api.venmo.com", {"paypal.com": "paypal.com.png"})
+    assert 'icons/paypal.com.png"' in with_icon and 'data-rw-co="PayPal"' in with_icon
+    assert "<img" not in build_docs.company_cell("api.venmo.com", {})
+
+
+def test_fetch_icons_accepts_images_only(build_docs: ModuleType) -> None:
+    pytest.importorskip("PIL")
+    spec = importlib.util.spec_from_file_location("fetch_icons", SCRIPT.parent / "fetch_icons.py")
+    assert spec and spec.loader
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    assert mod._image(b"\x89PNG\r\n\x1a\n")
+    assert not mod._image(b"<!doctype html>")
+    assert not mod._image(b"<svg xmlns=")

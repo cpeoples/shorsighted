@@ -1,0 +1,72 @@
+# mobile carriers, ISPs and backbones
+- {target: vodafone.com, why: "UK"}
+- {target: bt.com, why: "UK"}
+- {target: ee.co.uk, why: "UK"}
+- {target: orange.com, why: "France"}
+- {target: telekom.com, why: "Germany"}
+- {target: telefonica.com, why: "Spain"}
+- {target: swisscom.ch, why: "Switzerland"}
+- {target: telia.se, why: "Nordics"}
+- {target: ntt.com, why: "Japan"}
+- {target: docomo.ne.jp, why: "Japan"}
+- {target: softbank.jp, why: "Japan"}
+- {target: kddi.com, why: "Japan"}
+- {target: sktelecom.com, why: "Korea"}
+- {target: chinamobileltd.com, why: "China"}
+- {target: jio.com, why: "India"}
+- {target: airtel.in, why: "India"}
+- {target: singtel.com, why: "Singapore"}
+- {target: telstra.com.au, why: "Australia"}
+- {target: rogers.com, why: "Canada"}
+- {target: bell.ca, why: "Canada"}
+- {target: telcel.com, why: "Mexico"}
+- {target: vivo.com.br, why: "Brazil"}
+- {target: mtn.com, why: "Africa"}
+- {target: etisalat.ae, why: "UAE"}
+- {target: gsma.com, why: "industry body"}
+- {target: lumen.com, why: "US backbone"}
+- {target: spectrum.com, why: "US ISP"}
+- {target: starlink.com, why: "satellite ISP"}
+- {target: verizon.com, why: "US carrier"}
+- {target: att.com, why: "US carrier"}
+- {target: t-mobile.com, why: "US carrier"}
+- {target: xfinity.com, why: "US ISP (Comcast)"}
+- {target: comcast.com, why: "US ISP"}
+- {target: cox.com, why: "US ISP"}
+- {target: frontier.com, why: "US ISP"}
+- {target: api.starlink.com, why: "Starlink API, separate stack from the marketing site"}
+- {target: centurylink.com, why: "US ISP"}
+- {target: optimum.com, why: "US ISP"}
+- {target: mediacomcable.com, why: "US ISP"}
+- {target: fiber.google.com, why: "US ISP"}
+- {target: viasat.com, why: "satellite ISP"}
+- {target: hughesnet.com, why: "satellite ISP"}
+- {target: mintmobile.com, why: "US MVNO"}
+- {target: visible.com, why: "US MVNO"}
+- {target: cricketwireless.com, why: "US MVNO"}
+- {target: boostmobile.com, why: "US carrier"}
+- {target: uscellular.com, why: "US carrier"}
+- {target: telus.com, why: "Canada"}
+- {target: optus.com.au, why: "Australia"}
+- {target: americamovil.com, why: "Mexico"}
+- {target: claro.com.br, why: "Brazil"}
+- {target: three.co.uk, why: "UK"}
+- {target: virginmedia.com, why: "UK"}
+- {target: sky.com, why: "UK"}
+- {target: o2.co.uk, why: "UK"}
+- {target: free.fr, why: "France"}
+- {target: sfr.fr, why: "France"}
+- {target: cogentco.com, why: "backbone"}
+- {target: he.net, why: "backbone"}
+- {target: zayo.com, why: "backbone"}
+- {target: gtt.net, why: "backbone"}
+- {target: equinix.com, why: "data centers, IX"}
+- {target: de-cix.net, why: "internet exchange"}
+- {target: arin.net, why: "regional internet registry"}
+- {target: ripe.net, why: "regional internet registry"}
+- {target: apnic.net, why: "regional internet registry"}
+- {target: icann.org, why: "DNS root"}
+- {target: verisign.com, why: ".com registry"}
+- {target: speedtest.net, why: "Ookla"}
+- {target: fast.com, why: "Netflix speed test"}
+- {target: downdetector.com, why: "outages"}

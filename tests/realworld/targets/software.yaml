@@ -1,0 +1,76 @@
+# package registries and artifact CDNs (supply chain)
+- {target: registry.npmjs.org, why: "npm"}
+- {target: pypi.org, why: "PyPI"}
+- {target: files.pythonhosted.org, why: "PyPI files (Fastly)"}
+- {target: crates.io, why: "Rust"}
+- {target: static.crates.io, why: "Rust files"}
+- {target: rubygems.org, why: "Ruby"}
+- {target: repo1.maven.org, why: "Maven Central"}
+- {target: proxy.golang.org, why: "Go modules"}
+- {target: api.nuget.org, why: ".NET"}
+- {target: packagist.org, why: "PHP"}
+- {target: formulae.brew.sh, why: "Homebrew"}
+- {target: registry-1.docker.io, why: "Docker Hub"}
+- {target: ghcr.io, why: "GitHub containers"}
+- {target: quay.io, why: "Red Hat containers"}
+- {target: gcr.io, why: "Google containers"}
+- {target: public.ecr.aws, why: "AWS containers"}
+- {target: mcr.microsoft.com, why: "Microsoft containers"}
+- {target: raw.githubusercontent.com, why: "install scripts"}
+- {target: objects.githubusercontent.com, why: "GitHub release assets"}
+- {target: cdn.jsdelivr.net, why: "JS CDN"}
+- {target: cdnjs.cloudflare.com, why: "JS CDN"}
+- {target: unpkg.com, why: "JS CDN"}
+- {target: fonts.googleapis.com, why: "web fonts"}
+# OS and app updates
+- {target: deb.debian.org, why: "Debian mirrors (Fastly)"}
+- {target: dl.fedoraproject.org, why: "Fedora"}
+- {target: dl-cdn.alpinelinux.org, why: "Alpine"}
+- {target: download.docker.com, why: "Docker packages"}
+- {target: releases.hashicorp.com, why: "Terraform / Vault binaries"}
+- {target: dl.k8s.io, why: "Kubernetes binaries"}
+- {target: get.helm.sh, why: "Helm"}
+- {target: update.code.visualstudio.com, why: "VS Code updates"}
+- {target: marketplace.visualstudio.com, why: "VS Code extensions"}
+- {target: open-vsx.org, why: "Open VSX extensions"}
+- {target: download.jetbrains.com, why: "JetBrains"}
+- {target: cursor.com, why: "Cursor"}
+- {target: download.mozilla.org, why: "Firefox"}
+- {target: dl.google.com, why: "Chrome"}
+- {target: swcdn.apple.com, why: "macOS updates"}
+- {target: download.windowsupdate.com, why: "Windows Update"}
+# identity and cloud consoles
+- {target: login.microsoftonline.com, why: "Entra ID"}
+- {target: accounts.google.com, why: "Google identity"}
+- {target: appleid.apple.com, why: "Apple identity"}
+- {target: signin.aws.amazon.com, why: "AWS console sign-in"}
+- {target: portal.azure.com, why: "Azure portal"}
+- {target: console.cloud.google.com, why: "GCP console"}
+- {target: okta.com, why: "IdP"}
+- {target: auth0.com, why: "IdP"}
+- {target: duo.com, why: "MFA"}
+# developer platforms and SaaS
+- {target: api.github.com, why: "GitHub API"}
+- {target: vercel.com, why: "PaaS"}
+- {target: netlify.com, why: "PaaS"}
+- {target: heroku.com, why: "PaaS"}
+- {target: digitalocean.com, why: "cloud"}
+- {target: render.com, why: "PaaS"}
+- {target: supabase.com, why: "BaaS"}
+- {target: sentry.io, why: "observability"}
+- {target: datadoghq.com, why: "observability"}
+- {target: pagerduty.com, why: "on-call"}
+- {target: twilio.com, why: "comms API"}
+- {target: sendgrid.com, why: "email API"}
+- {target: hubspot.com, why: "CRM"}
+- {target: salesforce.com, why: "CRM"}
+- {target: zendesk.com, why: "support"}
+- {target: servicenow.com, why: "ITSM"}
+- {target: workday.com, why: "HR"}
+- {target: sap.com, why: "ERP"}
+- {target: oracle.com, why: "Akamai"}
+- {target: adobe.com, why: "SaaS"}
+- {target: autodesk.com, why: "CAD"}
+- {target: redhat.com, why: "Red Hat"}
+- {target: jetbrains.com, why: "IDE vendor"}
+- {target: sourceforge.net, why: "downloads"}

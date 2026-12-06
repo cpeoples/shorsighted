@@ -42,6 +42,7 @@ DOCS = REPO / "docs"
 DATA = REPO / "src" / "shorsighted" / "data"
 GH = "https://github.com/cpeoples/shorsighted/blob/main"
 SITE_URL = "https://cpeoples.github.io/shorsighted/"
+TARGETS_URL = "https://github.com/cpeoples/shorsighted/tree/main/tests/realworld/targets"
 TAGLINE = (
     "Find the TLS and SSH endpoints that will break, or are already exposed, "
     "as the Web PKI and SSH move to post-quantum cryptography."
@@ -327,11 +328,12 @@ BADGE_LOGO = (
     '<circle cx="12" cy="12" r="4" fill="url(#g)"/>'
     '<circle cx="12" cy="12" r="1.6" fill="#0c0b1f"/></svg>'
 )
-# Grade chip colors by post-quantum share; below 70% is an F.
+# Badge and gauge color by post-quantum share, on the grade cutoffs.
 SHARE_COLORS = (
     (90, "#1f9d55"),  # A
     (80, "#6cae2f"),  # B
     (70, "#d4a20b"),  # C
+    (60, "#e8710a"),  # D
 )
 FAIL_COLOR = "#d0312d"  # F
 
@@ -461,8 +463,8 @@ def gen_realworld() -> None:
 
     lines = [
         front_matter("Real-world results", 35),
-        "Every target in [`targets.yaml`]"
-        f"({GH}/tests/realworld/targets.yaml) is scanned by ShorSighted and, on "
+        f"Every target in [`tests/realworld/targets/`]({TARGETS_URL}) is scanned by "
+        "ShorSighted and, on "
         "the same IP, by an independent implementation (OpenSSL 3.5+, LibreSSL, "
         "OpenSSH). **Agree** means both saw the same key exchange, protocol "
         "versions, certificate and trust result. A **disagree** is a bug in one "
@@ -535,7 +537,7 @@ def gen_realworld() -> None:
         "|---|---|---|---|---|---|---|---|",
     ]
 
-    for cat, items in sorted(by_cat.items()):
+    for cat, items in sorted(by_cat.items(), key=lambda kv: cat_label(kv[0])):
         ok = [r for r in items if r["result"] in ("agree", "disagree")]
 
         def n(kex: str, ok: list[dict] = ok) -> int:
@@ -543,7 +545,7 @@ def gen_realworld() -> None:
 
         share = f"{pct(n('pq_hybrid'), len(ok))}%" if ok else "-"
         lines.append(
-            f'| <a href="#all-targets" data-rw-cat="{esc(cat)}">{esc(cat)}</a> '
+            f'| <a href="#all-targets" data-rw-cat="{esc(cat)}">{esc(cat_label(cat))}</a> '
             f"| {len(items)} | {n('pq_hybrid')} ({share}) "
             f"| {rw_bar(kex_parts(ok), legend=False, thin=True)} "
             f"| {n('classical_only')} | {n('no_tls13')} | {len(items) - len(ok)} "
@@ -561,9 +563,10 @@ def gen_realworld() -> None:
     lines += [
         "## All targets",
         "",
-        "Click a column header to sort (again to reverse). Filter by text or category.",
+        "Click a column header to sort (again to reverse). Filter by text or category,",
+        "or click a company to show only its targets.",
         "",
-        rw_controls(sorted(by_cat)),
+        rw_controls(sorted(by_cat, key=cat_label)),
         "",
         rw_table_slot(rw_table(rows)),
         "",
@@ -720,8 +723,187 @@ def site_base() -> str:
     return f"/{path}/" if path else "/"
 
 
+# Display names where capitalizing the key gets it wrong.
+CATEGORY_LABELS = {
+    "ai": "AI",
+    "apis": "APIs",
+    "badssl": "BadSSL",
+    "iot": "IoT",
+    "saas": "SaaS",
+    "ssh": "SSH",
+}
+
+
+def cat_label(key: str) -> str:
+    """Category (targets/ file name) as shown on the page: grocery -> Grocery."""
+    return CATEGORY_LABELS.get(key, key.capitalize())
+
+
+# Domains one company runs. The first is the one its icon comes from.
+COMPANY_DOMAINS = {
+    "ADP": ("adp.com",),
+    "Adobe": ("adobe.com", "adobelogin.com", "adobe.io"),
+    "Ahold Delhaize": (
+        "aholddelhaize.com",
+        "foodlion.com",
+        "stopandshop.com",
+        "giantfood.com",
+        "ah.nl",
+    ),
+    "Albertsons": ("albertsons.com", "safeway.com", "vons.com", "jewelosco.com"),
+    "Amazon": (
+        "amazon.com",
+        "amazonaws.com",
+        "amazon.co.uk",
+        "amazon.co.jp",
+        "amazonalexa.com",
+        "audible.com",
+        "ring.com",
+        "imdb.com",
+        "twitch.tv",
+        "zappos.com",
+        "wholefoodsmarket.com",
+    ),
+    "Apple": ("apple.com", "icloud.com", "me.com", "itunes.com"),
+    "Atlassian": ("atlassian.com", "bitbucket.org", "trello.com"),
+    "Block": ("squareup.com", "cash.app", "afterpay.com"),
+    "Booking Holdings": ("booking.com", "priceline.com", "kayak.com", "opentable.com"),
+    "Cloudflare": (
+        "cloudflare.com",
+        "cloudflare-dns.com",
+        "cloudflareresearch.com",
+        "one.one.one.one",
+    ),
+    "Dayforce": ("dayforce.com", "dayforcehcm.com"),
+    "Deel": ("deel.com", "letsdeel.com"),
+    "Darden": ("darden.com", "olivegarden.com", "longhornsteakhouse.com"),
+    "Disney": ("disney.com", "disneyplus.com", "bamgrid.com", "hulu.com", "espn.com"),
+    "DoorDash": ("doordash.com", "wolt.com", "caviar.com"),
+    "Expedia": ("expedia.com", "hotels.com", "vrbo.com"),
+    "Google": (
+        "google.com",
+        "googleapis.com",
+        "gmail.com",
+        "youtube.com",
+        "app-measurement.com",
+        "crashlytics.com",
+        "dns.google",
+        "waze.com",
+        "fitbit.com",
+        "nest.com",
+    ),
+    "Grubhub": ("grubhub.com", "seamless.com"),
+    "Inspire Brands": (
+        "inspirebrands.com",
+        "arbys.com",
+        "dunkin.com",
+        "dunkindonuts.com",
+        "buffalowildwings.com",
+        "baskinrobbins.com",
+        "sonicdrivein.com",
+        "jimmyjohns.com",
+    ),
+    "Intuit": ("intuit.com", "creditkarma.com", "mailchimp.com"),
+    "Kroger": (
+        "kroger.com",
+        "ralphs.com",
+        "fredmeyer.com",
+        "kingsoopers.com",
+        "smithsfoodanddrug.com",
+        "frysfood.com",
+        "qfc.com",
+        "marianos.com",
+        "harristeeter.com",
+    ),
+    "Meta": (
+        "meta.com",
+        "facebook.com",
+        "instagram.com",
+        "whatsapp.com",
+        "whatsapp.net",
+        "threads.net",
+    ),
+    "Microsoft": (
+        "microsoft.com",
+        "microsoftonline.com",
+        "live.com",
+        "office.com",
+        "office365.com",
+        "outlook.com",
+        "azure.com",
+        "azure.net",
+        "bing.com",
+        "msn.com",
+        "linkedin.com",
+        "github.com",
+        "xbox.com",
+        "skype.com",
+        "windowsupdate.com",
+    ),
+    "PayPal": ("paypal.com", "venmo.com", "braintreegateway.com"),
+    "Proton": ("proton.me", "protonmail.com", "protonvpn.com"),
+    "Salesforce": ("salesforce.com", "slack.com", "tableau.com"),
+    "Tesla": ("tesla.com", "teslamotors.com"),
+    "Paycom": ("paycom.com", "paycomonline.net"),
+    "UKG": ("ukg.com", "ultipro.com"),
+    "Twilio": ("twilio.com", "sendgrid.com"),
+    "Uber": ("uber.com", "ubereats.com", "postmates.com"),
+    "Workday": ("workday.com", "myworkday.com"),
+    "Yum! Brands": ("yum.com", "kfc.com", "tacobell.com", "pizzahut.com"),
+}
+COMPANY_OF = {d: name for name, ds in COMPANY_DOMAINS.items() for d in ds}
+# Second-level labels under a country code: example.co.uk is one site, not co.uk.
+_SECOND_LEVEL = {"co", "com", "net", "org", "gov", "ac", "ne", "or", "go", "edu", "gob"}
+ICON_DIR = HUGO_DIR / "static" / "icons"
+# Magic bytes of the image types fetch_icons.py accepts.
+ICON_MAGIC = (b"\x89PNG", b"\x00\x00\x01\x00", b"GIF8", b"\xff\xd8\xff", b"RIFF")
+
+
+def target_host(target: str) -> str:
+    """smtps://smtp.yandex.com:465 -> smtp.yandex.com"""
+    return re.sub(r"^[a-z]+://", "", target).split("/")[0].rsplit(":", 1)[0].lower()
+
+
+def base_domain(host: str) -> str:
+    """api16.tiktokv.com -> tiktokv.com, www.sainsburys.co.uk -> sainsburys.co.uk"""
+    if host in COMPANY_OF:
+        return host
+    labels = host.split(".")
+    if len(labels) >= 3 and labels[-2] in _SECOND_LEVEL and len(labels[-1]) == 2:
+        return ".".join(labels[-3:])
+    return ".".join(labels[-2:])
+
+
+def company(target: str) -> tuple[str, str]:
+    """(display name, icon domain). Unlisted companies show their domain."""
+    base = base_domain(target_host(target))
+    name = COMPANY_OF.get(base)
+    return (name, COMPANY_DOMAINS[name][0]) if name else (base, base)
+
+
+def icon_index() -> dict[str, str]:
+    """Icon domain -> file name, for icons fetch_icons.py saved."""
+    if not ICON_DIR.is_dir():
+        return {}
+    return {p.stem: p.name for p in ICON_DIR.glob("*.png")}
+
+
+def company_cell(target: str, icons: dict[str, str]) -> str:
+    name, icon = company(target)
+    img = ""
+    if icon in icons:
+        img = (
+            f'<img src="{site_base()}icons/{esc(icons[icon])}" alt="" width="16" height="16" '
+            'loading="lazy" decoding="async">'
+        )
+    return (
+        f'<td data-sort="{esc(name.lower())}"><button type="button" class="rw-co" '
+        f'data-rw-co="{esc(name)}" title="Show only {esc(name)}">{img}{esc(name)}</button></td>'
+    )
+
+
 def rw_controls(categories: list[str]) -> str:
-    options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in categories)
+    options = "".join(f'<option value="{esc(c)}">{esc(cat_label(c))}</option>' for c in categories)
     return (
         '<div class="rw-controls">'
         '<span class="rw-search">'
@@ -731,6 +913,8 @@ def rw_controls(categories: list[str]) -> str:
         'title="Clear (Esc)" hidden>&times;</button></span>'
         '<select id="rw-cat" class="rw-filter rw-select" aria-label="Category">'
         f'<option value="">All categories</option>{options}</select>'
+        '<button type="button" id="rw-co-chip" class="rw-co-chip" title="Show all companies" '
+        "hidden></button>"
         '<span id="rw-count" class="rw-count" aria-live="polite"></span>'
         "</div>"
     )
@@ -758,6 +942,7 @@ def rw_table_slot(table: str) -> str:
 def rw_table(rows: list[dict]) -> str:
     cols = [
         ("Target", "text"),
+        ("Company", "text"),
         ("Category", "text"),
         ("Grade", "text"),
         ("Grade driven by", "text"),
@@ -772,6 +957,7 @@ def rw_table(rows: list[dict]) -> str:
     )
     rules_base = site_base() + "rules/#"
     known = {g[0] for g in KEX_GROUPS}
+    icons = icon_index()
     body = []
     for r in rows:
         kind, label = KEX_LABEL.get(r["kex"], ("info", r["kex"]))
@@ -795,22 +981,37 @@ def rw_table(rows: list[dict]) -> str:
             group = f'<a href="#{group_anchor(r["group"])}">{group}</a>'
         title = f' title="{esc("; ".join(r["notes"]))}"' if r.get("notes") else ""
         body.append(
-            f'<tr data-cat="{esc(r["category"])}">'
-            f'<td class="rw-target"><code>{breakable(r["target"])}</code></td>'
-            f"<td>{esc(r['category'])}</td>"
+            f'<tr data-cat="{esc(r["category"])}" data-co="{esc(company(r["target"])[0])}">'
+            f'<td class="rw-target">{target_cell(r["target"])}</td>'
+            f"{company_cell(r['target'], icons)}"
+            f"<td>{esc(cat_label(r['category']))}</td>"
             f'<td data-sort="{grade}">{grade_chip(r["grade"])}</td>'
             f"<td>{rules}</td>"
             f'<td data-sort="{kex_rank}">{chip_label(kind, esc(label))}</td>'
             f"<td>{group}</td>"
             f'<td data-sort="{res_rank}"{title}>'
             f"{chip_label(RESULT_LABEL.get(res, 'info'), esc(res))}</td>"
-            f'<td class="rw-wrap">{esc(r["why"])}</td>'
+            f'<td class="rw-wrap">{esc(sentence_case(r["why"]))}</td>'
             "</tr>"
         )
     return (
         '<div class="nowrap-table"><table id="rw-table" class="rw-sortable">'
         f"<thead><tr>{head}</tr></thead><tbody>{''.join(body)}</tbody></table></div>"
     )
+
+
+def target_cell(target: str) -> str:
+    """Target as a link to its site; ports other than 443 and non-HTTPS schemes stay text."""
+    code = f"<code>{breakable(target)}</code>"
+    host = target.removeprefix("https://").removesuffix(":443")
+    if "://" in host or ":" in host:
+        return code
+    return f'<a href="https://{esc(host)}/" rel="noopener nofollow" target="_blank">{code}</a>'
+
+
+def sentence_case(text: str) -> str:
+    """Capitalize the first letter only: "one IP serves" -> "One IP serves"."""
+    return text[:1].upper() + text[1:]
 
 
 def breakable(host: str) -> str:
