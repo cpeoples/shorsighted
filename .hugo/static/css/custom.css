@@ -120,6 +120,11 @@
   color: inherit;
   font: inherit;
 }
+/* Beats the theme's input[type="search"] bottom margin, which put the
+   clear button low. */
+.rw-controls .rw-filter {
+  margin: 0;
+}
 .rw-select {
   flex: 0 1 14rem;
   appearance: none;
