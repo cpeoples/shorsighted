@@ -130,11 +130,31 @@ jobs:
     needs: [lint, dependency-review, test, action]
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      actions: read
     steps:
       - env:
-          RESULTS: ${{ join(needs.*.result, ' ') }}
+          OTHER: ${{ needs.lint.result }} ${{ needs.dependency-review.result }} ${{ needs.action.result }}
+          TEST: ${{ needs.test.result }}
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.run_id }}
+          ATTEMPT: ${{ github.run_attempt }}
         run: |
-          echo "needs: $RESULTS"
-          for r in $RESULTS; do
+          echo "lint, dependency-review, action: $OTHER; test: $TEST"
+          for r in $OTHER; do
             case "$r" in success|skipped) ;; *) exit 1 ;; esac
           done
+          case "$TEST" in success|skipped) exit 0 ;; esac
+          # GitHub cancels a macOS job it finds no runner for, before any step
+          # runs. Let only those through; any other test job that did not pass
+          # fails.
+          failed=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/attempts/$ATTEMPT/jobs" --jq '
+            .jobs[]
+            | select((.name | startswith("test (")) and .conclusion != "success")
+            | select(((.name | startswith("test (macos")) and .conclusion == "cancelled" and (.runner_name // "") == "") | not)
+            | .name')
+          if [ -n "$failed" ]; then
+            echo "failed: $failed"
+            exit 1
+          fi
+          echo "::warning::A macOS test job got no runner and did not run."

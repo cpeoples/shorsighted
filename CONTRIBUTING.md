@@ -53,7 +53,9 @@ line coverage. In CI the unit suite runs on every pull request and push to
 nightly, and on pull requests labelled `integration`; the network suite
 runs nightly; the differential
 suite runs every 6 hours in the Real-world workflow. A pull request can
-merge only when the `ci-ok` check is green.
+merge only when the `ci-ok` check is green. GitHub sometimes finds no macOS
+runner and cancels the job before it starts; `ci-ok` allows that, with a
+warning, but not a macOS test that runs and fails.
 
 A failure prints the test and the assertion that broke. A snapshot failure
 shows the diff between the stored output in `tests/unit/__snapshots__/` and
