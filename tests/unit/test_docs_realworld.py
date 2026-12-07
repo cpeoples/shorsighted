@@ -217,3 +217,15 @@ def test_fetch_icons_accepts_images_only(build_docs: ModuleType) -> None:
     assert mod._image(b"\x89PNG\r\n\x1a\n")
     assert not mod._image(b"<!doctype html>")
     assert not mod._image(b"<svg xmlns=")
+    assert mod._image(b"BM6\xc0\x00\x00")  # jnj.com serves a BMP
+
+
+def test_fetch_icons_reads_meta_refresh() -> None:
+    pytest.importorskip("PIL")
+    spec = importlib.util.spec_from_file_location("fetch_icons", SCRIPT.parent / "fetch_icons.py")
+    assert spec and spec.loader
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    parser = mod._IconLinks()
+    parser.feed('<meta http-equiv="refresh" content="5; url=https://sbi.bank.in/">')
+    assert parser.refresh == "https://sbi.bank.in/"
