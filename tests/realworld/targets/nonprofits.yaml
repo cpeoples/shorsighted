@@ -29,3 +29,54 @@
 - {target: blackbaud.com, why: "nonprofit CRM (2020 ransomware)"}
 - {target: actblue.com, why: "political donations"}
 - {target: winred.com, why: "political donations"}
+- {target: unicefusa.org, why: "UNICEF USA"}
+- {target: doctorswithoutborders.org, why: "Doctors Without Borders"}
+- {target: goodwill.org, why: "Goodwill"}
+- {target: unitedway.org, why: "United Way"}
+- {target: nature.org, why: "The Nature Conservancy"}
+- {target: sierraclub.org, why: "Sierra Club"}
+- {target: aspca.org, why: "ASPCA"}
+- {target: humanesociety.org, why: "Humane Society"}
+- {target: bestfriends.org, why: "Best Friends"}
+- {target: cancer.org, why: "American Cancer Society"}
+- {target: heart.org, why: "American Heart Association"}
+- {target: diabetes.org, why: "American Diabetes Association"}
+- {target: alz.org, why: "Alzheimer's Association"}
+- {target: komen.org, why: "Susan G. Komen"}
+- {target: wish.org, why: "Make-A-Wish"}
+- {target: bgca.org, why: "Boys & Girls Clubs"}
+- {target: bbbs.org, why: "Big Brothers Big Sisters"}
+- {target: scouting.org, why: "Scouting America"}
+- {target: girlscouts.org, why: "Girl Scouts"}
+- {target: specialolympics.org, why: "Special Olympics"}
+- {target: woundedwarriorproject.org, why: "Wounded Warrior Project"}
+- {target: uso.org, why: "USO"}
+- {target: oxfam.org, why: "Oxfam"}
+- {target: care.org, why: "CARE"}
+- {target: worldvision.org, why: "World Vision"}
+- {target: compassion.com, why: "Compassion"}
+- {target: samaritanspurse.org, why: "Samaritan's Purse"}
+- {target: directrelief.org, why: "Direct Relief"}
+- {target: charitywater.org, why: "charity: water"}
+- {target: rockefellerfoundation.org, why: "Rockefeller Foundation"}
+- {target: fordfoundation.org, why: "Ford Foundation"}
+- {target: kiva.org, why: "Kiva"}
+- {target: indiegogo.com, why: "Indiegogo"}
+- {target: givebutter.com, why: "Givebutter"}
+- {target: guidestar.org, why: "Candid"}
+- {target: propublica.org, why: "ProPublica"}
+- {target: smithsonian.org, why: "Smithsonian"}
+- {target: si.edu, why: "Smithsonian"}
+- {target: metmuseum.org, why: "The Met"}
+- {target: moma.org, why: "MoMA"}
+- {target: aarp.org, why: "AARP"}
+- {target: nra.org, why: "NRA"}
+- {target: ymca.net, why: "YMCA"}
+- {target: rotary.org, why: "Rotary"}
+- {target: lionsclubs.org, why: "Lions Clubs"}
+- {target: nami.org, why: "NAMI"}
+- {target: 988lifeline.org, why: "988 Lifeline"}
+- {target: rainn.org, why: "RAINN"}
+- {target: thetrevorproject.org, why: "The Trevor Project"}
+- {target: plannedparenthood.org, why: "Planned Parenthood"}
+- {target: shrinerschildrens.org, why: "Shriners Children's"}

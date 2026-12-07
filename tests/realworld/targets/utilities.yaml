@@ -24,9 +24,7 @@
 - {target: nerc.com, why: "grid reliability regulator"}
 - {target: ferc.gov, why: "energy regulator"}
 - {target: exxonmobil.com, why: "oil and gas"}
-- {target: chevron.com, why: "oil and gas"}
 - {target: shell.com, why: "oil and gas"}
-- {target: bp.com, why: "oil and gas"}
 - {target: totalenergies.com, why: "oil and gas"}
 - {target: aramco.com, why: "oil and gas"}
 - {target: kindermorgan.com, why: "pipelines"}
@@ -36,3 +34,48 @@
 - {target: se.com, why: "Schneider Electric, ICS vendor"}
 - {target: enphase.com, why: "solar inverters (cloud-managed)"}
 - {target: srpnet.com, why: "Salt River Project, Arizona power and water"}
+- {target: georgiapower.com, why: "Georgia Power"}
+- {target: sdge.com, why: "SDG&E"}
+- {target: nationalgridus.com, why: "National Grid"}
+- {target: eversource.com, why: "Eversource"}
+- {target: pseg.com, why: "PSEG"}
+- {target: comed.com, why: "ComEd"}
+- {target: bge.com, why: "BGE"}
+- {target: peco.com, why: "PECO"}
+- {target: pepco.com, why: "Pepco"}
+- {target: firstenergycorp.com, why: "FirstEnergy"}
+- {target: entergy.com, why: "Entergy"}
+- {target: centerpointenergy.com, why: "CenterPoint"}
+- {target: oncor.com, why: "Oncor"}
+- {target: txu.com, why: "TXU Energy"}
+- {target: reliant.com, why: "Reliant"}
+- {target: aps.com, why: "APS"}
+- {target: tep.com, why: "TEP"}
+- {target: nvenergy.com, why: "NV Energy"}
+- {target: pacificorp.com, why: "PacifiCorp"}
+- {target: pse.com, why: "Puget Sound Energy"}
+- {target: ladwp.com, why: "LADWP"}
+- {target: smud.org, why: "SMUD"}
+- {target: tva.com, why: "TVA"}
+- {target: santeecooper.com, why: "Santee Cooper"}
+- {target: dteenergy.com, why: "DTE"}
+- {target: consumersenergy.com, why: "Consumers Energy"}
+- {target: ameren.com, why: "Ameren"}
+- {target: evergy.com, why: "Evergy"}
+- {target: wecenergygroup.com, why: "WEC Energy"}
+- {target: alliantenergy.com, why: "Alliant Energy"}
+- {target: socalgas.com, why: "SoCalGas"}
+- {target: atmosenergy.com, why: "Atmos Energy"}
+- {target: spireenergy.com, why: "Spire"}
+- {target: nisource.com, why: "NiSource"}
+- {target: www.nyiso.com, why: "NYISO"}
+- {target: iso-ne.com, why: "ISO-NE"}
+- {target: britishgas.co.uk, why: "British Gas"}
+- {target: edfenergy.com, why: "EDF"}
+- {target: rwe.com, why: "RWE"}
+- {target: enel.com, why: "Enel"}
+- {target: engie.com, why: "ENGIE"}
+- {target: hydroquebec.com, why: "Hydro-Québec"}
+- {target: agl.com.au, why: "AGL"}
+- {target: originenergy.com.au, why: "Origin Energy"}
+- {target: sunrun.com, why: "Sunrun"}

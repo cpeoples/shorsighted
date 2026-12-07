@@ -1,55 +1,19 @@
 # airlines
-- {target: www.delta.com, why: "airline (apex delta.com refuses 443)"}
-- {target: united.com, why: "airline"}
-- {target: aa.com, why: "airline"}
-- {target: southwest.com, why: "airline"}
-- {target: jetblue.com, why: "airline"}
-- {target: alaskaair.com, why: "airline"}
-- {target: aircanada.com, why: "airline"}
-- {target: britishairways.com, why: "airline"}
-- {target: lufthansa.com, why: "airline"}
-- {target: airfrance.com, why: "airline"}
-- {target: emirates.com, why: "airline"}
-- {target: qatarairways.com, why: "airline"}
-- {target: singaporeair.com, why: "airline"}
-- {target: ana.co.jp, why: "airline"}
-- {target: qantas.com, why: "airline"}
-- {target: ryanair.com, why: "airline"}
-- {target: easyjet.com, why: "airline"}
 - {target: tsa.gov, why: "US government"}
 # booking and hotels
 - {target: booking.com, why: "booking"}
-- {target: airbnb.com, why: "stays"}
-- {target: vrbo.com, why: "stays"}
 - {target: expedia.com, why: "booking"}
 - {target: tripadvisor.com, why: "reviews"}
 - {target: kayak.com, why: "search"}
 - {target: skyscanner.net, why: "search"}
 - {target: agoda.com, why: "Asia booking"}
 - {target: trip.com, why: "China booking"}
-- {target: marriott.com, why: "hotel"}
-- {target: hilton.com, why: "hotel"}
-- {target: hyatt.com, why: "hotel"}
-- {target: ihg.com, why: "hotel"}
 # ground: rideshare, rail, rental
-- {target: uber.com, why: "rideshare"}
-- {target: lyft.com, why: "rideshare"}
-- {target: bolt.eu, why: "EU rideshare"}
-- {target: grab.com, why: "SE Asia rideshare"}
-- {target: blablacar.com, why: "carpool"}
-- {target: lime.bike, why: "scooters"}
-- {target: turo.com, why: "car sharing"}
 - {target: hertz.com, why: "car rental"}
 - {target: enterprise.com, why: "car rental"}
 - {target: amtrak.com, why: "US rail"}
 - {target: trainline.com, why: "EU rail"}
 - {target: flightaware.com, why: "flight tracking"}
-- {target: accor.com, why: "hotels"}
-- {target: wyndhamhotels.com, why: "hotels"}
-- {target: choicehotels.com, why: "hotels"}
-- {target: bestwestern.com, why: "hotels"}
-- {target: fourseasons.com, why: "hotels"}
-- {target: radissonhotels.com, why: "hotels"}
 - {target: hotels.com, why: "booking"}
 - {target: carnival.com, why: "cruise"}
 - {target: royalcaribbean.com, why: "cruise"}
@@ -58,9 +22,39 @@
 - {target: eurostar.com, why: "rail"}
 - {target: sncf-connect.com, why: "rail, France"}
 - {target: bahn.de, why: "rail, Germany"}
-- {target: turkishairlines.com, why: "airline"}
-- {target: klm.com, why: "airline"}
-- {target: cathaypacific.com, why: "airline"}
-- {target: latamairlines.com, why: "airline"}
 - {target: nps.gov, why: "US national parks"}
 - {target: recreation.gov, why: "US park reservations"}
+- {target: priceline.com, why: "Priceline"}
+- {target: hopper.com, why: "Hopper"}
+- {target: tripit.com, why: "TripIt"}
+- {target: budget.com, why: "Budget"}
+- {target: nationalcar.com, why: "National"}
+- {target: sixt.com, why: "SIXT"}
+- {target: greyhound.com, why: "Greyhound"}
+- {target: flixbus.com, why: "FlixBus"}
+- {target: megabus.com, why: "Megabus"}
+- {target: nationalrail.co.uk, why: "National Rail"}
+- {target: renfe.com, why: "Renfe"}
+- {target: trenitalia.com, why: "Trenitalia"}
+- {target: www.jreast.co.jp, why: "JR East"}
+- {target: irctc.co.in, why: "IRCTC"}
+- {target: viarail.ca, why: "VIA Rail"}
+- {target: princess.com, why: "Princess"}
+- {target: celebritycruises.com, why: "Celebrity"}
+- {target: disneycruise.disney.go.com, why: "Disney Cruise"}
+- {target: msccruises.com, why: "MSC"}
+- {target: vikingcruises.com, why: "Viking"}
+- {target: cbp.gov, why: "CBP"}
+- {target: clearme.com, why: "CLEAR"}
+- {target: flightradar24.com, why: "Flightradar24"}
+- {target: seatguru.com, why: "SeatGuru"}
+- {target: thepointsguy.com, why: "The Points Guy"}
+- {target: lonelyplanet.com, why: "Lonely Planet"}
+- {target: getyourguide.com, why: "GetYourGuide"}
+- {target: viator.com, why: "Viator"}
+- {target: klook.com, why: "Klook"}
+- {target: disneyworld.disney.go.com, why: "Walt Disney World"}
+- {target: disneyland.disney.go.com, why: "Disneyland"}
+- {target: universalorlando.com, why: "Universal Orlando"}
+- {target: sixflags.com, why: "Six Flags"}
+- {target: seaworld.com, why: "SeaWorld"}

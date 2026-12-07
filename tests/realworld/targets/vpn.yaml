@@ -1,0 +1,28 @@
+- {target: nordvpn.com, why: "VPN"}
+- {target: expressvpn.com, why: "VPN"}
+- {target: mullvad.net, why: "VPN"}
+- {target: surfshark.com, why: "VPN"}
+- {target: tailscale.com, why: "WireGuard VPN"}
+- {target: wireguard.com, why: "VPN protocol"}
+- {target: openvpn.net, why: "VPN"}
+- {target: privateinternetaccess.com, why: "VPN (PIA)"}
+- {target: cyberghostvpn.com, why: "VPN"}
+- {target: ipvanish.com, why: "VPN"}
+- {target: protonvpn.com, why: "VPN"}
+- {target: windscribe.com, why: "VPN"}
+- {target: privadovpn.com, why: "VPN"}
+- {target: hide.me, why: "VPN"}
+- {target: purevpn.com, why: "VPN"}
+- {target: hotspotshield.com, why: "VPN"}
+- {target: tunnelbear.com, why: "VPN"}
+- {target: atlasvpn.com, why: "VPN"}
+- {target: ivpn.net, why: "VPN"}
+- {target: airvpn.org, why: "VPN"}
+- {target: strongvpn.com, why: "VPN"}
+- {target: vyprvpn.com, why: "VPN"}
+- {target: torguard.net, why: "VPN"}
+- {target: astrill.com, why: "VPN"}
+- {target: perimeter81.com, why: "business VPN"}
+- {target: twingate.com, why: "zero trust access"}
+- {target: zerotier.com, why: "mesh VPN"}
+- {target: netbird.io, why: "mesh VPN"}

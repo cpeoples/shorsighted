@@ -30,3 +30,52 @@
 - {target: hdfcbank.com, why: "India"}
 - {target: itau.com.br, why: "Brazil"}
 - {target: nubank.com.br, why: "Brazil, online"}
+- {target: key.com, why: "KeyBank"}
+- {target: citizensbank.com, why: "Citizens"}
+- {target: fifththird.com, why: "Fifth Third"}
+- {target: huntington.com, why: "Huntington"}
+- {target: regions.com, why: "Regions"}
+- {target: mtb.com, why: "M&T Bank"}
+- {target: bmo.com, why: "BMO"}
+- {target: goldmansachs.com, why: "Goldman Sachs"}
+- {target: morganstanley.com, why: "Morgan Stanley"}
+- {target: santanderbank.com, why: "Santander US"}
+- {target: firstcitizens.com, why: "First Citizens"}
+- {target: synchronybank.com, why: "Synchrony Bank"}
+- {target: penfed.org, why: "PenFed"}
+- {target: becu.org, why: "BECU"}
+- {target: schoolsfirstfcu.org, why: "SchoolsFirst FCU"}
+- {target: alliantcreditunion.org, why: "Alliant"}
+- {target: varomoney.com, why: "Varo"}
+- {target: current.com, why: "Current"}
+- {target: axos.com, why: "Axos"}
+- {target: hsbc.co.uk, why: "HSBC UK"}
+- {target: santander.co.uk, why: "Santander UK"}
+- {target: nationwide.co.uk, why: "Nationwide"}
+- {target: starlingbank.com, why: "Starling"}
+- {target: n26.com, why: "N26"}
+- {target: bunq.com, why: "bunq"}
+- {target: societegenerale.com, why: "Société Générale"}
+- {target: credit-agricole.com, why: "Crédit Agricole"}
+- {target: commerzbank.de, why: "Commerzbank"}
+- {target: sparkasse.de, why: "Sparkasse"}
+- {target: unicredit.it, why: "UniCredit"}
+- {target: intesasanpaolo.com, why: "Intesa Sanpaolo"}
+- {target: bbva.com, why: "BBVA"}
+- {target: caixabank.com, why: "CaixaBank"}
+- {target: scotiabank.com, why: "Scotiabank"}
+- {target: cibc.com, why: "CIBC"}
+- {target: westpac.com.au, why: "Westpac"}
+- {target: anz.com, why: "ANZ"}
+- {target: nab.com.au, why: "NAB"}
+- {target: www.mufg.jp, why: "MUFG"}
+- {target: www.smbc.co.jp, why: "SMBC"}
+- {target: mizuhogroup.com, why: "Mizuho"}
+- {target: ocbc.com, why: "OCBC"}
+- {target: uob.com.sg, why: "UOB"}
+- {target: axisbank.com, why: "Axis Bank"}
+- {target: kotak.com, why: "Kotak"}
+- {target: bradesco.com.br, why: "Bradesco"}
+- {target: bancolombia.com, why: "Bancolombia"}
+- {target: banorte.com, why: "Banorte"}
+- {target: standardbank.co.za, why: "Standard Bank"}

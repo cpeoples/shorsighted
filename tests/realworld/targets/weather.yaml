@@ -7,3 +7,49 @@
 - {target: openstreetmap.org, why: "maps"}
 - {target: mapbox.com, why: "maps API"}
 - {target: here.com, why: "maps"}
+- {target: nhc.noaa.gov, why: "National Hurricane Center"}
+- {target: spc.noaa.gov, why: "Storm Prediction Center"}
+- {target: weatherbug.com, why: "WeatherBug"}
+- {target: ventusky.com, why: "Ventusky"}
+- {target: zoom.earth, why: "Zoom Earth"}
+- {target: earth.nullschool.net, why: "earth"}
+- {target: openweathermap.org, why: "OpenWeather"}
+- {target: tomorrow.io, why: "Tomorrow.io"}
+- {target: weatherapi.com, why: "WeatherAPI"}
+- {target: open-meteo.com, why: "Open-Meteo"}
+- {target: api.open-meteo.com, why: "Open-Meteo API"}
+- {target: visualcrossing.com, why: "Visual Crossing"}
+- {target: meteomatics.com, why: "Meteomatics"}
+- {target: pirateweather.net, why: "Pirate Weather"}
+- {target: weatherkit.apple.com, why: "WeatherKit"}
+- {target: carrotweather.com, why: "CARROT Weather"}
+- {target: myradar.com, why: "MyRadar"}
+- {target: radarscope.app, why: "RadarScope"}
+- {target: metoffice.gov.uk, why: "Met Office"}
+- {target: ecmwf.int, why: "ECMWF"}
+- {target: dwd.de, why: "DWD"}
+- {target: meteofrance.com, why: "Météo-France"}
+- {target: weather.gc.ca, why: "Environment Canada"}
+- {target: www.jma.go.jp, why: "JMA"}
+- {target: wmo.int, why: "WMO"}
+- {target: www.airnow.gov, why: "AirNow"}
+- {target: purpleair.com, why: "PurpleAir"}
+- {target: iqair.com, why: "IQAir"}
+- {target: www.usgs.gov, why: "USGS"}
+- {target: earthquake.usgs.gov, why: "USGS Earthquakes"}
+- {target: tsunami.gov, why: "Tsunami.gov"}
+- {target: swpc.noaa.gov, why: "Space Weather Prediction Center"}
+- {target: lightningmaps.org, why: "LightningMaps"}
+- {target: ambientweather.net, why: "Ambient Weather"}
+- {target: tempest.earth, why: "Tempest"}
+- {target: weatherflow.com, why: "WeatherFlow"}
+- {target: surfline.com, why: "Surfline"}
+- {target: magicseaweed.com, why: "Magicseaweed"}
+- {target: onthesnow.com, why: "OnTheSnow"}
+- {target: opensnow.com, why: "OpenSnow"}
+- {target: pollen.com, why: "Pollen.com"}
+- {target: ready.gov, why: "Ready.gov"}
+- {target: fema.gov, why: "FEMA"}
+- {target: inciweb.wildfire.gov, why: "InciWeb"}
+- {target: fire.ca.gov, why: "CAL FIRE"}
+- {target: poweroutage.us, why: "PowerOutage.us"}

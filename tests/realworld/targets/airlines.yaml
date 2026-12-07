@@ -1,0 +1,37 @@
+- {target: www.delta.com, why: "airline (apex delta.com refuses 443)"}
+- {target: united.com, why: "airline"}
+- {target: aa.com, why: "airline"}
+- {target: southwest.com, why: "airline"}
+- {target: jetblue.com, why: "airline"}
+- {target: alaskaair.com, why: "airline"}
+- {target: aircanada.com, why: "airline"}
+- {target: britishairways.com, why: "airline"}
+- {target: lufthansa.com, why: "airline"}
+- {target: airfrance.com, why: "airline"}
+- {target: emirates.com, why: "airline"}
+- {target: qatarairways.com, why: "airline"}
+- {target: singaporeair.com, why: "airline"}
+- {target: ana.co.jp, why: "airline"}
+- {target: qantas.com, why: "airline"}
+- {target: ryanair.com, why: "airline"}
+- {target: easyjet.com, why: "airline"}
+- {target: turkishairlines.com, why: "airline"}
+- {target: klm.com, why: "airline"}
+- {target: cathaypacific.com, why: "airline"}
+- {target: latamairlines.com, why: "airline"}
+- {target: flyfrontier.com, why: "Frontier Airlines"}
+- {target: allegiantair.com, why: "Allegiant"}
+- {target: hawaiianairlines.com, why: "Hawaiian"}
+- {target: suncountry.com, why: "Sun Country"}
+- {target: westjet.com, why: "WestJet"}
+- {target: virginatlantic.com, why: "Virgin Atlantic"}
+- {target: iberia.com, why: "Iberia"}
+- {target: wizzair.com, why: "Wizz Air"}
+- {target: swiss.com, why: "SWISS"}
+- {target: etihad.com, why: "Etihad"}
+- {target: jal.co.jp, why: "JAL"}
+- {target: koreanair.com, why: "Korean Air"}
+- {target: airindia.com, why: "Air India"}
+- {target: goindigo.in, why: "IndiGo"}
+- {target: avianca.com, why: "Avianca"}
+- {target: aeromexico.com, why: "Aeroméxico"}

@@ -1,0 +1,60 @@
+- {target: harvard.edu, why: "university"}
+- {target: mit.edu, why: "university"}
+- {target: stanford.edu, why: "university"}
+- {target: berkeley.edu, why: "university"}
+- {target: caltech.edu, why: "university"}
+- {target: princeton.edu, why: "university"}
+- {target: yale.edu, why: "university"}
+- {target: columbia.edu, why: "university"}
+- {target: uchicago.edu, why: "university"}
+- {target: cmu.edu, why: "university"}
+- {target: umich.edu, why: "university"}
+- {target: utexas.edu, why: "university"}
+- {target: gatech.edu, why: "university"}
+- {target: illinois.edu, why: "university"}
+- {target: washington.edu, why: "university"}
+- {target: ucla.edu, why: "university"}
+- {target: nyu.edu, why: "university"}
+- {target: asu.edu, why: "university"}
+- {target: psu.edu, why: "university"}
+- {target: osu.edu, why: "university"}
+- {target: ox.ac.uk, why: "UK university"}
+- {target: cam.ac.uk, why: "UK university"}
+- {target: imperial.ac.uk, why: "UK university"}
+- {target: ethz.ch, why: "Swiss university"}
+- {target: epfl.ch, why: "Swiss university"}
+- {target: tum.de, why: "German university"}
+- {target: utoronto.ca, why: "Canadian university"}
+- {target: unimelb.edu.au, why: "Australian university"}
+- {target: www.u-tokyo.ac.jp, why: "Japanese university (apex has no A record)"}
+- {target: www.tsinghua.edu.cn, why: "Chinese university (apex has no A record)"}
+- {target: nus.edu.sg, why: "Singapore university"}
+- {target: iitb.ac.in, why: "Indian university"}
+- {target: incommon.org, why: "academic federation (SAML)"}
+- {target: eduroam.org, why: "academic Wi-Fi roaming"}
+- {target: internet2.edu, why: "research network"}
+- {target: upenn.edu, why: "Penn"}
+- {target: cornell.edu, why: "Cornell"}
+- {target: brown.edu, why: "Brown"}
+- {target: dartmouth.edu, why: "Dartmouth"}
+- {target: northwestern.edu, why: "Northwestern"}
+- {target: duke.edu, why: "Duke"}
+- {target: jhu.edu, why: "Johns Hopkins"}
+- {target: tamu.edu, why: "Texas A&M"}
+- {target: ufl.edu, why: "Florida"}
+- {target: uw.edu, why: "UW"}
+- {target: wisc.edu, why: "Wisconsin"}
+- {target: purdue.edu, why: "Purdue"}
+- {target: usc.edu, why: "USC"}
+- {target: bu.edu, why: "BU"}
+- {target: unc.edu, why: "UNC"}
+- {target: vt.edu, why: "Virginia Tech"}
+- {target: clemson.edu, why: "Clemson"}
+- {target: sc.edu, why: "South Carolina"}
+- {target: uga.edu, why: "Georgia"}
+- {target: alabama.edu, why: "Alabama"}
+- {target: lsu.edu, why: "LSU"}
+- {target: ucl.ac.uk, why: "UCL"}
+- {target: mcgill.ca, why: "McGill"}
+- {target: ubc.ca, why: "UBC"}
+- {target: sydney.edu.au, why: "Sydney"}

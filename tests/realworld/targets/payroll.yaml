@@ -40,3 +40,28 @@
 - {target: api.oysterhr.com, why: "Oyster API"}
 - {target: app.namely.com, why: "Namely app"}
 - {target: api.zenefits.com, why: "Zenefits API"}
+- {target: ceridian.com, why: "Dayforce"}
+- {target: dayforce.com, why: "Dayforce"}
+- {target: insperity.com, why: "Insperity"}
+- {target: oysterhr.com, why: "Oyster"}
+- {target: papayaglobal.com, why: "Papaya Global"}
+- {target: velocityglobal.com, why: "Velocity Global"}
+- {target: zenefits.com, why: "Zenefits"}
+- {target: hibob.com, why: "HiBob"}
+- {target: personio.com, why: "Personio"}
+- {target: sage.com, why: "Sage"}
+- {target: wave.com, why: "Wave"}
+- {target: patriotsoftware.com, why: "Patriot"}
+- {target: onpay.com, why: "OnPay"}
+- {target: surepayroll.com, why: "SurePayroll"}
+- {target: deputy.com, why: "Deputy"}
+- {target: 7shifts.com, why: "7shifts"}
+- {target: kronos.com, why: "Kronos"}
+- {target: myworkday.com, why: "Workday"}
+- {target: benefitfocus.com, why: "Benefitfocus"}
+- {target: businessolver.com, why: "Businessolver"}
+- {target: alight.com, why: "Alight"}
+- {target: guideline.com, why: "Guideline"}
+- {target: humaninterest.com, why: "Human Interest"}
+- {target: lattice.com, why: "Lattice"}
+- {target: cultureamp.com, why: "Culture Amp"}

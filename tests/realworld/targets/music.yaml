@@ -14,3 +14,32 @@
 - {target: shazam.com, why: "recognition"}
 - {target: audible.com, why: "audiobooks"}
 - {target: pocketcasts.com, why: "podcasts"}
+- {target: qobuz.com, why: "Qobuz"}
+- {target: audiomack.com, why: "Audiomack"}
+- {target: genius.com, why: "Genius"}
+- {target: musixmatch.com, why: "Musixmatch"}
+- {target: tunein.com, why: "TuneIn"}
+- {target: overcast.fm, why: "Overcast"}
+- {target: podcasts.apple.com, why: "Apple Podcasts"}
+- {target: distrokid.com, why: "DistroKid"}
+- {target: tunecore.com, why: "TuneCore"}
+- {target: cdbaby.com, why: "CD Baby"}
+- {target: splice.com, why: "Splice"}
+- {target: ultimate-guitar.com, why: "Ultimate Guitar"}
+- {target: songkick.com, why: "Songkick"}
+- {target: bandsintown.com, why: "Bandsintown"}
+- {target: boomplay.com, why: "Boomplay"}
+- {target: jiosaavn.com, why: "JioSaavn"}
+- {target: gaana.com, why: "Gaana"}
+- {target: anghami.com, why: "Anghami"}
+- {target: melon.com, why: "Melon"}
+- {target: music.163.com, why: "NetEase Cloud Music"}
+- {target: y.qq.com, why: "QQ Music"}
+- {target: sweetwater.com, why: "Sweetwater"}
+- {target: guitarcenter.com, why: "Guitar Center"}
+- {target: ascap.com, why: "ASCAP"}
+- {target: bmi.com, why: "BMI"}
+- {target: riaa.com, why: "RIAA"}
+- {target: billboard.com, why: "Billboard"}
+- {target: pitchfork.com, why: "Pitchfork"}
+- {target: rollingstone.com, why: "Rolling Stone"}

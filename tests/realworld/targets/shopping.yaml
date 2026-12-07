@@ -90,3 +90,64 @@
 - {target: shop.app, why: "Shopify checkout"}
 - {target: bigcommerce.com, why: "store platform"}
 - {target: woocommerce.com, why: "store platform"}
+- {target: menards.com, why: "Menards"}
+- {target: acehardware.com, why: "Ace Hardware"}
+- {target: harborfreight.com, why: "Harbor Freight"}
+- {target: tractorsupply.com, why: "Tractor Supply"}
+- {target: bloomingdales.com, why: "Bloomingdale's"}
+- {target: marshalls.com, why: "Marshalls"}
+- {target: rossstores.com, why: "Ross"}
+- {target: burlington.com, why: "Burlington"}
+- {target: bananarepublic.gap.com, why: "Banana Republic"}
+- {target: underarmour.com, why: "Under Armour"}
+- {target: footlocker.com, why: "Foot Locker"}
+- {target: newbalance.com, why: "New Balance"}
+- {target: patagonia.com, why: "Patagonia"}
+- {target: thenorthface.com, why: "The North Face"}
+- {target: llbean.com, why: "L.L.Bean"}
+- {target: basspro.com, why: "Bass Pro Shops"}
+- {target: cabelas.com, why: "Cabela's"}
+- {target: americaneagle.com, why: "American Eagle"}
+- {target: hollisterco.com, why: "Hollister"}
+- {target: levi.com, why: "Levi's"}
+- {target: ralphlauren.com, why: "Ralph Lauren"}
+- {target: coach.com, why: "Coach"}
+- {target: michaelkors.com, why: "Michael Kors"}
+- {target: tiffany.com, why: "Tiffany & Co."}
+- {target: kay.com, why: "Kay"}
+- {target: zales.com, why: "Zales"}
+- {target: staples.com, why: "Staples"}
+- {target: officedepot.com, why: "Office Depot"}
+- {target: michaels.com, why: "Michaels"}
+- {target: joann.com, why: "JOANN"}
+- {target: hobbylobby.com, why: "Hobby Lobby"}
+- {target: familydollar.com, why: "Family Dollar"}
+- {target: biglots.com, why: "Big Lots"}
+- {target: westelm.com, why: "West Elm"}
+- {target: rh.com, why: "RH"}
+- {target: ashleyfurniture.com, why: "Ashley"}
+- {target: mattressfirm.com, why: "Mattress Firm"}
+- {target: casper.com, why: "Casper"}
+- {target: dsw.com, why: "DSW"}
+- {target: thredup.com, why: "thredUP"}
+- {target: therealreal.com, why: "The RealReal"}
+- {target: honey.com, why: "Honey"}
+- {target: argos.co.uk, why: "Argos"}
+- {target: johnlewis.com, why: "John Lewis"}
+- {target: marksandspencer.com, why: "Marks & Spencer"}
+- {target: currys.co.uk, why: "Currys"}
+- {target: boohoo.com, why: "boohoo"}
+- {target: next.co.uk, why: "Next"}
+- {target: primark.com, why: "Primark"}
+- {target: mediamarkt.de, why: "MediaMarkt"}
+- {target: cdiscount.com, why: "Cdiscount"}
+- {target: fnac.com, why: "Fnac"}
+- {target: bol.com, why: "bol.com"}
+- {target: myntra.com, why: "Myntra"}
+- {target: meesho.com, why: "Meesho"}
+- {target: noon.com, why: "noon"}
+- {target: takealot.com, why: "Takealot"}
+- {target: canadiantire.ca, why: "Canadian Tire"}
+- {target: bestbuy.ca, why: "Best Buy Canada"}
+- {target: jbhifi.com.au, why: "JB Hi-Fi"}
+- {target: kmart.com.au, why: "Kmart Australia"}

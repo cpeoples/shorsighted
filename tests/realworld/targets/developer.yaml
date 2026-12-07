@@ -21,3 +21,62 @@
 - {target: terraform.io, why: "IaC"}
 - {target: kubernetes.io, why: "Kubernetes"}
 - {target: docker.com, why: "Docker"}
+- {target: npmjs.com, why: "npm"}
+- {target: pkg.go.dev, why: "Go Packages"}
+- {target: central.sonatype.com, why: "Sonatype Central"}
+- {target: nuget.org, why: "NuGet"}
+- {target: pub.dev, why: "pub.dev"}
+- {target: cocoapods.org, why: "CocoaPods"}
+- {target: hex.pm, why: "Hex"}
+- {target: cran.r-project.org, why: "CRAN"}
+- {target: conda.anaconda.org, why: "Anaconda"}
+- {target: jsdelivr.com, why: "jsDelivr"}
+- {target: jfrog.com, why: "JFrog"}
+- {target: buildkite.com, why: "Buildkite"}
+- {target: jenkins.io, why: "Jenkins"}
+- {target: swagger.io, why: "Swagger"}
+- {target: readthedocs.org, why: "Read the Docs"}
+- {target: docs.python.org, why: "Python Docs"}
+- {target: developer.mozilla.org, why: "MDN"}
+- {target: datatracker.ietf.org, why: "IETF Datatracker"}
+- {target: rfc-editor.org, why: "RFC Editor"}
+- {target: java.com, why: "Java"}
+- {target: kotlinlang.org, why: "Kotlin"}
+- {target: swift.org, why: "Swift"}
+- {target: developer.apple.com, why: "Apple Developer"}
+- {target: developer.android.com, why: "Android Developers"}
+- {target: learn.microsoft.com, why: "Microsoft Learn"}
+- {target: code.visualstudio.com, why: "VS Code"}
+- {target: cncf.io, why: "CNCF"}
+- {target: openssl.org, why: "OpenSSL"}
+- {target: openssh.com, why: "OpenSSH"}
+- {target: gnu.org, why: "GNU"}
+- {target: fedoraproject.org, why: "Fedora"}
+- {target: archlinux.org, why: "Arch Linux"}
+- {target: alpinelinux.org, why: "Alpine"}
+- {target: freebsd.org, why: "FreeBSD"}
+- {target: homebrew.sh, why: "Homebrew"}
+- {target: brew.sh, why: "Homebrew"}
+- {target: chocolatey.org, why: "Chocolatey"}
+- {target: flathub.org, why: "Flathub"}
+- {target: stackexchange.com, why: "Stack Exchange"}
+- {target: leetcode.com, why: "LeetCode"}
+- {target: hackerrank.com, why: "HackerRank"}
+- {target: codepen.io, why: "CodePen"}
+- {target: codesandbox.io, why: "CodeSandbox"}
+- {target: stackblitz.com, why: "StackBlitz"}
+- {target: glitch.com, why: "Glitch"}
+- {target: gitpod.io, why: "Gitpod"}
+- {target: github.dev, why: "github.dev"}
+- {target: sourcegraph.com, why: "Sourcegraph"}
+- {target: linear.app, why: "Linear"}
+- {target: launchdarkly.com, why: "LaunchDarkly"}
+- {target: mailgun.com, why: "Mailgun"}
+- {target: postmarkapp.com, why: "Postmark"}
+- {target: algolia.com, why: "Algolia"}
+- {target: contentful.com, why: "Contentful"}
+- {target: sanity.io, why: "Sanity"}
+- {target: strapi.io, why: "Strapi"}
+- {target: wordpress.org, why: "WordPress.org"}
+- {target: drupal.org, why: "Drupal"}
+- {target: joomla.org, why: "Joomla"}

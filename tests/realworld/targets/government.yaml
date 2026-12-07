@@ -5,7 +5,6 @@
 - {target: travel.state.gov, why: "passports and visas"}
 - {target: uscis.gov, why: "immigration"}
 - {target: dhs.gov, why: "Homeland Security"}
-- {target: cisa.gov, why: "CISA, publishes PQC guidance"}
 - {target: fbi.gov, why: "law enforcement"}
 - {target: justice.gov, why: "DOJ"}
 - {target: treasury.gov, why: "Treasury"}
@@ -21,7 +20,6 @@
 - {target: login.gov, why: "US government identity"}
 - {target: ssa.gov, why: "one IP serves leaf-only chain (verify 21 in OpenSSL too)"}
 # defense
-- {target: defense.gov, why: "DoD"}
 - {target: www.army.mil, why: "military (.mil, DoD PKI); apex has no A record"}
 - {target: www.navy.mil, why: "military; apex has no A record"}
 - {target: www.af.mil, why: "military; apex has no A record"}
@@ -46,12 +44,9 @@
 - {target: chicago.gov, why: "Chicago"}
 # international
 - {target: service.gov.uk, why: "UK services"}
-- {target: ncsc.gov.uk, why: "UK NCSC, PQC migration timeline"}
-- {target: bsi.bund.de, why: "German BSI"}
 - {target: ssi.gouv.fr, why: "French ANSSI"}
 - {target: service-public.fr, why: "France"}
 - {target: australia.gov.au, why: "Australia"}
-- {target: cyber.gov.au, why: "Australian ASD"}
 - {target: digital.go.jp, why: "Japan Digital Agency"}
 - {target: india.gov.in, why: "India"}
 - {target: uidai.gov.in, why: "Aadhaar"}
@@ -60,3 +55,37 @@
 - {target: gov.br, why: "Brazil"}
 - {target: un.org, why: "United Nations"}
 - {target: srs.gov, why: "Savannah River Site, DOE nuclear"}
+- {target: ftc.gov, why: "FTC"}
+- {target: fcc.gov, why: "FCC"}
+- {target: consumerfinance.gov, why: "CFPB"}
+- {target: fdic.gov, why: "FDIC"}
+- {target: bls.gov, why: "BLS"}
+- {target: epa.gov, why: "EPA"}
+- {target: dol.gov, why: "DOL"}
+- {target: ed.gov, why: "Department of Education"}
+- {target: hhs.gov, why: "HHS"}
+- {target: hud.gov, why: "HUD"}
+- {target: transportation.gov, why: "DOT"}
+- {target: faa.gov, why: "FAA"}
+- {target: congress.gov, why: "Congress"}
+- {target: senate.gov, why: "Senate"}
+- {target: house.gov, why: "House"}
+- {target: archives.gov, why: "National Archives"}
+- {target: loc.gov, why: "Library of Congress"}
+- {target: data.gov, why: "Data.gov"}
+- {target: regulations.gov, why: "Regulations.gov"}
+- {target: sam.gov, why: "SAM.gov"}
+- {target: benefits.gov, why: "Benefits.gov"}
+- {target: vote.gov, why: "Vote.gov"}
+- {target: myflorida.com, why: "MyFlorida"}
+- {target: pa.gov, why: "Pennsylvania"}
+- {target: ohio.gov, why: "Ohio"}
+- {target: georgia.gov, why: "Georgia"}
+- {target: nc.gov, why: "North Carolina"}
+- {target: sc.gov, why: "South Carolina"}
+- {target: michigan.gov, why: "Michigan"}
+- {target: my.gov.au, why: "myGov"}
+- {target: imf.org, why: "IMF"}
+- {target: worldbank.org, why: "World Bank"}
+- {target: bundesregierung.de, why: "Germany"}
+- {target: www.govt.nz, why: "New Zealand"}

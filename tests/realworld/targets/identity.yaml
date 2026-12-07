@@ -11,8 +11,6 @@
 - {target: login.okta.com, why: "Okta sign-in"}
 - {target: sso.godaddy.com, why: "GoDaddy sign-in"}
 - {target: account.proton.me, why: "Proton sign-in"}
-- {target: my.1password.com, why: "1Password web"}
-- {target: vault.bitwarden.com, why: "Bitwarden web vault"}
 - {target: api.duosecurity.com, why: "Duo API"}
 - {target: secure.login.gov, why: "login.gov app"}
 - {target: clerk.com, why: "auth API"}

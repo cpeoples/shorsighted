@@ -28,3 +28,52 @@
 - {target: api-web.nhle.com, why: "NHL stats API"}
 - {target: cdn.nba.com, why: "NBA stats feed"}
 - {target: v3.football.api-sports.io, why: "football data API"}
+- {target: theathletic.com, why: "The Athletic"}
+- {target: si.com, why: "Sports Illustrated"}
+- {target: nbcsports.com, why: "NBC Sports"}
+- {target: tnt.com, why: "TNT Sports"}
+- {target: mlb.tv, why: "MLB.TV"}
+- {target: wta.com, why: "WTA"}
+- {target: atptour.com, why: "ATP Tour"}
+- {target: usopen.org, why: "US Open"}
+- {target: wimbledon.com, why: "Wimbledon"}
+- {target: masters.com, why: "The Masters"}
+- {target: lpga.com, why: "LPGA"}
+- {target: indycar.com, why: "IndyCar"}
+- {target: motogp.com, why: "MotoGP"}
+- {target: laliga.com, why: "LaLiga"}
+- {target: bundesliga.com, why: "Bundesliga"}
+- {target: seriea.com, why: "Serie A"}
+- {target: ligue1.com, why: "Ligue 1"}
+- {target: concacaf.com, why: "Concacaf"}
+- {target: cricbuzz.com, why: "Cricbuzz"}
+- {target: espncricinfo.com, why: "ESPNcricinfo"}
+- {target: icc-cricket.com, why: "ICC"}
+- {target: iplt20.com, why: "IPL"}
+- {target: worldrugby.org, why: "World Rugby"}
+- {target: nwslsoccer.com, why: "NWSL"}
+- {target: xfl.com, why: "UFL"}
+- {target: milb.com, why: "Minor League Baseball"}
+- {target: pll.com, why: "Premier Lacrosse League"}
+- {target: ironman.com, why: "IRONMAN"}
+- {target: sofascore.com, why: "Sofascore"}
+- {target: flashscore.com, why: "Flashscore"}
+- {target: fotmob.com, why: "FotMob"}
+- {target: transfermarkt.com, why: "Transfermarkt"}
+- {target: sports-reference.com, why: "Sports Reference"}
+- {target: baseball-reference.com, why: "Baseball Reference"}
+- {target: basketball-reference.com, why: "Basketball Reference"}
+- {target: pro-football-reference.com, why: "Pro Football Reference"}
+- {target: fantasy.espn.com, why: "ESPN Fantasy"}
+- {target: football.fantasysports.yahoo.com, why: "Yahoo Fantasy"}
+- {target: fantasypros.com, why: "FantasyPros"}
+- {target: 247sports.com, why: "247Sports"}
+- {target: on3.com, why: "On3"}
+- {target: maxpreps.com, why: "MaxPreps"}
+- {target: hudl.com, why: "Hudl"}
+- {target: gamechanger.io, why: "GameChanger"}
+- {target: sportsengine.com, why: "SportsEngine"}
+- {target: leagueapps.com, why: "LeagueApps"}
+- {target: lids.com, why: "Lids"}
+- {target: mlbshop.com, why: "MLB Shop"}
+- {target: nbastore.com, why: "NBA Store"}

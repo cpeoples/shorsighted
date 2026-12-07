@@ -70,3 +70,29 @@
 - {target: speedtest.net, why: "Ookla"}
 - {target: fast.com, why: "Netflix speed test"}
 - {target: downdetector.com, why: "outages"}
+- {target: windstream.com, why: "Windstream"}
+- {target: wowway.com, why: "WOW!"}
+- {target: sparklight.com, why: "Sparklight"}
+- {target: googlefiber.com, why: "Google Fiber"}
+- {target: fi.google.com, why: "Google Fi"}
+- {target: metrobyt-mobile.com, why: "Metro by T-Mobile"}
+- {target: consumercellular.com, why: "Consumer Cellular"}
+- {target: tracfone.com, why: "Tracfone"}
+- {target: straighttalk.com, why: "Straight Talk"}
+- {target: ting.com, why: "Ting"}
+- {target: usmobile.com, why: "US Mobile"}
+- {target: vodafone.co.uk, why: "Vodafone UK"}
+- {target: bouyguestelecom.fr, why: "Bouygues Telecom"}
+- {target: telekom.de, why: "Telekom"}
+- {target: vodafone.de, why: "Vodafone DE"}
+- {target: telefonica.es, why: "Telefónica"}
+- {target: movistar.es, why: "Movistar"}
+- {target: tim.it, why: "TIM"}
+- {target: kpn.com, why: "KPN"}
+- {target: telenor.no, why: "Telenor"}
+- {target: spark.co.nz, why: "Spark"}
+- {target: au.com, why: "au"}
+- {target: www.nttdocomo.co.jp, why: "docomo"}
+- {target: globe.com.ph, why: "Globe"}
+- {target: safaricom.co.ke, why: "Safaricom"}
+- {target: stc.com.sa, why: "stc"}

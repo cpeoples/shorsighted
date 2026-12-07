@@ -1,0 +1,16 @@
+- {target: chargepoint.com, why: "EV charging"}
+- {target: electrifyamerica.com, why: "EV charging"}
+- {target: chevron.com, why: "oil and gas"}
+- {target: bp.com, why: "oil and gas"}
+- {target: evgo.com, why: "EVgo"}
+- {target: shell.us, why: "Shell"}
+- {target: exxon.com, why: "Exxon"}
+- {target: wawa.com, why: "Wawa"}
+- {target: sheetz.com, why: "Sheetz"}
+- {target: circlek.com, why: "Circle K"}
+- {target: 7-eleven.com, why: "7-Eleven"}
+- {target: speedway.com, why: "Speedway"}
+- {target: buc-ees.com, why: "Buc-ee's"}
+- {target: loves.com, why: "Love's"}
+- {target: pilotflyingj.com, why: "Pilot Flying J"}
+- {target: gasbuddy.com, why: "GasBuddy"}

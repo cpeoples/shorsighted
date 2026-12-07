@@ -1,0 +1,18 @@
+- {target: virustotal.com, why: "malware scanning (Google)"}
+- {target: haveibeenpwned.com, why: "breach data"}
+- {target: recordedfuture.com, why: "threat intelligence"}
+- {target: shodan.io, why: "internet scanning"}
+- {target: censys.io, why: "internet scanning"}
+- {target: urlscan.io, why: "URL scanning"}
+- {target: abuse.ch, why: "threat feeds"}
+- {target: spamhaus.org, why: "blocklists"}
+- {target: api.abuseipdb.com, why: "AbuseIPDB API"}
+- {target: otx.alienvault.com, why: "AlienVault OTX"}
+- {target: api.greynoise.io, why: "GreyNoise API"}
+- {target: api.pwnedpasswords.com, why: "Pwned Passwords API"}
+- {target: api.securitytrails.com, why: "SecurityTrails API"}
+- {target: search.censys.io, why: "Censys API"}
+- {target: www.virustotal.com, why: "VirusTotal API"}
+- {target: crt.sh, why: "certificate transparency search"}
+- {target: censys.com, why: "Censys"}
+- {target: greynoise.io, why: "GreyNoise"}

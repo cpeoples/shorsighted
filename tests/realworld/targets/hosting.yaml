@@ -13,3 +13,22 @@
 - {target: wpengine.com, why: "WordPress hosting"}
 - {target: bunny.net, why: "CDN"}
 - {target: gcore.com, why: "CDN"}
+- {target: siteground.com, why: "SiteGround"}
+- {target: a2hosting.com, why: "A2 Hosting"}
+- {target: inmotionhosting.com, why: "InMotion"}
+- {target: kinsta.com, why: "Kinsta"}
+- {target: pantheon.io, why: "Pantheon"}
+- {target: dynadot.com, why: "Dynadot"}
+- {target: gandi.net, why: "Gandi"}
+- {target: hover.com, why: "Hover"}
+- {target: name.com, why: "Name.com"}
+- {target: networksolutions.com, why: "Network Solutions"}
+- {target: domains.squarespace.com, why: "Squarespace Domains"}
+- {target: lacnic.net, why: "LACNIC"}
+- {target: github.io, why: "GitHub Pages"}
+- {target: pages.dev, why: "Cloudflare Pages"}
+- {target: workers.dev, why: "Cloudflare Workers"}
+- {target: appspot.com, why: "App Engine"}
+- {target: web.app, why: "Firebase Hosting"}
+- {target: vercel.app, why: "Vercel Apps"}
+- {target: netlify.app, why: "Netlify Apps"}

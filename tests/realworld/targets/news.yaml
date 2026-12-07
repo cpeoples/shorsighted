@@ -12,3 +12,57 @@
 - {target: lemonde.fr, why: "France"}
 - {target: spiegel.de, why: "Germany"}
 - {target: weather.com, why: "weather"}
+- {target: usatoday.com, why: "USA Today"}
+- {target: latimes.com, why: "Los Angeles Times"}
+- {target: foxnews.com, why: "Fox News"}
+- {target: nbcnews.com, why: "NBC News"}
+- {target: abcnews.go.com, why: "ABC News"}
+- {target: cbsnews.com, why: "CBS News"}
+- {target: msnbc.com, why: "MSNBC"}
+- {target: pbs.org, why: "PBS"}
+- {target: ft.com, why: "Financial Times"}
+- {target: economist.com, why: "The Economist"}
+- {target: bbc.com, why: "BBC"}
+- {target: independent.co.uk, why: "The Independent"}
+- {target: telegraph.co.uk, why: "The Telegraph"}
+- {target: dailymail.co.uk, why: "Daily Mail"}
+- {target: thetimes.com, why: "The Times"}
+- {target: politico.com, why: "Politico"}
+- {target: axios.com, why: "Axios"}
+- {target: thehill.com, why: "The Hill"}
+- {target: newsweek.com, why: "Newsweek"}
+- {target: time.com, why: "TIME"}
+- {target: theatlantic.com, why: "The Atlantic"}
+- {target: newyorker.com, why: "The New Yorker"}
+- {target: vox.com, why: "Vox"}
+- {target: businessinsider.com, why: "Business Insider"}
+- {target: cnbc.com, why: "CNBC"}
+- {target: forbes.com, why: "Forbes"}
+- {target: fortune.com, why: "Fortune"}
+- {target: techcrunch.com, why: "TechCrunch"}
+- {target: theverge.com, why: "The Verge"}
+- {target: wired.com, why: "WIRED"}
+- {target: arstechnica.com, why: "Ars Technica"}
+- {target: engadget.com, why: "Engadget"}
+- {target: zdnet.com, why: "ZDNET"}
+- {target: news.ycombinator.com, why: "Hacker News"}
+- {target: bleepingcomputer.com, why: "BleepingComputer"}
+- {target: theregister.com, why: "The Register"}
+- {target: krebsonsecurity.com, why: "Krebs on Security"}
+- {target: news.yahoo.com, why: "Yahoo News"}
+- {target: apple.news, why: "Apple News"}
+- {target: flipboard.com, why: "Flipboard"}
+- {target: elpais.com, why: "El País"}
+- {target: corriere.it, why: "Corriere della Sera"}
+- {target: asahi.com, why: "Asahi Shimbun"}
+- {target: www.nhk.or.jp, why: "NHK"}
+- {target: scmp.com, why: "South China Morning Post"}
+- {target: timesofindia.indiatimes.com, why: "Times of India"}
+- {target: thehindu.com, why: "The Hindu"}
+- {target: abc.net.au, why: "ABC Australia"}
+- {target: smh.com.au, why: "Sydney Morning Herald"}
+- {target: cbc.ca, why: "CBC"}
+- {target: globalnews.ca, why: "Global News"}
+- {target: dw.com, why: "DW"}
+- {target: france24.com, why: "France 24"}
+- {target: euronews.com, why: "Euronews"}

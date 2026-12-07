@@ -1,0 +1,18 @@
+- {target: uber.com, why: "rideshare"}
+- {target: lyft.com, why: "rideshare"}
+- {target: bolt.eu, why: "EU rideshare"}
+- {target: grab.com, why: "SE Asia rideshare"}
+- {target: blablacar.com, why: "carpool"}
+- {target: lime.bike, why: "scooters"}
+- {target: turo.com, why: "car sharing"}
+- {target: ezpassnj.com, why: "E-ZPass NJ"}
+- {target: e-zpassny.com, why: "E-ZPass NY"}
+- {target: sunpass.com, why: "SunPass"}
+- {target: thetollroads.com, why: "The Toll Roads"}
+- {target: parkmobile.io, why: "ParkMobile"}
+- {target: spothero.com, why: "SpotHero"}
+- {target: waymo.com, why: "Waymo"}
+- {target: bird.co, why: "Bird"}
+- {target: citibikenyc.com, why: "Citi Bike"}
+- {target: zipcar.com, why: "Zipcar"}
+- {target: gojek.com, why: "Gojek"}

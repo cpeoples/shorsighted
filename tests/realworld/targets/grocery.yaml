@@ -56,3 +56,13 @@
 - {target: walmart.ca, why: "Canada"}
 - {target: savealot.com, why: "grocery chain"}
 - {target: winn-dixie.com, why: "grocery chain"}
+- {target: acmemarkets.com, why: "ACME"}
+- {target: hannaford.com, why: "Hannaford"}
+- {target: ingles-markets.com, why: "Ingles"}
+- {target: gianteagle.com, why: "Giant Eagle"}
+- {target: schnucks.com, why: "Schnucks"}
+- {target: raleys.com, why: "Raley's"}
+- {target: imperfectfoods.com, why: "Imperfect Foods"}
+- {target: carrefour.com, why: "Carrefour"}
+- {target: bigbasket.com, why: "BigBasket"}
+- {target: blinkit.com, why: "Blinkit"}

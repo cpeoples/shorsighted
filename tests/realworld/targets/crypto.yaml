@@ -38,3 +38,31 @@
 - {target: eth-mainnet.g.alchemy.com, why: "Alchemy Ethereum node"}
 - {target: api.mainnet-beta.solana.com, why: "Solana RPC"}
 - {target: api.coingecko.com, why: "CoinGecko API"}
+- {target: bitget.com, why: "Bitget"}
+- {target: gate.io, why: "Gate.io"}
+- {target: htx.com, why: "HTX"}
+- {target: mexc.com, why: "MEXC"}
+- {target: bithumb.com, why: "Bithumb"}
+- {target: uphold.com, why: "Uphold"}
+- {target: strike.me, why: "Strike"}
+- {target: river.com, why: "River"}
+- {target: swanbitcoin.com, why: "Swan"}
+- {target: phantom.com, why: "Phantom"}
+- {target: trustwallet.com, why: "Trust Wallet"}
+- {target: exodus.com, why: "Exodus"}
+- {target: coinmarketcap.com, why: "CoinMarketCap"}
+- {target: coingecko.com, why: "CoinGecko"}
+- {target: solscan.io, why: "Solscan"}
+- {target: ethereum.org, why: "Ethereum"}
+- {target: uniswap.org, why: "Uniswap"}
+- {target: aave.com, why: "Aave"}
+- {target: magiceden.io, why: "Magic Eden"}
+- {target: infura.io, why: "Infura"}
+- {target: chainlink.com, why: "Chainlink"}
+- {target: circle.com, why: "Circle"}
+- {target: tether.to, why: "Tether"}
+- {target: paxos.com, why: "Paxos"}
+- {target: fireblocks.com, why: "Fireblocks"}
+- {target: anchorage.com, why: "Anchorage"}
+- {target: bitgo.com, why: "BitGo"}
+- {target: chainalysis.com, why: "Chainalysis"}
