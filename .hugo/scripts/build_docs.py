@@ -23,6 +23,7 @@ The content/ tree is overwritten on every run; do not hand-edit it.
 
 from __future__ import annotations
 
+import datetime
 import hashlib
 import html
 import json
@@ -437,6 +438,16 @@ def write_realworld_badge(pq: int, measured: int) -> None:
     BADGE_FILE.write_text(json.dumps(badge) + "\n", encoding="utf-8")
 
 
+def rw_updated(stamp: str) -> str:
+    """'Last scanned' line. realworld.js appends how long ago that was."""
+    when = datetime.datetime.fromisoformat(stamp).astimezone(datetime.UTC)
+    label = f"{when.day} {when:%b %Y, %H:%M} UTC"
+    return (
+        f'<p class="rw-updated">Last scanned <time datetime="{esc(when.isoformat())}">'
+        f"{label}</time></p>\n"
+    )
+
+
 def gen_realworld() -> None:
     """Live results from the differential suite (docs/realworld.json).
 
@@ -470,9 +481,10 @@ def gen_realworld() -> None:
         "versions, certificate and trust result. A **disagree** is a bug in one "
         "of the two and fails the suite. The table records what each site did on "
         "the date below. It doesn't rate the sites, and it changes whenever they "
-        "change their configuration.\n",
+        "change their configuration. A new scan runs every 6 hours.\n",
         f"Run {esc(data['generated_at'])} · ShorSighted {esc(data['tool_version'])} · "
         f"oracles: {oracles} · from {esc(data['probed_from'])}.\n",
+        rw_updated(data["generated_at"]),
         rw_dashboard(rows, measured, t) + "\n",
         f"**{t['targets']} targets**: "
         + ", ".join(f"{t.get(r, 0)} {chip_label(RESULT_LABEL[r], r)}" for r in RESULT_LABEL)
@@ -521,6 +533,7 @@ def gen_realworld() -> None:
         kex_groups_table(),
         "",
         "## By category\n",
+        rw_updated(data["generated_at"]),
         '<div class="nowrap-table">\n',
         " | ".join(
             (
@@ -563,6 +576,7 @@ def gen_realworld() -> None:
     lines += [
         "## All targets",
         "",
+        rw_updated(data["generated_at"]),
         "Click a column header to sort (again to reverse). Filter by text or category,",
         "or click a company to show only its targets.",
         "",

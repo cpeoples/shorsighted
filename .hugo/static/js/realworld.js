@@ -1,5 +1,20 @@
 // Real-world results page: sortable columns, text + category filter.
 // The table comes from build_docs.py (rw_table) as a separate file.
+
+// "Last scanned" lines (rw_updated): add how long ago. Scans run every
+// 6 hours, so older than 12 means runs were missed.
+(function () {
+  document.querySelectorAll(".rw-updated time").forEach(function (t) {
+    var hours = (Date.now() - Date.parse(t.getAttribute("datetime"))) / 36e5;
+    if (!(hours >= 0)) return;
+    var ago = hours < 1 ? "less than an hour ago"
+      : hours < 48 ? Math.floor(hours) + (Math.floor(hours) === 1 ? " hour ago" : " hours ago")
+      : Math.floor(hours / 24) + " days ago";
+    t.insertAdjacentText("afterend", " (" + ago + ")");
+    if (hours > 12) t.parentElement.classList.add("rw-stale");
+  });
+})();
+
 (function () {
   var slot = document.getElementById("rw-table-slot");
   var q = document.getElementById("rw-q");

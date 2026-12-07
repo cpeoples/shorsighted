@@ -245,3 +245,8 @@ def test_fetch_icons_rasterizes_svg() -> None:
     png = mod.rasterize(svg)
     assert png and mod._image(png) and mod.shrink(png)
     assert mod.rasterize(b"<svg") is None
+
+
+def test_rw_updated_shows_utc(build_docs: ModuleType) -> None:
+    line = build_docs.rw_updated("2026-12-06T15:23:54-05:00")
+    assert '<time datetime="2026-12-06T20:23:54+00:00">6 Dec 2026, 20:23 UTC</time>' in line
