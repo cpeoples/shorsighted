@@ -441,7 +441,7 @@ def gen_realworld() -> None:
     """Live results from the differential suite (docs/realworld.json).
 
     The JSON is written by `python -m tests.realworld --summary docs/realworld.json`
-    (by hand, or the daily Real-world workflow); this page only renders it.
+    (by hand, or the Real-world workflow, every 6 hours); this page only renders it.
     """
     src = DOCS / "realworld.json"
     if not src.exists():
