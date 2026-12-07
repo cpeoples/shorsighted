@@ -37,3 +37,55 @@
 - {target: giphy.com, why: "GIPHY"}
 - {target: tenor.com, why: "Tenor"}
 - {target: discord.gg, why: "Discord"}
+- {target: ampost.io, why: "Ampost API"}
+- {target: api.bufferapp.com, why: "Bufferapp API"}
+- {target: api.contribly.com, why: "Contribly API"}
+- {target: api.instagram.com, why: "Instagram API"}
+- {target: api.producthunt.com, why: "Product Hunt API"}
+- {target: api.ritekit.com, why: "RiteKit API"}
+- {target: api.semantria.com, why: "Semantria API"}
+- {target: api.statsocial.com, why: "StatSocial Platform API"}
+- {target: apidirect.io, why: "API Direct API"}
+- {target: ayrshare.com, why: "Ayrshare API"}
+- {target: clubhouseapi.com, why: "Clubhouse API"}
+- {target: dev.to, why: "DEV API"}
+- {target: developer.ciscospark.com, why: "Cisco Spark API"}
+- {target: developers.line.biz, why: "Line API"}
+- {target: developers.revolt.chat, why: "Revolt API"}
+- {target: disdex.io, why: "disdex API"}
+- {target: disqus.com, why: "Disqus API"}
+- {target: docs.fullcontact.com, why: "Full Contact API"}
+- {target: docs.opencollective.com, why: "Open Collective API"}
+- {target: docs.publora.com, why: "Publora API"}
+- {target: docs.weirapp.io, why: "Weir API"}
+- {target: egctracker.com, why: "EGC Tracker API"}
+- {target: fastsocial.co, why: "FastSocial Instagram Data API"}
+- {target: foaas.com, why: "Fuck Off as a Service API"}
+- {target: getxapi.com, why: "GetXAPI API"}
+- {target: gramscraper.com, why: "GramScraper API"}
+- {target: groundsocial.dev, why: "Groundsocial API"}
+- {target: hackathonwatch.com, why: "HackathonWatch API"}
+- {target: handlesapi.com, why: "Handles API"}
+- {target: hashnode.com, why: "Hashnode API"}
+- {target: insightsocial.app, why: "InsightSocial API"}
+- {target: join-lemmy.org, why: "Lemmy API"}
+- {target: lurkapi.com, why: "LurkAPI API"}
+- {target: peertube2.cpy.re, why: "PeerTube API"}
+- {target: postlake.dev, why: "PostLake API"}
+- {target: postproxy.dev, why: "Postproxy API"}
+- {target: redditapis.com, why: "RedditAPIs API"}
+- {target: redlisten.com, why: "Redlisten API"}
+- {target: shortsintel.com, why: "ShortsIntel API"}
+- {target: social-swarm-main-aa77a19.zuplo.site, why: "SocialSwarm API"}
+- {target: socialapi.sh, why: "SocialAPI API"}
+- {target: socialcrawl.dev, why: "SocialCrawl API"}
+- {target: socialtap.dev, why: "SocialTap API"}
+- {target: swarmmemo.com, why: "SwarmMemo API"}
+- {target: telegra.ph, why: "Telegraph API"}
+- {target: trashnothing.com, why: "trash nothing API"}
+- {target: trendsmcp.ai, why: "TrendsMCP API"}
+- {target: tweetapi.com, why: "TweetAPI API"}
+- {target: twitterapis.com, why: "TwitterAPIs API"}
+- {target: twittrapi.com, why: "TwittrAPI API"}
+- {target: xfetch.io, why: "xfetch API"}
+- {target: xfluxapi.com, why: "XFlux API"}

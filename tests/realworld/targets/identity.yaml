@@ -18,3 +18,9 @@
 - {target: stytch.com, why: "auth API"}
 - {target: api.auth.adobe.com, why: "Adobe Pass TV Everywhere auth"}
 - {target: sp.auth.adobe.com, why: "Adobe Pass provider redirect"}
+- {target: developers.frontegg.com, why: "Frontegg API"}
+- {target: mojoauth.com, why: "MojoAuth API"}
+- {target: otp.dev, why: "GetOTP API"}
+- {target: sawolabs.com, why: "SAWO Labs API"}
+- {target: signops.dev, why: "SignOps API"}
+- {target: warrant.dev, why: "Warrant API"}

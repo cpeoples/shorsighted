@@ -48,3 +48,60 @@
 - {target: rottentomatoes.com, why: "Rotten Tomatoes"}
 - {target: justwatch.com, why: "JustWatch"}
 - {target: themoviedb.org, why: "TMDB"}
+- {target: anapioficeandfire.com, why: "An API of Ice And Fire API"}
+- {target: api.deeparteffects.com, why: "Deep Art Effects API"}
+- {target: api.flat.io, why: "Flat API"}
+- {target: api.flickr.com, why: "Flickr API Schema API"}
+- {target: api.kpainter.ai, why: "KPainter API"}
+- {target: api.musixmatch.com, why: "Musixmatch API"}
+- {target: api.shotstack.io, why: "Shotstack API"}
+- {target: api.shutterstock.com, why: "Shutterstock API Explorer API"}
+- {target: api.stream.cz, why: "Stream API"}
+- {target: api.thenounproject.com, why: "The Noun Project API"}
+- {target: api.tvmaze.com, why: "TVmaze user API"}
+- {target: api.watchmode.com, why: "Watchmode API"}
+- {target: api.zeno.fm, why: "Aggregators API Service API"}
+- {target: arcmira.com, why: "Arcmira API"}
+- {target: art19.com, why: "ART19 Content API Documentation API"}
+- {target: bulktranscripts.co, why: "BulkTranscripts API"}
+- {target: bungie.net, why: "Bungie.Net API"}
+- {target: docs.scalereach.ai, why: "ScaleReach API"}
+- {target: ee.iva-api.com, why: "Entertainment Express API"}
+- {target: esi.evetech.net, why: "EVE Swagger Interface API"}
+- {target: etmdb.com, why: "EtMDB API"}
+- {target: ffmpeg-micro.com, why: "FFmpeg Micro API"}
+- {target: finalspaceapi.com, why: "Final Space API"}
+- {target: freesound.org, why: "Freesound API"}
+- {target: galaxymovies.app, why: "Galaxy Movies API"}
+- {target: gameofthronesquotes.xyz, why: "Game of Thrones Quotes API"}
+- {target: genmagic.co, why: "GenMagic API"}
+- {target: graphql.org, why: "SWAPI GraphQL API"}
+- {target: hyperserve.io, why: "Hyperserve API"}
+- {target: ibl.api.bbci.co.uk, why: "BBC iPlayer Business Layer API"}
+- {target: image-charts.com, why: "Image-Charts API"}
+- {target: json2video.com, why: "JSON2Video API"}
+- {target: kinopipe.com, why: "KinoPipe API"}
+- {target: omdbapi.com, why: "OMDb API"}
+- {target: opensubtitles.com, why: "OpenSubtitles API"}
+- {target: rendobar.com, why: "Rendobar API"}
+- {target: shotstack.io, why: "Shotstack API"}
+- {target: spinitron.com, why: "Spinitron API"}
+- {target: staging2.freetv-app.com, why: "News Plugin API"}
+- {target: stromberg-api.de, why: "Stromberg Quotes API"}
+- {target: swapi.dev, why: "SWAPI API"}
+- {target: swapi.tech, why: "SWAPI API"}
+- {target: the-one-api.dev, why: "The Lord of the Rings API"}
+- {target: thesubtitledb.org, why: "The Subtitle Database API"}
+- {target: thetvdb.com, why: "TVDB API"}
+- {target: thronesapi.com, why: "ThronesApi API"}
+- {target: transcript-yt.com, why: "TranscriptYT API"}
+- {target: transcriptdock.com, why: "Transcript Dock API"}
+- {target: tubepull.com, why: "TubePull API"}
+- {target: tubetotranscript.com, why: "TubeToTranscript API"}
+- {target: tv.api.pressassociation.io, why: "PA Media API"}
+- {target: ugcdrop.com, why: "UGCdrop API"}
+- {target: video-to-markdown.com, why: "Video to Markdown API"}
+- {target: vidsmaller.com, why: "VidSmaller API"}
+- {target: vidwords.com, why: "VidWords API"}
+- {target: ws.api.video, why: "api.video API"}
+- {target: xkcd.com, why: "XKCD API"}

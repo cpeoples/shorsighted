@@ -43,3 +43,27 @@
 - {target: billboard.com, why: "Billboard"}
 - {target: pitchfork.com, why: "Pitchfork"}
 - {target: rollingstone.com, why: "Rolling Stone"}
+- {target: aimastering.com, why: "AI Mastering API"}
+- {target: api.radio-browser.info, why: "Radio Browser API"}
+- {target: api.vagalume.com.br, why: "Vagalume API"}
+- {target: binaryjazz.us, why: "Genrenator API"}
+- {target: developer.jamendo.com, why: "Jamendo API"}
+- {target: developer.kkbox.com, why: "KKBOX API"}
+- {target: developer.napster.com, why: "Napster API"}
+- {target: developer.playscan.app, why: "PlayScan API"}
+- {target: discogs.com, why: "Discogs API"}
+- {target: docs.7digital.com, why: "7digital API"}
+- {target: docs.sunor.cc, why: "Sunor API"}
+- {target: gen.daydream.live, why: "Daydream API"}
+- {target: hearthis.at, why: "Hearthis API"}
+- {target: listenbrainz.readthedocs.io, why: "ListenBrainz API"}
+- {target: lyricsfeast.com, why: "LyricsFeast Charts API"}
+- {target: mixcloud.com, why: "Mixcloud API"}
+- {target: musicbrainz.org, why: "MusicBrainz API"}
+- {target: openguitarchords.com, why: "Open Guitar Chords API"}
+- {target: phish.in, why: "Phishin API"}
+- {target: songsterr.com, why: "Songsterr API"}
+- {target: staticradio.app, why: "Static Radio API"}
+- {target: stemconsole.ai, why: "StemConsole API"}
+- {target: tastedive.com, why: "TasteDive API"}
+- {target: theaudiodb.com, why: "TheAudioDB API"}

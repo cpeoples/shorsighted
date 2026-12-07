@@ -71,3 +71,9 @@
 - {target: hatch.co, why: "Hatch"}
 - {target: snoo.com, why: "SNOO"}
 - {target: happiestbaby.com, why: "Happiest Baby"}
+- {target: api.meraki.com, why: "Meraki Dashboard API"}
+- {target: api.telematicssdk.com, why: "Quick start - Telematics SDK API"}
+- {target: io.adafruit.com, why: "Adafruit IO API"}
+- {target: keyserv.solutions, why: "KeyServ API"}
+- {target: platform.clearblade.com, why: "ClearBlade API"}
+- {target: smart-me.com, why: "smart-me API"}

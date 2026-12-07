@@ -32,3 +32,8 @@
 - {target: web.app, why: "Firebase Hosting"}
 - {target: vercel.app, why: "Vercel Apps"}
 - {target: netlify.app, why: "Netlify Apps"}
+- {target: api.redirection.io, why: "redirection.io API"}
+- {target: api.zeit.co, why: "ZEIT API"}
+- {target: sheerseo.com, why: "SheerSEO API"}
+- {target: watchful.li, why: "watchful.li API"}
+- {target: who-hosts-this.com, why: "Who Hosts This API"}

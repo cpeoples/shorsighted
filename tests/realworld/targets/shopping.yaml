@@ -151,3 +151,50 @@
 - {target: bestbuy.ca, why: "Best Buy Canada"}
 - {target: jbhifi.com.au, why: "JB Hi-Fi"}
 - {target: kmart.com.au, why: "Kmart Australia"}
+- {target: aiplannermail.com, why: "SoldSignal API"}
+- {target: api-test.qualpay.com, why: "Qualpay Payment Gateway API"}
+- {target: api.api2cart.com, why: "Swagger API2Cart API"}
+- {target: api.axesso.de, why: "Axesso API"}
+- {target: api.beezup.com, why: "BeezUP Merchant API"}
+- {target: api.cloud-elements.com, why: "ecwid API"}
+- {target: api.fraudlabspro.com, why: "FraudLabs Pro Fraud Detection API"}
+- {target: api.fulfillment.com, why: "Fulfillment.com APIv2 API"}
+- {target: api.jumpseller.com, why: "Jumpseller API"}
+- {target: api.reverb.com, why: "reverb API"}
+- {target: api.sandbox.velopayments.com, why: "Velo Payments API"}
+- {target: api.shop-pro.jp, why: "カラーミーショップアプリストア API"}
+- {target: api.zalando.com, why: "Zalando Shop API"}
+- {target: app.billbee.io, why: "Billbee API"}
+- {target: arcreport.ai, why: "ARC API"}
+- {target: birkinbagstock.com, why: "BirkinBagStock API"}
+- {target: buywhere.ai, why: "BuyWhere API"}
+- {target: compsapi.com, why: "CompsAPI API"}
+- {target: demo.pims.io, why: "Pims API"}
+- {target: developer.olx.pl, why: "OLX Poland API"}
+- {target: developer.tokopedia.com, why: "Tokopedia API"}
+- {target: developers.mercadolibre.cl, why: "Mercadolibre API"}
+- {target: digikey.com, why: "Digi-Key API"}
+- {target: docs.deepscout.ai, why: "DeepScout API"}
+- {target: docs.descripio.com, why: "Descripio Amazon Reviews API"}
+- {target: docs.pangolinfo.com, why: "Pangolinfo Amazon Data API"}
+- {target: lianex.ai, why: "Lianex API"}
+- {target: live-api.letmc.com, why: "LetMC Api V2, Basic API"}
+- {target: marketplace.walmartapis.com, why: "Inventory Management API"}
+- {target: nuvinty.com, why: "Nuvinty API"}
+- {target: octopart.com, why: "Octopart API"}
+- {target: onefindme.com, why: "OneFindMe API"}
+- {target: openaxia.com, why: "OpenAxia API"}
+- {target: openshopgraph.com, why: "OpenShopGraph API"}
+- {target: opentiendas.dev, why: "OpenTiendas API"}
+- {target: prezzinvista.it, why: "Prezzi in Vista API"}
+- {target: products.izettle.com, why: "Product Library API"}
+- {target: profitvana.com, why: "Profitvana API"}
+- {target: research-open-api.everbee.com, why: "EverBee Research API"}
+- {target: secure.agco-ats.com, why: "AGCO API"}
+- {target: sellerscalc.com, why: "Marketplace Fee Data API"}
+- {target: sparepilot.com, why: "Sparepilot API"}
+- {target: spectrocoin.com, why: "SpectroCoin Merchant API"}
+- {target: swanum.com, why: "Swanum Comps API"}
+- {target: uglyhd.com, why: "uglyHD API"}
+- {target: uk.api.just-eat.io, why: "Just Eat UK API"}
+- {target: vantaspec.com, why: "VantaSpec API"}

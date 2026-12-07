@@ -43,3 +43,7 @@
 - {target: hellosign.com, why: "Dropbox Sign"}
 - {target: proof.com, why: "Proof"}
 - {target: ilrc.org, why: "ILRC"}
+- {target: getnamecheck.xyz, why: "NameCheck API"}
+- {target: patentref.io, why: "PatentRef API"}
+- {target: patentsview.org, why: "PatentsView API"}
+- {target: tiponet.tipo.gov.tw, why: "TIPO API"}

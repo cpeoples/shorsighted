@@ -71,3 +71,20 @@
 - {target: carsandbids.com, why: "Cars & Bids"}
 - {target: motortrend.com, why: "MotorTrend"}
 - {target: caranddriver.com, why: "Car and Driver"}
+- {target: autobodyshopnear.com, why: "Auto Body Shop Directory API"}
+- {target: bikereliability.co.uk, why: "Bike Reliability API"}
+- {target: boltpatternhq.com, why: "BoltPatternHQ API"}
+- {target: cars.limoja.ai, why: "Wheelwise API"}
+- {target: carspecsapi.com, why: "CarSpecs API"}
+- {target: carvector.io, why: "CarVector API"}
+- {target: censusev.com, why: "Census EV API"}
+- {target: data.ai-kit.net, why: "NHTSA Edge VIN Decoder API"}
+- {target: fueleconomy.gov, why: "FuelEconomy API"}
+- {target: helipaddy.com, why: "Helipaddy sites API"}
+- {target: oilandmiles.com, why: "Oil & Miles API"}
+- {target: problemsbyvin.com, why: "ProblemsByVin API"}
+- {target: revcardata.com, why: "RevCarData API"}
+- {target: salvagealert.com, why: "SalvageAlert API"}
+- {target: transparent.pt, why: "TransparentCars API"}
+- {target: vpic.nhtsa.dot.gov, why: "NHTSA API"}
+- {target: whichtrim.com, why: "WhichTrim API"}

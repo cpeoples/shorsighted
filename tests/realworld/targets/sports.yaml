@@ -77,3 +77,66 @@
 - {target: lids.com, why: "Lids"}
 - {target: mlbshop.com, why: "MLB Shop"}
 - {target: nbastore.com, why: "NBA Store"}
+- {target: 5dollarfootballapi.com, why: "5DollarFootball API"}
+- {target: acesapi.com, why: "AcesAPI API"}
+- {target: any-api.com, why: "NBA Stats API"}
+- {target: api-football.com, why: "API-FOOTBALL API"}
+- {target: api.citybik.es, why: "City Bikes API"}
+- {target: api.golfcourseapi.com, why: "GolfCourse API"}
+- {target: api.sportsjedi.com, why: "Sports Jedi API"}
+- {target: api.squiggle.com.au, why: "Squiggle API"}
+- {target: api.ufcalendar.com, why: "UFCalendar Fight Data API"}
+- {target: ballranks.com, why: "Ball Ranks API"}
+- {target: betbetter.world, why: "Bet Better API"}
+- {target: birdieapi.com, why: "BirdieAPI API"}
+- {target: boxerbook.com, why: "Boxerbook API"}
+- {target: citoapi.com, why: "Cito UFC API"}
+- {target: cloudbet.com, why: "Cloudbet API"}
+- {target: clutchledger.com, why: "Clutch API"}
+- {target: collegefootballdata.com, why: "CollegeFootballData.com API"}
+- {target: data.oddsmagnet.com, why: "Oddsmagnet API"}
+- {target: deepchampai.com, why: "DeepChamp for Agents API"}
+- {target: developer.jcdecaux.com, why: "JCDecaux Bike API"}
+- {target: discgolfapi.com, why: "DiscGolf API"}
+- {target: docs.odds-api.io, why: "Odds-API API"}
+- {target: docs.sportmonks.com, why: "Sportmonks Cricket API"}
+- {target: dunkapi.com, why: "DunkAPI API"}
+- {target: ergast.com, why: "Ergast F1 API"}
+- {target: fanlinewire.com, why: "FanLine Wire API"}
+- {target: fastballapi.com, why: "FastballAPI API"}
+- {target: football-api.yuvron.online, why: "Football Leagues API"}
+- {target: football-charts.com, why: "Football Charts API"}
+- {target: football-data.org, why: "Football-Data API"}
+- {target: haterpicks.app, why: "HaterPicks API"}
+- {target: kickoffapi.com, why: "KickoffAPI API"}
+- {target: liftradar.eu, why: "LiftRadar API"}
+- {target: lucasfox.dev, why: "AU Odds API"}
+- {target: lumify.ai, why: "Lumify API"}
+- {target: moviodds.com, why: "MoviOdds API"}
+- {target: nopunt.com, why: "NoPunt API"}
+- {target: oddsbench.xyz, why: "OddsBench API"}
+- {target: oddsradarwire.com, why: "OddsRadarWire API"}
+- {target: openf1.org, why: "OpenF1 API"}
+- {target: openfootapi.com, why: "OpenFoot API"}
+- {target: openligadb.de, why: "OpenLigaDB API"}
+- {target: padelapi.org, why: "PadelAPI API"}
+- {target: padelsnipe.com, why: "Padel Snipe API"}
+- {target: parlay-api.com, why: "Parlay API"}
+- {target: pinnfeed.io, why: "PinnFeed API"}
+- {target: pinnwire.com, why: "PinnWire API"}
+- {target: playerelo.football, why: "PlayerElo API"}
+- {target: qiuxiaoce.com, why: "QiuXiaoCe Football API"}
+- {target: racehooks.io, why: "RaceHooks API"}
+- {target: racinghub.net, why: "RacingHub API"}
+- {target: realtimesportsapi.com, why: "Realtime Sports API"}
+- {target: scorebat.com, why: "Football (Soccer) Videos API"}
+- {target: sportscore.com, why: "SportScore API"}
+- {target: sportsdataplatform.me, why: "Sports Data Platform API"}
+- {target: strikerapi.com, why: "StrikerAPI API"}
+- {target: therundown.io, why: "TheRundown API"}
+- {target: thesportsdb.com, why: "TheSportsDB API"}
+- {target: thesportswave.net, why: "Korean League Standings API"}
+- {target: touchlinewire.com, why: "Touchline Wire API"}
+- {target: tredict.com, why: "Tredict API"}
+- {target: wger.de, why: "Wger API"}
+- {target: whenstherace.com, why: "WhensTheRace API"}

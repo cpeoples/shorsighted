@@ -1,0 +1,135 @@
+- {target: 221.orvlabs.com, why: "221 API"}
+- {target: acrelens.com, why: "AcreLens API"}
+- {target: africaopendata.org, why: "openAFRICA API"}
+- {target: aiotrf.com, why: "Band Atlas API"}
+- {target: api.181649.com, why: "49 Gallery Historical Data API"}
+- {target: api.agentdatahub.de, why: "Agent Data Hub API"}
+- {target: api.aucklandmuseum.com, why: "Auckland Museum API"}
+- {target: api.collegefootballdata.com, why: "College Football Data API"}
+- {target: api.corrently.io, why: "Corrently.io API"}
+- {target: api.digitalnz.org, why: "DigitalNZ API"}
+- {target: api.errata.page, why: "Errata Air Alerts API"}
+- {target: api.figshare.com, why: "Figshare API"}
+- {target: api.globalwinescore.com, why: "GlobalWineScore API Documentation API"}
+- {target: api.ideaconsult.net, why: "eNanoMapper database API"}
+- {target: api.isbndb.com, why: "ISBNdb API"}
+- {target: api.joshuaproject.net, why: "Joshua Project API"}
+- {target: api.koreapropertydata.com, why: "Korea Real Estate API"}
+- {target: api.lumminary.com, why: "Lumminary API"}
+- {target: api.math.tools, why: "Numbers API"}
+- {target: api.medcorder.com, why: "Medcorder Nearby Doctor API"}
+- {target: api.oceandrivers.com, why: "ODWeather API"}
+- {target: api.open511.gov.bc.ca, why: "DriveBC's Open511 API"}
+- {target: api.opencorporates.com, why: "OpenCorporates API"}
+- {target: api.opendatanetwork.com, why: "ODN API"}
+- {target: api.openfigi.com, why: "OpenFIGI API"}
+- {target: api.parliament.uk, why: "UK Parliament Search Service API"}
+- {target: api.phila.gov, why: "Polling Places API"}
+- {target: api.registrum.co.uk, why: "Registrum API"}
+- {target: api.schooldigger.com, why: "SchoolDigger API"}
+- {target: api.w14n.dev, why: "w14n API"}
+- {target: apillow.co, why: "APIllow API"}
+- {target: apisetu.gov.in, why: "Department of Food, Public Distribution & Consumer Affairs ( API"}
+- {target: apps.gov.bc.ca, why: "BC Geographical Names Web Service API"}
+- {target: apps.nrs.gov.bc.ca, why: "Groundwater Wells, Aquifers and Registry API"}
+- {target: auregistre.fr, why: "Auregistre API"}
+- {target: balldontlie.io, why: "balldontlie API"}
+- {target: bclaws.ca, why: "BC Laws API"}
+- {target: bestneoclouds.com, why: "GPU Price Index API"}
+- {target: bigdataexplained.com, why: "Big Data Explained API"}
+- {target: bikewise.org, why: "BikeWise API"}
+- {target: bills-api.parliament.uk, why: "Bills API"}
+- {target: blackhistoryapi.io, why: "Black History Facts API"}
+- {target: botsarchive.com, why: "BotsArchive API"}
+- {target: btugraph.com, why: "BTU Graph API"}
+- {target: caliberapi.com, why: "Caliber API"}
+- {target: callook.info, why: "Callook.info API"}
+- {target: canada-holidays.ca, why: "Canada Holidays API"}
+- {target: carto.com, why: "CARTO API"}
+- {target: catalogue.data.gov.bc.ca, why: "BC Data Catalogue API"}
+- {target: cityalert.live, why: "CityAlert API"}
+- {target: collegecalcai.com, why: "CollegeCalcAI API"}
+- {target: commonsvotes-api.parliament.uk, why: "Commons Votes API"}
+- {target: consumersun.com, why: "ConsumerSun Recalls API"}
+- {target: core.ac.uk, why: "CORE API"}
+- {target: coworkingview.com, why: "CoworkingView API"}
+- {target: cuttingtoolsai.eu, why: "CuttingToolsAI API"}
+- {target: cybertaxonomy.eu, why: "EU BON UTIS API"}
+- {target: data.surrey.ca, why: "City of Surrey Open511 API"}
+- {target: data.uio.no, why: "University of Oslo API"}
+- {target: destatis.de, why: "GENESIS API"}
+- {target: dev.socrata.com, why: "Socrata API"}
+- {target: developers.enigma.com, why: "Enigma Public API"}
+- {target: devlifecheck.com, why: "DevLifeCheck API"}
+- {target: dnd5eapi.co, why: "D&D 5e API"}
+- {target: driver-vehicle-licensing.api.gov.uk, why: "Vehicle Enquiry API"}
+- {target: ebi.ac.uk, why: "CROssBAR Data API"}
+- {target: edgechat.ai, why: "Edgepedia API"}
+- {target: eklitre.pk, why: "ek litre API"}
+- {target: enterpriseapi.unicourt.com, why: "UniCourt Enterprise API"}
+- {target: eosl.ai, why: "EOSL API"}
+- {target: everyversion.net, why: "Everyversion API"}
+- {target: firebrowse.org, why: "FireBrowse Beta API"}
+- {target: geocoder.api.gov.bc.ca, why: "Geocoder API"}
+- {target: getcloseknit.com, why: "Close Knit API"}
+- {target: gis.surrey.ca, why: "City of Surrey Traffic Loop Count API. API"}
+- {target: hexplace.org, why: "hexplace API"}
+- {target: housingfeed.com, why: "HousingFeed API"}
+- {target: i6eal.de, why: "i6eal Open AI Data API"}
+- {target: immoanalyse.pro, why: "ImmoAnalyse API"}
+- {target: infranode.dev, why: "InfraNode API"}
+- {target: kvartiry-phuket.com, why: "Kvartiry-Phuket API"}
+- {target: linkpreview.net, why: "LinkPreview API"}
+- {target: lottizen.com, why: "Lottizen API"}
+- {target: mapaoswiatowa.pl, why: "Mapa Oswiatowa API"}
+- {target: mcp.10ml.com, why: "10ML Fragrance Index API"}
+- {target: mediawiki.org, why: "Wikipedia API"}
+- {target: microburbs.com.au, why: "Microburbs API"}
+- {target: microlink.io, why: "Microlink.io API"}
+- {target: modelpartfinder.com, why: "ModelPartFinder Error Codes API"}
+- {target: monit.ly, why: "Monitly API"}
+- {target: mostexpensivewatches.net, why: "MostExpensiveWatches API"}
+- {target: myproduct.guru, why: "ProductGuru API"}
+- {target: namedesk.app, why: "Namedesk API"}
+- {target: neowsapp.com, why: "NeoWs API"}
+- {target: news.api.gov.bc.ca, why: "BC Gov News API Service API"}
+- {target: nobelprize.org, why: "Nobel Prize API"}
+- {target: nsidc.org, why: "NSIDC Web Service Documentation Index API"}
+- {target: opendata.minneapolismn.gov, why: "Open Data Minneapolis API"}
+- {target: opendata.umea.se, why: "Umeå Open Data API"}
+- {target: opensanctions.org, why: "OpenSanctions API"}
+- {target: oralquestionsandmotions-api.parliament.uk, why: "House of Commons Oral and Written Questions API"}
+- {target: panafricadata.com, why: "Pan Africa Data API"}
+- {target: paycrunch.co, why: "PayCrunch API"}
+- {target: pc2f.cc, why: "PC28 API"}
+- {target: petrolcast.com, why: "PetrolCast API"}
+- {target: platform.climate.com, why: "Climate FieldView Platform API"}
+- {target: platform.kite.sa, why: "Kite API"}
+- {target: public.opendatasoft.com, why: "opendatasoft API"}
+- {target: quotes.rest, why: "They Said So Quotes API"}
+- {target: rebatehub.ca, why: "RebateHub API"}
+- {target: refugerestrooms.org, why: "Refuge Restrooms API"}
+- {target: router.api.gov.bc.ca, why: "BC Route Planner API"}
+- {target: scholarships.grudged.io, why: "Open Scholarships API"}
+- {target: securitystartups.com, why: "Security Startups API"}
+- {target: slashyear.com, why: "SlashYear API"}
+- {target: stackrates.ai, why: "StackRates API"}
+- {target: statisticsoftheworld.com, why: "Statistics of the World API"}
+- {target: statorigin.org, why: "StatOrigin API"}
+- {target: stk-evidence.com, why: "STK API"}
+- {target: terrascoutx.com, why: "TerraScoutX API"}
+- {target: thebluealliance.com, why: "The Blue Alliance API"}
+- {target: tickerz.com, why: "Tickerz API"}
+- {target: tilth.uk, why: "Tilth API"}
+- {target: tranco-list.eu, why: "Tranco API"}
+- {target: turkpidya.com, why: "Turkpidya API"}
+- {target: upcdatabase.org, why: "UPC database API"}
+- {target: verifiedhandles.org, why: "Verified Handles API"}
+- {target: vettedhome.co.uk, why: "VettedHome API"}
+- {target: voidly.ai, why: "Voidly API"}
+- {target: vuntum.com, why: "Vuntum API"}
+- {target: warnely.com, why: "Warnely API"}
+- {target: webtris.highwaysengland.co.uk, why: "Highways England API"}
+- {target: wellknown.ai, why: "Wellknown API"}
+- {target: wikidata.org, why: "Wikidata API"}
+- {target: workbcjobs.api.gov.bc.ca, why: "WorkBC Job Posting API"}

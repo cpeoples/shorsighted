@@ -11,3 +11,54 @@
 - {target: "smtp.mail.me.com:587", why: "iCloud, classical"}
 - {target: "imap.gmx.net:993", why: "GMX, classical"}
 - {target: "imap.zoho.com:993", why: "Zoho, classical, TLS 1.0 enabled"}
+- {target: agentisend.com, why: "AgentiSend API"}
+- {target: anon.li, why: "anon.li API"}
+- {target: api.mailboxvalidator.com, why: "MailboxValidator Free Email Checker API"}
+- {target: api.uchecker.net, why: "uchecker API"}
+- {target: best-tempmail.com, why: "Best Temp Mail API"}
+- {target: contactlint.com, why: "ContactLint API"}
+- {target: developers.mailfloss.com, why: "mailfloss API"}
+- {target: disban.io, why: "Disban API"}
+- {target: disify.com, why: "Disify API"}
+- {target: docs.mail.gw, why: "mail.gw API"}
+- {target: docs.mail.tm, why: "mail.tm API"}
+- {target: docs.nitrosend.com, why: "Nitrosend API"}
+- {target: docs.sequenzy.com, why: "Sequenzy API"}
+- {target: dropmail.me, why: "DropMail API"}
+- {target: email-spam-tester.com, why: "Email Spam Tester API"}
+- {target: email.lifestep.io, why: "Email Validator by LifeStep API"}
+- {target: emailjs.com, why: "EmailJS API"}
+- {target: emailverifier.dev, why: "Email Verifier API"}
+- {target: en.mailsenpai.com, why: "MailSenpai DNS Check API"}
+- {target: ev.apis.paypi.dev, why: "EmailVerify API"}
+- {target: eva.pingutil.com, why: "EVA API"}
+- {target: guerrillamail.com, why: "Guerrilla Mail API"}
+- {target: improvmx.com, why: "ImprovMX API"}
+- {target: inboxsink.com, why: "inboxsink API"}
+- {target: kiprio.com, why: "Kiprio Email Validate API"}
+- {target: mailboxlayer.com, why: "mailboxlayer API"}
+- {target: mailboxvalidator.com, why: "MailboxValidator API"}
+- {target: mailchannels.com, why: "MailChannels API"}
+- {target: mailcheck.ai, why: "MailCheck.ai API"}
+- {target: mailfornet.com, why: "Mailfornet API"}
+- {target: mailmint.app.mintapis.com, why: "MailMint API"}
+- {target: mailrambo.com, why: "MailRambo API"}
+- {target: mailtester.ninja, why: "MailTester Ninja API"}
+- {target: mailtrap.io, why: "Mailtrap API"}
+- {target: mandrillapp.com, why: "Mandrill API"}
+- {target: mytempmail.cc, why: "MyTempMail API"}
+- {target: neutrinoapi.net, why: "Neutrino API"}
+- {target: open.kickbox.com, why: "Kickbox API"}
+- {target: poststack.dev, why: "PostStack API"}
+- {target: rest.clicksend.com, why: "ClickSend API"}
+- {target: sendfinery.com, why: "Sendfinery API"}
+- {target: sendraven.ai, why: "SendRaven API"}
+- {target: smtpfa.st, why: "SMTPfast API"}
+- {target: stopmailing.net, why: "StopMailing API"}
+- {target: tempmailgrab.com, why: "TempMailGrab API"}
+- {target: trustlookup.io, why: "TrustLookup API"}
+- {target: unitpost.com, why: "Unitpost API"}
+- {target: usevetto.com, why: "Vetto API"}
+- {target: verifier.meetchopra.com, why: "Verifier API"}
+- {target: xeramail.com, why: "Xeramail Temp Mail API"}
+- {target: zerobounce.net, why: "ZeroBounce API"}

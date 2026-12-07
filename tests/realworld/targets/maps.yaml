@@ -1,0 +1,107 @@
+- {target: 17nas.com, why: "17NAS API"}
+- {target: actinia.mundialis.de, why: "Actinia Grass GIS API"}
+- {target: api.bigdatacloud.net, why: "IP Geolocation API"}
+- {target: api.danadresse.dk, why: "Danadresse API"}
+- {target: api.geodatasource.com, why: "GeoDataSource Location Search API"}
+- {target: api.getthedata.com, why: "bng2latlong API"}
+- {target: api.gouv.fr, why: "GeoApi API"}
+- {target: api.ideal-postcodes.co.uk, why: "API Reference - Ideal Postcodes API"}
+- {target: api.ip2location.com, why: "IP2Location IP Geolocation API"}
+- {target: api.ip2proxy.com, why: "IP2Proxy Proxy Detection API"}
+- {target: api.mapserv.utah.gov, why: "Utah AGRC API"}
+- {target: api.opencagedata.com, why: "OpenCage Geocoder API"}
+- {target: api.stormglass.io, why: "Storm Glass Marine Weather API"}
+- {target: api.techniknews.net, why: "IPGEO API"}
+- {target: api.transitfeeds.com, why: "TransitFeeds API"}
+- {target: api.weatherbit.io, why: "Weatherbit - Interactive Swagger UI Documentation API"}
+- {target: apiip.net, why: "Apiip API"}
+- {target: apis.map.kakao.com, why: "Kakao Maps API"}
+- {target: apogeoapi.com, why: "ApogeoAPI API"}
+- {target: app.zornade.com, why: "Zornade API"}
+- {target: atlasfetch.xyz, why: "AtlasFetch API"}
+- {target: bdapis.com, why: "BdAPIs API"}
+- {target: bigdatacloud.com, why: "BigDataCloud API"}
+- {target: citysdk.eu, why: "CitySDK API"}
+- {target: country.is, why: "Country API"}
+- {target: countrystatecity.in, why: "CountryStateCity API"}
+- {target: daymet.ornl.gov, why: "Daymet Single Pixel Extraction Tool API"}
+- {target: demo.traccar.org, why: "Traccar API"}
+- {target: demo.waterlinked.com, why: "The Water Linked Underwater GPS API"}
+- {target: developer.mapquest.com, why: "MapQuest API"}
+- {target: findip.net, why: "FindIP API"}
+- {target: fourtonfish.com, why: "HelloSalut API"}
+- {target: free.gisgraphy.com, why: "Gisgraphy webservices API"}
+- {target: geoapify.com, why: "Geoapify API"}
+- {target: geocod.io, why: "Geocod.io API"}
+- {target: geocode.xyz, why: "Geocode.xyz API"}
+- {target: geocodify.com, why: "Geocodify.com API"}
+- {target: geodatasource.com, why: "GeoDataSource API"}
+- {target: geodb-cities-api.wirefreethought.com, why: "GeoDB Cities API"}
+- {target: geojs.io, why: "GeoJS API"}
+- {target: geoplugin.com, why: "geoPlugin API"}
+- {target: getparceldata.com, why: "GetParcelData API"}
+- {target: getthedata.com, why: "bng2latlong API"}
+- {target: gis.ducks.org, why: "Ducks Unlimited API"}
+- {target: graphhopper.com, why: "GraphHopper Directions API"}
+- {target: hackmyip.com, why: "HackMyIP API"}
+- {target: help.geoiphub.com, why: "GeoIPHub API"}
+- {target: ip-api.io, why: "IP-API.io API"}
+- {target: ip2country.info, why: "IP 2 Country API"}
+- {target: ip2geo.dev, why: "ip2geo.dev API"}
+- {target: ip2location.com, why: "IP2Location API"}
+- {target: ip99.com, why: "IP99 API"}
+- {target: ipapi.co, why: "ipapi.co API"}
+- {target: ipapi.com, why: "ipapi.com API"}
+- {target: ipdatum.com, why: "IPDatum API"}
+- {target: ipgeolocation.abstractapi.com, why: "IP geolocation API"}
+- {target: ipgeolocation.io, why: "ipgeolocation API"}
+- {target: ipgeolocationapi.io, why: "ipgeolocationapi API"}
+- {target: ipidb.com, why: "IPIDB API"}
+- {target: ipinfodb.com, why: "IPInfoDB API"}
+- {target: ipkit.dev, why: "IPKit API"}
+- {target: iplocation.hirak.site, why: "Hirak IP to Country API"}
+- {target: ipsnapshot.com, why: "IPSnapshot API"}
+- {target: ipstack.com, why: "IPstack API"}
+- {target: ipvigilante.com, why: "IP Vigilante API"}
+- {target: ipwhois.io, why: "ipwhois API"}
+- {target: japan-places.local-connect-design.trade, why: "Japan Places API"}
+- {target: latlng.work, why: "LatLng API"}
+- {target: locationiq.org, why: "LocationIQ API"}
+- {target: locio.com.au, why: "Locio API"}
+- {target: map.longdo.com, why: "Longdo Map API"}
+- {target: moradas.dev, why: "Moradas API"}
+- {target: mypincode.live, why: "MyPincode API"}
+- {target: networkdatalabs.com, why: "Network Data Labs API"}
+- {target: nominatim.org, why: "Nominatim API"}
+- {target: onemap.gov.sg, why: "One Map, Singapore API"}
+- {target: onwater.io, why: "OnWater API"}
+- {target: opencagedata.com, why: "OpenCage API"}
+- {target: opengeocoding.com, why: "OpenGeocoding API"}
+- {target: openrouteservice.org, why: "openrouteservice.org API"}
+- {target: opentopodata.org, why: "Open Topo Data API"}
+- {target: pandlens.nl, why: "Pandlens API"}
+- {target: parseaddr.com, why: "ParseAddr API"}
+- {target: pinballmap.com, why: "Pinball Map API"}
+- {target: pontofato.com, why: "PontoFato API"}
+- {target: positionstack.com, why: "positionstack API"}
+- {target: postalcodecheck.com, why: "PostalCodeCheck API"}
+- {target: postalcodes.info, why: "PostalCodes API"}
+- {target: postalcr.dev, why: "PostalCR API"}
+- {target: postali.app, why: "Postali API"}
+- {target: postcodes.io, why: "Postcodes.io API"}
+- {target: restcountries.com, why: "REST Countries API"}
+- {target: roadgoat.com, why: "RoadGoat Cities API"}
+- {target: searchpincode.in, why: "SearchPinCode API"}
+- {target: service.miataru.com, why: "Miataru API"}
+- {target: servicodados.ibge.gov.br, why: "IBGE API"}
+- {target: sys.airtel.lv, why: "Airtel IP API"}
+- {target: terrabrasilis.dpi.inpe.br, why: "Queimadas INPE API"}
+- {target: tools.keycdn.com, why: "keycdn IP Location Finder API"}
+- {target: trips.furkot.com, why: "Furkot Trips API"}
+- {target: trustydata.fr, why: "TrustyData API"}
+- {target: uebermaps.com, why: "uebermaps API endpoints API"}
+- {target: unblockmaster.com, why: "Unblock Master IP API"}
+- {target: viacep.com.br, why: "ViaCep API"}
+- {target: what3words.com, why: "What3Words API"}
+- {target: zipcodeapi.com, why: "ZipCodeAPI API"}
+- {target: ziptasticapi.com, why: "Ziptastic API"}

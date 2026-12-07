@@ -53,3 +53,59 @@
 - {target: inciweb.wildfire.gov, why: "InciWeb"}
 - {target: fire.ca.gov, why: "CAL FIRE"}
 - {target: poweroutage.us, why: "PowerOutage.us"}
+- {target: api-docs.luchtmeetnet.nl, why: "Luchtmeetnet API"}
+- {target: api.ipma.pt, why: "IPMA API"}
+- {target: api.met.no, why: "Meteorologisk Institutt API"}
+- {target: api.opensensemap.org, why: "openSenseMap API"}
+- {target: api.tidesandcurrents.noaa.gov, why: "NOAA CO-OPS API"}
+- {target: api.wattfigure.com, why: "WattFigure API"}
+- {target: api.websitecarbon.com, why: "Website Carbon API"}
+- {target: apixu.com, why: "APIXU API"}
+- {target: aqicn.org, why: "AQICN API"}
+- {target: aviationweather.gov, why: "AviationWeather API"}
+- {target: calendrier-tempo.fr, why: "Calendrier Tempo API"}
+- {target: cloverly.com, why: "Cloverly API"}
+- {target: co2offset.io, why: "CO2 Offset API"}
+- {target: dev.qweather.com, why: "QWeather API"}
+- {target: developer.dataplatform.knmi.nl, why: "KNMI API"}
+- {target: developer.foreca.com, why: "Foreca API"}
+- {target: developer.rainbow.ai, why: "Rainbow Weather API"}
+- {target: docs.airnowapi.org, why: "AirNow API"}
+- {target: docs.breezometer.com, why: "BreezoMeter Pollen API"}
+- {target: docs.carboninterface.com, why: "Carbon Interface API"}
+- {target: docs.climatiq.io, why: "Climatiq API"}
+- {target: docs.oikolab.com, why: "Oikolab API"}
+- {target: docs.openaq.org, why: "OpenAQ API"}
+- {target: eia.gov, why: "EIA Open Data API"}
+- {target: en.ilmatieteenlaitos.fi, why: "FMI Open Data API"}
+- {target: energidataservice.dk, why: "Danish data service Energi API"}
+- {target: grid-hub.app, why: "GridHub API"}
+- {target: grid.rebase.energy, why: "Rebase Grid API"}
+- {target: gridvigil.com, why: "GridVigil API"}
+- {target: hgbrasil.com, why: "HG Weather API"}
+- {target: kanari.io, why: "kanari API"}
+- {target: meteosource.com, why: "Meteosource API"}
+- {target: open.caiyunapp.com, why: "ColorfulClouds API"}
+- {target: opendata.aemet.es, why: "Aemet API"}
+- {target: opendata.euskadi.eus, why: "Euskalmet API"}
+- {target: pirateweather.readthedocs.io, why: "Pirate Weather API"}
+- {target: pixelgust.com, why: "PixelGust Soil API"}
+- {target: pm25.lass-net.org, why: "PM2.5 Open Data Portal API"}
+- {target: portail-api.meteofrance.fr, why: "Météo-France API"}
+- {target: rainviewer.com, why: "RainViewer API"}
+- {target: soilpoint.dev, why: "SoilPoint API"}
+- {target: solematica.it, why: "Solematica API"}
+- {target: spotwatts.com, why: "Spotwatts API"}
+- {target: spotwave.eu, why: "SpotWave API"}
+- {target: srpenergy-api-client-python.readthedocs.io, why: "Srp Energy API"}
+- {target: stormglass.io, why: "Storm Glass API"}
+- {target: sustainmetrics.net, why: "SustainMetrics API"}
+- {target: terrace.javiermateo.dev, why: "Terrace Weather API"}
+- {target: tides.watch, why: "tides.watch API"}
+- {target: veabird.com, why: "Veabird API"}
+- {target: weatherbit.io, why: "Weatherbit API"}
+- {target: weatherstack.com, why: "Weatherstack API"}
+- {target: weathertotals.com, why: "WeatherTotals API"}
+- {target: worldtimeweather.com, why: "World Time & Weather API"}
+- {target: wttr.in, why: "wttr.in API"}
+- {target: xn--shknhintanyt-gcb8w.org, why: "Sähkön hinta nyt API"}

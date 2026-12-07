@@ -11,3 +11,42 @@
 - {target: zotero.org, why: "Zotero"}
 - {target: mendeley.com, why: "Mendeley"}
 - {target: overleaf.com, why: "Overleaf"}
+- {target: api.arcsecond.io, why: "arcsecond.io API"}
+- {target: api.inaturalist.org, why: "iNaturalist API"}
+- {target: api.le-systeme-solaire.net, why: "Solar System OpenData API"}
+- {target: api.mathjs.org, why: "MathJS API"}
+- {target: api.semanticscholar.org, why: "Semantic Scholar API"}
+- {target: api.spacex.land, why: "SpaceX API"}
+- {target: astroletra.com, why: "Astroletra API"}
+- {target: botlero.com, why: "Botlero API"}
+- {target: cazimi.live, why: "Cazimi API"}
+- {target: chempirical.com, why: "Chempirical API"}
+- {target: cyclecalcs.com, why: "CycleCalcs API"}
+- {target: data.rcsb.org, why: "RCSB PDB API"}
+- {target: developer.osf.io, why: "Open Science Framework API"}
+- {target: docs.mygene.info, why: "MyGene.info API"}
+- {target: docs.openalex.org, why: "OpenAlex API"}
+- {target: docs.satnogs.org, why: "SatNOGS API"}
+- {target: editor.codecogs.com, why: "CodeCogs API"}
+- {target: europepmc.org, why: "Europe PMC API"}
+- {target: gbif.org, why: "GBIF API"}
+- {target: isevenapi.xyz, why: "isEven API"}
+- {target: macrostrat.org, why: "Macrostrat API"}
+- {target: manual.obis.org, why: "OBIS API"}
+- {target: marinespecies.org, why: "WoRMS API"}
+- {target: math.tools, why: "Numbers API"}
+- {target: molicheck.com, why: "Molicheck API"}
+- {target: mpds.io, why: "Materials Platform for Data Science API"}
+- {target: mtor-atlas.org, why: "Oliver's mTOR Atlas API"}
+- {target: openephemeris.com, why: "Open Ephemeris API"}
+- {target: orbitalwiki.com, why: "OrbitalWiki API"}
+- {target: share.osf.io, why: "SHARE API"}
+- {target: starport.im, why: "Starport API"}
+- {target: sunrise-sunset.org, why: "Sunrise and Sunset API"}
+- {target: support.datacite.org, why: "DataCite API"}
+- {target: tallytopia.com, why: "Tallytopia API"}
+- {target: thespacedevs.com, why: "Launch Library API"}
+- {target: tle.ivanstanojevic.me, why: "TLE API"}
+- {target: toolalize.com, why: "Toolalize API"}
+- {target: unpaywall.org, why: "Unpaywall API"}
+- {target: vpsscouter.com, why: "VPS Scouter API"}

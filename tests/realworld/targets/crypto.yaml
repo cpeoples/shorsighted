@@ -66,3 +66,105 @@
 - {target: anchorage.com, why: "Anchorage"}
 - {target: bitgo.com, why: "BitGo"}
 - {target: chainalysis.com, why: "Chainalysis"}
+- {target: alpha.moss.land, why: "Alpha API"}
+- {target: alphagrowth.io, why: "AlphaGrowth API"}
+- {target: api.coinpaprika.com, why: "Coinpaprika API"}
+- {target: app.theriver.markets, why: "The River API"}
+- {target: banipool.com, why: "BaniPool API"}
+- {target: bitcoinyield.co, why: "BitcoinYield API"}
+- {target: bitculator.com, why: "Bitculator API"}
+- {target: bitmex.com, why: "Bitmex API"}
+- {target: blazephoenix.xyz, why: "BlazePhoenix API"}
+- {target: block.io, why: "Block API"}
+- {target: blockfrost.io, why: "blockfrost Cardano API"}
+- {target: blocklottos.com, why: "Block Lottos API"}
+- {target: bravenewcoin.com, why: "Brave NewCoin API"}
+- {target: btcglobe.live, why: "BTCGlobe API"}
+- {target: btcnode.uk, why: "btcnode.uk API"}
+- {target: business.1inch.com, why: "1inch API"}
+- {target: carbium.sh, why: "Carbium API"}
+- {target: chain.link, why: "Chainlink API"}
+- {target: cleartracedata.com, why: "ClearTrace API"}
+- {target: coinbell.org, why: "Coinbell API"}
+- {target: coinlayer.com, why: "Coinlayer API"}
+- {target: coinlib.io, why: "Coinlib API"}
+- {target: coinlobster.com, why: "CoinLobster API"}
+- {target: coinlore.com, why: "Coinlore API"}
+- {target: coinnudge.site, why: "CoinNudge API"}
+- {target: coinremitter.com, why: "Coinremitter API"}
+- {target: coinstats.app, why: "CoinStats API"}
+- {target: coinxview.com, why: "CoinXview API"}
+- {target: corpstacking.com, why: "CorpStacking API"}
+- {target: covalenthq.com, why: "Covalent API"}
+- {target: cryptingup.com, why: "CryptingUp API"}
+- {target: cryptocompare.com, why: "CryptoCompare API"}
+- {target: cryptocurrency.cv, why: "Crypto Vision API"}
+- {target: cryptodataapi.com, why: "CryptoDataAPI API"}
+- {target: cryptokeyhole.com, why: "CryptoKeyhole API"}
+- {target: deepbluealpha.io, why: "Deep Blue Alpha API"}
+- {target: defillama.com, why: "DefiLlama API"}
+- {target: dev.blockscout.com, why: "Blockscout API"}
+- {target: dev.cosmospay.lat, why: "Cosmos Pay API"}
+- {target: developers.bitpanda.com, why: "BitPanda API"}
+- {target: developers.coinranking.com, why: "CoinRanking API"}
+- {target: developers.icy.tools, why: "icy.tools API"}
+- {target: doc.novadax.com, why: "NovaDax API"}
+- {target: docs.0x.org, why: "0x API"}
+- {target: docs.btcturk.com, why: "BtcTurk API"}
+- {target: docs.coinapi.io, why: "CoinAPI API"}
+- {target: docs.coincap.io, why: "CoinCap API"}
+- {target: docs.coindcx.com, why: "CoinDCX API"}
+- {target: docs.coinmico.com, why: "Coinmico API"}
+- {target: docs.cryptapi.io, why: "CryptAPI API"}
+- {target: docs.dydx.exchange, why: "dYdX API"}
+- {target: docs.ironflow.sh, why: "Ironflow API"}
+- {target: docs.nansen.ai, why: "Nansen API"}
+- {target: docs.paribu.com, why: "Paribu API"}
+- {target: docs.poloniex.com, why: "Poloniex API"}
+- {target: docs.shumi.ai, why: "Shumi API"}
+- {target: docs.sodax.com, why: "SODAX API"}
+- {target: docs.valr.com, why: "VALR API"}
+- {target: docs.watchdata.io, why: "Watchdata API"}
+- {target: docs.whitebit.com, why: "WhiteBIT API"}
+- {target: documenter.getpostman.com, why: "EXMO API"}
+- {target: dudelytics.com, why: "Dudelytics API"}
+- {target: dwellir.com, why: "Dwellir API"}
+- {target: fraudcoins.com, why: "FraudCoins API"}
+- {target: freerpc.com, why: "FreeRPC API"}
+- {target: gasrent.click, why: "Gasrent API"}
+- {target: graphql.bitquery.io, why: "Bitquery API"}
+- {target: heyresearch.xyz, why: "HEY Research Lab API"}
+- {target: hostdefi.com, why: "HostDeFi API"}
+- {target: intel.degenscan.io, why: "Degenscan Intel API"}
+- {target: intel.twzrd.xyz, why: "TWZRD Agent Intel API"}
+- {target: localbitcoins.com, why: "Localbitcoins API"}
+- {target: lucyd.trade, why: "Lucyd API"}
+- {target: madeonsol.com, why: "MadeOnSol API"}
+- {target: marginpad.io, why: "MarginPad API"}
+- {target: mercadobitcoin.com.br, why: "MercadoBitcoin API"}
+- {target: messari.io, why: "Messari API"}
+- {target: monerometrics.net, why: "monerometrics API"}
+- {target: mycryptosignal.com, why: "MyCryptoSignal API"}
+- {target: nomics.com, why: "Nomics API"}
+- {target: nova.bitcambio.com.br, why: "Bitcambio API"}
+- {target: nownodes.io, why: "Nownodes API"}
+- {target: optimistfi.com, why: "OptimistFi Perps API"}
+- {target: pumpfundata.com, why: "PumpFunData API"}
+- {target: rates.hirak.site, why: "Hirak Exchange Rates API"}
+- {target: signalcheckerhq.org, why: "Leverage Ceiling API"}
+- {target: sochain.com, why: "SoChain API"}
+- {target: sololuck.io, why: "SoloLuck API"}
+- {target: swiftedge.uk, why: "Swiftedge API"}
+- {target: swiftnodes.io, why: "SwiftNodes API"}
+- {target: technical-analysis-api.com, why: "Technical Analysis API"}
+- {target: thecoinanalysis.com, why: "The Coin Analysis API"}
+- {target: thegraph.com, why: "The Graph API"}
+- {target: tierion.com, why: "Chainpoint API"}
+- {target: tronorb.com, why: "TronOrb API"}
+- {target: verifyum.com, why: "Verifyum API"}
+- {target: why21million.com, why: "Bitcoin Halving API"}
+- {target: witness.melek.salon, why: "MELEK API"}
+- {target: worldcoinindex.com, why: "WorldCoinIndex API"}
+- {target: xaxios.com, why: "xAxios API"}
+- {target: xrpl.to, why: "XRPL.to API"}
+- {target: zmok.io, why: "ZMOK API"}

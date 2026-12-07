@@ -45,3 +45,19 @@
 - {target: rest-ww.telesign.com, why: "Telesign global API"}
 - {target: api.glideidentity.app, why: "Glide Open Gateway API"}
 - {target: glideidentity.com, why: "Glide"}
+- {target: api.sakari.io, why: "Sakari API"}
+- {target: api.thesmsworks.co.uk, why: "The SMS Works API"}
+- {target: api.voygr.tech, why: "PlaceCall API"}
+- {target: apirest.isendpro.com, why: "API iSendPro API"}
+- {target: areacodecheck.com, why: "AreaCodeCheck API"}
+- {target: connect.signl4.com, why: "SIGNL4 API"}
+- {target: docs.proweblook.com, why: "ProWebLook API"}
+- {target: faxforagents.com, why: "Fax for Agents API"}
+- {target: jointextkit.com, why: "TextKit API"}
+- {target: numlookupapi.com, why: "Numlookup API"}
+- {target: numverify.com, why: "Numverify API"}
+- {target: rest-api.d7networks.com, why: "D7SMS API"}
+- {target: veriphone.io, why: "Veriphone API"}
+- {target: verirouteintel.com, why: "VeriRoute Intel API"}
+- {target: winsms.co.za, why: "WINSMS API"}
+- {target: zoomconnect.com, why: "www.zoomconnect.com API"}

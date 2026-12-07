@@ -89,3 +89,115 @@
 - {target: worldbank.org, why: "World Bank"}
 - {target: bundesregierung.de, why: "Germany"}
 - {target: www.govt.nz, why: "New Zealand"}
+- {target: aerviklabs.com, why: "FDA Import Alert Screening API"}
+- {target: ai-law-tracker.com, why: "AI Law Tracker API"}
+- {target: api-publica.obrasgov.gestao.gov.br, why: "Obrasgov API"}
+- {target: api.nsw.gov.au, why: "Open Government, New South Wales API"}
+- {target: api.open.fec.gov, why: "FEC API"}
+- {target: api.spatialindia.com, why: "Spatial India API"}
+- {target: api.tollmint.com, why: "Tollmint API"}
+- {target: api.usaspending.gov, why: "USAspending.gov API"}
+- {target: apikijangportal.bnm.gov.my, why: "Bank Negara Malaysia Open Data API"}
+- {target: apipj.com.br, why: "apipj API"}
+- {target: avaandmed.eesti.ee, why: "Open Government, Estonia API"}
+- {target: avoindata.fi, why: "Open Government, Finland API"}
+- {target: ayesandnoes.co.uk, why: "Ayes and Noes API"}
+- {target: boe.es, why: "Boletín Oficial del Estado API"}
+- {target: brasilapi.com.br, why: "Brazil API"}
+- {target: canadaservicemap.ca, why: "Canada Service Map API"}
+- {target: ckan.multimediagdansk.pl, why: "City, Gdańsk API"}
+- {target: code.gov, why: "Code.gov API"}
+- {target: contaclt.com, why: "ContaCLT API"}
+- {target: contratero.es, why: "Contratero API"}
+- {target: conversoriaecnae.es, why: "Conversor IAE CNAE API"}
+- {target: cpfhub.io, why: "CPFHub API"}
+- {target: crimedata.dev, why: "Crime Data API"}
+- {target: dados.gov.pt, why: "Open Government, Portugal API"}
+- {target: dadosabertos.bcb.gov.br, why: "Brazil Central Bank Open Data API"}
+- {target: dadosabertos.camara.leg.br, why: "Brazilian Chamber of Deputies Open Data API"}
+- {target: dane.gov.pl, why: "Open Government, Poland API"}
+- {target: data.act.gov.au, why: "Open Government, ACT API"}
+- {target: data.colorado.gov, why: "Colorado Information Marketplace API"}
+- {target: data.go.id, why: "Open Government, Indonesia API"}
+- {target: data.go.kr, why: "Open Government, Korea API"}
+- {target: data.go.th, why: "Open Government, Thailand API"}
+- {target: data.gov.au, why: "Open Government, Australia API"}
+- {target: data.gov.be, why: "Open Government, Belgium API"}
+- {target: data.gov.cy, why: "Open Government, Cyprus API"}
+- {target: data.gov.cz, why: "Open Government, Czech Republic API"}
+- {target: data.gov.gr, why: "Open Government, Greece API"}
+- {target: data.gov.ie, why: "Open Government, Ireland API"}
+- {target: data.gov.lt, why: "Open Government, Lithuania API"}
+- {target: data.gov.sg, why: "Open Government, Singapore API"}
+- {target: data.gov.sk, why: "Open Government, Slovakia API"}
+- {target: data.gov.tw, why: "Open Government, Taiwan API"}
+- {target: data.gov.uk, why: "Open Government, UK API"}
+- {target: data.gv.at, why: "Open Government, Austria API"}
+- {target: data.nantesmetropole.fr, why: "City, Nantes Open Data API"}
+- {target: data.norge.no, why: "Open Government, Norway API"}
+- {target: data.overheid.nl, why: "Open Government, Netherlands API"}
+- {target: data.public.lu, why: "Open Government, Luxembourg API"}
+- {target: data.qld.gov.au, why: "Open Government, Queensland Government API"}
+- {target: data.sa.gov.au, why: "Open Government, South Australian Government API"}
+- {target: data.vic.gov.au, why: "Open Government, Victoria State Government API"}
+- {target: data.wa.gov.au, why: "Open Government, West Australia API"}
+- {target: dataportal.se, why: "Open Government, Sweden API"}
+- {target: datausa.io, why: "Data USA API"}
+- {target: daten.berlin.de, why: "City, Berlin API"}
+- {target: dati.gov.it, why: "Open Government, Italy API"}
+- {target: datos.gob.ar, why: "Open Government, Argentina API"}
+- {target: datos.gob.es, why: "Open Government, Spain API"}
+- {target: datos.gob.mx, why: "Open Government, Mexico API"}
+- {target: dip.bundestag.de, why: "Deutscher Bundestag DIP API"}
+- {target: disclosedcapitol.com, why: "Disclosed Capitol API"}
+- {target: districtapi.dev, why: "DistrictAPI API"}
+- {target: docs.firmsapi.com, why: "FIRMSapi API"}
+- {target: ecourtsindia.com, why: "eCourtsIndia API"}
+- {target: edgrapi.com, why: "Edgrapi API"}
+- {target: editalmd.com, why: "EditalMD API"}
+- {target: fastdol.com, why: "FastDOL API"}
+- {target: federalregister.gov, why: "Federal Register API"}
+- {target: gankdat.com, why: "gankdat API"}
+- {target: glazeddata.com, why: "Rent Limits API"}
+- {target: govdata.de, why: "Open Government, Germany API"}
+- {target: gunpolicy.org, why: "Gun Policy API"}
+- {target: handbook.opendata.swiss, why: "Open Government, Switzerland API"}
+- {target: hri.fi, why: "City, Helsinki API"}
+- {target: indianpincode.com, why: "Indian Pincode API"}
+- {target: inegi.org.mx, why: "Open Government, Mexico API"}
+- {target: interpol.api.bund.dev, why: "Interpol Red Notices API"}
+- {target: keyset.cloud, why: "Kurtaxe API"}
+- {target: lexifina.com, why: "Global law API"}
+- {target: localgov.jp, why: "LocalGov.jp API"}
+- {target: loupe.legal, why: "Loupe API"}
+- {target: morvs.ai, why: "MORVS API"}
+- {target: neotimo.com, why: "Neotimo DGFiP Mirror API"}
+- {target: open.gsa.gov, why: "Regulations.gov API"}
+- {target: open.toronto.ca, why: "City, Toronto Open Data API"}
+- {target: opendata.city-adm.lviv.ua, why: "City, Lviv API"}
+- {target: opendata.cityofnewyork.us, why: "City, New York Open Data API"}
+- {target: opendata.dc.gov, why: "District of Columbia Open Data API"}
+- {target: opendata.dk, why: "Open Government, Denmark API"}
+- {target: openmercantil.es, why: "OpenMercantil API"}
+- {target: openregistry.sophymarine.com, why: "OpenRegistry API"}
+- {target: openstates.org, why: "OpenStates API"}
+- {target: podatki.gov.si, why: "Open Government, Slovenia API"}
+- {target: probativegrowth.com, why: "Probative Legal Marketing Data API"}
+- {target: pushbuild.com, why: "Election Night Results API"}
+- {target: radar-cnpj.com, why: "Radar CNPJ API"}
+- {target: receitaws.com.br, why: "Brazil Receita WS API"}
+- {target: recht.nulegal.eu, why: "nu:legal Deutsches Recht API"}
+- {target: represent.opennorth.ca, why: "Represent by Open North API"}
+- {target: righttodisconnect.jdries.nl, why: "Right to Disconnect API"}
+- {target: schoolapi.org, why: "SchoolAPI API"}
+- {target: scout.govbidportals.com, why: "GovContractScout API"}
+- {target: stxai.app, why: "ShelfWatch CPSC Recalls API"}
+- {target: sukuudata.com, why: "SukuuData API"}
+- {target: thegazette.co.uk, why: "Gazette Data, UK API"}
+- {target: tools.gptshopltd.com, why: "UK Public Tenders by Trade API"}
+- {target: travelriskapi.com, why: "Travel Risk API"}
+- {target: vergabeweiser.de, why: "Vergabeweiser API"}
+- {target: veridionmarkets.com, why: "Veridion API"}
+- {target: votepredictor.com, why: "VotePredictor API"}
+- {target: wimberly.solutions, why: "Vett API"}
+- {target: yiminshuju.com, why: "YiminShuju Visa Bulletin API"}

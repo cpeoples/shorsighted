@@ -109,3 +109,69 @@
 - {target: api.s.unit.sh, why: "Unit sandbox API"}
 - {target: api.unit.co, why: "Unit API"}
 - {target: backend.mercury.com, why: "Mercury API"}
+- {target: 1forge.com, why: "1Forge Finance API"}
+- {target: afterbanks.com, why: "Afterbanks API"}
+- {target: allratestoday.com, why: "AllRatesToday API"}
+- {target: amdoren.com, why: "Amdoren API"}
+- {target: api-sandbox.rebilly.com, why: "Rebilly API"}
+- {target: api.billingo.hu, why: "Billingo API"}
+- {target: api.bintable.com, why: "BIN Lookup API"}
+- {target: api.codat.io, why: "Accounting API"}
+- {target: api.consumerfinance.gov, why: "The Consumer Financial Protection Bureau API"}
+- {target: api.exchangerate-api.com, why: "ExchangeRate-API API"}
+- {target: api.fire.com, why: "Fire Financial Services Business API"}
+- {target: api.ibanapi.com, why: "IBANAPI OpenApi Documentation API"}
+- {target: api.kompany.com, why: "KYC API Documentation API"}
+- {target: api.nbp.pl, why: "National Bank of Poland API"}
+- {target: api.nfusionsolutions.biz, why: "nFusion Solutions Market Data API"}
+- {target: api.nowpayments.io, why: "NOWPayments API"}
+- {target: api.ntropy.network, why: "Ntropy API"}
+- {target: api.pocketsmith.com, why: "PocketSmith API"}
+- {target: api.portfoliooptimizer.io, why: "Portfolio Optimizer API"}
+- {target: api.sinao.app, why: "Sinao API"}
+- {target: api.storecove.com, why: "Storecove API"}
+- {target: api.taxamo.com, why: "Taxamo API"}
+- {target: api.test.payrun.io, why: "PayRun.IO API"}
+- {target: api.tokenjay.app, why: "TokenJay API services API"}
+- {target: api.tradematic.com, why: "Tradematic Cloud API"}
+- {target: api.up.com.au, why: "Up Bank API"}
+- {target: api.xero.com, why: "Xero OAuth 2 Identity Service API"}
+- {target: api.youneedabudget.com, why: "YNAB API Endpoints API"}
+- {target: apis.nbg.gr, why: "Account and Transaction API Specification - UK API"}
+- {target: app.bigredcloud.com, why: "Big Red Cloud API"}
+- {target: beanstream.com, why: "Beanstream Payments API"}
+- {target: cbr.ru, why: "Bank of Russia API"}
+- {target: cbu.uz, why: "Central Bank of Uzbekistan API"}
+- {target: cnb.cz, why: "Czech National Bank API"}
+- {target: crozax.com, why: "CROZAX API"}
+- {target: currencybeacon.com, why: "CurrencyBeacon API"}
+- {target: currencyfreaks.com, why: "CurrencyFreaks API"}
+- {target: currencylayer.com, why: "Currencylayer API"}
+- {target: currencyscoop.com, why: "CurrencyScoop API"}
+- {target: docs.awesomeapi.com.br, why: "Economia.Awesome API"}
+- {target: docs.openexchangerates.org, why: "Open Exchange Rates API"}
+- {target: dolarkac.com, why: "DolarKaç API"}
+- {target: envoice.in, why: "Envoice API"}
+- {target: ethereum.apidapp.com, why: "ApiDapp API"}
+- {target: exchangerate-api.com, why: "ExchangeRate-API API"}
+- {target: exchangerate.dev, why: "Exchangerate.dev API"}
+- {target: exchangerate.host, why: "Exchangerate.host API"}
+- {target: exchangeratesapi.io, why: "Exchangeratesapi.io API"}
+- {target: frankfurter.dev, why: "Frankfurter API"}
+- {target: freecurrencyapi.com, why: "FreeCurrency API"}
+- {target: freeforexapi.com, why: "FreeForexAPI API"}
+- {target: fulusly.soft9.us, why: "Fulusly API"}
+- {target: fxpeek.com, why: "FXpeek API"}
+- {target: getdaleelak.com, why: "Daleelak API"}
+- {target: nerkh.jahankhahan.shop, why: "Nerkhsanj API"}
+- {target: onelink.pay1.de, why: "PAYONE Link API"}
+- {target: openbanking.org.uk, why: "Account and Transaction API Specification API"}
+- {target: paralelo.bo, why: "paralelo.bo API"}
+- {target: quotelinks.com, why: "Quotelinks Exchange Rates API"}
+- {target: rate-api.com, why: "Rate-API API"}
+- {target: rest.zuora.com, why: "API Reference: Billing API"}
+- {target: taxid.dev, why: "TaxID API"}
+- {target: vatapi.com, why: "VATAPI"}
+- {target: vatcomply.com, why: "VATComply.com API"}
+- {target: veriapi.pro, why: "VeriApi API"}
+- {target: xratesapi.com, why: "XRates API"}
