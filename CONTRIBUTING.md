@@ -51,8 +51,8 @@ line coverage. In CI the unit suite runs on every pull request and push to
 `main`, on Ubuntu, macOS and Windows with Python 3.11 to 3.14. The Docker
 integration suite runs on pushes to `main`, nightly, and on pull requests
 labelled `integration`; the network suite runs nightly; the differential
-suite runs daily in the Real-world workflow. A pull request can merge only
-when the `ci-ok` check is green.
+suite runs every 6 hours in the Real-world workflow. A pull request can
+merge only when the `ci-ok` check is green.
 
 A failure prints the test and the assertion that broke. A snapshot failure
 shows the diff between the stored output in `tests/unit/__snapshots__/` and
