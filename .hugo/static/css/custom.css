@@ -214,6 +214,15 @@
   border-radius: 3px;
   flex: none;
 }
+.rw-updated {
+  margin: 0.2rem 0 0.8rem;
+  font-size: 0.9em;
+  opacity: 0.75;
+}
+.rw-updated.rw-stale {
+  opacity: 1;
+  color: #e8710a;
+}
 .rw-co-chip {
   padding: 0.2em 0.7em;
   border: 1px solid var(--PRIMARY-color);
