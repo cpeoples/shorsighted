@@ -41,7 +41,6 @@
 - {target: komoot.com, why: "komoot"}
 - {target: runkeeper.com, why: "Runkeeper"}
 - {target: mapmyrun.com, why: "MapMyRun"}
-- {target: ladder.app, why: "Ladder"}
 - {target: future.co, why: "Future"}
 - {target: bodybuilding.com, why: "Bodybuilding.com"}
 - {target: gnc.com, why: "GNC"}
@@ -49,5 +48,4 @@
 - {target: iherb.com, why: "iHerb"}
 - {target: myprotein.com, why: "Myprotein"}
 - {target: athleticgreens.com, why: "AG1"}
-- {target: 8sleep.com, why: "Eight Sleep"}
 - {target: withings.com, why: "Withings"}

@@ -54,7 +54,6 @@
 - {target: coingecko.com, why: "CoinGecko"}
 - {target: solscan.io, why: "Solscan"}
 - {target: ethereum.org, why: "Ethereum"}
-- {target: solana.com, why: "Solana"}
 - {target: uniswap.org, why: "Uniswap"}
 - {target: aave.com, why: "Aave"}
 - {target: magiceden.io, why: "Magic Eden"}

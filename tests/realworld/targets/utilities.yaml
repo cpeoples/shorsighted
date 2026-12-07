@@ -53,7 +53,6 @@
 - {target: tep.com, why: "TEP"}
 - {target: nvenergy.com, why: "NV Energy"}
 - {target: pacificorp.com, why: "PacifiCorp"}
-- {target: pgn.com, why: "Portland General"}
 - {target: pse.com, why: "Puget Sound Energy"}
 - {target: ladwp.com, why: "LADWP"}
 - {target: smud.org, why: "SMUD"}
@@ -76,7 +75,6 @@
 - {target: rwe.com, why: "RWE"}
 - {target: enel.com, why: "Enel"}
 - {target: engie.com, why: "ENGIE"}
-- {target: hydroone.com, why: "Hydro One"}
 - {target: hydroquebec.com, why: "Hydro-Québec"}
 - {target: agl.com.au, why: "AGL"}
 - {target: originenergy.com.au, why: "Origin Energy"}

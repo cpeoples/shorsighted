@@ -12,7 +12,6 @@
 - {target: hisense-usa.com, why: "Hisense"}
 - {target: panasonic.com, why: "Panasonic"}
 - {target: philips.com, why: "Philips"}
-- {target: ge.com, why: "GE"}
 - {target: maytag.com, why: "Maytag"}
 - {target: kitchenaid.com, why: "KitchenAid"}
 - {target: frigidaire.com, why: "Frigidaire"}
@@ -21,7 +20,6 @@
 - {target: ninjakitchen.com, why: "Ninja"}
 - {target: instantpot.com, why: "Instant Pot"}
 - {target: vitamix.com, why: "Vitamix"}
-- {target: keurig.com, why: "Keurig"}
 - {target: nespresso.com, why: "Nespresso"}
 - {target: brita.com, why: "Brita"}
 - {target: clorox.com, why: "Clorox"}
@@ -41,7 +39,6 @@
 - {target: tupperware.com, why: "Tupperware"}
 - {target: oxo.com, why: "OXO"}
 - {target: lodgecastiron.com, why: "Lodge"}
-- {target: le-creuset.com, why: "Le Creuset"}
 - {target: allclad.com, why: "All-Clad"}
 - {target: purple.com, why: "Purple"}
 - {target: tempurpedic.com, why: "Tempur-Pedic"}
@@ -56,7 +53,6 @@
 - {target: harrys.com, why: "Harry's"}
 - {target: gillette.com, why: "Gillette"}
 - {target: ritual.com, why: "Ritual"}
-- {target: care-of.com, why: "Care/of"}
 - {target: honest.com, why: "Honest"}
 - {target: pampers.com, why: "Pampers"}
 - {target: huggies.com, why: "Huggies"}

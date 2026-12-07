@@ -58,7 +58,6 @@
 - {target: homebrew.sh, why: "Homebrew"}
 - {target: brew.sh, why: "Homebrew"}
 - {target: chocolatey.org, why: "Chocolatey"}
-- {target: snapcraft.io, why: "Snapcraft"}
 - {target: flathub.org, why: "Flathub"}
 - {target: stackexchange.com, why: "Stack Exchange"}
 - {target: leetcode.com, why: "LeetCode"}

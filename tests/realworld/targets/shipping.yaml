@@ -12,7 +12,6 @@
 - {target: lasership.com, why: "LaserShip"}
 - {target: parcelforce.com, why: "Parcelforce"}
 - {target: evri.com, why: "Evri"}
-- {target: gls-group.com, why: "GLS"}
 - {target: laposte.fr, why: "La Poste"}
 - {target: deutschepost.de, why: "Deutsche Post"}
 - {target: postnl.nl, why: "PostNL"}
@@ -23,7 +22,6 @@
 - {target: maersk.com, why: "Maersk"}
 - {target: msc.com, why: "MSC"}
 - {target: cma-cgm.com, why: "CMA CGM"}
-- {target: hapag-lloyd.com, why: "Hapag-Lloyd"}
 - {target: www.evergreen-line.com, why: "Evergreen"}
 - {target: xpo.com, why: "XPO"}
 - {target: jbhunt.com, why: "J.B. Hunt"}

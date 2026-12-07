@@ -90,7 +90,6 @@
 - {target: zacks.com, why: "Zacks"}
 - {target: finviz.com, why: "Finviz"}
 - {target: polygon.io, why: "Polygon.io"}
-- {target: iexcloud.io, why: "IEX Cloud"}
 - {target: alpaca.markets, why: "Alpaca"}
 - {target: tastytrade.com, why: "tastytrade"}
 - {target: ninjatrader.com, why: "NinjaTrader"}
