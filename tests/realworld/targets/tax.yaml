@@ -11,3 +11,29 @@
 - {target: taxjar.com, why: "sales tax API"}
 - {target: hmrc.gov.uk, why: "UK tax authority"}
 - {target: ato.gov.au, why: "Australia tax authority"}
+- {target: libertytax.com, why: "Liberty Tax"}
+- {target: vertexinc.com, why: "Vertex"}
+- {target: sovos.com, why: "Sovos"}
+- {target: thomsonreuters.com, why: "Thomson Reuters"}
+- {target: drakesoftware.com, why: "Drake"}
+- {target: taxbandits.com, why: "TaxBandits"}
+- {target: track1099.com, why: "Track1099"}
+- {target: eftps.gov, why: "EFTPS"}
+- {target: ftb.ca.gov, why: "California FTB"}
+- {target: cdtfa.ca.gov, why: "CDTFA"}
+- {target: tax.ny.gov, why: "NY Tax"}
+- {target: comptroller.texas.gov, why: "Texas Comptroller"}
+- {target: floridarevenue.com, why: "Florida DOR"}
+- {target: revenue.pa.gov, why: "PA Revenue"}
+- {target: tax.illinois.gov, why: "Illinois Revenue"}
+- {target: dor.sc.gov, why: "SC Revenue"}
+- {target: ncdor.gov, why: "NC Revenue"}
+- {target: dor.georgia.gov, why: "Georgia Revenue"}
+- {target: tax.virginia.gov, why: "Virginia Tax"}
+- {target: tax.ohio.gov, why: "Ohio Tax"}
+- {target: www.incometax.gov.in, why: "Income Tax India"}
+- {target: gst.gov.in, why: "GST India"}
+- {target: impots.gouv.fr, why: "impots.gouv.fr"}
+- {target: elster.de, why: "ELSTER"}
+- {target: www.agenciatributaria.es, why: "Agencia Tributaria"}
+- {target: ird.govt.nz, why: "Inland Revenue"}

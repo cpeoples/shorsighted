@@ -20,10 +20,55 @@
 - {target: byd.com, why: "EV"}
 - {target: onstar.com, why: "GM telematics"}
 - {target: smartcar.com, why: "connected-car API"}
-- {target: chargepoint.com, why: "EV charging"}
-- {target: electrifyamerica.com, why: "EV charging"}
 - {target: carvana.com, why: "dealer"}
 - {target: carmax.com, why: "dealer"}
 - {target: autotrader.com, why: "marketplace"}
 - {target: kbb.com, why: "pricing"}
 - {target: nhtsa.gov, why: "recalls"}
+- {target: gmc.com, why: "GMC"}
+- {target: cadillac.com, why: "Cadillac"}
+- {target: buick.com, why: "Buick"}
+- {target: lexus.com, why: "Lexus"}
+- {target: acura.com, why: "Acura"}
+- {target: infinitiusa.com, why: "INFINITI"}
+- {target: genesis.com, why: "Genesis"}
+- {target: mazdausa.com, why: "Mazda"}
+- {target: audiusa.com, why: "Audi"}
+- {target: porsche.com, why: "Porsche"}
+- {target: bmwusa.com, why: "BMW"}
+- {target: mbusa.com, why: "Mercedes-Benz"}
+- {target: volvocars.com, why: "Volvo"}
+- {target: jeep.com, why: "Jeep"}
+- {target: ramtrucks.com, why: "Ram"}
+- {target: dodge.com, why: "Dodge"}
+- {target: chrysler.com, why: "Chrysler"}
+- {target: mitsubishicars.com, why: "Mitsubishi"}
+- {target: landroverusa.com, why: "Land Rover"}
+- {target: jaguarusa.com, why: "Jaguar"}
+- {target: ferrari.com, why: "Ferrari"}
+- {target: lamborghini.com, why: "Lamborghini"}
+- {target: harley-davidson.com, why: "Harley-Davidson"}
+- {target: vroom.com, why: "Vroom"}
+- {target: cars.com, why: "Cars.com"}
+- {target: cargurus.com, why: "CarGurus"}
+- {target: edmunds.com, why: "Edmunds"}
+- {target: truecar.com, why: "TrueCar"}
+- {target: carfax.com, why: "CARFAX"}
+- {target: autozone.com, why: "AutoZone"}
+- {target: advanceautoparts.com, why: "Advance Auto Parts"}
+- {target: oreillyauto.com, why: "O'Reilly"}
+- {target: napaonline.com, why: "NAPA"}
+- {target: rockauto.com, why: "RockAuto"}
+- {target: pepboys.com, why: "Pep Boys"}
+- {target: discounttire.com, why: "Discount Tire"}
+- {target: tirerack.com, why: "Tire Rack"}
+- {target: jiffylube.com, why: "Jiffy Lube"}
+- {target: valvoline.com, why: "Valvoline"}
+- {target: aaa.com, why: "AAA"}
+- {target: copart.com, why: "Copart"}
+- {target: iaai.com, why: "IAA"}
+- {target: manheim.com, why: "Manheim"}
+- {target: bringatrailer.com, why: "Bring a Trailer"}
+- {target: carsandbids.com, why: "Cars & Bids"}
+- {target: motortrend.com, why: "MotorTrend"}
+- {target: caranddriver.com, why: "Car and Driver"}

@@ -6,3 +6,31 @@
 - {target: mail.com, why: "mail.com"}
 - {target: tuta.com, why: "Tuta"}
 - {target: hey.com, why: "HEY"}
+- {target: outlook.live.com, why: "Outlook.com"}
+- {target: mail.aol.com, why: "AOL Mail"}
+- {target: mail.proton.me, why: "Proton Mail"}
+- {target: web.de, why: "WEB.DE"}
+- {target: t-online.de, why: "t-online"}
+- {target: yandex.com, why: "Yandex"}
+- {target: daum.net, why: "Daum"}
+- {target: 163.com, why: "NetEase 163"}
+- {target: rediffmail.com, why: "Rediffmail"}
+- {target: mailbox.org, why: "mailbox.org"}
+- {target: posteo.de, why: "Posteo"}
+- {target: runbox.com, why: "Runbox"}
+- {target: startmail.com, why: "StartMail"}
+- {target: skiff.com, why: "Skiff"}
+- {target: simplelogin.io, why: "SimpleLogin"}
+- {target: addy.io, why: "addy.io"}
+- {target: comcast.net, why: "Comcast Email"}
+- {target: att.net, why: "AT&T Mail"}
+- {target: verizon.net, why: "Verizon Mail"}
+- {target: spectrum.net, why: "Spectrum Mail"}
+- {target: cox.net, why: "Cox Email"}
+- {target: www.sbcglobal.net, why: "SBCGlobal"}
+- {target: btinternet.com, why: "BT Mail"}
+- {target: orange.fr, why: "Orange Mail"}
+- {target: libero.it, why: "Libero"}
+- {target: seznam.cz, why: "Seznam"}
+- {target: wp.pl, why: "WP"}
+- {target: onet.pl, why: "Onet"}

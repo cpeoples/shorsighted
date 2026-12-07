@@ -54,3 +54,39 @@
 - {target: webmd.com, why: "health info"}
 - {target: cdc.gov, why: "public health"}
 - {target: fda.gov, why: "regulator"}
+- {target: massgeneral.org, why: "Mass General"}
+- {target: nyp.org, why: "NewYork-Presbyterian"}
+- {target: uclahealth.org, why: "UCLA Health"}
+- {target: ucsfhealth.org, why: "UCSF Health"}
+- {target: stanfordhealthcare.org, why: "Stanford Health Care"}
+- {target: cedars-sinai.org, why: "Cedars-Sinai"}
+- {target: upmc.com, why: "UPMC"}
+- {target: pennmedicine.org, why: "Penn Medicine"}
+- {target: ascension.org, why: "Ascension"}
+- {target: trinity-health.org, why: "Trinity Health"}
+- {target: advocatehealth.org, why: "Advocate Health"}
+- {target: atriumhealth.org, why: "Atrium Health"}
+- {target: intermountainhealthcare.org, why: "Intermountain"}
+- {target: bannerhealth.com, why: "Banner Health"}
+- {target: sutterhealth.org, why: "Sutter Health"}
+- {target: northwell.edu, why: "Northwell"}
+- {target: mdanderson.org, why: "MD Anderson"}
+- {target: mskcc.org, why: "Memorial Sloan Kettering"}
+- {target: childrenshospital.org, why: "Boston Children's"}
+- {target: chop.edu, why: "CHOP"}
+- {target: amwell.com, why: "Amwell"}
+- {target: mdlive.com, why: "MDLIVE"}
+- {target: forhers.com, why: "Hers"}
+- {target: ro.co, why: "Ro"}
+- {target: betterhelp.com, why: "BetterHelp"}
+- {target: talkspace.com, why: "Talkspace"}
+- {target: healthline.com, why: "Healthline"}
+- {target: drugs.com, why: "Drugs.com"}
+- {target: nih.gov, why: "NIH"}
+- {target: deltadental.com, why: "Delta Dental"}
+- {target: aspendental.com, why: "Aspen Dental"}
+- {target: 1800contacts.com, why: "1-800 Contacts"}
+- {target: warbyparker.com, why: "Warby Parker"}
+- {target: lenscrafters.com, why: "LensCrafters"}
+- {target: davita.com, why: "DaVita"}
+- {target: fresenius.com, why: "Fresenius"}

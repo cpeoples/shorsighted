@@ -1,0 +1,13 @@
+- {target: arxiv.org, why: "preprints"}
+- {target: doi.org, why: "DOI resolver"}
+- {target: orcid.org, why: "researcher identity"}
+- {target: jstor.org, why: "journals"}
+- {target: nature.com, why: "publisher"}
+- {target: sciencedirect.com, why: "Elsevier"}
+- {target: scholar.google.com, why: "search"}
+- {target: pubmed.ncbi.nlm.nih.gov, why: "NIH literature"}
+- {target: kaggle.com, why: "Kaggle"}
+- {target: wolframalpha.com, why: "Wolfram Alpha"}
+- {target: zotero.org, why: "Zotero"}
+- {target: mendeley.com, why: "Mendeley"}
+- {target: overleaf.com, why: "Overleaf"}

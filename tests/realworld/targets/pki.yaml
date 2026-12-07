@@ -1,0 +1,6 @@
+- {target: digicert.com, why: "CA"}
+- {target: sectigo.com, why: "CA"}
+- {target: globalsign.com, why: "CA"}
+- {target: entrust.com, why: "CA"}
+- {target: keyfactor.com, why: "PKI, PQC migration"}
+- {target: venafi.com, why: "Venafi"}

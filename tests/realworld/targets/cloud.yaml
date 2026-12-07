@@ -38,3 +38,27 @@
 - {target: api.planetscale.com, why: "PlanetScale API"}
 - {target: cloud.mongodb.com, why: "MongoDB Atlas"}
 - {target: accounts.cloud.databricks.com, why: "Databricks"}
+- {target: aws.amazon.com, why: "AWS"}
+- {target: azure.microsoft.com, why: "Azure"}
+- {target: cloud.google.com, why: "Google Cloud"}
+- {target: cloud.oracle.com, why: "OCI Console"}
+- {target: cloud.ibm.com, why: "IBM Cloud Console"}
+- {target: alibabacloud.com, why: "Alibaba Cloud"}
+- {target: tencentcloud.com, why: "Tencent Cloud"}
+- {target: huaweicloud.com, why: "Huawei Cloud"}
+- {target: upcloud.com, why: "UpCloud"}
+- {target: backblaze.com, why: "Backblaze"}
+- {target: wasabi.com, why: "Wasabi"}
+- {target: railway.app, why: "Railway"}
+- {target: neon.tech, why: "Neon"}
+- {target: planetscale.com, why: "PlanetScale"}
+- {target: redis.io, why: "Redis"}
+- {target: upstash.com, why: "Upstash"}
+- {target: confluent.io, why: "Confluent"}
+- {target: cockroachlabs.com, why: "Cockroach Labs"}
+- {target: dynatrace.com, why: "Dynatrace"}
+- {target: app.terraform.io, why: "HCP Terraform"}
+- {target: pulumi.com, why: "Pulumi"}
+- {target: vmware.com, why: "VMware"}
+- {target: nutanix.com, why: "Nutanix"}
+- {target: rackspace.com, why: "Rackspace"}

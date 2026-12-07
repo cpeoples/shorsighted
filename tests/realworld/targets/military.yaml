@@ -1,0 +1,5 @@
+- {target: defense.gov, why: "DoD"}
+- {target: tricare.mil, why: "TRICARE"}
+- {target: www.marines.mil, why: "Marines"}
+- {target: uscg.mil, why: "Coast Guard"}
+- {target: www.spaceforce.mil, why: "Space Force"}

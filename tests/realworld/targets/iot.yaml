@@ -8,3 +8,69 @@
 - {target: philips-hue.com, why: "lighting"}
 - {target: smartthings.com, why: "hub"}
 - {target: tp-link.com, why: "routers, smart plugs"}
+- {target: home.google.com, why: "Google Home"}
+- {target: alexa.amazon.com, why: "Alexa"}
+- {target: eufy.com, why: "eufy"}
+- {target: blinkforhome.com, why: "Blink"}
+- {target: honeywellhome.com, why: "Honeywell Home"}
+- {target: resideo.com, why: "Resideo"}
+- {target: meethue.com, why: "Hue"}
+- {target: lifx.com, why: "LIFX"}
+- {target: nanoleaf.me, why: "Nanoleaf"}
+- {target: govee.com, why: "Govee"}
+- {target: kasasmart.com, why: "Kasa"}
+- {target: tapo.com, why: "Tapo"}
+- {target: meross.com, why: "Meross"}
+- {target: tuya.com, why: "Tuya"}
+- {target: ewelink.cc, why: "eWeLink"}
+- {target: shelly.com, why: "Shelly"}
+- {target: lutron.com, why: "Lutron"}
+- {target: august.com, why: "August"}
+- {target: yale.com, why: "Yale"}
+- {target: schlage.com, why: "Schlage"}
+- {target: level.co, why: "Level"}
+- {target: chamberlain.com, why: "Chamberlain"}
+- {target: myq.com, why: "myQ"}
+- {target: rachio.com, why: "Rachio"}
+- {target: irobot.com, why: "iRobot"}
+- {target: roborock.com, why: "Roborock"}
+- {target: ecovacs.com, why: "ECOVACS"}
+- {target: dreametech.com, why: "Dreame"}
+- {target: sharkclean.com, why: "Shark"}
+- {target: dyson.com, why: "Dyson"}
+- {target: whirlpool.com, why: "Whirlpool"}
+- {target: geappliances.com, why: "GE Appliances"}
+- {target: bosch-home.com, why: "Bosch Home"}
+- {target: miele.com, why: "Miele"}
+- {target: traeger.com, why: "Traeger"}
+- {target: weber.com, why: "Weber"}
+- {target: anovaculinary.com, why: "Anova"}
+- {target: homeassistant.io, why: "Home Assistant"}
+- {target: home-assistant.io, why: "Home Assistant"}
+- {target: nabucasa.com, why: "Nabu Casa"}
+- {target: hubitat.com, why: "Hubitat"}
+- {target: homey.app, why: "Homey"}
+- {target: aqara.com, why: "Aqara"}
+- {target: mi.com, why: "Xiaomi"}
+- {target: particle.io, why: "Particle"}
+- {target: balena.io, why: "balena"}
+- {target: thethingsnetwork.org, why: "The Things Network"}
+- {target: helium.com, why: "Helium"}
+- {target: enphaseenergy.com, why: "Enphase"}
+- {target: sense.com, why: "Sense"}
+- {target: emporiaenergy.com, why: "Emporia"}
+- {target: www.flume.com, why: "Flume"}
+- {target: moen.com, why: "Moen"}
+- {target: kohler.com, why: "Kohler"}
+- {target: petcube.com, why: "Petcube"}
+- {target: furbo.com, why: "Furbo"}
+- {target: tractive.com, why: "Tractive"}
+- {target: fi.co, why: "Fi"}
+- {target: whistle.com, why: "Whistle"}
+- {target: tile.com, why: "Tile"}
+- {target: life360.com, why: "Life360"}
+- {target: owletcare.com, why: "Owlet"}
+- {target: nanit.com, why: "Nanit"}
+- {target: hatch.co, why: "Hatch"}
+- {target: snoo.com, why: "SNOO"}
+- {target: happiestbaby.com, why: "Happiest Baby"}

@@ -62,3 +62,51 @@
 - {target: data.sec.gov, why: "SEC EDGAR API"}
 - {target: api.stlouisfed.org, why: "FRED API"}
 - {target: api.tradier.com, why: "Tradier API"}
+- {target: investor.vanguard.com, why: "Vanguard Investor"}
+- {target: ml.com, why: "Merrill"}
+- {target: edwardjones.com, why: "Edward Jones"}
+- {target: ameriprise.com, why: "Ameriprise"}
+- {target: raymondjames.com, why: "Raymond James"}
+- {target: lpl.com, why: "LPL"}
+- {target: troweprice.com, why: "T. Rowe Price"}
+- {target: blackrock.com, why: "BlackRock"}
+- {target: ishares.com, why: "iShares"}
+- {target: ssga.com, why: "State Street"}
+- {target: invesco.com, why: "Invesco"}
+- {target: franklintempleton.com, why: "Franklin Templeton"}
+- {target: pimco.com, why: "PIMCO"}
+- {target: jpmorgan.com, why: "J.P. Morgan"}
+- {target: acorns.com, why: "Acorns"}
+- {target: stash.com, why: "Stash"}
+- {target: m1.com, why: "M1"}
+- {target: empower.com, why: "Empower"}
+- {target: tiaa.org, why: "TIAA"}
+- {target: voya.com, why: "Voya"}
+- {target: ice.com, why: "ICE"}
+- {target: sipc.org, why: "SIPC"}
+- {target: barrons.com, why: "Barron's"}
+- {target: investing.com, why: "Investing.com"}
+- {target: fool.com, why: "The Motley Fool"}
+- {target: zacks.com, why: "Zacks"}
+- {target: finviz.com, why: "Finviz"}
+- {target: polygon.io, why: "Polygon.io"}
+- {target: iexcloud.io, why: "IEX Cloud"}
+- {target: alpaca.markets, why: "Alpaca"}
+- {target: tastytrade.com, why: "tastytrade"}
+- {target: ninjatrader.com, why: "NinjaTrader"}
+- {target: tradestation.com, why: "TradeStation"}
+- {target: moomoo.com, why: "moomoo"}
+- {target: trading212.com, why: "Trading 212"}
+- {target: etoro.com, why: "eToro"}
+- {target: degiro.com, why: "DEGIRO"}
+- {target: hl.co.uk, why: "Hargreaves Lansdown"}
+- {target: ajbell.co.uk, why: "AJ Bell"}
+- {target: zerodha.com, why: "Zerodha"}
+- {target: groww.in, why: "Groww"}
+- {target: questrade.com, why: "Questrade"}
+- {target: wealthsimple.com, why: "Wealthsimple"}
+- {target: commsec.com.au, why: "CommSec"}
+- {target: carta.com, why: "Carta"}
+- {target: equitynet.com, why: "EquityNet"}
+- {target: fundrise.com, why: "Fundrise"}
+- {target: masterworks.com, why: "Masterworks"}

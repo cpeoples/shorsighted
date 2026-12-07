@@ -1,0 +1,6 @@
+- {target: pqshield.com, why: "PQC vendor"}
+- {target: sandboxaq.com, why: "PQC vendor"}
+- {target: quantinuum.com, why: "quantum computing"}
+- {target: qrypt.com, why: "quantum-safe keys"}
+- {target: quantumxchange.com, why: "quantum-safe networking"}
+- {target: pq.cloudflareresearch.com, why: "PQ reference endpoint"}

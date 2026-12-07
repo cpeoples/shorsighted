@@ -13,6 +13,30 @@
 - {target: figma.com, why: "design"}
 - {target: docusign.com, why: "e-signature"}
 - {target: webex.com, why: "video"}
-- {target: 1password.com, why: "passwords"}
-- {target: bitwarden.com, why: "passwords"}
 - {target: protonmail.com, why: "privacy mail"}
+- {target: microsoft365.com, why: "Microsoft 365"}
+- {target: onedrive.live.com, why: "OneDrive"}
+- {target: sharepoint.com, why: "SharePoint"}
+- {target: drive.google.com, why: "Google Drive"}
+- {target: calendar.google.com, why: "Google Calendar"}
+- {target: keep.google.com, why: "Google Keep"}
+- {target: evernote.com, why: "Evernote"}
+- {target: obsidian.md, why: "Obsidian"}
+- {target: todoist.com, why: "Todoist"}
+- {target: ticktick.com, why: "TickTick"}
+- {target: any.do, why: "Any.do"}
+- {target: coda.io, why: "Coda"}
+- {target: quip.com, why: "Quip"}
+- {target: basecamp.com, why: "Basecamp"}
+- {target: superhuman.com, why: "Superhuman"}
+- {target: readwise.io, why: "Readwise"}
+- {target: getpocket.com, why: "Pocket"}
+- {target: instapaper.com, why: "Instapaper"}
+- {target: raindrop.io, why: "Raindrop.io"}
+- {target: smallpdf.com, why: "Smallpdf"}
+- {target: ilovepdf.com, why: "iLovePDF"}
+- {target: deepl.com, why: "DeepL"}
+- {target: translate.google.com, why: "Google Translate"}
+- {target: desmos.com, why: "Desmos"}
+- {target: bit.ly, why: "Bitly"}
+- {target: tinyurl.com, why: "TinyURL"}

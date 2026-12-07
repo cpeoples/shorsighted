@@ -83,3 +83,16 @@
 - {target: api.revelsystems.com, why: "Revel POS API"}
 - {target: api.resy.com, why: "Resy app API"}
 - {target: api.sevenrooms.com, why: "SevenRooms API"}
+- {target: bojangles.com, why: "Bojangles"}
+- {target: carlsjr.com, why: "Carl's Jr."}
+- {target: hardees.com, why: "Hardee's"}
+- {target: pfchangs.com, why: "P.F. Chang's"}
+- {target: bjsrestaurants.com, why: "BJ's Restaurant"}
+- {target: cavaa.com, why: "CAVA"}
+- {target: crumblcookies.com, why: "Crumbl"}
+- {target: tropicalsmoothiecafe.com, why: "Tropical Smoothie"}
+- {target: smoothieking.com, why: "Smoothie King"}
+- {target: postmates.com, why: "Postmates"}
+- {target: nandos.co.uk, why: "Nando's"}
+- {target: greggs.co.uk, why: "Greggs"}
+- {target: pret.com, why: "Pret"}

@@ -5,3 +5,39 @@
 - {target: myfico.com, why: "credit scores"}
 - {target: creditkarma.com, why: "credit scores"}
 - {target: nerdwallet.com, why: "personal finance"}
+- {target: annualcreditreport.com, why: "AnnualCreditReport.com"}
+- {target: creditsesame.com, why: "Credit Sesame"}
+- {target: bankrate.com, why: "Bankrate"}
+- {target: lendingtree.com, why: "LendingTree"}
+- {target: wallethub.com, why: "WalletHub"}
+- {target: self.inc, why: "Self"}
+- {target: kikoff.com, why: "Kikoff"}
+- {target: upstart.com, why: "Upstart"}
+- {target: lendingclub.com, why: "LendingClub"}
+- {target: prosper.com, why: "Prosper"}
+- {target: avant.com, why: "Avant"}
+- {target: oportun.com, why: "Oportun"}
+- {target: onemainfinancial.com, why: "OneMain Financial"}
+- {target: creditone.com, why: "Credit One Bank"}
+- {target: missionlane.com, why: "Mission Lane"}
+- {target: experian.co.uk, why: "Experian UK"}
+- {target: clearscore.com, why: "ClearScore"}
+- {target: cibil.com, why: "CIBIL"}
+- {target: dave.com, why: "Dave"}
+- {target: earnin.com, why: "EarnIn"}
+- {target: brigit.com, why: "Brigit"}
+- {target: moneylion.com, why: "MoneyLion"}
+- {target: sezzle.com, why: "Sezzle"}
+- {target: zip.co, why: "Zip"}
+- {target: uplift.com, why: "Uplift"}
+- {target: bread.com, why: "Bread Financial"}
+- {target: synchrony.com, why: "Synchrony"}
+- {target: navient.com, why: "Navient"}
+- {target: nelnet.com, why: "Nelnet"}
+- {target: mohela.com, why: "MOHELA"}
+- {target: salliemae.com, why: "Sallie Mae"}
+- {target: earnest.com, why: "Earnest"}
+- {target: uwm.com, why: "UWM"}
+- {target: mrcooper.com, why: "Mr. Cooper"}
+- {target: loandepot.com, why: "loanDepot"}
+- {target: better.com, why: "Better"}

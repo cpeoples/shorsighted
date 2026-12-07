@@ -16,3 +16,36 @@
 - {target: twitch.tv, why: "live"}
 - {target: kick.com, why: "live"}
 - {target: dailymotion.com, why: "video hosting"}
+- {target: therokuchannel.roku.com, why: "The Roku Channel"}
+- {target: tv.youtube.com, why: "YouTube TV"}
+- {target: philo.com, why: "Philo"}
+- {target: directv.com, why: "DIRECTV"}
+- {target: dish.com, why: "DISH"}
+- {target: starz.com, why: "STARZ"}
+- {target: mgmplus.com, why: "MGM+"}
+- {target: amcplus.com, why: "AMC+"}
+- {target: funimation.com, why: "Funimation"}
+- {target: britbox.com, why: "BritBox"}
+- {target: acorn.tv, why: "Acorn TV"}
+- {target: shudder.com, why: "Shudder"}
+- {target: mubi.com, why: "MUBI"}
+- {target: criterionchannel.com, why: "Criterion Channel"}
+- {target: kanopy.com, why: "Kanopy"}
+- {target: hoopladigital.com, why: "hoopla"}
+- {target: rumble.com, why: "Rumble"}
+- {target: itv.com, why: "ITVX"}
+- {target: channel4.com, why: "Channel 4"}
+- {target: nowtv.com, why: "NOW"}
+- {target: crave.ca, why: "Crave"}
+- {target: hotstar.com, why: "Disney+ Hotstar"}
+- {target: jiocinema.com, why: "JioCinema"}
+- {target: zee5.com, why: "ZEE5"}
+- {target: sonyliv.com, why: "SonyLIV"}
+- {target: iq.com, why: "iQIYI"}
+- {target: viki.com, why: "Viki"}
+- {target: abema.tv, why: "ABEMA"}
+- {target: stan.com.au, why: "Stan"}
+- {target: binge.com.au, why: "Binge"}
+- {target: rottentomatoes.com, why: "Rotten Tomatoes"}
+- {target: justwatch.com, why: "JustWatch"}
+- {target: themoviedb.org, why: "TMDB"}

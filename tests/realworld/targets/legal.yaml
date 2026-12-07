@@ -17,3 +17,29 @@
 - {target: copyright.gov, why: "copyright"}
 - {target: notarize.com, why: "remote notarization"}
 - {target: dropboxsign.com, why: "e-signature"}
+- {target: findlaw.com, why: "FindLaw"}
+- {target: justia.com, why: "Justia"}
+- {target: nolo.com, why: "Nolo"}
+- {target: martindale.com, why: "Martindale"}
+- {target: law.cornell.edu, why: "LII"}
+- {target: courtlistener.com, why: "CourtListener"}
+- {target: mycase.com, why: "MyCase"}
+- {target: everlaw.com, why: "Everlaw"}
+- {target: ironcladapp.com, why: "Ironclad"}
+- {target: harvey.ai, why: "Harvey"}
+- {target: casetext.com, why: "Casetext"}
+- {target: bloomberglaw.com, why: "Bloomberg Law"}
+- {target: americanbar.org, why: "ABA"}
+- {target: wipo.int, why: "WIPO"}
+- {target: epo.org, why: "EPO"}
+- {target: trustandwill.com, why: "Trust & Will"}
+- {target: willing.com, why: "Willing"}
+- {target: freewill.com, why: "FreeWill"}
+- {target: incfile.com, why: "Incfile"}
+- {target: zenbusiness.com, why: "ZenBusiness"}
+- {target: bizee.com, why: "Bizee"}
+- {target: northwestregisteredagent.com, why: "Northwest Registered Agent"}
+- {target: clerky.com, why: "Clerky"}
+- {target: hellosign.com, why: "Dropbox Sign"}
+- {target: proof.com, why: "Proof"}
+- {target: ilrc.org, why: "ILRC"}

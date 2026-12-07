@@ -1,0 +1,16 @@
+- {target: quad9.net, why: "protective DNS"}
+- {target: nextdns.io, why: "protective DNS"}
+- {target: one.one.one.one, why: "Cloudflare WARP / DNS"}
+- {target: dns.google, why: "Google Public DNS"}
+- {target: adguard.com, why: "ad blocking, DNS"}
+- {target: controld.com, why: "protective DNS"}
+- {target: cloudflare-dns.com, why: "Cloudflare DNS over HTTPS"}
+- {target: dns.quad9.net, why: "Quad9 DNS over HTTPS"}
+- {target: doh.opendns.com, why: "OpenDNS DNS over HTTPS"}
+- {target: adguard-dns.io, why: "AdGuard DNS"}
+- {target: opendns.com, why: "OpenDNS"}
+- {target: dnsimple.com, why: "DNSimple"}
+- {target: ns1.com, why: "NS1"}
+- {target: dyn.com, why: "Dyn"}
+- {target: no-ip.com, why: "No-IP"}
+- {target: duckdns.org, why: "Duck DNS"}

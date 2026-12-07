@@ -1,6 +1,5 @@
 # PQ-enabled CDNs and large providers
 - {target: cloudflare.com, why: "Cloudflare edge, X25519MLKEM768"}
-- {target: pq.cloudflareresearch.com, why: "PQ reference endpoint"}
 - {target: google.com, why: "GFE, PQ, P-256 CA chain (renewal-risk finding)"}
 - {target: facebook.com, why: "Meta edge, PQ, short-lived certs"}
 - {target: microsoft.com, why: "Azure Front Door; picks SecP256r1MLKEM768 first"}
@@ -29,8 +28,5 @@
 - {target: irs.gov, why: "no TLS 1.3"}
 - {target: baidu.com, why: "no TLS 1.3"}
 - {target: tls13.1d.pw, why: "expired cert; SecP256r1MLKEM768"}
-- {target: cloudflare-dns.com, why: "Cloudflare DNS over HTTPS"}
-- {target: dns.quad9.net, why: "Quad9 DNS over HTTPS"}
-- {target: doh.opendns.com, why: "OpenDNS DNS over HTTPS"}
 - {target: ietf.org, why: "IETF"}
 - {target: w3.org, why: "W3C"}

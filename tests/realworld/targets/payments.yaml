@@ -45,3 +45,39 @@
 - {target: api.chargebee.com, why: "Chargebee"}
 - {target: api.recurly.com, why: "Recurly API"}
 - {target: api.authorize.net, why: "Authorize.net API"}
+- {target: adyen.com, why: "Adyen"}
+- {target: checkout.com, why: "Checkout.com"}
+- {target: braintreepayments.com, why: "Braintree"}
+- {target: worldpay.com, why: "Worldpay"}
+- {target: fiserv.com, why: "Fiserv"}
+- {target: clover.com, why: "Clover"}
+- {target: globalpayments.com, why: "Global Payments"}
+- {target: heartland.us, why: "Heartland"}
+- {target: chasepaymentech.com, why: "Chase Payment Solutions"}
+- {target: unionpayintl.com, why: "UnionPay"}
+- {target: www.jcb.co.jp, why: "JCB"}
+- {target: remitly.com, why: "Remitly"}
+- {target: westernunion.com, why: "Western Union"}
+- {target: moneygram.com, why: "MoneyGram"}
+- {target: xoom.com, why: "Xoom"}
+- {target: worldremit.com, why: "WorldRemit"}
+- {target: payoneer.com, why: "Payoneer"}
+- {target: paddle.com, why: "Paddle"}
+- {target: lemonsqueezy.com, why: "Lemon Squeezy"}
+- {target: chargebee.com, why: "Chargebee"}
+- {target: recurly.com, why: "Recurly"}
+- {target: plaid.com, why: "Plaid"}
+- {target: dwolla.com, why: "Dwolla"}
+- {target: marqeta.com, why: "Marqeta"}
+- {target: mercury.com, why: "Mercury"}
+- {target: navan.com, why: "Navan"}
+- {target: tipalti.com, why: "Tipalti"}
+- {target: pay.google.com, why: "Google Pay"}
+- {target: paytm.com, why: "Paytm"}
+- {target: phonepe.com, why: "PhonePe"}
+- {target: gocardless.com, why: "GoCardless"}
+- {target: mollie.com, why: "Mollie"}
+- {target: sumup.com, why: "SumUp"}
+- {target: zettle.com, why: "Zettle"}
+- {target: paysafe.com, why: "Paysafe"}
+- {target: skrill.com, why: "Skrill"}

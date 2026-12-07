@@ -15,3 +15,24 @@
 - {target: brex.com, why: "corporate cards"}
 - {target: ramp.com, why: "corporate cards"}
 - {target: bill.com, why: "payables"}
+- {target: freshworks.com, why: "Freshworks"}
+- {target: smartsheet.com, why: "Smartsheet"}
+- {target: miro.com, why: "Miro"}
+- {target: constantcontact.com, why: "Constant Contact"}
+- {target: klaviyo.com, why: "Klaviyo"}
+- {target: qualtrics.com, why: "Qualtrics"}
+- {target: pipedrive.com, why: "Pipedrive"}
+- {target: gong.io, why: "Gong"}
+- {target: outreach.io, why: "Outreach"}
+- {target: segment.com, why: "Segment"}
+- {target: amplitude.com, why: "Amplitude"}
+- {target: mixpanel.com, why: "Mixpanel"}
+- {target: hotjar.com, why: "Hotjar"}
+- {target: optimizely.com, why: "Optimizely"}
+- {target: tableau.com, why: "Tableau"}
+- {target: looker.com, why: "Looker"}
+- {target: powerbi.microsoft.com, why: "Power BI"}
+- {target: aircall.io, why: "Aircall"}
+- {target: loom.com, why: "Loom"}
+- {target: veeva.com, why: "Veeva"}
+- {target: procore.com, why: "Procore"}

@@ -18,3 +18,45 @@
 - {target: nvidia.wd5.myworkdayjobs.com, why: "Workday career site (NVIDIA)"}
 - {target: smartrecruiters.com, why: "ATS"}
 - {target: icims.com, why: "ATS"}
+- {target: simplyhired.com, why: "SimplyHired"}
+- {target: builtin.com, why: "Built In"}
+- {target: hired.com, why: "Hired"}
+- {target: joinhandshake.com, why: "Handshake"}
+- {target: snagajob.com, why: "Snagajob"}
+- {target: flexjobs.com, why: "FlexJobs"}
+- {target: weworkremotely.com, why: "We Work Remotely"}
+- {target: remoteok.com, why: "Remote OK"}
+- {target: freelancer.com, why: "Freelancer"}
+- {target: toptal.com, why: "Toptal"}
+- {target: 99designs.com, why: "99designs"}
+- {target: greenhouse.io, why: "Greenhouse"}
+- {target: lever.co, why: "Lever"}
+- {target: workable.com, why: "Workable"}
+- {target: myworkdayjobs.com, why: "Workday Jobs"}
+- {target: taleo.net, why: "Taleo"}
+- {target: successfactors.com, why: "SuccessFactors"}
+- {target: jobvite.com, why: "Jobvite"}
+- {target: ashbyhq.com, why: "Ashby"}
+- {target: jobs.ashbyhq.com, why: "Ashby Jobs"}
+- {target: hirevue.com, why: "HireVue"}
+- {target: checkr.com, why: "Checkr"}
+- {target: sterlingcheck.com, why: "Sterling"}
+- {target: hireright.com, why: "HireRight"}
+- {target: goodhire.com, why: "GoodHire"}
+- {target: levels.fyi, why: "Levels.fyi"}
+- {target: teamblind.com, why: "Blind"}
+- {target: payscale.com, why: "PayScale"}
+- {target: salary.com, why: "Salary.com"}
+- {target: totaljobs.com, why: "Totaljobs"}
+- {target: xing.com, why: "XING"}
+- {target: jobstreet.com, why: "JobStreet"}
+- {target: bayt.com, why: "Bayt"}
+- {target: jobbank.gc.ca, why: "Job Bank"}
+- {target: careeronestop.org, why: "CareerOneStop"}
+- {target: amazon.jobs, why: "Amazon Jobs"}
+- {target: careers.google.com, why: "Google Careers"}
+- {target: jobs.apple.com, why: "Apple Jobs"}
+- {target: careers.microsoft.com, why: "Microsoft Careers"}
+- {target: metacareers.com, why: "Meta Careers"}
+- {target: careers.walmart.com, why: "Walmart Careers"}
+- {target: jobs.target.com, why: "Target Jobs"}

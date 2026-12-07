@@ -11,3 +11,48 @@
 - {target: ubisoft.com, why: "Ubisoft"}
 - {target: gog.com, why: "GOG"}
 - {target: itch.io, why: "indie"}
+- {target: api.steampowered.com, why: "Steam Web API"}
+- {target: store.playstation.com, why: "PlayStation Store"}
+- {target: accounts.nintendo.com, why: "Nintendo Account"}
+- {target: activision.com, why: "Activision"}
+- {target: callofduty.com, why: "Call of Duty"}
+- {target: battle.net, why: "Battle.net"}
+- {target: rockstargames.com, why: "Rockstar Games"}
+- {target: take2games.com, why: "Take-Two"}
+- {target: bethesda.net, why: "Bethesda"}
+- {target: square-enix.com, why: "Square Enix"}
+- {target: bandainamcoent.com, why: "Bandai Namco"}
+- {target: capcom.com, why: "Capcom"}
+- {target: sega.com, why: "SEGA"}
+- {target: konami.com, why: "Konami"}
+- {target: valvesoftware.com, why: "Valve"}
+- {target: leagueoflegends.com, why: "League of Legends"}
+- {target: playvalorant.com, why: "VALORANT"}
+- {target: fortnite.com, why: "Fortnite"}
+- {target: unrealengine.com, why: "Unreal Engine"}
+- {target: unity.com, why: "Unity"}
+- {target: hoyoverse.com, why: "HoYoverse"}
+- {target: genshin.hoyoverse.com, why: "Genshin Impact"}
+- {target: supercell.com, why: "Supercell"}
+- {target: king.com, why: "King"}
+- {target: zynga.com, why: "Zynga"}
+- {target: niantic.com, why: "Niantic"}
+- {target: pokemongolive.com, why: "Pokémon GO"}
+- {target: pokemon.com, why: "Pokémon"}
+- {target: humblebundle.com, why: "Humble Bundle"}
+- {target: gamestop.com, why: "GameStop"}
+- {target: ign.com, why: "IGN"}
+- {target: gamespot.com, why: "GameSpot"}
+- {target: polygon.com, why: "Polygon"}
+- {target: pcgamer.com, why: "PC Gamer"}
+- {target: chess.com, why: "Chess.com"}
+- {target: lichess.org, why: "Lichess"}
+- {target: faceit.com, why: "FACEIT"}
+- {target: op.gg, why: "OP.GG"}
+- {target: steamcommunity.com, why: "Steam Community"}
+- {target: nexusmods.com, why: "Nexus Mods"}
+- {target: curseforge.com, why: "CurseForge"}
+- {target: speedrun.com, why: "Speedrun.com"}
+- {target: geforcenow.com, why: "GeForce NOW"}
+- {target: xboxlive.com, why: "Xbox Live"}
+- {target: valorant.com, why: "VALORANT"}

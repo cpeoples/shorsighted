@@ -1,0 +1,14 @@
+- {target: airbnb.com, why: "stays"}
+- {target: vrbo.com, why: "stays"}
+- {target: marriott.com, why: "hotel"}
+- {target: hilton.com, why: "hotel"}
+- {target: hyatt.com, why: "hotel"}
+- {target: ihg.com, why: "hotel"}
+- {target: accor.com, why: "hotels"}
+- {target: wyndhamhotels.com, why: "hotels"}
+- {target: choicehotels.com, why: "hotels"}
+- {target: bestwestern.com, why: "hotels"}
+- {target: fourseasons.com, why: "hotels"}
+- {target: radissonhotels.com, why: "hotels"}
+- {target: omnihotels.com, why: "Omni"}
+- {target: loewshotels.com, why: "Loews"}

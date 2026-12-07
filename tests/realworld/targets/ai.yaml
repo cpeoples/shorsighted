@@ -48,3 +48,39 @@
 - {target: api.firecrawl.dev, why: "Firecrawl API"}
 - {target: api.exa.ai, why: "Exa API"}
 - {target: api.tavily.com, why: "Tavily API"}
+- {target: chat.mistral.ai, why: "Le Chat"}
+- {target: chat.deepseek.com, why: "DeepSeek Chat"}
+- {target: kimi.com, why: "Kimi"}
+- {target: qwen.ai, why: "Qwen"}
+- {target: poe.com, why: "Poe"}
+- {target: together.ai, why: "Together AI"}
+- {target: groq.com, why: "Groq"}
+- {target: fireworks.ai, why: "Fireworks AI"}
+- {target: ai21.com, why: "AI21 Labs"}
+- {target: stability.ai, why: "Stability AI"}
+- {target: pika.art, why: "Pika"}
+- {target: lumalabs.ai, why: "Luma AI"}
+- {target: suno.com, why: "Suno"}
+- {target: udio.com, why: "Udio"}
+- {target: synthesia.io, why: "Synthesia"}
+- {target: heygen.com, why: "HeyGen"}
+- {target: jasper.ai, why: "Jasper"}
+- {target: copy.ai, why: "Copy.ai"}
+- {target: writesonic.com, why: "Writesonic"}
+- {target: otter.ai, why: "Otter.ai"}
+- {target: fireflies.ai, why: "Fireflies.ai"}
+- {target: windsurf.com, why: "Windsurf"}
+- {target: tabnine.com, why: "Tabnine"}
+- {target: codeium.com, why: "Codeium"}
+- {target: replit.com, why: "Replit"}
+- {target: v0.dev, why: "v0"}
+- {target: bolt.new, why: "Bolt"}
+- {target: lovable.dev, why: "Lovable"}
+- {target: langchain.com, why: "LangChain"}
+- {target: weaviate.io, why: "Weaviate"}
+- {target: scale.com, why: "Scale AI"}
+- {target: labelbox.com, why: "Labelbox"}
+- {target: lmstudio.ai, why: "LM Studio"}
+- {target: deepmind.google, why: "Google DeepMind"}
+- {target: ai.meta.com, why: "Meta AI Research"}
+- {target: build.nvidia.com, why: "NVIDIA NIM"}

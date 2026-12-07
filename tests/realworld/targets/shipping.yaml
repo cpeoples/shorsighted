@@ -9,3 +9,42 @@
 - {target: canadapost-postescanada.ca, why: "Canada post"}
 - {target: purolator.com, why: "Canada parcel"}
 - {target: auspost.com.au, why: "Australia post"}
+- {target: lasership.com, why: "LaserShip"}
+- {target: parcelforce.com, why: "Parcelforce"}
+- {target: evri.com, why: "Evri"}
+- {target: gls-group.com, why: "GLS"}
+- {target: laposte.fr, why: "La Poste"}
+- {target: deutschepost.de, why: "Deutsche Post"}
+- {target: postnl.nl, why: "PostNL"}
+- {target: www.japanpost.jp, why: "Japan Post"}
+- {target: indiapost.gov.in, why: "India Post"}
+- {target: www.sf-express.com, why: "SF Express"}
+- {target: www.aramex.com, why: "Aramex"}
+- {target: maersk.com, why: "Maersk"}
+- {target: msc.com, why: "MSC"}
+- {target: cma-cgm.com, why: "CMA CGM"}
+- {target: hapag-lloyd.com, why: "Hapag-Lloyd"}
+- {target: www.evergreen-line.com, why: "Evergreen"}
+- {target: xpo.com, why: "XPO"}
+- {target: jbhunt.com, why: "J.B. Hunt"}
+- {target: chrobinson.com, why: "C.H. Robinson"}
+- {target: odfl.com, why: "Old Dominion"}
+- {target: saia.com, why: "Saia"}
+- {target: estes-express.com, why: "Estes"}
+- {target: flexport.com, why: "Flexport"}
+- {target: shipstation.com, why: "ShipStation"}
+- {target: shippo.com, why: "Shippo"}
+- {target: easypost.com, why: "EasyPost"}
+- {target: pirateship.com, why: "Pirate Ship"}
+- {target: stamps.com, why: "Stamps.com"}
+- {target: aftership.com, why: "AfterShip"}
+- {target: 17track.net, why: "17TRACK"}
+- {target: parcelsapp.com, why: "Parcels"}
+- {target: route.com, why: "Route"}
+- {target: narvar.com, why: "Narvar"}
+- {target: uhaul.com, why: "U-Haul"}
+- {target: budgettruck.com, why: "Budget Truck"}
+- {target: pods.com, why: "PODS"}
+- {target: publicstorage.com, why: "Public Storage"}
+- {target: extraspace.com, why: "Extra Space Storage"}
+- {target: cubesmart.com, why: "CubeSmart"}

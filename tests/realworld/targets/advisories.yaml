@@ -1,0 +1,39 @@
+- {target: cisa.gov, why: "CISA, publishes PQC guidance"}
+- {target: ncsc.gov.uk, why: "UK NCSC, PQC migration timeline"}
+- {target: bsi.bund.de, why: "German BSI"}
+- {target: cyber.gov.au, why: "Australian ASD"}
+- {target: sans.org, why: "training, ISC"}
+- {target: nvd.nist.gov, why: "CVE database"}
+- {target: cve.org, why: "CVE program"}
+- {target: first.org, why: "CVSS, incident response"}
+- {target: owasp.org, why: "OWASP"}
+- {target: openssf.org, why: "OpenSSF"}
+- {target: cve.mitre.org, why: "CVE (legacy site)"}
+- {target: cwe.mitre.org, why: "CWE"}
+- {target: capec.mitre.org, why: "CAPEC attack patterns"}
+- {target: attack.mitre.org, why: "MITRE ATT&CK"}
+- {target: mitre.org, why: "MITRE"}
+- {target: services.nvd.nist.gov, why: "NVD API"}
+- {target: csrc.nist.gov, why: "NIST FIPS 203/204/205, SP 800 series"}
+- {target: mas.owasp.org, why: "OWASP MASVS and MASTG"}
+- {target: osv.dev, why: "OSV"}
+- {target: api.osv.dev, why: "OSV API"}
+- {target: advisories.gitlab.com, why: "GitLab advisory database"}
+- {target: security.snyk.io, why: "Snyk vulnerability database"}
+- {target: vulncheck.com, why: "exploit intelligence"}
+- {target: vuldb.com, why: "vulnerability database"}
+- {target: opencve.io, why: "CVE alerts"}
+- {target: cvedetails.com, why: "CVE search"}
+- {target: www.exploit-db.com, why: "exploit archive"}
+- {target: kb.cert.org, why: "CERT/CC vulnerability notes"}
+- {target: msrc.microsoft.com, why: "Microsoft security response"}
+- {target: access.redhat.com, why: "Red Hat CVE database"}
+- {target: security-tracker.debian.org, why: "Debian security tracker"}
+- {target: ubuntu.com, why: "Ubuntu security notices"}
+- {target: jvn.jp, why: "Japan vulnerability notes"}
+- {target: cert.europa.eu, why: "EU institutions CERT"}
+- {target: www.cert-in.org.in, why: "India CERT"}
+- {target: enisa.europa.eu, why: "EU cybersecurity agency"}
+- {target: api.first.org, why: "EPSS API"}
+- {target: cert.org, why: "CERT/CC"}
+- {target: cyber.gc.ca, why: "Canadian Centre for Cyber Security"}

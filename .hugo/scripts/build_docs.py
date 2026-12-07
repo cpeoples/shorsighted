@@ -742,9 +742,13 @@ CATEGORY_LABELS = {
     "ai": "AI",
     "apis": "APIs",
     "badssl": "BadSSL",
+    "dns": "DNS",
     "iot": "IoT",
+    "osint": "OSINT",
+    "pki": "PKI",
     "saas": "SaaS",
     "ssh": "SSH",
+    "vpn": "VPN",
 }
 
 
