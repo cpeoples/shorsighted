@@ -16,6 +16,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import resvg_py
 import yaml
 from PIL import Image
 
@@ -93,11 +94,25 @@ def candidates(domain: str) -> list[str]:
     return list(dict.fromkeys(urls))
 
 
+def _svg(data: bytes) -> bool:
+    head = data[:1024].lstrip(b"\xef\xbb\xbf \t\r\n").lower()
+    return len(data) <= MAX_BYTES and b"<svg" in head and b"<html" not in head
+
+
+def rasterize(data: bytes) -> bytes | None:
+    """SVG as PNG, so the site serves no third-party markup. resvg runs no scripts."""
+    try:
+        return bytes(resvg_py.svg_to_bytes(svg_string=data.decode("utf-8"), width=SIZE * 2))
+    except Exception:  # unparseable SVG: try the next source
+        return None
+
+
 def fetch(domain: str) -> bool:
     for url in candidates(domain):
         got = _get(url, MAX_BYTES)
-        if got and _image(got[0]):
-            small = shrink(got[0])
+        data = rasterize(got[0]) if got and _svg(got[0]) else got and got[0]
+        if data and _image(data):
+            small = shrink(data)
             if small:
                 (build_docs.ICON_DIR / f"{domain}.png").write_bytes(small)
                 return True
