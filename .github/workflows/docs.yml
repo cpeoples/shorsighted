@@ -25,6 +25,7 @@ on:
   workflow_run:
     workflows: [Real-world]
     types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 concurrency:
@@ -82,7 +83,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           run_id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow realworld.yml \
-            --status completed --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+            --branch main --status completed --limit 1 --json databaseId --jq '.[0].databaseId // empty')
           if [ -n "$run_id" ] && gh run download "$run_id" --repo "$GITHUB_REPOSITORY" \
                --name realworld-summary --dir /tmp/rw; then
             mv /tmp/rw/realworld.json docs/realworld.json
