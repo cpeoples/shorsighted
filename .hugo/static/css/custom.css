@@ -214,12 +214,6 @@
   border-radius: 3px;
   flex: none;
 }
-/* Dark logos (Disney+, Max) vanish on a dark page. */
-:root[data-r-theme-variant="relearn-dark"] .rw-sortable button.rw-co img,
-:root[data-r-theme-variant="zen-dark"] .rw-sortable button.rw-co img {
-  background: #fff;
-  padding: 1px;
-}
 .rw-co-chip {
   padding: 0.2em 0.7em;
   border: 1px solid var(--PRIMARY-color);

@@ -48,11 +48,14 @@ The version comes from the latest `vX.Y.Z` git tag, so a clone needs its tags
 
 `pytest` runs the unit suite (fake servers, no network) and fails below 88%
 line coverage. In CI the unit suite runs on every pull request and push to
-`main`, on Ubuntu, macOS and Windows with Python 3.11 to 3.14. The Docker
-integration suite runs on pushes to `main`, nightly, and on pull requests
-labelled `integration`; the network suite runs nightly; the differential
+`main`, on Ubuntu and Windows with Python 3.11 to 3.14 and on macOS with
+3.11 and 3.14. The Docker integration suite runs on pushes to `main`,
+nightly, and on pull requests labelled `integration`; the network suite
+runs nightly; the differential
 suite runs every 6 hours in the Real-world workflow. A pull request can
-merge only when the `ci-ok` check is green.
+merge only when the `ci-ok` check is green. GitHub sometimes finds no macOS
+runner and cancels the job before it starts; `ci-ok` allows that, with a
+warning, but not a macOS test that runs and fails.
 
 A failure prints the test and the assertion that broke. A snapshot failure
 shows the diff between the stored output in `tests/unit/__snapshots__/` and
