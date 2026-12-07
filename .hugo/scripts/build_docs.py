@@ -746,7 +746,7 @@ COMPANY_OF = {d: name for name, ds in COMPANY_DOMAINS.items() for d in ds}
 _SECOND_LEVEL = {"co", "com", "net", "org", "gov", "ac", "ne", "or", "go", "edu", "gob"}
 ICON_DIR = HUGO_DIR / "static" / "icons"
 # Magic bytes of the image types fetch_icons.py accepts.
-ICON_MAGIC = (b"\x89PNG", b"\x00\x00\x01\x00", b"GIF8", b"\xff\xd8\xff", b"RIFF")
+ICON_MAGIC = (b"\x89PNG", b"\x00\x00\x01\x00", b"GIF8", b"\xff\xd8\xff", b"RIFF", b"BM")
 
 
 def target_host(target: str) -> str:

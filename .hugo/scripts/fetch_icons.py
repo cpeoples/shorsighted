@@ -16,6 +16,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import resvg_py
 import yaml
 from PIL import Image
 
@@ -35,9 +36,13 @@ class _IconLinks(html.parser.HTMLParser):
     def __init__(self) -> None:
         super().__init__()
         self.found: list[tuple[int, str]] = []
+        self.refresh = ""
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         a = {k: v or "" for k, v in attrs}
+        if tag == "meta" and a.get("http-equiv", "").lower() == "refresh":
+            # content="5; url=https://sbi.bank.in/"
+            self.refresh = a.get("content", "").partition("url=")[2].strip(" '\"")
         rel = a.get("rel", "").lower().split()
         if tag != "link" or "icon" not in rel or not a.get("href"):
             return
@@ -62,27 +67,52 @@ def _image(data: bytes) -> bool:
     return len(data) <= MAX_BYTES and data.startswith(build_docs.ICON_MAGIC)
 
 
+def _page_icons(url: str) -> tuple[list[str], str, str]:
+    """Icon URLs a page declares, its final URL, and the page it meta-refreshes to."""
+    page = _get(url, 512_000)
+    if not page:
+        return [], "", ""
+    parser = _IconLinks()
+    with contextlib.suppress(Exception):  # broken markup: fall back to /favicon.ico
+        parser.feed(page[0].decode("utf-8", "replace"))
+    icons = [urllib.parse.urljoin(page[1], href) for _, href in sorted(parser.found)]
+    return icons, page[1], urllib.parse.urljoin(page[1], parser.refresh) if parser.refresh else ""
+
+
 def candidates(domain: str) -> list[str]:
-    urls = []
-    page = _get(f"https://{domain}/", 512_000)
-    if page:
-        parser = _IconLinks()
-        with contextlib.suppress(Exception):  # broken markup: fall back to /favicon.ico
-            parser.feed(page[0].decode("utf-8", "replace"))
-        for _, href in sorted(parser.found):
-            url = urllib.parse.urljoin(page[1], href)
-            if url.startswith("https://"):
-                urls.append(url)
+    icons, final, refresh = _page_icons(f"https://{domain}/")
+    if not icons and refresh:
+        # sbi.co.in serves a holding page that refreshes to sbi.bank.in.
+        icons, final, _ = _page_icons(refresh)
+    urls = [u for u in icons if u.startswith("https://")]
+    if final:
+        urls.append(urllib.parse.urljoin(final, "/favicon.ico"))
     urls.append(f"https://{domain}/favicon.ico")
     urls.append(f"https://icons.duckduckgo.com/ip3/{urllib.parse.quote(domain)}.ico")
-    return urls
+    # 404 for unknown domains, so no generic globe.
+    urls.append(f"https://www.google.com/s2/favicons?domain={urllib.parse.quote(domain)}&sz=32")
+    return list(dict.fromkeys(urls))
+
+
+def _svg(data: bytes) -> bool:
+    head = data[:1024].lstrip(b"\xef\xbb\xbf \t\r\n").lower()
+    return len(data) <= MAX_BYTES and b"<svg" in head and b"<html" not in head
+
+
+def rasterize(data: bytes) -> bytes | None:
+    """SVG as PNG, so the site serves no third-party markup. resvg runs no scripts."""
+    try:
+        return bytes(resvg_py.svg_to_bytes(svg_string=data.decode("utf-8"), width=SIZE * 2))
+    except Exception:  # unparseable SVG: try the next source
+        return None
 
 
 def fetch(domain: str) -> bool:
     for url in candidates(domain):
         got = _get(url, MAX_BYTES)
-        if got and _image(got[0]):
-            small = shrink(got[0])
+        data = rasterize(got[0]) if got and _svg(got[0]) else got and got[0]
+        if data and _image(data):
+            small = shrink(data)
             if small:
                 (build_docs.ICON_DIR / f"{domain}.png").write_bytes(small)
                 return True
