@@ -104,8 +104,11 @@
   });
   syncClear();
 
-  // Same-origin file, escaped by build_docs.py.
-  fetch(slot.getAttribute("data-src"))
+  // Same-origin file, escaped by build_docs.py. Pages caches every file for
+  // 10 minutes, including this page and the versioned URL in data-src, so
+  // revalidate the unversioned file to show a new scan as soon as it deploys.
+  var src = slot.getAttribute("data-src");
+  fetch(src.split("?")[0], { cache: "no-cache" })
     .then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.text();
@@ -128,7 +131,7 @@
     })
     .catch(function () {
       var link = document.createElement("a");
-      link.href = slot.getAttribute("data-src");
+      link.href = src;
       link.textContent = "Open the targets table";
       slot.replaceChildren(document.createTextNode("Couldn't load the table. "), link);
     });
