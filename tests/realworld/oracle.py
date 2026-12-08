@@ -176,6 +176,11 @@ def tls(ip: str, port: int, sni: str, starttls: str | None) -> Oracle:
     if _connect_failed(base):
         o.reachable = False
         return o
+    for _ in range(RETRIES - 1):
+        # One failed hello is not a refusal (upstash.com, on Vercel, drops some from CI).
+        if _ok(base):
+            break
+        base = _s_client(pq_bin, ip, port, sni, starttls, "-tls1_3")
     o.tls13 = _ok(base)
     if (
         starttls
