@@ -196,3 +196,5 @@
 - {target: xoomar.com, why: "XOOMAR API"}
 - {target: yieldterminalpro.com, why: "YieldTerminal Pro API"}
 - {target: zelothorn.com, why: "Zelothorn API"}
+- {target: nummus.robinhood.com, why: "Robinhood API"}
+- {target: bonfire.robinhood.com, why: "Robinhood API"}

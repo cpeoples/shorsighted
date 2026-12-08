@@ -175,3 +175,8 @@
 - {target: vatcomply.com, why: "VATComply.com API"}
 - {target: veriapi.pro, why: "VeriApi API"}
 - {target: xratesapi.com, why: "XRates API"}
+- {target: api.transferwise.com, why: "Wise API"}
+- {target: client-analytics.braintreegateway.com, why: "Braintree telemetry"}
+- {target: api.mercadopago.com, why: "Mercado Pago API"}
+- {target: api.flutterwave.com, why: "Flutterwave API"}
+- {target: api.us.afterpay.com, why: "Afterpay API"}

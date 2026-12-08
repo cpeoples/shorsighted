@@ -82,3 +82,5 @@
 - {target: spaceflightnewsapi.net, why: "Spaceflight News API"}
 - {target: thenewsapi.com, why: "TheNews API"}
 - {target: trove.nla.gov.au, why: "Trove API"}
+- {target: content.guardianapis.com, why: "The Guardian API"}
+- {target: cloud.feedly.com, why: "Feedly API"}

@@ -109,3 +109,4 @@
 - {target: worldtimeweather.com, why: "World Time & Weather API"}
 - {target: wttr.in, why: "wttr.in API"}
 - {target: xn--shknhintanyt-gcb8w.org, why: "Sähkön hinta nyt API"}
+- {target: events.mapbox.com, why: "Mapbox telemetry"}

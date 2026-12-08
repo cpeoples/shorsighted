@@ -39,3 +39,9 @@
 - {target: api.clever.com, why: "Clever API"}
 - {target: api.iqualify.com, why: "iQualify Management API"}
 - {target: learnifier.com, why: "Learnifier API"}
+- {target: www.duolingo.com, why: "Duolingo API"}
+- {target: android-api-cf.duolingo.com, why: "Duolingo API"}
+- {target: www.khanacademy.org, why: "Khan Academy API"}
+- {target: api.quizlet.com, why: "Quizlet API"}
+- {target: api.coursera.org, why: "Coursera API"}
+- {target: www.udemy.com, why: "Udemy API"}

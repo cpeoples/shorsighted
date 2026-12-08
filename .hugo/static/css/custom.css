@@ -214,14 +214,26 @@
   border-radius: 3px;
   flex: none;
 }
+.rw-run {
+  margin: 0 0 0.4rem;
+  font-size: 0.85em;
+  opacity: 0.7;
+}
 .rw-updated {
-  margin: 0.2rem 0 0.8rem;
+  margin: 0.4rem 0 1rem;
+  padding: 0.55rem 0.9rem;
+  border-left: 4px solid var(--PRIMARY-color);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--PRIMARY-color) 10%, transparent);
   font-size: 0.9em;
+}
+.rw-updated .rw-ago,
+.rw-updated .rw-next {
   opacity: 0.75;
 }
 .rw-updated.rw-stale {
-  opacity: 1;
-  color: #e8710a;
+  border-left-color: #e8710a;
+  background: color-mix(in srgb, #e8710a 12%, transparent);
 }
 .rw-co-chip {
   padding: 0.2em 0.7em;

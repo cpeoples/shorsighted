@@ -167,3 +167,12 @@
 - {target: xaxios.com, why: "xAxios API"}
 - {target: xrpl.to, why: "XRPL.to API"}
 - {target: zmok.io, why: "ZMOK API"}
+- {target: ws-feed.exchange.coinbase.com, why: "Coinbase real-time"}
+- {target: stream.binance.com, why: "Binance real-time"}
+- {target: api.binance.us, why: "Binance.US API"}
+- {target: ws.kraken.com, why: "Kraken real-time"}
+- {target: api.crypto.com, why: "Crypto.com API"}
+- {target: relay.walletconnect.com, why: "WalletConnect real-time"}
+- {target: relay.walletconnect.org, why: "WalletConnect real-time"}
+- {target: pro-api.coinmarketcap.com, why: "CoinMarketCap API"}
+- {target: api.moonpay.com, why: "MoonPay API"}

@@ -25,7 +25,7 @@ report, and the integrity of published releases.
 | Threat | Entry point | Mitigation |
 | --- | --- | --- |
 | Malformed or hostile handshake crashes or hangs the scan | `probe/parser.py`, `probe/ssh.py`, `probe/chain.py` | Bounded reads (`MAX_READ`), per-step deadlines, parsers fuzzed with Hypothesis; a bad target becomes an error result, never an exception that stops the batch |
-| Server lies to get a false "post-quantum" pass | KEX probe | Verdicts need a well-formed TLS 1.3 ServerHello naming the group; ambiguous answers are `inconclusive`, never `pass`; the differential run every 6 hours compares every verdict with OpenSSL and OpenSSH |
+| Server lies to get a false "post-quantum" pass | KEX probe | Verdicts need a well-formed TLS 1.3 ServerHello naming the group; ambiguous answers are `inconclusive`, never `pass`; the hourly differential run compares every verdict with OpenSSL and OpenSSH |
 | TLS-inspecting proxy reports its own crypto as the server's | Chain fetch | `probe/interception.py` recognizes known interceptors and reports the target as not measured |
 | Scan modifies cloud resources | `sources/aws/`, `sources/cloud/` | AWS client guard allows only Describe/List/Get at runtime; Azure and GCP go through a GET-only client; tests check every call against `docs/iam-policy.json` |
 | Cloud bearer token sent to another host | `sources/cloud/http.py` | Redirects are never followed, so a token only goes to the URL the collector built |

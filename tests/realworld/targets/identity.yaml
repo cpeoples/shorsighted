@@ -23,3 +23,15 @@
 - {target: sawolabs.com, why: "SAWO Labs API"}
 - {target: signops.dev, why: "SignOps API"}
 - {target: warrant.dev, why: "Warrant API"}
+- {target: mail-api.proton.me, why: "Proton API"}
+- {target: vpn-api.proton.me, why: "Proton API"}
+- {target: www.recaptcha.net, why: "Google reCAPTCHA API"}
+- {target: api.hcaptcha.com, why: "hCaptcha API"}
+- {target: client-api.arkoselabs.com, why: "Arkose Labs API"}
+- {target: api-js.datadome.co, why: "DataDome API"}
+- {target: api.sift.com, why: "Sift API"}
+- {target: cdn.sift.com, why: "Sift media"}
+- {target: h.online-metrix.net, why: "LexisNexis ThreatMetrix telemetry"}
+- {target: api.onfido.com, why: "Onfido API"}
+- {target: api.eu.onfido.com, why: "Onfido API"}
+- {target: withpersona.com, why: "Persona API"}

@@ -275,3 +275,16 @@ def test_fetch_icons_rasterizes_svg() -> None:
 def test_rw_updated_shows_utc(build_docs: ModuleType) -> None:
     line = build_docs.rw_updated("2026-12-06T15:23:54-05:00")
     assert '<time datetime="2026-12-06T20:23:54+00:00">6 Dec 2026, 20:23 UTC</time>' in line
+
+
+def test_badssl_is_left_out_of_the_headline(build_docs: ModuleType, tmp_path: Path) -> None:
+    data = _summary()
+    data["targets"].append(
+        {**data["targets"][0], "target": "rc4.badssl.com", "category": "badssl", "kex": "no_tls13"}
+    )
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = _page(tmp_path)
+    assert "1<small> / 1</small>" in page
+    assert "leave out the 1 badssl.com test hosts" in page
+    assert json.loads(build_docs.BADGE_FILE.read_text())["message"] == "1/1 (100%)"

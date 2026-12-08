@@ -76,3 +76,9 @@
 - {target: keyserv.solutions, why: "KeyServ API"}
 - {target: platform.clearblade.com, why: "ClearBlade API"}
 - {target: smart-me.com, why: "smart-me API"}
+- {target: home.nest.com, why: "Google Nest API"}
+- {target: api.meethue.com, why: "Hue API"}
+- {target: discovery.meethue.com, why: "Hue config"}
+- {target: api.smartthings.com, why: "SmartThings API"}
+- {target: api.life360.com, why: "Life360 API"}
+- {target: api.io.mi.com, why: "Xiaomi API"}

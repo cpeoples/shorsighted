@@ -26,3 +26,10 @@
 - {target: twingate.com, why: "zero trust access"}
 - {target: zerotier.com, why: "mesh VPN"}
 - {target: netbird.io, why: "mesh VPN"}
+- {target: api.nordvpn.com, why: "NordVPN API"}
+- {target: api.mullvad.net, why: "Mullvad API"}
+- {target: api.protonmail.ch, why: "Proton API"}
+- {target: api.cloudflareclient.com, why: "Cloudflare WARP API"}
+- {target: engage.cloudflareclient.com, why: "Cloudflare WARP API"}
+- {target: controlplane.tailscale.com, why: "Tailscale API"}
+- {target: login.tailscale.com, why: "Tailscale sign-in"}
