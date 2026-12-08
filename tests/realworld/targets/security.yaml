@@ -103,3 +103,47 @@
 - {target: isc2.org, why: "ISC2"}
 - {target: isaca.org, why: "ISACA"}
 - {target: cisecurity.org, why: "CIS"}
+- {target: aibots.kaderagha.com, why: "RealBots API"}
+- {target: api-docs.fullhunt.io, why: "FullHunt API"}
+- {target: api.cisco.com, why: "Cisco PSIRT openVuln API"}
+- {target: api.dead-drop.xyz, why: "dead-drop API"}
+- {target: api.gitguardian.com, why: "GitGuardian API"}
+- {target: api.hackerone.com, why: "HackerOne API"}
+- {target: banks.complianceassessmenttool.com, why: "Compliance Assessment Tool API"}
+- {target: boundaryvault.getingeniousai.com, why: "BoundaryVault API"}
+- {target: checkleaked.cc, why: "CheckLeaked API"}
+- {target: completecriminalchecks.com, why: "Complete Criminal Checks API"}
+- {target: csr.plus, why: "CSR.plus API"}
+- {target: data.police.uk, why: "UK Police API"}
+- {target: defencelevel.com, why: "DefenceLevel Index API"}
+- {target: dev.fingerprintjs.com, why: "FingerprintJS Pro API"}
+- {target: docs.binaryedge.io, why: "BinaryEdge API"}
+- {target: docs.compliapi.com, why: "CompliAPI API"}
+- {target: docs.emailrep.io, why: "EmailRep API"}
+- {target: docs.vpndetection.io, why: "VPNDetection API"}
+- {target: en.fofa.info, why: "FOFA API"}
+- {target: filterlists.com, why: "FilterLists API"}
+- {target: flightrecorder.getingeniousai.com, why: "Agent Flight Recorder API"}
+- {target: fraudlabspro.com, why: "FraudLabs Pro API"}
+- {target: hashable.space, why: "Hashable API"}
+- {target: hybrid-analysis.com, why: "Hybrid Analysis API"}
+- {target: ipguardian.net, why: "IPGuardian API"}
+- {target: iplogs.com, why: "IPLogs API"}
+- {target: ipscanner.io, why: "IPScanner API"}
+- {target: ismalicious.com, why: "isMalicious API"}
+- {target: liveliness.neetix.in, why: "Neetix Liveliness API"}
+- {target: loginradius.com, why: "LoginRadius API"}
+- {target: mandateguard.getingeniousai.com, why: "MandateGuard API"}
+- {target: maskbreak.com, why: "Maskbreak API"}
+- {target: openshield.dev, why: "openshield API"}
+- {target: oti-labs.com, why: "Domain Intelligence API"}
+- {target: packet.guru, why: "Agent Verifier API"}
+- {target: phishstats.info, why: "PhishStats API"}
+- {target: privacy.com, why: "Privacy.com API"}
+- {target: pulsedive.com, why: "Pulsedive API"}
+- {target: rogue-defense.getingeniousai.com, why: "Rogue-Agent Defense API"}
+- {target: sealedrose.com, why: "Sealed Rose API"}
+- {target: tanod.dev, why: "Tanod API"}
+- {target: threatcluster.io, why: "ThreatCluster API"}
+- {target: threatjammer.com, why: "Threat Jammer API"}
+- {target: trustgate.getingeniousai.com, why: "TrustGate API"}

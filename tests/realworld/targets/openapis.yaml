@@ -1,0 +1,35 @@
+- {target: api-2445581398133.apicast.io, why: "Data2CRM.API API"}
+- {target: api.doqs.dev, why: "doqs.dev | PDF filling API"}
+- {target: api.getgo.com, why: "GoToTraining API"}
+- {target: api.increase.com, why: "Increase API"}
+- {target: api.infermedica.com, why: "Infermedica API"}
+- {target: api.json2video.com, why: "JSON2Video API"}
+- {target: api.lucidtech.ai, why: "Lucidtech API"}
+- {target: api.mineskin.org, why: "MineSkin API"}
+- {target: api.nookipedia.com, why: "Nookipedia API"}
+- {target: api.openuv.io, why: "OpenUV - Global Real-Time UV Index Forecast API"}
+- {target: api.simplyrets.com, why: "SimplyRETS API"}
+- {target: api.slideroom.com, why: "SlideRoom API"}
+- {target: api.spinbot.net, why: "Article Rewriter and Article Extractor API"}
+- {target: api.tcgdex.net, why: "TCGdex API"}
+- {target: api.trakt.tv, why: "Trakt API"}
+- {target: api.vectara.io, why: "Vectara API"}
+- {target: api.vonage.com, why: "Account API"}
+- {target: api2.bigoven.com, why: "1,000,000+ Recipe and Grocery List API"}
+- {target: cenit.io, why: "Cenit IO - REST API Specification API"}
+- {target: chat.stream-io-api.com, why: "Stream Chat API"}
+- {target: data.orghunter.com, why: "OrgHunter API"}
+- {target: geodesystems.com, why: "geodesystems.com:443 API"}
+- {target: go-upc.com, why: "Go-UPC Barcode-Lookup API"}
+- {target: gregeoip.com, why: "Greip API"}
+- {target: ipqualityscore.com, why: "IPQualityScore API"}
+- {target: phantauth.net, why: "PhantAuth API"}
+- {target: polls.apiblueprint.org, why: "clickup20 API"}
+- {target: presentation.s.xtrf.eu, why: "XTRF Home Portal API"}
+- {target: restapi.kumpeapps.com, why: "KumpeApps API"}
+- {target: sandbox.gerermesaffaires.com, why: "GererMesAffaires {REST:API} API"}
+- {target: sedra.bethmardutho.org, why: "SEDRA IV API"}
+- {target: services.scideas.net, why: "perfectpdf API"}
+- {target: stellastra.com, why: "Stellastra API"}
+- {target: webservice.bridgedb.org, why: "bridgedb webservices API"}
+- {target: webservice.wikipathways.org, why: "WikiPathways Webservices API"}

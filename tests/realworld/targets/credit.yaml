@@ -32,6 +32,8 @@
 - {target: uplift.com, why: "Uplift"}
 - {target: bread.com, why: "Bread Financial"}
 - {target: synchrony.com, why: "Synchrony"}
+- {target: api.syf.com, why: "Synchrony credit authorizations API"}
+- {target: developer.syf.com, why: "Synchrony developer portal"}
 - {target: navient.com, why: "Navient"}
 - {target: nelnet.com, why: "Nelnet"}
 - {target: mohela.com, why: "MOHELA"}

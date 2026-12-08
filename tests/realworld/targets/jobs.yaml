@@ -58,3 +58,34 @@
 - {target: metacareers.com, why: "Meta Careers"}
 - {target: careers.walmart.com, why: "Walmart Careers"}
 - {target: jobs.target.com, why: "Target Jobs"}
+- {target: aidevboard.com, why: "AI Dev Jobs API"}
+- {target: aitrainer.work, why: "AI Trainer Work API"}
+- {target: allowly.ai, why: "Allowly Hiring Evidence API"}
+- {target: api.techmap.io, why: "Techmap API"}
+- {target: apify.com, why: "Fast Data Job Search API"}
+- {target: curatorsearch.com, why: "CuratorSearch API"}
+- {target: developer.adzuna.com, why: "Adzuna API"}
+- {target: devitjobs.uk, why: "DevITjobs UK API"}
+- {target: docs.jobspipe.dev, why: "JobsPipe API"}
+- {target: docs.talroo.com, why: "Jobs2Careers API"}
+- {target: docs.worklittle.com, why: "Worklittle API"}
+- {target: findwork.dev, why: "Findwork API"}
+- {target: freehire.dev, why: "freehire API"}
+- {target: herohunt.ai, why: "HeroHunt People Search API"}
+- {target: hirelayer.co, why: "HireLayer API"}
+- {target: jobdatalake.com, why: "JobDataLake API"}
+- {target: jobopportunitiesapi.org, why: "Job Opportunities API"}
+- {target: jobsbylevel.com, why: "Level API"}
+- {target: jobsglitch.com, why: "JobsGlitch API"}
+- {target: jobsuche.api.bund.dev, why: "Arbeitsamt API"}
+- {target: jobven.com, why: "Jobven API"}
+- {target: jooble.org, why: "Jooble API"}
+- {target: musedin.com, why: "MusedIn API"}
+- {target: presentofai.com, why: "Present of AI API"}
+- {target: techrole.ru, why: "TechRole Index API"}
+- {target: themuse.com, why: "The Muse API"}
+- {target: tryhired.co, why: "TryHired API"}
+- {target: tryvibeworker.com, why: "Vibeworker API"}
+- {target: whatjobs.com, why: "WhatJobs API"}
+- {target: workingstudentjobs.de, why: "Working Student Jobs API"}
+- {target: yubhub.co, why: "YubHub API"}

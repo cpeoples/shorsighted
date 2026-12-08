@@ -109,3 +109,90 @@
 - {target: equitynet.com, why: "EquityNet"}
 - {target: fundrise.com, why: "Fundrise"}
 - {target: masterworks.com, why: "Masterworks"}
+- {target: aistockradars.com, why: "AIR Stock Discovery API"}
+- {target: aletheiaapi.com, why: "Aletheia API"}
+- {target: api.halalterminal.com, why: "Halal Terminal API"}
+- {target: api.sldx.com.br, why: "SLDX API"}
+- {target: api.stockfit.io, why: "StockFit API"}
+- {target: api.ucitsfinder.com, why: "EU ETF Check API"}
+- {target: api.ustariffrates.com, why: "USTariffRates API"}
+- {target: app.wealthnow.io, why: "Wealthnow API"}
+- {target: arkleon.com, why: "Arkleon API"}
+- {target: aurastream.unbiased-alpha.com, why: "AuraStream API"}
+- {target: billionairetracker.us, why: "Billionaire Tracker API"}
+- {target: billplz.com, why: "Billplz API"}
+- {target: binlist.net, why: "Binlist API"}
+- {target: bluerate.ai, why: "bluerate API"}
+- {target: boleto.cloud, why: "Boleto.Cloud API"}
+- {target: brieftape.com, why: "BriefTape API"}
+- {target: calcbloc.com, why: "CalcBloc API"}
+- {target: cardbincheck.com, why: "CardBinCheck API"}
+- {target: congressinvests.com, why: "CongressInvests API"}
+- {target: contix.es, why: "contix API"}
+- {target: dashboard.nbshare.io, why: "WallstreetBets API"}
+- {target: descriptorapi.com, why: "DescriptorAPI API"}
+- {target: developers.bb.com.br, why: "Banco do Brasil API"}
+- {target: dino.markets, why: "Dino.markets API"}
+- {target: docs.clearstreet.com, why: "Clear Street API"}
+- {target: duceusapi.com, why: "Duceus API"}
+- {target: econdb.com, why: "Econdb API"}
+- {target: econpulse.io, why: "EconPulse API"}
+- {target: eodhd.com, why: "EOD Historical Data API"}
+- {target: farmdash.one, why: "FarmDash API"}
+- {target: finage.co.uk, why: "Finage API"}
+- {target: financeclearly.com, why: "Finance Clearly Tax Rates API"}
+- {target: frontaccounting.com, why: "Front Accounting API"}
+- {target: fundbiz.co.uk, why: "FundBiz API"}
+- {target: futuresclock.com, why: "Futures Clock API"}
+- {target: fxnewsbias.com, why: "FXNewsBias API"}
+- {target: goldprice.dev, why: "Goldprice.dev API"}
+- {target: grizzlybulls.com, why: "Grizzly Bulls API"}
+- {target: gronox.kr, why: "FinBridge API"}
+- {target: happyai.today, why: "HAI Composite API"}
+- {target: helious.io, why: "Helious API"}
+- {target: heliumtrades.com, why: "Helium API"}
+- {target: hotstoks.com, why: "Hotstoks API"}
+- {target: iban-analyzer.com, why: "IBAN Analyzer API"}
+- {target: ibanforge.com, why: "IBANforge API"}
+- {target: intrinio.com, why: "Intrinio API"}
+- {target: investboard.com, why: "Investboard Public Calculators API"}
+- {target: labs.ig.com, why: "IG API"}
+- {target: liquilens-undertow.com, why: "Undertow API"}
+- {target: liquilens.in, why: "LiquiLens API"}
+- {target: marketstack.com, why: "Marketstack API"}
+- {target: matchwire.win, why: "matchwire.win API"}
+- {target: mercadopago.com.br, why: "MercadoPago API"}
+- {target: metal-sentinel.com, why: "Metal Sentinel API"}
+- {target: mfapi.in, why: "Indian Mutual Fund API"}
+- {target: mono.co, why: "Mono API"}
+- {target: mortgagecalculator.me, why: "MortgageCalculator API"}
+- {target: north7.ai, why: "NORTH7 Agent API"}
+- {target: numbers.sg, why: "Numbers, Singapore API"}
+- {target: openfigi.com, why: "OpenFIGI API"}
+- {target: opentaxrate.com, why: "OpenTaxRate API"}
+- {target: orionsoftlimited.com, why: "Nigeria PAYE API"}
+- {target: pinkwallet.com, why: "Pink Agentic AI Payments API"}
+- {target: portfoliooptimizer.io, why: "Portfolio Optimizer API"}
+- {target: prices.brainy.ae, why: "Brainy Prices API"}
+- {target: quivad.com, why: "QuiVad API"}
+- {target: salestaxcalculatorapi.com, why: "Sales Tax Calculator API"}
+- {target: segmara.com, why: "Segmara API"}
+- {target: seiche.info, why: "Seiche API"}
+- {target: site.financialmodelingprep.com, why: "Financial Modeling Prep API"}
+- {target: smartapi.angelbroking.com, why: "SmartAPI API"}
+- {target: stanzaapi.com, why: "Stanza VAT Validator API"}
+- {target: stockdata.org, why: "StockData API"}
+- {target: styvio.com, why: "Styvio API"}
+- {target: sugra.ai, why: "Sugra API"}
+- {target: t21.one, why: "T21 API"}
+- {target: tickerinside.com, why: "TickerInside API"}
+- {target: tickerlayer.com, why: "TickerLayer API"}
+- {target: tillacrypto.com, why: "TILLA API"}
+- {target: tradoshi.com, why: "Tradoshi API"}
+- {target: twelvedata.com, why: "Twelve Data API"}
+- {target: usmortgagecalc.com, why: "US Mortgage Calculator API"}
+- {target: voxodds.com, why: "VoxOdds API"}
+- {target: xfinlab.com, why: "XFINLAB API"}
+- {target: xoomar.com, why: "XOOMAR API"}
+- {target: yieldterminalpro.com, why: "YieldTerminal Pro API"}
+- {target: zelothorn.com, why: "Zelothorn API"}

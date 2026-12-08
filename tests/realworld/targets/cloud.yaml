@@ -62,3 +62,24 @@
 - {target: vmware.com, why: "VMware"}
 - {target: nutanix.com, why: "Nutanix"}
 - {target: rackspace.com, why: "Rackspace"}
+- {target: 0x0.st, why: "The Null Pointer API"}
+- {target: accountname.exavault.com, why: "ExaVault API"}
+- {target: api.clever-cloud.com, why: "Clever-Cloud API"}
+- {target: api.imgbb.com, why: "Imgbb API"}
+- {target: api.openalpr.com, why: "OpenALPR CarCheck API"}
+- {target: api.probely.com, why: "Probely Developers API"}
+- {target: console.rumble.run, why: "Rumble API"}
+- {target: control.ably.net, why: "Ably API"}
+- {target: ddownload.com, why: "ddownload API"}
+- {target: deed.page, why: "Deed API"}
+- {target: docs.pinata.cloud, why: "Pinata API"}
+- {target: docs.storj.io, why: "Storj API"}
+- {target: file.io, why: "File.io API"}
+- {target: filestack.com, why: "Filestack API"}
+- {target: firefox.settings.services.mozilla.com, why: "Remote Settings PROD API"}
+- {target: getpantry.cloud, why: "Pantry API"}
+- {target: gofile.io, why: "GoFile API"}
+- {target: gyazo.com, why: "Gyazo API"}
+- {target: pastebin.com, why: "Pastebin API"}
+- {target: revdoku.com, why: "Revdoku API"}
+- {target: web3.storage, why: "Web3 Storage API"}

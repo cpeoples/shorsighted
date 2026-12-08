@@ -90,3 +90,34 @@
 - {target: lenscrafters.com, why: "LensCrafters"}
 - {target: davita.com, why: "DaVita"}
 - {target: fresenius.com, why: "Fresenius"}
+- {target: api.covid19tracker.ca, why: "COVID-19 Tracker Canada API"}
+- {target: api.theholisticcare.com, why: "THC Open Mindfulness Resources API"}
+- {target: babydata.co.uk, why: "BabyData API"}
+- {target: checkwaitingtimes.co.uk, why: "CheckWaitingTimes API"}
+- {target: coronavirus.data.gov.uk, why: "Coronavirus in the UK API"}
+- {target: covid-19.dataflowkit.com, why: "Dataflow Kit COVID-19 API"}
+- {target: covid19api.com, why: "Covid-19 API"}
+- {target: covidtracking.com, why: "Covid Tracking Project API"}
+- {target: curecancerwithai.com, why: "Cure Cancer With AI API"}
+- {target: data.covid19india.org, why: "Covid-19 India API"}
+- {target: data.humdata.org, why: "Humanitarian Data Exchange API"}
+- {target: deepdna.ai, why: "DeepDNA API"}
+- {target: developer.infermedica.com, why: "Infermedica API"}
+- {target: developer.orionhealth.io, why: "Orion Health API"}
+- {target: disease.sh, why: "Open Disease API"}
+- {target: docs.lexigram.io, why: "Lexigram API"}
+- {target: docs.omophub.com, why: "OMOPHub API"}
+- {target: erstat.ca, why: "ERstat API"}
+- {target: fdc.nal.usda.gov, why: "FoodData Central API"}
+- {target: fertilityclinics.fyi, why: "FertilityClinics API"}
+- {target: findsaunaplunge.com, why: "FindSaunaPlunge API"}
+- {target: hpb.health.gov.lk, why: "COVID-19 Tracker Sri Lanka API"}
+- {target: longevityworldcup.com, why: "Longevity World Cup API"}
+- {target: medlineplus.gov, why: "MedlinePlus Genetics API"}
+- {target: meducateapi.com, why: "Meducate API"}
+- {target: npgeo-corona-npgeo-de.hub.arcgis.com, why: "Covid-19 Datenhub API"}
+- {target: nuttaphat.com, why: "Covid-19 JHU CSSE API"}
+- {target: peptidelibrary.app, why: "Peptide Library API"}
+- {target: platform-docs.opentargets.org, why: "Open Targets API"}
+- {target: sante.handled.tools, why: "Urgences Québec API"}
+- {target: trtcompare.co, why: "TRTcompare API"}

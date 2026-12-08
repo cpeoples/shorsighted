@@ -80,3 +80,255 @@
 - {target: wordpress.org, why: "WordPress.org"}
 - {target: drupal.org, why: "Drupal"}
 - {target: joomla.org, why: "Joomla"}
+- {target: 24pullrequests.com, why: "24 Pull Requests API"}
+- {target: a-to-mind.com, why: "Aether Bridge API"}
+- {target: a.blazemeter.com, why: "Blazemeter API Explorer API"}
+- {target: agentnexus.app, why: "Agent Nexus API"}
+- {target: agify.io, why: "Agify.io API"}
+- {target: aisense.no, why: "AI SENSE API"}
+- {target: allscreenshots.com, why: "Allscreenshots API"}
+- {target: amazonscraperapi.com, why: "Amazonscraperapi API"}
+- {target: answerline.dev, why: "AnswerLine API"}
+- {target: api-docs.bitrise.io, why: "Bitrise API"}
+- {target: api.apideck.com, why: "Ecosystem API"}
+- {target: api.attestwire.com, why: "Attestwire API"}
+- {target: api.browshot.com, why: "Browshot API"}
+- {target: api.cdnjs.com, why: "CDNJS API"}
+- {target: api.clarify.io, why: "api.clarify.io API"}
+- {target: api.color.pizza, why: "Color Name API"}
+- {target: api.configcat.com, why: "ConfigCat Public Management API"}
+- {target: api.creativecommons.engineering, why: "Creative Commons Catalog API"}
+- {target: api.docs.import.io, why: "import.io API"}
+- {target: api.domainsdb.info, why: "DomainDb Info API"}
+- {target: api.duckduckgo.com, why: "DuckDuckGo API"}
+- {target: api.getpostman.com, why: "Postman API"}
+- {target: api.interzoid.com, why: "Interzoid Convert Currency Rate API"}
+- {target: api.ip2location.io, why: "IP2Location.io IP Geolocation API"}
+- {target: api.ip2whois.com, why: "IP2WHOIS Domain Lookup API"}
+- {target: api.lambdatest.com, why: "LambdaTest Screenshots API Documentation API"}
+- {target: api.lifestep.io, why: "XLSX Inspector API"}
+- {target: api.remove.bg, why: "Background Removal API"}
+- {target: api.runscope.com, why: "Runscope API"}
+- {target: api.shorten.rest, why: "Shorten.REST API Documentation API"}
+- {target: api.temsor.com, why: "Temsor API"}
+- {target: api.urlbox.io, why: "Urlbox API"}
+- {target: api.victorops.com, why: "VictorOps API"}
+- {target: api.webscraping.ai, why: "WebScraping.AI API"}
+- {target: apicagent.com, why: "ApicAgent API"}
+- {target: apidocs.geekflare.com, why: "GeekFlare API"}
+- {target: apiflash.com, why: "ApiFlash API"}
+- {target: apitoolcalls.com, why: "API Tool Calls API"}
+- {target: apizone.io, why: "APIzone API"}
+- {target: appwrite.io, why: "Appwrite API"}
+- {target: be.12hpy.com, why: "12happy API"}
+- {target: bettip.co.za, why: "Fair Draw API"}
+- {target: bklink.uk, why: "mxverify API"}
+- {target: blague.xyz, why: "Blague.xyz API"}
+- {target: blitapp.com, why: "Blitapp API"}
+- {target: bored-api.appbrewery.com, why: "Bored API"}
+- {target: brainshop.ai, why: "Brainshop.ai API"}
+- {target: brewpage.app, why: "BrewPage API"}
+- {target: browshot.com, why: "Browshot API"}
+- {target: buddy.works, why: "Buddy API"}
+- {target: ce.judge0.com, why: "Judge0 CE API"}
+- {target: chartbytes.meridian-digital.pro, why: "ChartBytes API"}
+- {target: checkvatnumber.co.uk, why: "CheckVAT API"}
+- {target: chompthis.com, why: "Chomp Food Database API Documentation API"}
+- {target: ci.appveyor.com, why: "AppVeyor API"}
+- {target: citedby.eu, why: "CitedBy API"}
+- {target: clair.im, why: "Clair API"}
+- {target: claudecookie.com, why: "claudecookie API"}
+- {target: cloudbrowser.tv, why: "Cloudbrowser API"}
+- {target: codeforces.com, why: "Codeforces API"}
+- {target: codesearch.debian.net, why: "Debian Code Search API"}
+- {target: color.serialif.com, why: "Serialif Color API"}
+- {target: computecomparison.com, why: "Compute Comparison API"}
+- {target: crawlbrulee.com, why: "crawlbrulee API"}
+- {target: crawlreadiness.com, why: "Crawl Readiness API"}
+- {target: curlshot.com, why: "CurlShot API"}
+- {target: daniweb.com, why: "DaniWeb Connect API"}
+- {target: data.import.io, why: "import.io API"}
+- {target: datamuse.com, why: "Datamuse API"}
+- {target: designer.mocky.io, why: "Mocky API"}
+- {target: developers.glitterly.app, why: "Glitterly API"}
+- {target: diagrams.so, why: "Diagrams.so API"}
+- {target: digmyname.com, why: "DigMyName API"}
+- {target: discordtimestampgen.com, why: "Discord Timestamp Generator API"}
+- {target: dns.lifestep.io, why: "Domain Info by LifeStep API"}
+- {target: docs.appgoat.ai, why: "AppGoat API"}
+- {target: docs.aquanode.io, why: "Aquanode API"}
+- {target: docs.cloudbees.com, why: "Codeship API"}
+- {target: docs.enrichednow.com, why: "EnrichedNow API"}
+- {target: docs.keirolabs.cloud, why: "Keirolabs API"}
+- {target: docs.mintlify.com, why: "Mintlify API"}
+- {target: docs.solidping.io, why: "SolidPing API"}
+- {target: docs.stophy.dev, why: "Stophy API"}
+- {target: docs.suprsend.com, why: "SuprSend API"}
+- {target: docs.talordata.com, why: "Talordata API"}
+- {target: docs.verifnow.io, why: "VerifNow API"}
+- {target: documentation.image-charts.com, why: "Image-Charts API"}
+- {target: domcop.com, why: "Open Page Rank API"}
+- {target: dotsweep.com, why: "dotsweep API"}
+- {target: endoflife.date, why: "EndOfLife.date API"}
+- {target: enterno.io, why: "Enterno API"}
+- {target: evilinsult.com, why: "Evil Insult Generator API"}
+- {target: extendsclass.com, why: "JSON storage API"}
+- {target: extpose.com, why: "Extpose API"}
+- {target: extraction.import.io, why: "import.io API"}
+- {target: framejet.dev, why: "Framejet API"}
+- {target: freeqrly.com, why: "FreeQrly API"}
+- {target: gcrawlai.com, why: "GcrawlAI API"}
+- {target: genderize.io, why: "Genderize.io API"}
+- {target: geracodigo.com.br, why: "GeraCode API"}
+- {target: getping.info, why: "GETPing API"}
+- {target: getsandbox.com, why: "Sandbox API"}
+- {target: ghost.org, why: "Ghost API"}
+- {target: githubtrends.app, why: "GithubTrends API"}
+- {target: go.netlicensing.io, why: "Labs64 NetLicensing RESTful API Test Center API"}
+- {target: goqr.me, why: "QR code API"}
+- {target: gorest.co.in, why: "Gorest API"}
+- {target: hackerearth.com, why: "Hackerearth API"}
+- {target: hasura.io, why: "Hasura API"}
+- {target: hipsum.co, why: "Hipsum API"}
+- {target: host-t.com, why: "host-t.com API"}
+- {target: host.io, why: "Host.io API"}
+- {target: hostdealradar.com, why: "HostDealRadar API"}
+- {target: hourora.app, why: "Hourora API"}
+- {target: http2.pro, why: "HTTP2.Pro API"}
+- {target: httpbin.org, why: "httpbin.org API"}
+- {target: hub.openapihub.com, why: "OpenAPIHub API"}
+- {target: hunter.io, why: "Hunter API"}
+- {target: icanhazepoch.com, why: "Icanhazepoch API"}
+- {target: indexagentica.com, why: "Index Agentica API"}
+- {target: invowerk.dev, why: "invowerk API"}
+- {target: ip-fast.com, why: "ip-fast.com API"}
+- {target: ip2whois.com, why: "IP2WHOIS Information Lookup API"}
+- {target: ipfind.io, why: "ipfind.io API"}
+- {target: ipify.org, why: "IPify API"}
+- {target: ipinfo.io, why: "IPinfo API"}
+- {target: ipv4.fr, why: "ipv4 Network Tools API"}
+- {target: ironfang.com, why: "Ironfang Render API"}
+- {target: isitdownstatus.com, why: "DownStatus API"}
+- {target: json2jsonp.com, why: "JSON 2 JSONP API"}
+- {target: jsonbin.io, why: "JSONbin.io API"}
+- {target: jsonplaceholder.typicode.com, why: "JSONPlaceholder API"}
+- {target: jstash.app, why: "jstash API"}
+- {target: keyvalue.immanuel.co, why: "Keyvalue API"}
+- {target: kontests.net, why: "KONTESTS API"}
+- {target: kroki.io, why: "Kroki API"}
+- {target: labelixa.com, why: "Labelixa API"}
+- {target: latestat.com, why: "latest@ API"}
+- {target: lgtm.com, why: "LGTM API specification API"}
+- {target: libraries.io, why: "Libraries.io API"}
+- {target: litport.net, why: "Litport Free Proxy API"}
+- {target: liveordown.com, why: "LiveOrDown API"}
+- {target: lob.com, why: "Lob.com API"}
+- {target: logs.to, why: "Logs.to API"}
+- {target: macaddress.io, why: "MAC address vendor lookup API"}
+- {target: macadress.com, why: "macadress API"}
+- {target: macvendorcheck.com, why: "MacVendorCheck API"}
+- {target: major.io, why: "Icanhazip API"}
+- {target: mermade.org.uk, why: "Swagger2OpenAPI Converter API"}
+- {target: metabase.com, why: "Metabase API"}
+- {target: microenv.com, why: "MicroENV API"}
+- {target: msgboard.dev, why: "msgboard API"}
+- {target: my.we.inc, why: "WeInc API"}
+- {target: myip.com, why: "MY IP API"}
+- {target: myiprightnow.com, why: "MyIPRightNow API"}
+- {target: namegender.com, why: "NameGender API"}
+- {target: nameocean.net, why: "NameOcean WHOIS API"}
+- {target: nationalize.io, why: "Nationalize.io API"}
+- {target: nerdulator.com, why: "Nerdulator API"}
+- {target: networkcalc.com, why: "NetworkCalc API"}
+- {target: neuronto.com, why: "Neuronto ARD Registry API"}
+- {target: noqt.no-qt.chatgpt.site, why: "Yumi Wheel Evidence API"}
+- {target: octocrawl.dev, why: "Octocrawl API"}
+- {target: onlinecompiler.io, why: "OnlineCompiler API"}
+- {target: opengraphr.com, why: "OpenGraphr API"}
+- {target: openqr.uk, why: "OpenQR API"}
+- {target: orcascan.com, why: "Orca Scan API"}
+- {target: outagedeck.com, why: "OutageDeck API"}
+- {target: oyyi.xyz, why: "oyyi API"}
+- {target: peak.fo, why: "Peak API"}
+- {target: postman-echo.com, why: "Postman Echo API"}
+- {target: proxifly.dev, why: "Proxifly API"}
+- {target: proxycrawl.com, why: "ProxyCrawl API"}
+- {target: proxyforge.dev, why: "ProxyForge API"}
+- {target: qelka.com, why: "Qelka API"}
+- {target: qr-api.62-238-102-93.sslip.io, why: "QR Codes API"}
+- {target: qr.lifestep.io, why: "QR Code by LifeStep API"}
+- {target: qrcode-alligator.com, why: "QRCode Alligator API"}
+- {target: qrcode-monkey.com, why: "Qrcode Monkey API"}
+- {target: qrcodecrafter.com, why: "QR Code Crafter API"}
+- {target: qrdx.dev, why: "QRdx API"}
+- {target: qrkept.com, why: "QR Kept API"}
+- {target: qrlanza.com, why: "QRlanza API"}
+- {target: qrtag.net, why: "QR code API"}
+- {target: qrx.codes, why: "QRX API"}
+- {target: quickchart.io, why: "QuickChart API"}
+- {target: rahakit.com, why: "What Is My IP by RahaKit API"}
+- {target: rbaskets.in, why: "Request Baskets API"}
+- {target: realuptime.io, why: "RealUptime API"}
+- {target: replynodes.com, why: "ReplyNodes API"}
+- {target: revaddress.com, why: "RevAddress API"}
+- {target: router.dahono.com, why: "Dahono Free Proxy API"}
+- {target: rss.import.io, why: "import.io API"}
+- {target: run.import.io, why: "import.io API"}
+- {target: savepage.io, why: "SavePage.io API"}
+- {target: schedule.import.io, why: "import.io API"}
+- {target: scrapeninja.net, why: "ScrapeNinja API"}
+- {target: scraperapi.com, why: "ScraperApi API"}
+- {target: scraperbox.com, why: "scraperBox API"}
+- {target: scrapestack.com, why: "scrapestack API"}
+- {target: scrapingant.com, why: "ScrapingAnt API"}
+- {target: scrapingbot.io, why: "ScrapingBot API"}
+- {target: scrapingdog.com, why: "ScrapingDog API"}
+- {target: scrappa.co, why: "Scrappa API"}
+- {target: screenshotapi.net, why: "ScreenshotAPI.net API"}
+- {target: seodata.dev, why: "seodata API"}
+- {target: serpkite.com, why: "SerpKite API"}
+- {target: serply.io, why: "Serply API"}
+- {target: serpstack.com, why: "serpstack API"}
+- {target: shareglint.com, why: "Shareglint API"}
+- {target: sheetsu.com, why: "Sheetsu API"}
+- {target: shields.io, why: "Shields API"}
+- {target: shotanvil.com, why: "Shotanvil API"}
+- {target: shotkiln.com, why: "Shotkiln API"}
+- {target: shotlane.dev, why: "Shotlane API"}
+- {target: site-shot.com, why: "Site-Shot API"}
+- {target: snap-render.com, why: "SnapRender API"}
+- {target: snoopscan.com, why: "SnoopScan API"}
+- {target: solsigs.com, why: "QR & Barcode API"}
+- {target: sonarcloud.io, why: "SonarQube API"}
+- {target: statically.io, why: "Statically API"}
+- {target: sthan.io, why: "sthan.io Address Autocomplete API"}
+- {target: suprsonic.ai, why: "Suprsonic API"}
+- {target: thenetworkery.com, why: "The Networkery API"}
+- {target: theopenapps.com, why: "OpenApps API"}
+- {target: theqrcode.io, why: "TheQRCode API"}
+- {target: thunderbit.com, why: "Thunderbit API"}
+- {target: thunderclient.com, why: "Thunder Client API"}
+- {target: time.foo, why: "TimeFoo API"}
+- {target: timezone.io, why: "Timezone WorldTime API"}
+- {target: timezones.in, why: "Timezones API"}
+- {target: tinymind.eu, why: "TinyMind Agent Tools API"}
+- {target: toolchestco.com, why: "Tool Chest Co API"}
+- {target: toolforte.com, why: "ToolForte API"}
+- {target: tools.yukai.uk, why: "TidyTools API"}
+- {target: tradingaihub.com, why: "TradingAIHub API"}
+- {target: tyk.io, why: "Tyk API"}
+- {target: unique.domains, why: "Unique.domains API"}
+- {target: urlchart.com, why: "UrlChart API"}
+- {target: urlpipe.dev, why: "URLpipe API"}
+- {target: userstack.com, why: "Userstack API"}
+- {target: utilorax.com, why: "Utilorax API"}
+- {target: v2018.api2pdf.com, why: "Api2Pdf - PDF Generation, Powered by AWS Lambda API"}
+- {target: vatlayer.com, why: "VATlayer API"}
+- {target: veriport.io, why: "Veriport API"}
+- {target: vornamencheck.de, why: "Vornamencheck API"}
+- {target: webclaw.io, why: "Webclaw API"}
+- {target: webscraping.ai, why: "WebScraping.AI API"}
+- {target: webservices5.autotask.net, why: "Datto|Autotask PSA API"}
+- {target: whatsdownnow.com, why: "WhatsDownNow API"}
+- {target: your-domain.atlassian.net, why: "The Jira Cloud platform API"}
+- {target: zenrows.com, why: "ZenRows API"}

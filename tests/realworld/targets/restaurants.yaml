@@ -95,3 +95,27 @@
 - {target: nandos.co.uk, why: "Nando's"}
 - {target: greggs.co.uk, why: "Greggs"}
 - {target: pret.com, why: "Pret"}
+- {target: baconmockup.com, why: "BaconMockup API"}
+- {target: calorieninjas.com, why: "CalorieNinjas API"}
+- {target: coffee.alexflipnote.dev, why: "Coffee API"}
+- {target: cookbooksocial.app, why: "CookbookSocial Nutrition API"}
+- {target: dailyfoodrecalls.com, why: "Daily Food Recalls API"}
+- {target: docs.clipparse.com, why: "ClipParse API"}
+- {target: doughmatrix.com, why: "DoughMatrix API"}
+- {target: fiberup.app, why: "FiberUp Fiber Database API"}
+- {target: food-info.org, why: "Food Info API"}
+- {target: fruityvice.com, why: "Fruityvice API"}
+- {target: healthyfastfood.org, why: "HealthyFastFood API"}
+- {target: indiarestros.com, why: "IndiaRestros API"}
+- {target: noms.sh, why: "Noms API"}
+- {target: openbrewerydb.org, why: "Open Brewery DB API"}
+- {target: prijsprofeet.nl, why: "PrijsProfeet API"}
+- {target: racion.app, why: "Racion API"}
+- {target: recipeapi.io, why: "RecipeAPI API"}
+- {target: thecocktaildb.com, why: "TheCocktailDB API"}
+- {target: themealdb.com, why: "TheMealDB API"}
+- {target: tinyplates.dev, why: "Tiny Plates API"}
+- {target: untappd.com, why: "Untappd API"}
+- {target: whiskyhunter.net, why: "WhiskyHunter API"}
+- {target: world.openfoodfacts.org, why: "Open Food Facts API"}
+- {target: zestfuldata.com, why: "Zestful API"}

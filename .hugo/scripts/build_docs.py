@@ -762,6 +762,7 @@ CATEGORY_LABELS = {
     "badssl": "BadSSL",
     "dns": "DNS",
     "iot": "IoT",
+    "openapis": "OpenAPI",
     "osint": "OSINT",
     "pki": "PKI",
     "saas": "SaaS",

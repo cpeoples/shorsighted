@@ -40,3 +40,78 @@
 - {target: desmos.com, why: "Desmos"}
 - {target: bit.ly, why: "Bitly"}
 - {target: tinyurl.com, why: "TinyURL"}
+- {target: abstractapi.com, why: "Public Holidays API"}
+- {target: africacompliancedata.com, why: "Africa Compliance Data API"}
+- {target: aiformapi.com, why: "AI Form API"}
+- {target: amlichvietnam.vn, why: "AmLichVietNam API"}
+- {target: api.assinafy.com.br, why: "Assinafy API"}
+- {target: api.avaza.com, why: "Avaza API Documentation API"}
+- {target: api.mattermost.com, why: "Mattermost API"}
+- {target: api.stackexchange.com, why: "StackExchange API"}
+- {target: api2convert.com, why: "Api2Convert API"}
+- {target: app.apacta.com, why: "Apacta API"}
+- {target: buildpdf.co, why: "BuildPDF API"}
+- {target: caldays.com, why: "caldays API"}
+- {target: calendarific.com, why: "Calendarific API"}
+- {target: cleverutils.com, why: "CleverUtils API"}
+- {target: cloudconvert.com, why: "CloudConvert API"}
+- {target: cloudmersive.com, why: "Cloudmersive Document and Data Conversion API"}
+- {target: codestats.net, why: "Code::Stats API"}
+- {target: convert.online, why: "Convert Online API"}
+- {target: convertfly.io, why: "ConvertFly API"}
+- {target: countdownshq.com, why: "CountdownsHQ API"}
+- {target: craftmypdf.com, why: "CraftMyPDF API"}
+- {target: date.nager.at, why: "Nager.Date API"}
+- {target: demo.orthanc-server.com, why: "Orthanc API"}
+- {target: dev.thedrive.ai, why: "The Drive AI API"}
+- {target: developer.shortcut.com, why: "Shortcut API"}
+- {target: developers.podio.com, why: "Podio API"}
+- {target: doc.cheap, why: "DocCheap API"}
+- {target: docs.flowdash.com, why: "Flowdash API"}
+- {target: docs.formfeed.dev, why: "Formfeed API"}
+- {target: docs.pdfdispatch.com, why: "PDFDispatch API"}
+- {target: docspring.com, why: "DocSpring API"}
+- {target: editpdf.tools, why: "EditPDF Tools API"}
+- {target: emissaoja.com.br, why: "emissaoja API"}
+- {target: eventcompletion.com, why: "EventCompletion API"}
+- {target: fynepdf.com, why: "FynePDF API"}
+- {target: getemboss.ai, why: "Emboss API"}
+- {target: holidayapi.com, why: "Holidays API"}
+- {target: holidayexplore.com, why: "HolidayExplore API"}
+- {target: html2pdf.app, why: "Html2PDF API"}
+- {target: intellibookai.com, why: "Intellibook API"}
+- {target: isdayoff.ru, why: "Non-Working Days API"}
+- {target: kaijuconverter.com, why: "KaijuConverter API"}
+- {target: kalenderblick.de, why: "Kalenderblick API"}
+- {target: makespdf.com, why: "makesPDF API"}
+- {target: miconvert.com, why: "MiConvert API"}
+- {target: mothersdaycalendar.com, why: "Mother's Day Calendar API"}
+- {target: nameday.abalin.net, why: "Namedays Calendar API"}
+- {target: ocr.space, why: "OCR.Space API"}
+- {target: optiic.dev, why: "Optiic API"}
+- {target: pagedpdf.com, why: "PagedPDF API"}
+- {target: pdf.mintapis.com, why: "PDFMint API"}
+- {target: pdflayer.com, why: "apilayer pdflayer API"}
+- {target: penlydoc.com, why: "PenlyDoc API"}
+- {target: polydoc.tech, why: "PolyDoc API"}
+- {target: prexview.com, why: "PrexView API"}
+- {target: printsocket.com, why: "PrintSocket API"}
+- {target: renderlyapi.com, why: "Renderly API"}
+- {target: rendex.dev, why: "Rendex API"}
+- {target: restpack.io, why: "Restpack API"}
+- {target: runconvert.com, why: "RunConvert API"}
+- {target: sahifa.dev, why: "Sahifa API"}
+- {target: salahtable.com, why: "SalahTable API"}
+- {target: sandbox-api.onsched.com, why: "OnSched Consumer API"}
+- {target: slipkiln.com, why: "SlipKiln API"}
+- {target: staffsign.de, why: "staffSign API"}
+- {target: teamsort.world, why: "TeamSort API"}
+- {target: texttoolsai.org, why: "TexToolsAI API"}
+- {target: the-calendar.net, why: "The Calendar API"}
+- {target: thirds.ai, why: "Thirds API"}
+- {target: tradingcalendars.com, why: "TradingCalendars API"}
+- {target: vector.express, why: "Vector Express API"}
+- {target: vend-id.com, why: "VendID MRZ API"}
+- {target: wakatime.com, why: "WakaTime API"}
+- {target: webcite.co, why: "Webcite API"}
+- {target: zube.io, why: "Zube API"}

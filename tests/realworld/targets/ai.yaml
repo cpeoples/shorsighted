@@ -84,3 +84,82 @@
 - {target: deepmind.google, why: "Google DeepMind"}
 - {target: ai.meta.com, why: "Meta AI Research"}
 - {target: build.nvidia.com, why: "NVIDIA NIM"}
+- {target: adapterspot.com, why: "AdapterSpot API"}
+- {target: ai.google.dev, why: "Google Gemini API"}
+- {target: aiception.com, why: "AIception Interactive API"}
+- {target: aiforthai.in.th, why: "AI For Thai API"}
+- {target: airatecard.com, why: "AI Rate Card API"}
+- {target: aistupidlevel.info, why: "AI Stupid Level API"}
+- {target: api-eu.hosted.exlibrisgroup.com, why: "Ex Libris API"}
+- {target: api.cloudmersive.com, why: "ocrapi API"}
+- {target: api.datumbox.com, why: "api.datumbox.com API"}
+- {target: api.digitallinguistics.io, why: "DLx API"}
+- {target: api.docspring.com, why: "DocSpring API"}
+- {target: api.easypdfserver.com, why: "EasyPDFServer API"}
+- {target: api.fungenerators.com, why: "Barcode API"}
+- {target: api.funtranslations.com, why: "FunTranslations Braille API"}
+- {target: api.geneea.com, why: "Geneea Natural Language Processing API"}
+- {target: api.handwrytten.com, why: "Handwrytten API"}
+- {target: api.languagetoolplus.com, why: "LanguageTool API"}
+- {target: api.motaword.com, why: "MotaWord API"}
+- {target: api.pdfblocks.com, why: "PDF Blocks API"}
+- {target: api.rev.ai, why: "Asynchronous Speech-To-Text API Documentation API"}
+- {target: api.symanto.net, why: "Psycholinguistic Text Analytics API"}
+- {target: api.taggun.io, why: "TAGGUN Receipt OCR Scanning API"}
+- {target: api.tisane.ai, why: "Tisane API Documentation API"}
+- {target: api.visiblethread.com, why: "VisibleThread API"}
+- {target: api.wordassociations.net, why: "Word Associations API"}
+- {target: api.wordnik.com, why: "Wordnik API"}
+- {target: app.autelica.com, why: "Autelica Capture QA API"}
+- {target: audexum.com, why: "Audexum API"}
+- {target: clipcloud.cliplabs.top, why: "ClipCloud API"}
+- {target: contextfetch.dev, why: "ContextFetch API"}
+- {target: deepai.org, why: "DeepAI API"}
+- {target: deepcode.ai, why: "Deepcode API"}
+- {target: docs.fish.audio, why: "Fish Audio API"}
+- {target: docs.opper.ai, why: "Opper API"}
+- {target: docs.requesty.ai, why: "Requesty API"}
+- {target: docs.speakai.co, why: "Speak AI API"}
+- {target: edenai.co, why: "Eden AI API"}
+- {target: faceapi.hirak.site, why: "Hirak FaceAPI API"}
+- {target: fixragent.com, why: "fixRAgent API"}
+- {target: gen.pro, why: "GEN API"}
+- {target: goldbean-api.xyz, why: "GoldBean API"}
+- {target: imagga.com, why: "Imagga API"}
+- {target: inferindex.dev, why: "InferIndex API"}
+- {target: irisnet.de, why: "Irisnet API"}
+- {target: jina.ai, why: "Jina AI API"}
+- {target: justtranscribe.ai, why: "JustTranscribe API"}
+- {target: keen.io, why: "Keen IO API"}
+- {target: laya.harshad.eu.org, why: "Laya Decision Gateway API"}
+- {target: llmtr.com, why: "LLMTR API"}
+- {target: machinetutors.com, why: "Machinetutors API"}
+- {target: messengerx.rtfd.io, why: "MessengerX.io API"}
+- {target: mydreamthreads.xyz, why: "DreamThreads API"}
+- {target: nlpcloud.io, why: "NLP Cloud API"}
+- {target: nonobench.com, why: "Nonobench API"}
+- {target: nothumansearch.ai, why: "Not Human Search API"}
+- {target: nrouter.ai, why: "nRouter API"}
+- {target: onomeo.com, why: "onomeo API"}
+- {target: perspectiveapi.com, why: "Perspective API"}
+- {target: pictograph.io, why: "Pictograph API"}
+- {target: piszczek.pl, why: "AI Economics Tools API"}
+- {target: poemist.com, why: "Poemist API"}
+- {target: quelllm.fr, why: "QuelLLM API"}
+- {target: randomlovecraft.com, why: "Random Lovecraft API"}
+- {target: retriever.openindex.ai, why: "OpenIndex Retrieval Plugin API"}
+- {target: safereel.ai, why: "SafeReel API"}
+- {target: selectpdf.com, why: "SelectPdf HTML To PDF API"}
+- {target: skybiometry.com, why: "SkyBiometry API"}
+- {target: statlyte.com, why: "Statlyte API"}
+- {target: tanvo.ai, why: "Tanvo API"}
+- {target: teamorouter.com, why: "TeamoRouter API"}
+- {target: tensorfeed.ai, why: "TensorFeed API"}
+- {target: timedoor.io, why: "Time Door API"}
+- {target: tokenroute.app, why: "TokenRoute API"}
+- {target: universe.roboflow.com, why: "Roboflow Universe API"}
+- {target: unplu.gg, why: "Unplugg API"}
+- {target: us1.pdfgeneratorapi.com, why: "PDF Generator API"}
+- {target: uttesh.com, why: "EXUDE-API API"}
+- {target: v2.namsor.com, why: "NamSor API"}
+- {target: voxell.ai, why: "Voxell Forge API"}

@@ -16,3 +16,74 @@
 - {target: citibikenyc.com, why: "Citi Bike"}
 - {target: zipcar.com, why: "Zipcar"}
 - {target: gojek.com, why: "Gojek"}
+- {target: adsbexchange.com, why: "ADS-B Exchange API"}
+- {target: airportmiles.com, why: "AirportMiles API"}
+- {target: aistrail.com, why: "AIS Trail API"}
+- {target: api-docs.izi.travel, why: "Izi API"}
+- {target: api.cts-strasbourg.eu, why: "CTS API"}
+- {target: api.departureboard.io, why: "departureboard.io API"}
+- {target: api.lufthansa.com, why: "LH Partner API"}
+- {target: api.mercedes-benz.com, why: "Car Configurator API"}
+- {target: api.tfl.gov.uk, why: "Transport for London, England API"}
+- {target: api.transavia.com, why: "Transavia API"}
+- {target: api.travelriskapi.com, why: "Travel Risk Aviation API"}
+- {target: api.wmata.com, why: "Real-Time Bus Predictions API"}
+- {target: apimetro.dev, why: "Apimetro API"}
+- {target: arcnautical.com, why: "ArcNautical API"}
+- {target: aviationstack.com, why: "apilayer aviationstack API"}
+- {target: az511.com, why: "AZ511 API"}
+- {target: bcferriesapi.ca, why: "BC Ferries API"}
+- {target: canienter.com, why: "Can I enter API"}
+- {target: cdldotguide.com, why: "CDL Waypoint API"}
+- {target: chaps.cz, why: "Transport for Czech Republic API"}
+- {target: chargealong.io, why: "ChargeAlong API"}
+- {target: connectmeguru.com, why: "ConnectMeGuru API"}
+- {target: creativecommons.tankerkoenig.de, why: "Tankerkoenig API"}
+- {target: cruise-itinerary.com, why: "Cruise Itinerary API"}
+- {target: cruisefeed.io, why: "CruiseFeed API"}
+- {target: developer-tripadvisor.com, why: "Tripadvisor API"}
+- {target: developer.entur.org, why: "Transport for Norway API"}
+- {target: developer.metro.net, why: "Transport for Los Angeles, US API"}
+- {target: developer.sabre.com, why: "Sabre for Developers API"}
+- {target: developer.schiphol.nl, why: "Schiphol Airport API"}
+- {target: developer.tfgm.com, why: "Transport for Manchester, England API"}
+- {target: developer.translink.ca, why: "Transport for Vancouver, Canada API"}
+- {target: developer.transportapi.com, why: "Transport for UK API"}
+- {target: developer.wmata.com, why: "Transport for Washington, US API"}
+- {target: developers.amadeus.com, why: "Amadeus for Developers API"}
+- {target: doc.navitia.io, why: "Navitia API"}
+- {target: docs.apis.is, why: "Icelandic API"}
+- {target: docs.bic-boxtech.org, why: "BIC-Boxtech API"}
+- {target: docs.graphhopper.com, why: "GraphHopper API"}
+- {target: docs.irail.be, why: "Transport for Belgium API"}
+- {target: flyitalyadsb.com, why: "FlyItalyADSB API"}
+- {target: gaduin.com, why: "GADUIN API"}
+- {target: haulierscope.co.uk, why: "HaulierScope API"}
+- {target: himaxym.com, why: "Aviation Safety Data API"}
+- {target: hormuz.data-tracking.net, why: "Strait of Hormuz Ship Monitor API"}
+- {target: mbta.com, why: "Boston MBTA Transit API"}
+- {target: myttc.ca, why: "Transport for Toronto, Canada API"}
+- {target: octranspo.com, why: "Transport for Ottawa, Canada API"}
+- {target: onvaou.app, why: "On va où ? API"}
+- {target: openchargemap.org, why: "Open Charge Map API"}
+- {target: opendata.bordeaux-metropole.fr, why: "Transport for Bordeaux, France API"}
+- {target: opentransportdata.swiss, why: "Transport for Switzerland API"}
+- {target: openvan.camp, why: "OpenVan API"}
+- {target: railworks.paddez.com, why: "Railworks API"}
+- {target: road511.com, why: "Road511 API"}
+- {target: rushhourplanner.com, why: "Rush Hour Planner API"}
+- {target: smklog.com, why: "SMKlog API"}
+- {target: tieredtravel.com, why: "TieredTravel API"}
+- {target: timetableapi.ptv.vic.gov.au, why: "PTV Timetable API - Version API"}
+- {target: trafiklab.se, why: "Transport for Sweden API"}
+- {target: transcapi.com, why: "TransCAPI API"}
+- {target: transit.land, why: "TransitLand API"}
+- {target: transitradar.co.uk, why: "TransitRadar API"}
+- {target: transport.opendata.ch, why: "Transport for Switzerland API"}
+- {target: transport.rest, why: "transport.rest API"}
+- {target: travelino.com, why: "Travelino API"}
+- {target: vakaymood.com, why: "VakayMood API"}
+- {target: vesselapi.com, why: "VesselAPI API"}
+- {target: vesselclassfinder.com, why: "Vessel Class Finder API"}
+- {target: visa.orizn.app, why: "Orizn Visa API"}
+- {target: windsock.ai, why: "Windsock API"}

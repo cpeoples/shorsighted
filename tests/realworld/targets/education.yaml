@@ -36,3 +36,6 @@
 - {target: codecademy.com, why: "Codecademy"}
 - {target: babbel.com, why: "Babbel"}
 - {target: rosettastone.com, why: "Rosetta Stone"}
+- {target: api.clever.com, why: "Clever API"}
+- {target: api.iqualify.com, why: "iQualify Management API"}
+- {target: learnifier.com, why: "Learnifier API"}

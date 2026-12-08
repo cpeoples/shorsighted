@@ -16,3 +16,11 @@
 - {target: crt.sh, why: "certificate transparency search"}
 - {target: censys.com, why: "Censys"}
 - {target: greynoise.io, why: "GreyNoise"}
+- {target: bewary.app, why: "Bewary API"}
+- {target: capev2.readthedocs.io, why: "CAPEsandbox API"}
+- {target: docs.scanii.com, why: "Scanii API"}
+- {target: ipwhois.net, why: "IPWhois.net Blacklist API"}
+- {target: maldatabase.com, why: "MalDatabase API"}
+- {target: malshare.com, why: "MalShare API"}
+- {target: scanmalware.com, why: "ScanMalware API"}
+- {target: support.mywot.com, why: "Web of Trust API"}

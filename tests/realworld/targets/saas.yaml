@@ -35,3 +35,61 @@
 - {target: loom.com, why: "Loom"}
 - {target: veeva.com, why: "Veeva"}
 - {target: procore.com, why: "Procore"}
+- {target: api-production-24833.up.railway.app, why: "Verif Entreprise FR API"}
+- {target: api.botify.com, why: "Botify API"}
+- {target: api.journy.io, why: "Developer documentation API"}
+- {target: api.loket.nl, why: "Loket.nl API"}
+- {target: api.mist.com, why: "Mist API"}
+- {target: api.nativeads.com, why: "Native Ads Publisher API"}
+- {target: api.orb-intelligence.com, why: "ORB Intelligence API"}
+- {target: api.personio.de, why: "Authentication API"}
+- {target: api.roaring.io, why: "CompanyAPI API"}
+- {target: api.salesloft.com, why: "SalesLoft Platform API"}
+- {target: api.wsystem.dev, why: "W System EU Business Data API"}
+- {target: api.zenoti.com, why: "Zenoti API"}
+- {target: app.orbit.love, why: "Orbit API"}
+- {target: belfirm.be, why: "Belfirm API"}
+- {target: ceadigital.io, why: "CEA Digital API"}
+- {target: clearbit.com, why: "Clearbit Logo API"}
+- {target: compabase.com, why: "Compabase API"}
+- {target: dataandapis.com, why: "Company Enrichment API"}
+- {target: deedz.fr, why: "Deedz API"}
+- {target: demo.netbox.dev, why: "NetBox API"}
+- {target: digite.com, why: "SwiftKanban API"}
+- {target: docs.crustdata.com, why: "Crustdata API"}
+- {target: docs.village.ai, why: "Village API"}
+- {target: domainsdb.info, why: "Domainsdb.info API"}
+- {target: einvoiceengine.com, why: "EInvoice Engine API"}
+- {target: eurovalidate.com, why: "EuroValidate API"}
+- {target: firmbase.be, why: "Firmbase API"}
+- {target: fundingsignals.net, why: "Funding Signals API"}
+- {target: globalentityapi.com, why: "GlobalEntity API"}
+- {target: gstinapi.in, why: "gstinapi API"}
+- {target: hailtrades.com, why: "Hailtrades API"}
+- {target: instatus.com, why: "Instatus API"}
+- {target: invoicein.peculiar.systems, why: "InvoiceIn API"}
+- {target: invovate.com, why: "Invovate API"}
+- {target: kontragentpro.ru, why: "KontragentPro API"}
+- {target: leadgen.adrianhomelab.com, why: "Leadgen Romania API"}
+- {target: leadmerlin.com, why: "LeadMerlin API"}
+- {target: legal.ge, why: "Legal Sandbox Georgia API"}
+- {target: logoapi.sh, why: "Logoapi API"}
+- {target: mailjet.com, why: "mailjet API"}
+- {target: meetkatalis.com, why: "Katalis API"}
+- {target: meirra.com, why: "Meirra API"}
+- {target: ntp1node.nebl.io, why: "Neblio REST API Suite API"}
+- {target: peoplesearch.im, why: "PeopleSearch API"}
+- {target: pickanagency.com, why: "Pick an Agency API"}
+- {target: rankfabrik.com, why: "RankFabrik Places API"}
+- {target: redash.io, why: "Redash API"}
+- {target: regbase.local-connect-design.trade, why: "RegBase Japan Company Verification API"}
+- {target: registerwire.uk, why: "RegisterWire API"}
+- {target: requstory.com, why: "Requstory API"}
+- {target: rundossier.com, why: "RunDossier API"}
+- {target: signaliz.docs.buildwithfern.com, why: "Signaliz API"}
+- {target: softoteca.com.br, why: "Softoteca API"}
+- {target: tomba.io, why: "Tomba email finder API"}
+- {target: tradedatahub.net, why: "TradeDataHub API"}
+- {target: trendsagi.com, why: "TrendsAGI API"}
+- {target: ugc-vz.de, why: "UGC VZ API"}
+- {target: vibe-manufacturing.com, why: "Vibe Manufacturing API"}

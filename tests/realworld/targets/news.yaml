@@ -66,3 +66,19 @@
 - {target: dw.com, why: "DW"}
 - {target: france24.com, why: "France 24"}
 - {target: euronews.com, why: "Euronews"}
+- {target: currentsapi.services, why: "Currents API"}
+- {target: datacubeai.space, why: "DataCube AI API"}
+- {target: developer.ap.org, why: "Associated Press API"}
+- {target: docs.daily.dev, why: "daily.dev API"}
+- {target: gnews.io, why: "GNews API"}
+- {target: marketaux.com, why: "MarketAux API"}
+- {target: mediastack.com, why: "Mediastack API"}
+- {target: newsapi.org, why: "NewsAPI"}
+- {target: newsdata.io, why: "NewsData API"}
+- {target: newsflash.sh, why: "Newsflash API"}
+- {target: newsmesh.co, why: "NewsMesh API"}
+- {target: noozra.com, why: "Noozra API"}
+- {target: scoopkit.dev, why: "Scoopkit API"}
+- {target: spaceflightnewsapi.net, why: "Spaceflight News API"}
+- {target: thenewsapi.com, why: "TheNews API"}
+- {target: trove.nla.gov.au, why: "Trove API"}
