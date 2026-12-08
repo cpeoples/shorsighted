@@ -4,7 +4,6 @@
 - {target: paloaltonetworks.com, why: "firewall, SASE"}
 - {target: fortinet.com, why: "firewall"}
 - {target: checkpoint.com, why: "firewall"}
-- {target: cisco.com, why: "network security"}
 - {target: zscaler.com, why: "SASE, TLS inspection"}
 - {target: sophos.com, why: "endpoint, firewall"}
 - {target: trendmicro.com, why: "endpoint"}
@@ -84,7 +83,6 @@
 - {target: chainguard.dev, why: "Chainguard"}
 - {target: intigriti.com, why: "Intigriti"}
 - {target: portswigger.net, why: "PortSwigger"}
-- {target: splunk.com, why: "Splunk"}
 - {target: exabeam.com, why: "Exabeam"}
 - {target: expel.com, why: "Expel"}
 - {target: redcanary.com, why: "Red Canary"}
@@ -105,7 +103,6 @@
 - {target: cisecurity.org, why: "CIS"}
 - {target: aibots.kaderagha.com, why: "RealBots API"}
 - {target: api-docs.fullhunt.io, why: "FullHunt API"}
-- {target: api.cisco.com, why: "Cisco PSIRT openVuln API"}
 - {target: api.dead-drop.xyz, why: "dead-drop API"}
 - {target: api.gitguardian.com, why: "GitGuardian API"}
 - {target: api.hackerone.com, why: "HackerOne API"}
