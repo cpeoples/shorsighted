@@ -144,3 +144,9 @@
 - {target: threatcluster.io, why: "ThreatCluster API"}
 - {target: threatjammer.com, why: "Threat Jammer API"}
 - {target: trustgate.getingeniousai.com, why: "TrustGate API"}
+- {target: prod-nginz-https.wire.com, why: "Wire API"}
+- {target: msgapi.threema.ch, why: "Threema API"}
+- {target: cloud.elastic.co, why: "Elastic API"}
+- {target: www.hybrid-analysis.com, why: "Hybrid Analysis website"}
+- {target: api.binaryedge.io, why: "BinaryEdge API"}
+- {target: fofa.info, why: "FOFA website"}

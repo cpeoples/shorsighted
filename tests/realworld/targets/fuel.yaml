@@ -14,3 +14,5 @@
 - {target: loves.com, why: "Love's"}
 - {target: pilotflyingj.com, why: "Pilot Flying J"}
 - {target: gasbuddy.com, why: "GasBuddy"}
+- {target: account.chargepoint.com, why: "ChargePoint sign-in"}
+- {target: mc.chargepoint.com, why: "ChargePoint API"}

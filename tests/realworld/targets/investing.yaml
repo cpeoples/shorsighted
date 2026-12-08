@@ -198,3 +198,17 @@
 - {target: zelothorn.com, why: "Zelothorn API"}
 - {target: nummus.robinhood.com, why: "Robinhood API"}
 - {target: bonfire.robinhood.com, why: "Robinhood API"}
+- {target: www.schwab.com, why: "Charles Schwab website"}
+- {target: client.schwab.com, why: "Charles Schwab API"}
+- {target: www.fidelity.com, why: "Fidelity website"}
+- {target: digital.fidelity.com, why: "Fidelity API"}
+- {target: www.etrade.com, why: "E*TRADE website"}
+- {target: api.etrade.com, why: "E*TRADE API"}
+- {target: live.trading212.com, why: "Trading 212 API"}
+- {target: data.alpaca.markets, why: "Alpaca API"}
+- {target: api.twelvedata.com, why: "Twelve Data API"}
+- {target: financialmodelingprep.com, why: "Financial Modeling Prep website"}
+- {target: sandbox.tradier.com, why: "Tradier sandbox"}
+- {target: api.ibkr.com, why: "Interactive Brokers API"}
+- {target: api.tastytrade.com, why: "tastytrade API"}
+- {target: efts.sec.gov, why: "SEC API"}

@@ -90,3 +90,11 @@
 - {target: pgorelease.nianticlabs.com, why: "Niantic API"}
 - {target: api.gameanalytics.com, why: "GameAnalytics telemetry"}
 - {target: api.chess.com, why: "Chess.com API"}
+- {target: www.xbox.com, why: "Xbox website"}
+- {target: www.roblox.com, why: "Roblox website"}
+- {target: www.epicgames.com, why: "Epic Games website"}
+- {target: store.epicgames.com, why: "Epic Games API"}
+- {target: www.ea.com, why: "EA website"}
+- {target: www.playstation.com, why: "PlayStation website"}
+- {target: www.nintendo.com, why: "Nintendo website"}
+- {target: www.chess.com, why: "Chess.com website"}

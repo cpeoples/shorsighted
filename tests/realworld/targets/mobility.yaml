@@ -91,3 +91,4 @@
 - {target: partner-api.grab.com, why: "Grab API"}
 - {target: web-production.lime.bike, why: "Lime API"}
 - {target: gbfs.citibikenyc.com, why: "Citi Bike API"}
+- {target: api.amadeus.com, why: "Amadeus for Developers API"}

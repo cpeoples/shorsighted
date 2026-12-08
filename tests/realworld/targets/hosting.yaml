@@ -38,3 +38,7 @@
 - {target: watchful.li, why: "watchful.li API"}
 - {target: who-hosts-this.com, why: "Who Hosts This API"}
 - {target: parseapi.back4app.com, why: "Back4App API"}
+- {target: api.turso.tech, why: "Turso API"}
+- {target: data.mongodb-api.com, why: "MongoDB API"}
+- {target: insights.algolia.io, why: "Algolia telemetry"}
+- {target: api.elastic-cloud.com, why: "Elastic API"}

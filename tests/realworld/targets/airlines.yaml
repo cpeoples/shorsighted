@@ -35,3 +35,6 @@
 - {target: goindigo.in, why: "IndiGo"}
 - {target: avianca.com, why: "Avianca"}
 - {target: aeromexico.com, why: "Aeroméxico"}
+- {target: www.united.com, why: "United Airlines website"}
+- {target: www.aa.com, why: "American Airlines website"}
+- {target: www.southwest.com, why: "Southwest Airlines website"}

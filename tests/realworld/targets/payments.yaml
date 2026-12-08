@@ -180,3 +180,29 @@
 - {target: api.mercadopago.com, why: "Mercado Pago API"}
 - {target: api.flutterwave.com, why: "Flutterwave API"}
 - {target: api.us.afterpay.com, why: "Afterpay API"}
+- {target: js.klarna.com, why: "Klarna API"}
+- {target: api-na.klarna.com, why: "Klarna API"}
+- {target: api.playground.klarna.com, why: "Klarna sandbox"}
+- {target: cdn1.affirm.com, why: "Affirm media"}
+- {target: sandbox.affirm.com, why: "Affirm sandbox"}
+- {target: pci-connect.squareup.com, why: "Square API"}
+- {target: sandbox.dev.clover.com, why: "Clover sandbox"}
+- {target: www.zellepay.com, why: "Zelle website"}
+- {target: www.paypalobjects.com, why: "PayPal media"}
+- {target: apitest.authorize.net, why: "Authorize.net sandbox"}
+- {target: sandbox-api.paddle.com, why: "Paddle sandbox"}
+- {target: v3.recurly.com, why: "Recurly API"}
+- {target: api-sandbox.dwolla.com, why: "Dwolla sandbox"}
+- {target: app.moderntreasury.com, why: "Modern Treasury API"}
+- {target: api.currencycloud.com, why: "Currencycloud API"}
+- {target: xecdapi.xe.com, why: "XE API"}
+- {target: openexchangerates.org, why: "Open Exchange Rates website"}
+- {target: v6.exchangerate-api.com, why: "ExchangeRate-API API"}
+- {target: api.frankfurter.app, why: "Frankfurter API"}
+- {target: api.phonepe.com, why: "PhonePe API"}
+- {target: securegw.paytm.in, why: "Paytm API"}
+- {target: api.cashfree.com, why: "Cashfree API"}
+- {target: api.tosspayments.com, why: "Toss API"}
+- {target: mapi.alipay.com, why: "Alipay API"}
+- {target: openapi.alipay.com, why: "Alipay API"}
+- {target: mobilegw.alipay.com, why: "Alipay API"}

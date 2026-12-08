@@ -90,3 +90,16 @@
 - {target: workingstudentjobs.de, why: "Working Student Jobs API"}
 - {target: yubhub.co, why: "YubHub API"}
 - {target: developer.api.walmart.com, why: "Walmart API"}
+- {target: www.walmart.com, why: "Walmart website"}
+- {target: www.target.com, why: "Target website"}
+- {target: www.indeed.com, why: "Indeed website"}
+- {target: apis.indeed.com, why: "Indeed API"}
+- {target: www.glassdoor.com, why: "Glassdoor website"}
+- {target: api.ziprecruiter.com, why: "ZipRecruiter API"}
+- {target: api.greenhouse.io, why: "Greenhouse API"}
+- {target: boards-api.greenhouse.io, why: "Greenhouse API"}
+- {target: api.lever.co, why: "Lever API"}
+- {target: api.workable.com, why: "Workable API"}
+- {target: api.ashbyhq.com, why: "Ashby API"}
+- {target: api.upwork.com, why: "Upwork API"}
+- {target: www.fiverr.com, why: "Fiverr website"}

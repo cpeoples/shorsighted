@@ -200,3 +200,7 @@
 - {target: votepredictor.com, why: "VotePredictor API"}
 - {target: wimberly.solutions, why: "Vett API"}
 - {target: yiminshuju.com, why: "YiminShuju Visa Bulletin API"}
+- {target: api.congress.gov, why: "Congress API"}
+- {target: api.govinfo.gov, why: "GovInfo API"}
+- {target: api.regulations.gov, why: "Regulations.gov API"}
+- {target: api.bls.gov, why: "BLS API"}

@@ -37,3 +37,20 @@
 - {target: api.first.org, why: "EPSS API"}
 - {target: cert.org, why: "CERT/CC"}
 - {target: cyber.gc.ca, why: "Canadian Centre for Cyber Security"}
+- {target: login.microsoft.com, why: "Microsoft sign-in"}
+- {target: api.security.microsoft.com, why: "Microsoft API"}
+- {target: officeclient.microsoft.com, why: "Microsoft API"}
+- {target: teams.events.data.microsoft.com, why: "Microsoft telemetry"}
+- {target: settings-win.data.microsoft.com, why: "Microsoft config"}
+- {target: v10.events.data.microsoft.com, why: "Microsoft telemetry"}
+- {target: edge.microsoft.com, why: "Microsoft API"}
+- {target: api.cognitive.microsoft.com, why: "Microsoft API"}
+- {target: www.microsoft.com, why: "Microsoft website"}
+- {target: fe2.update.microsoft.com, why: "Microsoft config"}
+- {target: registry.gitlab.com, why: "GitLab API"}
+- {target: security.ubuntu.com, why: "Ubuntu API"}
+- {target: cveawg.mitre.org, why: "MITRE API"}
+- {target: www.cisa.gov, why: "CISA website"}
+- {target: api.deps.dev, why: "Google Open Source Insights API"}
+- {target: api.securityscorecards.dev, why: "OpenSSF Scorecard API"}
+- {target: network-test.debian.org, why: "Debian config"}

@@ -9,3 +9,8 @@
 - {target: shutterstock.com, why: "stock media"}
 - {target: gettyimages.com, why: "stock media"}
 - {target: pexels.com, why: "photos"}
+- {target: www.goodreads.com, why: "Goodreads website"}
+- {target: www.flickr.com, why: "Flickr website"}
+- {target: images.unsplash.com, why: "Unsplash media"}
+- {target: api.pexels.com, why: "Pexels API"}
+- {target: www.scribd.com, why: "Scribd website"}

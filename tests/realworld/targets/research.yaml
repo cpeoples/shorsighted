@@ -50,3 +50,5 @@
 - {target: toolalize.com, why: "Toolalize API"}
 - {target: unpaywall.org, why: "Unpaywall API"}
 - {target: vpsscouter.com, why: "VPS Scouter API"}
+- {target: www.wolframalpha.com, why: "Wolfram Alpha website"}
+- {target: api.wolframalpha.com, why: "Wolfram Alpha API"}

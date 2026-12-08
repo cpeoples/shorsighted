@@ -109,3 +109,24 @@
 - {target: edge.api.brightcove.com, why: "Brightcove API"}
 - {target: players.brightcove.net, why: "Brightcove media"}
 - {target: cdn.jwplayer.com, why: "JW Player media"}
+- {target: www.primevideo.com, why: "Prime Video website"}
+- {target: www.disneyplus.com, why: "Disney+ website"}
+- {target: prod-static.disney-plus.net, why: "Disney+ API"}
+- {target: registerdisney.go.com, why: "Disney API"}
+- {target: www.peacocktv.com, why: "Peacock website"}
+- {target: www.paramountplus.com, why: "Paramount+ website"}
+- {target: link.theplatform.com, why: "Comcast thePlatform API"}
+- {target: api.pluto.tv, why: "Pluto TV API"}
+- {target: boot.pluto.tv, why: "Pluto TV API"}
+- {target: service-stitcher.clusters.pluto.tv, why: "Pluto TV API"}
+- {target: uapi.adrise.tv, why: "Tubi API"}
+- {target: static-cdn.jtvnw.net, why: "Twitch media"}
+- {target: api.dailymotion.com, why: "Dailymotion API"}
+- {target: graphql.api.dailymotion.com, why: "Dailymotion API"}
+- {target: player.vimeo.com, why: "Vimeo API"}
+- {target: i.vimeocdn.com, why: "Vimeo media"}
+- {target: opml.radiotime.com, why: "TuneIn API"}
+- {target: www.crunchyroll.com, why: "Crunchyroll website"}
+- {target: www.hotstar.com, why: "Disney+ Hotstar website"}
+- {target: api.hotstar.com, why: "Disney+ Hotstar API"}
+- {target: feeds.bbci.co.uk, why: "BBC iPlayer Business Layer API"}

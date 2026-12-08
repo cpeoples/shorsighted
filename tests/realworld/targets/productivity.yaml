@@ -120,3 +120,6 @@
 - {target: www.evernote.com, why: "Evernote API"}
 - {target: api.canva.com, why: "Canva API"}
 - {target: account.docusign.com, why: "DocuSign sign-in"}
+- {target: api.readwise.io, why: "Readwise API"}
+- {target: api.overdrive.com, why: "OverDrive API"}
+- {target: www.canva.com, why: "Canva website"}

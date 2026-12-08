@@ -140,3 +140,13 @@
 - {target: tredict.com, why: "Tredict API"}
 - {target: wger.de, why: "Wger API"}
 - {target: whenstherace.com, why: "WhensTheRace API"}
+- {target: fantasy.premierleague.com, why: "Premier League API"}
+- {target: stats.nba.com, why: "NBA telemetry"}
+- {target: api.nhle.com, why: "NHL API"}
+- {target: api.sportradar.us, why: "Sportradar API"}
+- {target: api.football-data.org, why: "Football-Data API"}
+- {target: www.thesportsdb.com, why: "TheSportsDB website"}
+- {target: livetiming.formula1.com, why: "Formula 1 API"}
+- {target: api.formula1.com, why: "Formula 1 API"}
+- {target: api.jolpi.ca, why: "Jolpica F1 API"}
+- {target: api.openf1.org, why: "OpenF1 API"}

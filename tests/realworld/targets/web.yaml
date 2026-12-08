@@ -35,3 +35,28 @@
 - {target: edge-chat.facebook.com, why: "Facebook real-time"}
 - {target: rupload.facebook.com, why: "Facebook uploads"}
 - {target: an.facebook.com, why: "Facebook telemetry"}
+- {target: api.map.baidu.com, why: "Baidu API"}
+- {target: www.baidu.com, why: "Baidu website"}
+- {target: api-maps.yandex.ru, why: "Yandex API"}
+- {target: oauth.yandex.ru, why: "Yandex sign-in"}
+- {target: mc.yandex.ru, why: "Yandex telemetry"}
+- {target: an.yandex.ru, why: "Yandex ads"}
+- {target: www.wikipedia.org, why: "Wikipedia website"}
+- {target: en.wikipedia.org, why: "Wikipedia API"}
+- {target: cdn.cookielaw.org, why: "OneTrust media"}
+- {target: geolocation.onetrust.com, why: "OneTrust API"}
+- {target: consent.cookiebot.com, why: "Cookiebot API"}
+- {target: consentcdn.cookiebot.com, why: "Cookiebot API"}
+- {target: sdk.privacy-center.org, why: "Didomi API"}
+- {target: api.usercentrics.eu, why: "Usercentrics API"}
+- {target: app.usercentrics.eu, why: "Usercentrics API"}
+- {target: cdn.privacy-mgmt.com, why: "Sourcepoint media"}
+- {target: code.jquery.com, why: "jQuery API"}
+- {target: stackpath.bootstrapcdn.com, why: "BootstrapCDN API"}
+- {target: use.fontawesome.com, why: "Font Awesome API"}
+- {target: kit.fontawesome.com, why: "Font Awesome API"}
+- {target: use.typekit.net, why: "Adobe API"}
+- {target: p.typekit.net, why: "Adobe media"}
+- {target: cdn.tailwindcss.com, why: "Tailwind CSS media"}
+- {target: esm.sh, why: "esm.sh website"}
+- {target: ga.jspm.io, why: "JSPM API"}

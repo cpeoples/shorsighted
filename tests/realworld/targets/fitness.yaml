@@ -60,3 +60,9 @@
 - {target: www.polaraccesslink.com, why: "Polar API"}
 - {target: api.dexcom.com, why: "Dexcom API"}
 - {target: share2.dexcom.com, why: "Dexcom API"}
+- {target: www.fitbit.com, why: "Fitbit website"}
+- {target: secure.zwift.com, why: "Zwift sign-in"}
+- {target: us-or-rly101.zwift.com, why: "Zwift API"}
+- {target: www.alltrails.com, why: "AllTrails website"}
+- {target: www.komoot.com, why: "komoot website"}
+- {target: api.komoot.de, why: "komoot API"}

@@ -110,3 +110,11 @@
 - {target: wttr.in, why: "wttr.in API"}
 - {target: xn--shknhintanyt-gcb8w.org, why: "Sähkön hinta nyt API"}
 - {target: events.mapbox.com, why: "Mapbox telemetry"}
+- {target: dataservice.accuweather.com, why: "AccuWeather API"}
+- {target: www.accuweather.com, why: "AccuWeather website"}
+- {target: api.pirateweather.net, why: "Pirate Weather API"}
+- {target: api.ambientweather.net, why: "Ambient Weather API"}
+- {target: swd.weatherflow.com, why: "WeatherFlow API"}
+- {target: api.rainviewer.com, why: "RainViewer API"}
+- {target: tilecache.rainviewer.com, why: "RainViewer media"}
+- {target: api.windy.com, why: "Windy API"}

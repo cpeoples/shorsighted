@@ -108,3 +108,15 @@
 - {target: kapi.kakao.com, why: "Kakao API"}
 - {target: kauth.kakao.com, why: "Kakao sign-in"}
 - {target: overpass-api.de, why: "Overpass API API"}
+- {target: dapi.kakao.com, why: "Kakao API"}
+- {target: tile.thunderforest.com, why: "Thunderforest media"}
+- {target: api.maptiler.com, why: "MapTiler API"}
+- {target: tiles.stadiamaps.com, why: "Stadia Maps media"}
+- {target: api.stadiamaps.com, why: "Stadia Maps API"}
+- {target: api.radar.io, why: "Radar Labs API"}
+- {target: api.geoapify.com, why: "Geoapify API"}
+- {target: ip-api.com, why: "ip-api website"}
+- {target: ifconfig.me, why: "ifconfig.me API"}
+- {target: icanhazip.com, why: "Icanhazip website"}
+- {target: ipwho.is, why: "ipwho.is website"}
+- {target: api.ipgeolocation.io, why: "ipgeolocation API"}

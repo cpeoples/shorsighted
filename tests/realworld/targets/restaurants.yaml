@@ -119,3 +119,6 @@
 - {target: whiskyhunter.net, why: "WhiskyHunter API"}
 - {target: world.openfoodfacts.org, why: "Open Food Facts API"}
 - {target: zestfuldata.com, why: "Zestful API"}
+- {target: www.toasttab.com, why: "Toast website"}
+- {target: web.squarecdn.com, why: "Square website"}
+- {target: connect.squareupsandbox.com, why: "Square sandbox"}
