@@ -73,14 +73,6 @@
 - {target: redhat.com, why: "Red Hat"}
 - {target: jetbrains.com, why: "IDE vendor"}
 - {target: sourceforge.net, why: "downloads"}
-- {target: ctldl.windowsupdate.com, why: "Windows Update config"}
-- {target: copilot-proxy.githubusercontent.com, why: "GitHub API"}
-- {target: avatars.githubusercontent.com, why: "GitHub media"}
-- {target: codeload.github.com, why: "GitHub media"}
-- {target: collector.github.com, why: "GitHub telemetry"}
-- {target: pkg-containers.githubusercontent.com, why: "GitHub API"}
-- {target: dash.cloudflare.com, why: "Cloudflare API"}
-- {target: api.us5.datadoghq.com, why: "Datadog API"}
 - {target: registry.yarnpkg.com, why: "Yarn API"}
 - {target: upload.pypi.org, why: "PyPI media"}
 - {target: sum.golang.org, why: "Go API"}
@@ -97,7 +89,16 @@
 - {target: hub-cloud.browserstack.com, why: "BrowserStack API"}
 - {target: f-droid.org, why: "F-Droid website"}
 - {target: fota-cloud-dn.ospserver.net, why: "Samsung API"}
-- {target: track.hubspot.com, why: "HubSpot telemetry"}
-- {target: forms.hubspot.com, why: "HubSpot API"}
-- {target: cdn.auth0.com, why: "Auth0 sign-in"}
-- {target: gateway.ai.cloudflare.com, why: "Cloudflare API"}
+- {target: registry.gitlab.com, why: "GitLab API"}
+- {target: cdn.cocoapods.org, why: "CocoaPods media"}
+- {target: trunk.cocoapods.org, why: "CocoaPods API"}
+- {target: registry.hub.docker.com, why: "Docker API"}
+- {target: production.cloudflare.docker.com, why: "Docker API"}
+- {target: security.ubuntu.com, why: "Ubuntu API"}
+- {target: mirrors.fedoraproject.org, why: "Fedora API"}
+- {target: api.travis-ci.com, why: "Travis CI API"}
+- {target: app.bitrise.io, why: "Bitrise API"}
+- {target: agent.buildkite.com, why: "Buildkite API"}
+- {target: install.appcenter.ms, why: "App Center API"}
+- {target: appgallery.huawei.com, why: "Huawei API"}
+- {target: galaxystore.samsung.com, why: "Samsung API"}

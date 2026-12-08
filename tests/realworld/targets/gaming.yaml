@@ -98,3 +98,6 @@
 - {target: www.playstation.com, why: "PlayStation website"}
 - {target: www.nintendo.com, why: "Nintendo website"}
 - {target: www.chess.com, why: "Chess.com website"}
+- {target: ca.account.sony.com, why: "Sony sign-in"}
+- {target: cdp.cloud.unity3d.com, why: "Unity API"}
+- {target: config.uca.cloud.unity3d.com, why: "Unity config"}

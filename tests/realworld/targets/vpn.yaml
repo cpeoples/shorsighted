@@ -33,3 +33,4 @@
 - {target: engage.cloudflareclient.com, why: "Cloudflare WARP API"}
 - {target: controlplane.tailscale.com, why: "Tailscale API"}
 - {target: login.tailscale.com, why: "Tailscale sign-in"}
+- {target: vpn-api.proton.me, why: "Proton API"}

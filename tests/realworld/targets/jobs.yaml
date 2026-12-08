@@ -89,9 +89,6 @@
 - {target: whatjobs.com, why: "WhatJobs API"}
 - {target: workingstudentjobs.de, why: "Working Student Jobs API"}
 - {target: yubhub.co, why: "YubHub API"}
-- {target: developer.api.walmart.com, why: "Walmart API"}
-- {target: www.walmart.com, why: "Walmart website"}
-- {target: www.target.com, why: "Target website"}
 - {target: www.indeed.com, why: "Indeed website"}
 - {target: apis.indeed.com, why: "Indeed API"}
 - {target: www.glassdoor.com, why: "Glassdoor website"}

@@ -212,3 +212,4 @@
 - {target: api.ibkr.com, why: "Interactive Brokers API"}
 - {target: api.tastytrade.com, why: "tastytrade API"}
 - {target: efts.sec.gov, why: "SEC API"}
+- {target: query2.finance.yahoo.com, why: "Yahoo API"}

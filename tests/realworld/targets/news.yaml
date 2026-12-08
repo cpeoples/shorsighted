@@ -100,3 +100,15 @@
 - {target: www.wikidata.org, why: "Wikidata website"}
 - {target: query.wikidata.org, why: "Wikidata API"}
 - {target: openlibrary.org, why: "Internet Archive website"}
+- {target: www.nytimes.com, why: "The New York Times website"}
+- {target: samizdat-graphql.nytimes.com, why: "The New York Times API"}
+- {target: www.cnn.com, why: "CNN website"}
+- {target: feeds.bbci.co.uk, why: "BBC iPlayer Business Layer API"}
+- {target: www.yahoo.com, why: "Yahoo website"}
+- {target: api.login.yahoo.com, why: "Yahoo sign-in"}
+- {target: hn.algolia.com, why: "Algolia API"}
+- {target: www.wikipedia.org, why: "Wikipedia website"}
+- {target: en.wikipedia.org, why: "Wikipedia API"}
+- {target: www.fandom.com, why: "Fandom website"}
+- {target: services.fandom.com, why: "Fandom API"}
+- {target: links.duckduckgo.com, why: "DuckDuckGo API"}

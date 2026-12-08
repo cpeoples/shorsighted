@@ -59,3 +59,4 @@
 - {target: www.babbel.com, why: "Babbel website"}
 - {target: ankiweb.net, why: "Anki website"}
 - {target: sync.ankiweb.net, why: "Anki API"}
+- {target: classroom.googleapis.com, why: "Google API"}

@@ -94,10 +94,6 @@
 - {target: ugc-vz.de, why: "UGC VZ API"}
 - {target: vibe-manufacturing.com, why: "Vibe Manufacturing API"}
 - {target: logx.optimizely.com, why: "Optimizely telemetry"}
-- {target: us1.api.mailchimp.com, why: "Mailchimp API"}
-- {target: api.klaviyo.com, why: "Klaviyo API"}
-- {target: a.klaviyo.com, why: "Klaviyo API"}
-- {target: api.mailjet.com, why: "mailjet API"}
 - {target: api.datadoghq.eu, why: "Datadog API"}
 - {target: api.statuspage.io, why: "Atlassian Statuspage API"}
 - {target: api.sumologic.com, why: "Sumo Logic API"}
@@ -106,7 +102,7 @@
 - {target: listener.logz.io, why: "Logz.io API"}
 - {target: logs.logdna.com, why: "Mezmo telemetry"}
 - {target: in.logtail.com, why: "Better Stack API"}
-- {target: api-js.mixpanel.com, why: "Mixpanel API"}
-- {target: api-eu.mixpanel.com, why: "Mixpanel API"}
-- {target: static.hotjar.com, why: "Hotjar media"}
-- {target: script.hotjar.com, why: "Hotjar API"}
+- {target: api.us5.datadoghq.com, why: "Datadog API"}
+- {target: insights-collector.newrelic.com, why: "New Relic telemetry"}
+- {target: log-api.newrelic.com, why: "New Relic telemetry"}
+- {target: otlp.nr-data.net, why: "New Relic API"}

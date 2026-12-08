@@ -105,8 +105,6 @@
 - {target: what3words.com, why: "What3Words API"}
 - {target: zipcodeapi.com, why: "ZipCodeAPI API"}
 - {target: ziptasticapi.com, why: "Ziptastic API"}
-- {target: kapi.kakao.com, why: "Kakao API"}
-- {target: kauth.kakao.com, why: "Kakao sign-in"}
 - {target: overpass-api.de, why: "Overpass API API"}
 - {target: dapi.kakao.com, why: "Kakao API"}
 - {target: tile.thunderforest.com, why: "Thunderforest media"}
@@ -120,3 +118,6 @@
 - {target: icanhazip.com, why: "Icanhazip website"}
 - {target: ipwho.is, why: "ipwho.is website"}
 - {target: api.ipgeolocation.io, why: "ipgeolocation API"}
+- {target: api.ipify.org, why: "IPify API"}
+- {target: api64.ipify.org, why: "IPify API"}
+- {target: tile.openstreetmap.org, why: "OpenStreetMap media"}

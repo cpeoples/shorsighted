@@ -23,8 +23,6 @@
 - {target: sawolabs.com, why: "SAWO Labs API"}
 - {target: signops.dev, why: "SignOps API"}
 - {target: warrant.dev, why: "Warrant API"}
-- {target: mail-api.proton.me, why: "Proton API"}
-- {target: vpn-api.proton.me, why: "Proton API"}
 - {target: www.recaptcha.net, why: "Google reCAPTCHA API"}
 - {target: api.hcaptcha.com, why: "hCaptcha API"}
 - {target: client-api.arkoselabs.com, why: "Arkose Labs API"}
@@ -35,22 +33,6 @@
 - {target: api.onfido.com, why: "Onfido API"}
 - {target: api.eu.onfido.com, why: "Onfido API"}
 - {target: withpersona.com, why: "Persona API"}
-- {target: account.live.com, why: "Microsoft sign-in"}
-- {target: teams.live.com, why: "Microsoft API"}
-- {target: nexus.officeapps.live.com, why: "Microsoft API"}
-- {target: m.facebook.com, why: "Facebook website"}
-- {target: web.facebook.com, why: "Facebook website"}
-- {target: developers.facebook.com, why: "Facebook API"}
-- {target: business.facebook.com, why: "Facebook API"}
-- {target: graph-video.facebook.com, why: "Facebook API"}
-- {target: edge-mqtt.facebook.com, why: "Facebook real-time"}
-- {target: mqtt-mini.facebook.com, why: "Facebook real-time"}
-- {target: query2.finance.yahoo.com, why: "Yahoo API"}
-- {target: www.yahoo.com, why: "Yahoo website"}
-- {target: api.login.yahoo.com, why: "Yahoo sign-in"}
-- {target: ads.yahoo.com, why: "Yahoo ads"}
-- {target: sp.analytics.yahoo.com, why: "Yahoo telemetry"}
-- {target: ups.analytics.yahoo.com, why: "Yahoo telemetry"}
 - {target: api.clerk.com, why: "Clerk API"}
 - {target: api.clerk.dev, why: "Clerk API"}
 - {target: api.stytch.com, why: "Stytch API"}
@@ -67,4 +49,10 @@
 - {target: api.seon.io, why: "SEON API"}
 - {target: api.castle.io, why: "Castle API"}
 - {target: hcaptcha.com, why: "hCaptcha website"}
-- {target: www.adobe.com, why: "Adobe website"}
+- {target: cdn.auth0.com, why: "Auth0 sign-in"}
+- {target: playintegrity.googleapis.com, why: "Google API"}
+- {target: data.appattest.apple.com, why: "Apple API"}
+- {target: data-development.appattest.apple.com, why: "Apple sandbox"}
+- {target: api.devicecheck.apple.com, why: "Apple API"}
+- {target: api.development.devicecheck.apple.com, why: "Apple sandbox"}
+- {target: challenges.cloudflare.com, why: "Cloudflare API"}

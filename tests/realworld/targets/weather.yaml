@@ -118,3 +118,4 @@
 - {target: api.rainviewer.com, why: "RainViewer API"}
 - {target: tilecache.rainviewer.com, why: "RainViewer media"}
 - {target: api.windy.com, why: "Windy API"}
+- {target: www.weather.com, why: "The Weather Channel website"}

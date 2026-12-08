@@ -129,4 +129,41 @@
 - {target: www.crunchyroll.com, why: "Crunchyroll website"}
 - {target: www.hotstar.com, why: "Disney+ Hotstar website"}
 - {target: api.hotstar.com, why: "Disney+ Hotstar API"}
-- {target: feeds.bbci.co.uk, why: "BBC iPlayer Business Layer API"}
+- {target: www.youtube.com, why: "YouTube website"}
+- {target: m.youtube.com, why: "YouTube website"}
+- {target: s.youtube.com, why: "YouTube media"}
+- {target: open.spotify.com, why: "Spotify API"}
+- {target: mosaic.scdn.co, why: "Spotify media"}
+- {target: dealer.spotify.com, why: "Spotify real-time"}
+- {target: guc3-spclient.spotify.com, why: "Spotify API"}
+- {target: gew1-spclient.spotify.com, why: "Spotify API"}
+- {target: gae2-spclient.spotify.com, why: "Spotify API"}
+- {target: login5.spotify.com, why: "Spotify sign-in"}
+- {target: clienttoken.spotify.com, why: "Spotify API"}
+- {target: podcasters.spotify.com, why: "Spotify API"}
+- {target: www.spotify.com, why: "Spotify website"}
+- {target: www.netflix.com, why: "Netflix website"}
+- {target: secure.netflix.com, why: "Netflix sign-in"}
+- {target: codex.nflxext.com, why: "Netflix API"}
+- {target: push.prod.netflix.com, why: "Netflix real-time"}
+- {target: web.prod.cloud.netflix.com, why: "Netflix website"}
+- {target: nrdp.prod.cloud.netflix.com, why: "Netflix API"}
+- {target: customerevents.netflix.com, why: "Netflix telemetry"}
+- {target: appboot.netflix.com, why: "Netflix API"}
+- {target: uiboot.netflix.com, why: "Netflix API"}
+- {target: bam-sdk-configs.bamgrid.com, why: "Disney+ config"}
+- {target: site.web.api.espn.com, why: "ESPN API"}
+- {target: sports.core.api.espn.com, why: "ESPN API"}
+- {target: lm-api-reads.fantasy.espn.com, why: "ESPN API"}
+- {target: watch.product.api.espn.com, why: "ESPN API"}
+- {target: www.hulu.com, why: "Hulu website"}
+- {target: home.hulu.com, why: "Hulu API"}
+- {target: www.max.com, why: "Max website"}
+- {target: play.max.com, why: "Max API"}
+- {target: www.twitch.tv, why: "Twitch website"}
+- {target: passport.twitch.tv, why: "Twitch sign-in"}
+- {target: pubsub-edge.twitch.tv, why: "Twitch real-time"}
+- {target: eventsub.wss.twitch.tv, why: "Twitch telemetry"}
+- {target: api-auth.soundcloud.com, why: "SoundCloud sign-in"}
+- {target: stream.mux.com, why: "Mux media"}
+- {target: image.mux.com, why: "Mux media"}

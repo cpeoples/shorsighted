@@ -83,9 +83,6 @@
 - {target: api.audiomack.com, why: "Audiomack API"}
 - {target: ws.audioscrobbler.com, why: "Last.fm real-time"}
 - {target: api.pocketcasts.com, why: "Pocket Casts API"}
-- {target: www.youtube.com, why: "YouTube website"}
-- {target: m.youtube.com, why: "YouTube website"}
-- {target: s.youtube.com, why: "YouTube media"}
 - {target: www.pandora.com, why: "Pandora website"}
 - {target: api.iheart.com, why: "iHeart API"}
 - {target: us.api.iheart.com, why: "iHeart API"}
@@ -94,3 +91,4 @@
 - {target: www.deezer.com, why: "Deezer website"}
 - {target: connect.deezer.com, why: "Deezer API"}
 - {target: www.jiosaavn.com, why: "JioSaavn website"}
+- {target: api-mobile.soundcloud.com, why: "SoundCloud API"}

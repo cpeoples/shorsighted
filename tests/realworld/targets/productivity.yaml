@@ -123,3 +123,6 @@
 - {target: api.readwise.io, why: "Readwise API"}
 - {target: api.overdrive.com, why: "OverDrive API"}
 - {target: www.canva.com, why: "Canva website"}
+- {target: www.dropbox.com, why: "Dropbox website"}
+- {target: www.adobe.com, why: "Adobe website"}
+- {target: www.notion.so, why: "Notion API"}

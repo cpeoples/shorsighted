@@ -243,7 +243,11 @@
 - {target: www.vinted.com, why: "Vinted website"}
 - {target: www.groupon.com, why: "Groupon website"}
 - {target: x.klarnacdn.net, why: "Klarna API"}
-- {target: www.taobao.com, why: "Taobao website"}
-- {target: acs.m.taobao.com, why: "Taobao API"}
-- {target: www.jd.com, why: "JD.com website"}
-- {target: api.m.jd.com, why: "JD.com API"}
+- {target: www.shopify.com, why: "Shopify website"}
+- {target: accounts.shopify.com, why: "Shopify sign-in"}
+- {target: cdn.shopify.com, why: "Shopify media"}
+- {target: partners.shopify.com, why: "Shopify API"}
+- {target: www.etsy.com, why: "Etsy website"}
+- {target: www.walmart.com, why: "Walmart website"}
+- {target: www.target.com, why: "Target website"}
+- {target: developer.api.walmart.com, why: "Walmart API"}

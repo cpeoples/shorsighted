@@ -32,3 +32,4 @@
 - {target: 2.intelx.io, why: "Intelligence X API"}
 - {target: api.zoomeye.org, why: "ZoomEye API"}
 - {target: api.criminalip.io, why: "Criminal IP API"}
+- {target: api.hunter.io, why: "Hunter API"}

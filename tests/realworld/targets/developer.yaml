@@ -339,9 +339,6 @@
 - {target: rt.applovin.com, why: "AppLovin ads"}
 - {target: config.unityads.unity3d.com, why: "Unity Ads config"}
 - {target: auction.unityads.unity3d.com, why: "Unity Ads auction"}
-- {target: cdp.cloud.unity3d.com, why: "Unity API"}
-- {target: config.uca.cloud.unity3d.com, why: "Unity config"}
-- {target: improving.duckduckgo.com, why: "DuckDuckGo telemetry"}
 - {target: data.emb-api.com, why: "Embrace telemetry"}
 - {target: rs.fullstory.com, why: "FullStory telemetry"}
 - {target: heapanalytics.com, why: "Heap telemetry"}
@@ -364,52 +361,7 @@
 - {target: live.chartboost.com, why: "Chartboost ads"}
 - {target: api.w.inmobi.com, why: "InMobi ads"}
 - {target: cloud.appwrite.io, why: "Appwrite API"}
-- {target: connectivitycheck.android.com, why: "Android config"}
-- {target: api.apps.apple.com, why: "Apple API"}
-- {target: amp-api.apps.apple.com, why: "Apple API"}
-- {target: bag.itunes.apple.com, why: "Apple config"}
-- {target: itunes.apple.com, why: "Apple API"}
-- {target: books.apple.com, why: "Apple API"}
-- {target: uts-api.itunes.apple.com, why: "Apple API"}
-- {target: play.itunes.apple.com, why: "Apple API"}
-- {target: vpp.itunes.apple.com, why: "Apple API"}
-- {target: xp.apple.com, why: "Apple API"}
-- {target: configuration.ls.apple.com, why: "Apple config"}
-- {target: gspe1-ssl.ls.apple.com, why: "Apple API"}
-- {target: gsp-ssl.ls.apple.com, why: "Apple API"}
-- {target: api.smoot.apple.com, why: "Apple API"}
-- {target: appstoreconnect.apple.com, why: "Apple API"}
-- {target: testflight.apple.com, why: "Apple API"}
-- {target: identity.apple.com, why: "Apple sign-in"}
-- {target: albert.apple.com, why: "Apple API"}
-- {target: gs.apple.com, why: "Apple API"}
-- {target: ppq.apple.com, why: "Apple API"}
-- {target: valid.apple.com, why: "Apple API"}
-- {target: iprofiles.apple.com, why: "Apple API"}
-- {target: mdmenrollment.apple.com, why: "Apple API"}
-- {target: deviceenrollment.apple.com, why: "Apple API"}
-- {target: gdmf.apple.com, why: "Apple config"}
-- {target: swscan.apple.com, why: "Apple config"}
-- {target: courier.push.apple.com, why: "Apple real-time"}
-- {target: captive.apple.com, why: "Apple config"}
-- {target: www.apple.com, why: "Apple website"}
-- {target: s.amazon-adsystem.com, why: "Amazon Ads media"}
-- {target: c.amazon-adsystem.com, why: "Amazon Ads ads"}
-- {target: hn.algolia.com, why: "Algolia API"}
-- {target: links.duckduckgo.com, why: "DuckDuckGo API"}
-- {target: api.ipify.org, why: "IPify API"}
-- {target: api64.ipify.org, why: "IPify API"}
 - {target: analytics.algolia.com, why: "Algolia telemetry"}
-- {target: insights-collector.newrelic.com, why: "New Relic telemetry"}
-- {target: log-api.newrelic.com, why: "New Relic telemetry"}
-- {target: cdn.cocoapods.org, why: "CocoaPods media"}
-- {target: trunk.cocoapods.org, why: "CocoaPods API"}
-- {target: registry.hub.docker.com, why: "Docker API"}
-- {target: production.cloudflare.docker.com, why: "Docker API"}
-- {target: mirrors.fedoraproject.org, why: "Fedora API"}
-- {target: api.travis-ci.com, why: "Travis CI API"}
-- {target: app.bitrise.io, why: "Bitrise API"}
-- {target: agent.buildkite.com, why: "Buildkite API"}
 - {target: app.launchdarkly.com, why: "LaunchDarkly API"}
 - {target: sdk.launchdarkly.com, why: "LaunchDarkly API"}
 - {target: api.flagsmith.com, why: "Flagsmith API"}
@@ -475,4 +427,39 @@
 - {target: api16-access-sg.pangle.io, why: "Pangle ads"}
 - {target: ws.tapjoyads.com, why: "Tapjoy real-time"}
 - {target: init.startappservice.com, why: "Start.io ads"}
-- {target: api.hunter.io, why: "Hunter API"}
+- {target: api.eu.amplitude.com, why: "Amplitude API"}
+- {target: cdn.amplitude.com, why: "Amplitude media"}
+- {target: api-js.mixpanel.com, why: "Mixpanel API"}
+- {target: api-eu.mixpanel.com, why: "Mixpanel API"}
+- {target: static.hotjar.com, why: "Hotjar media"}
+- {target: script.hotjar.com, why: "Hotjar API"}
+- {target: hq1.appsflyer.com, why: "AppsFlyer API"}
+- {target: gcdsdk.appsflyer.com, why: "AppsFlyer API"}
+- {target: register.appsflyer.com, why: "AppsFlyer API"}
+- {target: monitorsdk.appsflyer.com, why: "AppsFlyer telemetry"}
+- {target: validate.appsflyer.com, why: "AppsFlyer API"}
+- {target: api3.branch.io, why: "Branch API"}
+- {target: cdn.branch.io, why: "Branch media"}
+- {target: gdpr.adjust.com, why: "Adjust API"}
+- {target: subscription.adjust.com, why: "Adjust API"}
+- {target: view.adjust.com, why: "Adjust API"}
+- {target: cdn.adjust.com, why: "Adjust media"}
+- {target: kvinit-prod.api.kochava.com, why: "Kochava API"}
+- {target: rest.iad-03.braze.com, why: "Braze API"}
+- {target: sdk.iad-03.braze.com, why: "Braze API"}
+- {target: sondheim.braze.com, why: "Braze API"}
+- {target: go.urbanairship.com, why: "Airship API"}
+- {target: track.hubspot.com, why: "HubSpot telemetry"}
+- {target: forms.hubspot.com, why: "HubSpot API"}
+- {target: ads.yahoo.com, why: "Yahoo ads"}
+- {target: sp.analytics.yahoo.com, why: "Yahoo telemetry"}
+- {target: ups.analytics.yahoo.com, why: "Yahoo telemetry"}
+- {target: remote-data.urbanairship.com, why: "Airship config"}
+- {target: in.appcenter.ms, why: "App Center telemetry"}
+- {target: ads-api.tiktok.com, why: "TikTok ads"}
+- {target: analytics.tiktok.com, why: "TikTok telemetry"}
+- {target: tr.snapchat.com, why: "Snapchat telemetry"}
+- {target: ct.pinterest.com, why: "Pinterest telemetry"}
+- {target: ads-api.x.com, why: "X ads"}
+- {target: alb.reddit.com, why: "Reddit telemetry"}
+- {target: imasdk.googleapis.com, why: "Google ads"}

@@ -42,3 +42,6 @@
 - {target: data.mongodb-api.com, why: "MongoDB API"}
 - {target: insights.algolia.io, why: "Algolia telemetry"}
 - {target: api.elastic-cloud.com, why: "Elastic API"}
+- {target: dash.cloudflare.com, why: "Cloudflare API"}
+- {target: cloud.elastic.co, why: "Elastic API"}
+- {target: firebasestorage.googleapis.com, why: "Google API"}
