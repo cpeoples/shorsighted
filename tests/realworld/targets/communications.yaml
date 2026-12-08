@@ -53,7 +53,6 @@
 - {target: connect.signl4.com, why: "SIGNL4 API"}
 - {target: docs.proweblook.com, why: "ProWebLook API"}
 - {target: faxforagents.com, why: "Fax for Agents API"}
-- {target: jointextkit.com, why: "TextKit API"}
 - {target: numlookupapi.com, why: "Numlookup API"}
 - {target: numverify.com, why: "Numverify API"}
 - {target: rest-api.d7networks.com, why: "D7SMS API"}

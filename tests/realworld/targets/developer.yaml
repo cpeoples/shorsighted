@@ -296,7 +296,6 @@
 - {target: shotkiln.com, why: "Shotkiln API"}
 - {target: shotlane.dev, why: "Shotlane API"}
 - {target: site-shot.com, why: "Site-Shot API"}
-- {target: smarty.com, why: "US Autocomplete API"}
 - {target: snap-render.com, why: "SnapRender API"}
 - {target: snoopscan.com, why: "SnoopScan API"}
 - {target: solsigs.com, why: "QR & Barcode API"}

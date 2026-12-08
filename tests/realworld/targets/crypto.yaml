@@ -71,7 +71,6 @@
 - {target: api.coinpaprika.com, why: "Coinpaprika API"}
 - {target: app.theriver.markets, why: "The River API"}
 - {target: banipool.com, why: "BaniPool API"}
-- {target: bitcoinyield.co, why: "BitcoinYield API"}
 - {target: bitculator.com, why: "Bitculator API"}
 - {target: bitmex.com, why: "Bitmex API"}
 - {target: blazephoenix.xyz, why: "BlazePhoenix API"}

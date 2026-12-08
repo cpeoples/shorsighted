@@ -74,7 +74,6 @@
 - {target: freesound.org, why: "Freesound API"}
 - {target: galaxymovies.app, why: "Galaxy Movies API"}
 - {target: gameofthronesquotes.xyz, why: "Game of Thrones Quotes API"}
-- {target: genmagic.co, why: "GenMagic API"}
 - {target: graphql.org, why: "SWAPI GraphQL API"}
 - {target: hyperserve.io, why: "Hyperserve API"}
 - {target: ibl.api.bbci.co.uk, why: "BBC iPlayer Business Layer API"}

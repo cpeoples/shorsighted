@@ -73,7 +73,6 @@
 - {target: road511.com, why: "Road511 API"}
 - {target: rushhourplanner.com, why: "Rush Hour Planner API"}
 - {target: smklog.com, why: "SMKlog API"}
-- {target: stadiq.app, why: "Stadiq API"}
 - {target: tieredtravel.com, why: "TieredTravel API"}
 - {target: timetableapi.ptv.vic.gov.au, why: "PTV Timetable API - Version API"}
 - {target: trafiklab.se, why: "Transport for Sweden API"}

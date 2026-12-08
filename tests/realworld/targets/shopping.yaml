@@ -165,7 +165,6 @@
 - {target: api.shop-pro.jp, why: "カラーミーショップアプリストア API"}
 - {target: api.zalando.com, why: "Zalando Shop API"}
 - {target: app.billbee.io, why: "Billbee API"}
-- {target: arcreport.ai, why: "ARC API"}
 - {target: birkinbagstock.com, why: "BirkinBagStock API"}
 - {target: buywhere.ai, why: "BuyWhere API"}
 - {target: compsapi.com, why: "CompsAPI API"}
