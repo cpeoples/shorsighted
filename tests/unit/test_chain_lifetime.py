@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import warnings
 from typing import Any
 
 import pytest
@@ -288,3 +289,30 @@ def test_unreachable_other_nodes_and_same_chain_are_silent() -> None:
         _obs("192.0.2.3", leaf_sha256=p.chain[0].sha256, served=2, verified=True),
     ]
     assert not any("IP" in f.title for f in check_chain(p, CTX))
+
+
+def test_aki_naming_a_serial_zero_root_does_not_warn() -> None:
+    from cryptography import x509
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.x509.oid import NameOID
+
+    k = ec.generate_private_key(ec.SECP256R1())
+    name = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, "Starfield-style root")])
+    cert = (
+        x509.CertificateBuilder()
+        .subject_name(name)
+        .issuer_name(name)
+        .public_key(k.public_key())
+        .serial_number(1)
+        .not_valid_before(NOW)
+        .not_valid_after(NOW + dt.timedelta(days=90))
+        .add_extension(
+            x509.AuthorityKeyIdentifier(b"\x01" * 20, [x509.DirectoryName(name)], 0), False
+        )
+        .sign(k, hashes.SHA256())
+    )
+    with warnings.catch_warnings():
+        warnings.simplefilter("error")
+        info = chain_info([cert])[0]
+    assert info.aki == "01" * 20

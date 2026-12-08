@@ -152,14 +152,19 @@ def _utc(value: dt.datetime) -> dt.datetime:
 
 
 def _serial(cert: x509.Certificate) -> str:
-    # Some long-trusted roots (Starfield G2, SECOM RootCA2, HARICA 2015) have
-    # serial 0, which RFC 5280 disallows; cryptography warns on every access.
-    with warnings.catch_warnings():
-        warnings.simplefilter("ignore")
-        return format(cert.serial_number, "x")
+    return format(cert.serial_number, "x")
 
 
 def cert_info(cert: x509.Certificate, position: str, from_trust_store: bool = False) -> CertInfo:
+    # Some long-trusted roots (Starfield G2, SECOM RootCA2, HARICA 2015) have
+    # serial 0, which RFC 5280 disallows. cryptography warns when it reads the
+    # serial, and when it parses an AKI that names such a root as issuer.
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", CryptographyDeprecationWarning)
+        return _cert_info(cert, position, from_trust_store)
+
+
+def _cert_info(cert: x509.Certificate, position: str, from_trust_store: bool) -> CertInfo:
     key_type, key_size, curve, key_oid = _key_details(cert)
     sig_name, sig_oid, sig_hash = _signature(cert)
     return CertInfo(
