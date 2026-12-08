@@ -320,6 +320,22 @@ RESULT_LABEL = {
 }
 
 
+def unreachable_reason(note: str) -> str:
+    """Short reason for an unreachable row: 'timeout: connect timed out after 10s' -> 'timed out'."""
+    n = note.lower()
+    for key, text in (
+        ("timed out", "timed out"),
+        ("timeout", "timed out"),
+        ("reset", "connection reset"),
+        ("refused", "connection refused"),
+        ("nxdomain", "no DNS record"),
+        ("closed", "connection closed"),
+    ):
+        if key in n:
+            return text
+    return "no answer"
+
+
 BADGE_LOGO = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">'
     '<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/>'
@@ -521,7 +537,9 @@ def gen_realworld() -> None:
         f"| {grade_chip('D')} | {chip_label('high', 'high')} | no post-quantum key exchange, "
         "no TLS 1.3, RC4 or NULL ciphers, an untrusted chain |",
         f"| {grade_chip('F')} | {chip_label('critical', 'critical')} | an expired certificate, "
-        "or a finding whose deadline has passed and escalated it |",
+        "or a certificate browsers will reject before it expires: Chrome and Edge distrust "
+        "P-256 CA chains on 2027-03-15, and the finding escalates to critical within 180 days "
+        "of that date |",
         "",
         "So a post-quantum endpoint can still be a C: `smtp.gmail.com:587` negotiates "
         "`X25519MLKEM768` but still accepts TLS 1.0 and 1.1. **Grade driven by** "
@@ -870,7 +888,12 @@ def rw_table(rows: list[dict]) -> str:
     body = []
     for r in rows:
         kind, label = KEX_LABEL.get(r["kex"], ("info", r["kex"]))
-        if r["grade"] == "A":
+        if r["result"] == "unreachable" and r["kex"] == "error":
+            label = "not measured"
+        if r["result"] == "unreachable" and r["grade"] not in GRADES:
+            reason = next((n for n in r.get("notes", []) if n), "no answer from the scan host")
+            rules = f'<span class="rw-none" title="{esc(reason)}">{esc(unreachable_reason(reason))}</span>'
+        elif r["grade"] == "A":
             # Older summaries still list info rules for an A; show a dash instead.
             rules = (
                 '<span class="rw-none" title="No findings above info, so nothing '
@@ -881,6 +904,8 @@ def rw_table(rows: list[dict]) -> str:
                 f'<a class="rw-rule" href="{rules_base}{anchor(esc(rule))}">{esc(rule)}</a>'
                 for rule in r.get("grade_rules", [])
             )
+            if r.get("grade_deadline"):
+                rules += f'<span class="rw-when">by {esc(r["grade_deadline"])}</span>'
         grade = r["grade"] if r["grade"] in GRADES else "Z"  # unmeasured last
         kex_rank = KEX_ORDER.index(r["kex"]) if r["kex"] in KEX_ORDER else len(KEX_ORDER)
         res = r["result"]

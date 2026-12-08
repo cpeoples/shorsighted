@@ -111,6 +111,31 @@ def test_grade_rules_link_to_catalog(build_docs: ModuleType, tmp_path: Path) -> 
     assert '<td data-sort="C"><span class="chip chip-grade-C">C</span></td>' in page
 
 
+def test_grade_deadline_is_shown(build_docs: ModuleType, tmp_path: Path) -> None:
+    data = _summary(grade="F", grade_rules=["chain.distrust-in-life"], grade_deadline="2027-03-15")
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = _page(tmp_path)
+    assert '<span class="rw-when">by 2027-03-15</span>' in page
+    assert "Chrome and Edge distrust P-256 CA chains on 2027-03-15" in page
+
+
+def test_unreachable_row_says_why(build_docs: ModuleType, tmp_path: Path) -> None:
+    data = _summary(
+        grade="-",
+        kex="error",
+        group="",
+        result="unreachable",
+        notes=["timeout: connect timed out after 10s"],
+    )
+    (tmp_path / "docs" / "realworld.json").write_text(json.dumps(data))
+    build_docs.gen_realworld()
+    page = _page(tmp_path)
+    assert ">timed out</span>" in page
+    assert ">not measured<" in page
+    assert ">error<" not in page
+
+
 def test_group_glossary_matches_probe_registry(build_docs: ModuleType) -> None:
     from shorsighted.checks.ssh import MLKEM_KEX, SNTRUP_KEX
     from shorsighted.probe.groups import ALL_GROUPS
