@@ -940,10 +940,17 @@ def rw_table(rows: list[dict]) -> str:
         if r["group"] in known:
             group = f'<a href="#{group_anchor(r["group"])}">{group}</a>'
         title = f' title="{esc("; ".join(r["notes"]))}"' if r.get("notes") else ""
+        fixture = r["category"] in FIXTURE_CATEGORIES
+        co = "" if fixture else company(r["target"])[0]
+        co_cell = (
+            '<td data-sort="~" class="rw-fixture">Test host</td>'
+            if fixture
+            else company_cell(r["target"], icons)
+        )
         body.append(
-            f'<tr data-cat="{esc(r["category"])}" data-co="{esc(company(r["target"])[0])}">'
+            f'<tr data-cat="{esc(r["category"])}" data-co="{esc(co)}">'
             f'<td class="rw-target">{target_cell(r["target"])}</td>'
-            f"{company_cell(r['target'], icons)}"
+            f"{co_cell}"
             f"<td>{esc(cat_label(r['category']))}</td>"
             f'<td data-sort="{grade}">{grade_chip(r["grade"])}</td>'
             f"<td>{rules}</td>"

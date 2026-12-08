@@ -5,7 +5,7 @@
 - {target: kfc.com, why: "fast food"}
 - {target: pizzahut.com, why: "pizza"}
 - {target: papajohns.com, why: "pizza"}
-- {target: dunkindonuts.com, why: "coffee"}
+- {target: www.dunkindonuts.com, why: "coffee chain"}
 - {target: wingstop.com, why: "fast casual"}
 - {target: olivegarden.com, why: "casual dining"}
 - {target: dennys.com, why: "casual dining"}
@@ -14,7 +14,6 @@
 - {target: burgerking.com, why: "restaurant chain"}
 - {target: littlecaesars.com, why: "restaurant chain"}
 - {target: www.panerabread.com, why: "restaurant chain"}
-- {target: dunkin.com, why: "restaurant chain"}
 - {target: sonicdrivein.com, why: "restaurant chain"}
 - {target: arbys.com, why: "restaurant chain"}
 - {target: popeyes.com, why: "restaurant chain"}
