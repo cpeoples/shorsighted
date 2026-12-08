@@ -5,7 +5,6 @@
 - {target: careerbuilder.com, why: "job board"}
 - {target: dice.com, why: "tech jobs"}
 - {target: wellfound.com, why: "startup jobs"}
-- {target: handshake.com, why: "student jobs"}
 - {target: upwork.com, why: "freelance"}
 - {target: fiverr.com, why: "freelance"}
 - {target: seek.com.au, why: "Australia"}
@@ -20,7 +19,6 @@
 - {target: icims.com, why: "ATS"}
 - {target: simplyhired.com, why: "SimplyHired"}
 - {target: builtin.com, why: "Built In"}
-- {target: hired.com, why: "Hired"}
 - {target: joinhandshake.com, why: "Handshake"}
 - {target: snagajob.com, why: "Snagajob"}
 - {target: flexjobs.com, why: "FlexJobs"}
@@ -89,9 +87,6 @@
 - {target: whatjobs.com, why: "WhatJobs API"}
 - {target: workingstudentjobs.de, why: "Working Student Jobs API"}
 - {target: yubhub.co, why: "YubHub API"}
-- {target: developer.api.walmart.com, why: "Walmart API"}
-- {target: www.walmart.com, why: "Walmart website"}
-- {target: www.target.com, why: "Target website"}
 - {target: www.indeed.com, why: "Indeed website"}
 - {target: apis.indeed.com, why: "Indeed API"}
 - {target: www.glassdoor.com, why: "Glassdoor website"}

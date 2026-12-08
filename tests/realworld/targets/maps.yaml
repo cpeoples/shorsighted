@@ -29,7 +29,6 @@
 - {target: demo.waterlinked.com, why: "The Water Linked Underwater GPS API"}
 - {target: developer.mapquest.com, why: "MapQuest API"}
 - {target: findip.net, why: "FindIP API"}
-- {target: fourtonfish.com, why: "HelloSalut API"}
 - {target: free.gisgraphy.com, why: "Gisgraphy webservices API"}
 - {target: geoapify.com, why: "Geoapify API"}
 - {target: geocod.io, why: "Geocod.io API"}
@@ -62,7 +61,6 @@
 - {target: iplocation.hirak.site, why: "Hirak IP to Country API"}
 - {target: ipsnapshot.com, why: "IPSnapshot API"}
 - {target: ipstack.com, why: "IPstack API"}
-- {target: ipvigilante.com, why: "IP Vigilante API"}
 - {target: ipwhois.io, why: "ipwhois API"}
 - {target: japan-places.local-connect-design.trade, why: "Japan Places API"}
 - {target: latlng.work, why: "LatLng API"}
@@ -105,8 +103,6 @@
 - {target: what3words.com, why: "What3Words API"}
 - {target: zipcodeapi.com, why: "ZipCodeAPI API"}
 - {target: ziptasticapi.com, why: "Ziptastic API"}
-- {target: kapi.kakao.com, why: "Kakao API"}
-- {target: kauth.kakao.com, why: "Kakao sign-in"}
 - {target: overpass-api.de, why: "Overpass API API"}
 - {target: dapi.kakao.com, why: "Kakao API"}
 - {target: tile.thunderforest.com, why: "Thunderforest media"}
@@ -120,3 +116,14 @@
 - {target: icanhazip.com, why: "Icanhazip website"}
 - {target: ipwho.is, why: "ipwho.is website"}
 - {target: api.ipgeolocation.io, why: "ipgeolocation API"}
+- {target: api.ipify.org, why: "IPify API"}
+- {target: api64.ipify.org, why: "IPify API"}
+- {target: tile.openstreetmap.org, why: "OpenStreetMap media"}
+- {target: places.googleapis.com, why: "Google Places API"}
+- {target: api.foursquare.com, why: "Foursquare API"}
+- {target: places-api.foursquare.com, why: "Foursquare Places API"}
+- {target: waze.com, why: "navigation"}
+- {target: openstreetmap.org, why: "maps"}
+- {target: mapbox.com, why: "maps API"}
+- {target: here.com, why: "maps"}
+- {target: events.mapbox.com, why: "Mapbox telemetry"}

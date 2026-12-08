@@ -54,7 +54,6 @@
 - {target: speedrun.com, why: "Speedrun.com"}
 - {target: geforcenow.com, why: "GeForce NOW"}
 - {target: xboxlive.com, why: "Xbox Live"}
-- {target: valorant.com, why: "VALORANT"}
 - {target: apis.roblox.com, why: "Roblox API"}
 - {target: auth.roblox.com, why: "Roblox sign-in"}
 - {target: users.roblox.com, why: "Roblox API"}
@@ -98,3 +97,8 @@
 - {target: www.playstation.com, why: "PlayStation website"}
 - {target: www.nintendo.com, why: "Nintendo website"}
 - {target: www.chess.com, why: "Chess.com website"}
+- {target: ca.account.sony.com, why: "Sony sign-in"}
+- {target: cdp.cloud.unity3d.com, why: "Unity API"}
+- {target: config.uca.cloud.unity3d.com, why: "Unity config"}
+- {target: bungie.net, why: "Bungie.Net API"}
+- {target: esi.evetech.net, why: "EVE Swagger Interface API"}

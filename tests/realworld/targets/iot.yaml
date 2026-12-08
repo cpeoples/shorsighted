@@ -120,3 +120,8 @@
 - {target: api.enphaseenergy.com, why: "Enphase API"}
 - {target: enlighten.enphaseenergy.com, why: "Enphase API"}
 - {target: monitoringapi.solaredge.com, why: "SolarEdge API"}
+- {target: homegraph.googleapis.com, why: "Google API"}
+- {target: embeddedassistant.googleapis.com, why: "Google API"}
+- {target: googlehomefoyer-pa.googleapis.com, why: "Google API"}
+- {target: avs-alexa-na.amazon.com, why: "Alexa Voice Service"}
+- {target: smartdevicemanagement.googleapis.com, why: "Google Nest Device Access"}

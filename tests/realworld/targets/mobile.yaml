@@ -18,11 +18,9 @@
 - {target: play.googleapis.com, why: "Google Play"}
 - {target: android.googleapis.com, why: "Android device API"}
 - {target: firebaseinstallations.googleapis.com, why: "Firebase SDK"}
-- {target: firebaselogging-pa.googleapis.com, why: "Firebase SDK"}
 - {target: firebase-settings.crashlytics.com, why: "Crashlytics SDK"}
 - {target: identitytoolkit.googleapis.com, why: "Firebase Auth"}
 - {target: securetoken.googleapis.com, why: "Firebase Auth"}
-- {target: app-measurement.com, why: "Google Analytics for Firebase"}
 - {target: gateway.icloud.com, why: "iCloud"}
 - {target: gsa.apple.com, why: "Apple ID auth"}
 - {target: init.itunes.apple.com, why: "App Store"}
@@ -53,9 +51,6 @@
 - {target: api.cash.app, why: "Cash App"}
 - {target: api.revenuecat.com, why: "in-app purchases SDK"}
 - {target: api.onesignal.com, why: "push SDK"}
-- {target: api2.branch.io, why: "deep link SDK"}
-- {target: app.adjust.com, why: "attribution SDK"}
-- {target: inapps.appsflyer.com, why: "attribution SDK"}
 - {target: api.fitbit.com, why: "Fitbit app"}
 - {target: android-api.fitbit.com, why: "Fitbit app"}
 - {target: www.strava.com, why: "Strava app"}
@@ -75,7 +70,6 @@
 - {target: mobilemaps.googleapis.com, why: "Google Maps app"}
 - {target: clientservices.googleapis.com, why: "Chrome and Android"}
 - {target: outlook.office.com, why: "Outlook app"}
-- {target: mobile.events.data.microsoft.com, why: "Microsoft app telemetry"}
 - {target: api.dropbox.com, why: "Dropbox app"}
 - {target: app.ticketmaster.com, why: "Ticketmaster app"}
 - {target: api.weather.com, why: "Weather Channel app"}
@@ -94,8 +88,6 @@
 - {target: api.citi.com, why: "Citi API"}
 - {target: api.usbank.com, why: "U.S. Bank API"}
 - {target: api.schwab.com, why: "Schwab API"}
-- {target: api.us-west-1.saucelabs.com, why: "Sauce Labs device cloud API"}
-- {target: ondemand.us-west-1.saucelabs.com, why: "Sauce Labs WebDriver endpoint"}
 - {target: api.clevertap.com, why: "CleverTap API"}
 - {target: wzrkt.com, why: "CleverTap SDK events"}
 - {target: api.appfigures.com, why: "Appfigures API"}
@@ -105,11 +97,8 @@
 - {target: api.appery.io, why: "Appery.io API"}
 - {target: draftbit.com, why: "Draftbit"}
 - {target: appsheet.com, why: "AppSheet (Google)"}
-- {target: api.branch.io, why: "Branch API"}
 - {target: sdk.iad-01.braze.com, why: "Braze SDK endpoint"}
 - {target: rest.iad-01.braze.com, why: "Braze REST API"}
-- {target: api2.amplitude.com, why: "Amplitude HTTP API"}
-- {target: cdn.segment.com, why: "Segment SDK settings"}
 - {target: sessions.bugsnag.com, why: "Bugsnag sessions"}
 - {target: notify.bugsnag.com, why: "Bugsnag errors"}
 - {target: api.instabug.com, why: "Instabug API"}
@@ -122,12 +111,6 @@
 - {target: featureassets.org, why: "Statsig SDK config"}
 - {target: api.optimizely.com, why: "Optimizely API"}
 - {target: cdn.optimizely.com, why: "Optimizely SDK datafiles"}
-- {target: api.mparticle.com, why: "mParticle API"}
-- {target: nativesdks.mparticle.com, why: "mParticle SDK"}
-- {target: api.kochava.com, why: "Kochava API"}
-- {target: control.kochava.com, why: "Kochava SDK"}
-- {target: api.singular.net, why: "Singular API"}
-- {target: sdk-api-v1.singular.net, why: "Singular SDK"}
 - {target: device-api.urbanairship.com, why: "Airship device API"}
 - {target: api.iterable.com, why: "Iterable API"}
 - {target: api.leanplum.com, why: "Leanplum API"}
@@ -142,7 +125,6 @@
 - {target: scontent.cdninstagram.com, why: "Instagram media CDN"}
 - {target: edge-chat.instagram.com, why: "Instagram real-time chat"}
 - {target: open.tiktokapis.com, why: "TikTok Open API"}
-- {target: www.tiktok.com, why: "TikTok web and auth"}
 - {target: accounts.snapchat.com, why: "Snapchat auth"}
 - {target: cf-st.sc-cdn.net, why: "Snapchat media CDN"}
 - {target: pbs.twimg.com, why: "X images"}
@@ -204,127 +186,54 @@
 - {target: openapi.etsy.com, why: "Etsy API"}
 - {target: oauth.ring.com, why: "Ring sign-in"}
 - {target: app-snaps.ring.com, why: "Ring media"}
-- {target: s2s.adjust.com, why: "Adjust telemetry"}
-- {target: launches.appsflyer.com, why: "AppsFlyer telemetry"}
-- {target: conversions.appsflyer.com, why: "AppsFlyer telemetry"}
-- {target: api-mobile.soundcloud.com, why: "SoundCloud API"}
-- {target: www.notion.so, why: "Notion API"}
-- {target: remote-data.urbanairship.com, why: "Airship config"}
-- {target: in.appcenter.ms, why: "App Center telemetry"}
-- {target: ads-api.tiktok.com, why: "TikTok ads"}
-- {target: analytics.tiktok.com, why: "TikTok telemetry"}
-- {target: tr.snapchat.com, why: "Snapchat telemetry"}
-- {target: ct.pinterest.com, why: "Pinterest telemetry"}
-- {target: alb.reddit.com, why: "Reddit telemetry"}
 - {target: setup.icloud.com, why: "iCloud API"}
 - {target: metrics.icloud.com, why: "iCloud telemetry"}
 - {target: caldav.icloud.com, why: "iCloud API"}
 - {target: contacts.icloud.com, why: "iCloud API"}
 - {target: www.icloud.com, why: "iCloud website"}
-- {target: config.office.com, why: "Microsoft 365 config"}
-- {target: www.office.com, why: "Microsoft 365 website"}
-- {target: snap.licdn.com, why: "LinkedIn telemetry"}
-- {target: www.instagram.com, why: "Instagram website"}
-- {target: static.cdninstagram.com, why: "Instagram media"}
-- {target: static.whatsapp.net, why: "WhatsApp media"}
-- {target: ton.twimg.com, why: "X API"}
-- {target: m.tiktok.com, why: "TikTok website"}
-- {target: ads.tiktok.com, why: "TikTok ads"}
-- {target: open-api.tiktok.com, why: "TikTok API"}
-- {target: web.snapchat.com, why: "Snapchat website"}
-- {target: story.snapchat.com, why: "Snapchat API"}
-- {target: www.reddit.com, why: "Reddit website"}
-- {target: old.reddit.com, why: "Reddit website"}
-- {target: preview.redd.it, why: "Reddit media"}
-- {target: external-preview.redd.it, why: "Reddit media"}
-- {target: www.pinterest.com, why: "Pinterest website"}
-- {target: s.pinimg.com, why: "Pinterest media"}
-- {target: v1.pinimg.com, why: "Pinterest media"}
-- {target: dl.discordapp.net, why: "Discord media"}
-- {target: images-ext-1.discordapp.net, why: "Discord media"}
-- {target: contentproxy.signal.org, why: "Signal API"}
-- {target: app.slack.com, why: "Slack API"}
-- {target: wss-backup.slack.com, why: "Slack real-time"}
-- {target: wss-mobile.slack.com, why: "Slack real-time"}
-- {target: us04web.zoom.us, why: "Zoom API"}
-- {target: us05web.zoom.us, why: "Zoom API"}
-- {target: us06web.zoom.us, why: "Zoom API"}
-- {target: applications.zoom.us, why: "Zoom API"}
-- {target: open.spotify.com, why: "Spotify API"}
-- {target: mosaic.scdn.co, why: "Spotify media"}
-- {target: dealer.spotify.com, why: "Spotify real-time"}
-- {target: guc3-spclient.spotify.com, why: "Spotify API"}
-- {target: gew1-spclient.spotify.com, why: "Spotify API"}
-- {target: gae2-spclient.spotify.com, why: "Spotify API"}
-- {target: login5.spotify.com, why: "Spotify sign-in"}
-- {target: clienttoken.spotify.com, why: "Spotify API"}
-- {target: podcasters.spotify.com, why: "Spotify API"}
-- {target: www.spotify.com, why: "Spotify website"}
-- {target: www.netflix.com, why: "Netflix website"}
-- {target: secure.netflix.com, why: "Netflix sign-in"}
-- {target: codex.nflxext.com, why: "Netflix API"}
-- {target: push.prod.netflix.com, why: "Netflix real-time"}
-- {target: web.prod.cloud.netflix.com, why: "Netflix website"}
-- {target: nrdp.prod.cloud.netflix.com, why: "Netflix API"}
-- {target: customerevents.netflix.com, why: "Netflix telemetry"}
-- {target: appboot.netflix.com, why: "Netflix API"}
-- {target: uiboot.netflix.com, why: "Netflix API"}
-- {target: bam-sdk-configs.bamgrid.com, why: "Disney+ config"}
-- {target: site.web.api.espn.com, why: "ESPN API"}
-- {target: sports.core.api.espn.com, why: "ESPN API"}
-- {target: lm-api-reads.fantasy.espn.com, why: "ESPN API"}
-- {target: watch.product.api.espn.com, why: "ESPN API"}
-- {target: www.hulu.com, why: "Hulu website"}
-- {target: home.hulu.com, why: "Hulu API"}
-- {target: www.max.com, why: "Max website"}
-- {target: play.max.com, why: "Max API"}
-- {target: www.twitch.tv, why: "Twitch website"}
-- {target: passport.twitch.tv, why: "Twitch sign-in"}
-- {target: pubsub-edge.twitch.tv, why: "Twitch real-time"}
-- {target: eventsub.wss.twitch.tv, why: "Twitch telemetry"}
-- {target: api-auth.soundcloud.com, why: "SoundCloud sign-in"}
-- {target: www.etsy.com, why: "Etsy website"}
-- {target: www.booking.com, why: "Booking.com website"}
-- {target: distribution-xml.booking.com, why: "Booking.com API"}
-- {target: www.uber.com, why: "Uber website"}
-- {target: m.uber.com, why: "Uber website"}
-- {target: www.lyft.com, why: "Lyft website"}
-- {target: www.waze.com, why: "Waze website"}
-- {target: www.americanexpress.com, why: "American Express website"}
-- {target: global.americanexpress.com, why: "American Express API"}
-- {target: checkout.stripe.com, why: "Stripe API"}
-- {target: hooks.stripe.com, why: "Stripe API"}
-- {target: files.stripe.com, why: "Stripe media"}
-- {target: dashboard.stripe.com, why: "Stripe API"}
-- {target: q.stripe.com, why: "Stripe telemetry"}
-- {target: merchant-ui-api.stripe.com, why: "Stripe API"}
-- {target: www.paypal.com, why: "PayPal website"}
-- {target: c.paypal.com, why: "PayPal API"}
-- {target: t.paypal.com, why: "PayPal telemetry"}
-- {target: api.sandbox.paypal.com, why: "PayPal sandbox"}
-- {target: www.sandbox.paypal.com, why: "PayPal sandbox"}
-- {target: www.ticketmaster.com, why: "Ticketmaster website"}
-- {target: www.nytimes.com, why: "The New York Times website"}
-- {target: samizdat-graphql.nytimes.com, why: "The New York Times API"}
-- {target: www.weather.com, why: "The Weather Channel website"}
-- {target: otlp.nr-data.net, why: "New Relic API"}
-- {target: install.appcenter.ms, why: "App Center API"}
-- {target: api.eu.amplitude.com, why: "Amplitude API"}
-- {target: cdn.amplitude.com, why: "Amplitude media"}
-- {target: hq1.appsflyer.com, why: "AppsFlyer API"}
-- {target: gcdsdk.appsflyer.com, why: "AppsFlyer API"}
-- {target: register.appsflyer.com, why: "AppsFlyer API"}
-- {target: monitorsdk.appsflyer.com, why: "AppsFlyer telemetry"}
-- {target: validate.appsflyer.com, why: "AppsFlyer API"}
-- {target: api3.branch.io, why: "Branch API"}
-- {target: cdn.branch.io, why: "Branch media"}
-- {target: gdpr.adjust.com, why: "Adjust API"}
-- {target: subscription.adjust.com, why: "Adjust API"}
-- {target: view.adjust.com, why: "Adjust API"}
-- {target: cdn.adjust.com, why: "Adjust media"}
-- {target: kvinit-prod.api.kochava.com, why: "Kochava API"}
-- {target: rest.iad-03.braze.com, why: "Braze API"}
-- {target: sdk.iad-03.braze.com, why: "Braze API"}
-- {target: sondheim.braze.com, why: "Braze API"}
-- {target: go.urbanairship.com, why: "Airship API"}
-- {target: www.dropbox.com, why: "Dropbox website"}
+- {target: api.apps.apple.com, why: "Apple API"}
+- {target: amp-api.apps.apple.com, why: "Apple API"}
+- {target: bag.itunes.apple.com, why: "Apple config"}
+- {target: itunes.apple.com, why: "Apple API"}
+- {target: books.apple.com, why: "Apple API"}
+- {target: uts-api.itunes.apple.com, why: "Apple API"}
+- {target: play.itunes.apple.com, why: "Apple API"}
+- {target: vpp.itunes.apple.com, why: "Apple API"}
+- {target: xp.apple.com, why: "Apple API"}
+- {target: configuration.ls.apple.com, why: "Apple config"}
+- {target: gspe1-ssl.ls.apple.com, why: "Apple API"}
+- {target: gsp-ssl.ls.apple.com, why: "Apple API"}
+- {target: api.smoot.apple.com, why: "Apple API"}
+- {target: identity.apple.com, why: "Apple sign-in"}
+- {target: albert.apple.com, why: "Apple API"}
+- {target: gs.apple.com, why: "Apple API"}
+- {target: ppq.apple.com, why: "Apple API"}
+- {target: valid.apple.com, why: "Apple API"}
+- {target: iprofiles.apple.com, why: "Apple API"}
+- {target: mdmenrollment.apple.com, why: "Apple API"}
+- {target: deviceenrollment.apple.com, why: "Apple API"}
+- {target: gdmf.apple.com, why: "Apple config"}
+- {target: swscan.apple.com, why: "Apple config"}
+- {target: courier.push.apple.com, why: "Apple real-time"}
+- {target: play-fe.googleapis.com, why: "Google API"}
+- {target: playatoms-pa.googleapis.com, why: "Google API"}
+- {target: androidmanagement.googleapis.com, why: "Google API"}
+- {target: fcmregistrations.googleapis.com, why: "Google API"}
+- {target: firebasedynamiclinks.googleapis.com, why: "Google API"}
+- {target: firebaseappcheck.googleapis.com, why: "Google API"}
+- {target: firebaseinappmessaging.googleapis.com, why: "Google API"}
+- {target: firebaseml.googleapis.com, why: "Google API"}
+- {target: firebaseappdistribution.googleapis.com, why: "Google API"}
+- {target: android.apis.google.com, why: "Google API"}
+- {target: mtalk.google.com, why: "Firebase Cloud Messaging"}
+- {target: buy.itunes.apple.com, why: "App Store receipts"}
+- {target: sandbox.itunes.apple.com, why: "App Store receipts sandbox"}
+- {target: api.storekit.itunes.apple.com, why: "App Store Server API"}
+- {target: api.development.push.apple.com, why: "Apple push (development)"}
+- {target: appgallery.huawei.com, why: "Huawei API"}
+- {target: galaxystore.samsung.com, why: "Samsung API"}
+- {target: f-droid.org, why: "F-Droid website"}
+- {target: push-api.cloud.huawei.com, why: "Huawei real-time"}
+- {target: firebase.googleapis.com, why: "Firebase API"}
+- {target: firebaseremoteconfig.googleapis.com, why: "Firebase Remote Config"}
+- {target: crashlyticsreports-pa.googleapis.com, why: "Firebase Crashlytics"}

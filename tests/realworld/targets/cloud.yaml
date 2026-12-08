@@ -56,7 +56,6 @@
 - {target: upstash.com, why: "Upstash"}
 - {target: confluent.io, why: "Confluent"}
 - {target: cockroachlabs.com, why: "Cockroach Labs"}
-- {target: dynatrace.com, why: "Dynatrace"}
 - {target: app.terraform.io, why: "HCP Terraform"}
 - {target: pulumi.com, why: "Pulumi"}
 - {target: vmware.com, why: "VMware"}
@@ -76,52 +75,18 @@
 - {target: docs.storj.io, why: "Storj API"}
 - {target: file.io, why: "File.io API"}
 - {target: filestack.com, why: "Filestack API"}
-- {target: firefox.settings.services.mozilla.com, why: "Remote Settings PROD API"}
 - {target: getpantry.cloud, why: "Pantry API"}
 - {target: gofile.io, why: "GoFile API"}
 - {target: gyazo.com, why: "Gyazo API"}
 - {target: pastebin.com, why: "Pastebin API"}
 - {target: revdoku.com, why: "Revdoku API"}
 - {target: web3.storage, why: "Web3 Storage API"}
-- {target: push.services.mozilla.com, why: "Remote Settings PROD real-time"}
 - {target: realm.mongodb.com, why: "MongoDB API"}
 - {target: services.cloud.mongodb.com, why: "MongoDB API"}
-- {target: connectivitycheck.gstatic.com, why: "Google config"}
-- {target: www.gstatic.com, why: "Google website"}
-- {target: fonts.gstatic.com, why: "Google media"}
-- {target: redirector.gvt1.com, why: "Google API"}
-- {target: edgedl.me.gvt1.com, why: "Google API"}
-- {target: ota.googlezip.net, why: "Google API"}
-- {target: www.google-analytics.com, why: "Google telemetry"}
-- {target: region1.google-analytics.com, why: "Google telemetry"}
-- {target: www.googletagmanager.com, why: "Google website"}
-- {target: www.googleadservices.com, why: "Google ads"}
-- {target: ad.doubleclick.net, why: "Google ads"}
-- {target: stats.g.doubleclick.net, why: "Google telemetry"}
-- {target: securepubads.g.doubleclick.net, why: "Google ads"}
-- {target: pubads.g.doubleclick.net, why: "Google ads"}
-- {target: cm.g.doubleclick.net, why: "Google ads"}
-- {target: static.doubleclick.net, why: "Google media"}
-- {target: tpc.googlesyndication.com, why: "Google ads"}
-- {target: yt3.ggpht.com, why: "YouTube media"}
 - {target: graph.windows.net, why: "Microsoft API"}
 - {target: management.core.windows.net, why: "Microsoft API"}
 - {target: dev.azure.com, why: "Microsoft Azure API"}
 - {target: vssps.dev.azure.com, why: "Microsoft Azure API"}
-- {target: api.powerbi.com, why: "Microsoft API"}
-- {target: attachments.office.net, why: "Microsoft API"}
-- {target: statics.teams.cdn.office.net, why: "Microsoft media"}
-- {target: api.cognitive.microsofttranslator.com, why: "Microsoft API"}
-- {target: www.msftconnecttest.com, why: "Microsoft config"}
-- {target: www.msftncsi.com, why: "Microsoft config"}
-- {target: www.amazon.com, why: "Amazon website"}
-- {target: images-na.ssl-images-amazon.com, why: "Amazon media"}
-- {target: fls-na.amazon.com, why: "Amazon API"}
-- {target: unagi.amazon.com, why: "Amazon API"}
-- {target: completion.amazon.com, why: "Amazon API"}
-- {target: device-metrics-us.amazon.com, why: "Amazon telemetry"}
-- {target: advertising-api.amazon.com, why: "Amazon API"}
-- {target: pay-api.amazon.com, why: "Amazon API"}
 - {target: checkip.amazonaws.com, why: "AWS API"}
 - {target: kinesis.us-east-1.amazonaws.com, why: "AWS API"}
 - {target: firehose.us-east-1.amazonaws.com, why: "AWS API"}
@@ -142,3 +107,24 @@
 - {target: portal.sso.us-east-1.amazonaws.com, why: "AWS sign-in"}
 - {target: console.neon.tech, why: "Neon API"}
 - {target: api.upstash.com, why: "Upstash API"}
+- {target: translation.googleapis.com, why: "Google API"}
+- {target: translate.googleapis.com, why: "Google API"}
+- {target: vision.googleapis.com, why: "Google API"}
+- {target: speech.googleapis.com, why: "Google API"}
+- {target: texttospeech.googleapis.com, why: "Google API"}
+- {target: language.googleapis.com, why: "Google API"}
+- {target: routes.googleapis.com, why: "Google API"}
+- {target: roads.googleapis.com, why: "Google API"}
+- {target: iam.googleapis.com, why: "Google API"}
+- {target: iamcredentials.googleapis.com, why: "Google API"}
+- {target: sts.googleapis.com, why: "Google API"}
+- {target: container.googleapis.com, why: "Google API"}
+- {target: logging.googleapis.com, why: "Google telemetry"}
+- {target: monitoring.googleapis.com, why: "Google API"}
+- {target: artifactregistry.googleapis.com, why: "Google API"}
+- {target: cloudbuild.googleapis.com, why: "Google API"}
+- {target: run.googleapis.com, why: "Google API"}
+- {target: cloudfunctions.googleapis.com, why: "Google API"}
+- {target: console.aws.amazon.com, why: "AWS console"}
+- {target: portal.azure.com, why: "Azure portal"}
+- {target: console.cloud.google.com, why: "GCP console"}

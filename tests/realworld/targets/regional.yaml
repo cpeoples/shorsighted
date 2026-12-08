@@ -1,13 +1,6 @@
 - {target: naver.com, why: "Korea, PQ with TLS 1.0 still on"}
 - {target: qq.com, why: "China, no TLS 1.3"}
 - {target: rakuten.co.jp, why: "Japan, classical"}
-- {target: canada.ca, why: "government, no TLS 1.3"}
-- {target: gov.uk, why: "government, PQ, 397-day cert"}
-- {target: www.fortinet.com, why: "security vendor, classical"}
-- {target: www.f5.com, why: "F5, PQ"}
-- {target: fly.io, why: "PaaS edge, classical"}
-- {target: "smtps://smtp.yandex.com:465", why: "SMTPS negotiating secp256r1"}
-- {target: "smtp://smtp.aol.com:587", why: "SMTP STARTTLS, PQ"}
 - {target: api.weixin.qq.com, why: "QQ API"}
 - {target: open.weixin.qq.com, why: "QQ API"}
 - {target: graph.qq.com, why: "QQ API"}
@@ -38,5 +31,17 @@
 - {target: cloud-api.yandex.net, why: "Yandex API"}
 - {target: translate.api.cloud.yandex.net, why: "Yandex API"}
 - {target: startup.mobile.yandex.net, why: "Yandex config"}
-- {target: report.appmetrica.yandex.net, why: "Yandex telemetry"}
-- {target: mobile.yandexadexchange.net, why: "Yandex ads"}
+- {target: www.douyin.com, why: "Douyin website"}
+- {target: open.douyin.com, why: "Douyin API"}
+- {target: api.bilibili.com, why: "Bilibili API"}
+- {target: app.bilibili.com, why: "Bilibili API"}
+- {target: passport.bilibili.com, why: "Bilibili sign-in"}
+- {target: api.live.bilibili.com, why: "Bilibili API"}
+- {target: api.map.baidu.com, why: "Baidu API"}
+- {target: www.baidu.com, why: "Baidu website"}
+- {target: www.taobao.com, why: "Taobao website"}
+- {target: acs.m.taobao.com, why: "Taobao API"}
+- {target: www.jd.com, why: "JD.com website"}
+- {target: api.m.jd.com, why: "JD.com API"}
+- {target: api-maps.yandex.ru, why: "Yandex API"}
+- {target: oauth.yandex.ru, why: "Yandex sign-in"}

@@ -153,15 +153,4 @@
 - {target: notify.dropboxapi.com, why: "Dropbox real-time"}
 - {target: api-iam.intercom.io, why: "Intercom API"}
 - {target: res.cloudinary.com, why: "Cloudinary media"}
-- {target: apple-pay-gateway.apple.com, why: "Apple API"}
-- {target: apple-pay-gateway-cert.apple.com, why: "Apple sandbox"}
-- {target: tile.openstreetmap.org, why: "OpenStreetMap media"}
-- {target: incoming.telemetry.mozilla.org, why: "Mozilla telemetry"}
-- {target: data.appattest.apple.com, why: "Apple API"}
-- {target: data-development.appattest.apple.com, why: "Apple sandbox"}
-- {target: api.devicecheck.apple.com, why: "Apple API"}
-- {target: api.development.devicecheck.apple.com, why: "Apple sandbox"}
-- {target: challenges.cloudflare.com, why: "Cloudflare API"}
-- {target: ads-api.x.com, why: "X ads"}
-- {target: stream.mux.com, why: "Mux media"}
-- {target: image.mux.com, why: "Mux media"}
+- {target: api.bing.microsoft.com, why: "Bing Search API"}

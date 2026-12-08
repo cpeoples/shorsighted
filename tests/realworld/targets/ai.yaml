@@ -163,74 +163,10 @@
 - {target: uttesh.com, why: "EXUDE-API API"}
 - {target: v2.namsor.com, why: "NamSor API"}
 - {target: voxell.ai, why: "Voxell Forge API"}
-- {target: api.bing.microsoft.com, why: "Bing Search API"}
 - {target: ios.chat.openai.com, why: "ChatGPT iOS app"}
 - {target: android.chat.openai.com, why: "ChatGPT Android app"}
 - {target: neo.character.ai, why: "Character.AI API"}
-- {target: classroom.googleapis.com, why: "Google API"}
-- {target: payments.google.com, why: "Google API"}
 - {target: aiplatform.googleapis.com, why: "Google API"}
-- {target: playintegrity.googleapis.com, why: "Google API"}
-- {target: imasdk.googleapis.com, why: "Google ads"}
-- {target: firebasestorage.googleapis.com, why: "Google API"}
-- {target: people.googleapis.com, why: "Google API"}
-- {target: drive.googleapis.com, why: "Google API"}
-- {target: docs.googleapis.com, why: "Google API"}
-- {target: slides.googleapis.com, why: "Google API"}
-- {target: calendar-json.googleapis.com, why: "Google API"}
-- {target: tasks.googleapis.com, why: "Google API"}
-- {target: photoslibrary.googleapis.com, why: "Google API"}
-- {target: translation.googleapis.com, why: "Google API"}
-- {target: translate.googleapis.com, why: "Google API"}
-- {target: vision.googleapis.com, why: "Google API"}
-- {target: speech.googleapis.com, why: "Google API"}
-- {target: texttospeech.googleapis.com, why: "Google API"}
-- {target: language.googleapis.com, why: "Google API"}
-- {target: routes.googleapis.com, why: "Google API"}
-- {target: roads.googleapis.com, why: "Google API"}
-- {target: iam.googleapis.com, why: "Google API"}
-- {target: iamcredentials.googleapis.com, why: "Google API"}
-- {target: sts.googleapis.com, why: "Google API"}
-- {target: container.googleapis.com, why: "Google API"}
-- {target: logging.googleapis.com, why: "Google telemetry"}
-- {target: monitoring.googleapis.com, why: "Google API"}
-- {target: artifactregistry.googleapis.com, why: "Google API"}
-- {target: cloudbuild.googleapis.com, why: "Google API"}
-- {target: run.googleapis.com, why: "Google API"}
-- {target: cloudfunctions.googleapis.com, why: "Google API"}
-- {target: firebasedynamiclinks.googleapis.com, why: "Google API"}
-- {target: firebaseappcheck.googleapis.com, why: "Google API"}
-- {target: firebaseinappmessaging.googleapis.com, why: "Google API"}
-- {target: firebasehosting.googleapis.com, why: "Google API"}
-- {target: firebaseml.googleapis.com, why: "Google API"}
-- {target: fcmregistrations.googleapis.com, why: "Google API"}
-- {target: firebaseappdistribution.googleapis.com, why: "Google API"}
-- {target: safebrowsing.googleapis.com, why: "Google API"}
-- {target: chromewebstore.googleapis.com, why: "Google API"}
-- {target: update.googleapis.com, why: "Google config"}
-- {target: optimizationguide-pa.googleapis.com, why: "Google API"}
-- {target: content-autofill.googleapis.com, why: "Google API"}
-- {target: play-fe.googleapis.com, why: "Google API"}
-- {target: playatoms-pa.googleapis.com, why: "Google API"}
-- {target: androidmanagement.googleapis.com, why: "Google API"}
-- {target: fitness.googleapis.com, why: "Google API"}
-- {target: homegraph.googleapis.com, why: "Google API"}
-- {target: embeddedassistant.googleapis.com, why: "Google API"}
-- {target: googlehomefoyer-pa.googleapis.com, why: "Google API"}
-- {target: youtube.googleapis.com, why: "Google API"}
-- {target: youtubeanalytics.googleapis.com, why: "Google telemetry"}
-- {target: tenor.googleapis.com, why: "Google API"}
-- {target: ajax.googleapis.com, why: "Google API"}
-- {target: clients3.google.com, why: "Google config"}
-- {target: clients4.google.com, why: "Google config"}
-- {target: android.apis.google.com, why: "Google API"}
-- {target: suggestqueries.google.com, why: "Google API"}
-- {target: myaccount.google.com, why: "Google sign-in"}
-- {target: photos.google.com, why: "Google API"}
-- {target: time.google.com, why: "Google API"}
-- {target: maven.google.com, why: "Google API"}
-- {target: analytics.google.com, why: "Google telemetry"}
-- {target: adservice.google.com, why: "Google ads"}
 - {target: www.meta.ai, why: "Meta AI website"}
 - {target: cdn.openai.com, why: "OpenAI media"}
 - {target: auth.openai.com, why: "OpenAI sign-in"}
@@ -279,3 +215,10 @@
 - {target: api.portkey.ai, why: "Portkey API"}
 - {target: api2.cursor.sh, why: "Cursor API"}
 - {target: api.codeium.com, why: "Codeium API"}
+- {target: api.search.brave.com, why: "Brave API"}
+- {target: gateway.ai.cloudflare.com, why: "Cloudflare API"}
+- {target: api.cognitive.microsoft.com, why: "Microsoft API"}
+- {target: api.cognitive.microsofttranslator.com, why: "Microsoft API"}
+- {target: sydney.bing.com, why: "Bing API"}
+- {target: copilot-proxy.githubusercontent.com, why: "GitHub API"}
+- {target: cursor.com, why: "Cursor"}

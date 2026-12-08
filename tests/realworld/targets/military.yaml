@@ -2,3 +2,14 @@
 - {target: tricare.mil, why: "TRICARE"}
 - {target: www.marines.mil, why: "Marines"}
 - {target: www.spaceforce.mil, why: "Space Force"}
+- {target: lockheedmartin.com, why: "defense contractor"}
+- {target: rtx.com, why: "defense contractor"}
+- {target: northropgrumman.com, why: "defense contractor"}
+- {target: boeing.com, why: "aerospace / defense"}
+- {target: gd.com, why: "defense contractor"}
+- {target: www.army.mil, why: "military (.mil, DoD PKI); apex has no A record"}
+- {target: www.navy.mil, why: "military; apex has no A record"}
+- {target: www.af.mil, why: "military; apex has no A record"}
+- {target: www.disa.mil, why: "defense IT agency; apex times out"}
+- {target: darpa.mil, why: "research"}
+- {target: nato.int, why: "alliance"}

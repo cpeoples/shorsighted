@@ -39,8 +39,3 @@
 - {target: api.outreach.io, why: "Outreach webhooks API"}
 - {target: api.easyship.com, why: "Easyship webhooks API"}
 - {target: api.blueink.com, why: "Blueink webhooks API"}
-- {target: firebase.googleapis.com, why: "Firebase API"}
-- {target: firebaseremoteconfig.googleapis.com, why: "Firebase Remote Config"}
-- {target: crashlyticsreports-pa.googleapis.com, why: "Firebase Crashlytics"}
-- {target: smartdevicemanagement.googleapis.com, why: "Google Nest Device Access"}
-- {target: api.eu.mailgun.net, why: "Mailgun API"}

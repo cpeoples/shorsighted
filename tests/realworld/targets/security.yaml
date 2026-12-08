@@ -68,9 +68,6 @@
 - {target: qualys.com, why: "vulnerability management"}
 - {target: securityscorecard.com, why: "security ratings"}
 # VPNs, secure messaging and secrets
-- {target: wire.com, why: "secure messaging"}
-- {target: threema.ch, why: "secure messaging"}
-- {target: hashicorp.com, why: "Vault"}
 - {target: elastic.co, why: "SIEM"}
 # internet scanning, threat feeds and protective DNS
 - {target: avg.com, why: "AVG"}
@@ -111,7 +108,6 @@
 - {target: checkleaked.cc, why: "CheckLeaked API"}
 - {target: completecriminalchecks.com, why: "Complete Criminal Checks API"}
 - {target: csr.plus, why: "CSR.plus API"}
-- {target: data.police.uk, why: "UK Police API"}
 - {target: defencelevel.com, why: "DefenceLevel Index API"}
 - {target: dev.fingerprintjs.com, why: "FingerprintJS Pro API"}
 - {target: docs.binaryedge.io, why: "BinaryEdge API"}
@@ -136,7 +132,6 @@
 - {target: oti-labs.com, why: "Domain Intelligence API"}
 - {target: packet.guru, why: "Agent Verifier API"}
 - {target: phishstats.info, why: "PhishStats API"}
-- {target: privacy.com, why: "Privacy.com API"}
 - {target: pulsedive.com, why: "Pulsedive API"}
 - {target: rogue-defense.getingeniousai.com, why: "Rogue-Agent Defense API"}
 - {target: sealedrose.com, why: "Sealed Rose API"}
@@ -144,9 +139,11 @@
 - {target: threatcluster.io, why: "ThreatCluster API"}
 - {target: threatjammer.com, why: "Threat Jammer API"}
 - {target: trustgate.getingeniousai.com, why: "TrustGate API"}
-- {target: prod-nginz-https.wire.com, why: "Wire API"}
-- {target: msgapi.threema.ch, why: "Threema API"}
-- {target: cloud.elastic.co, why: "Elastic API"}
 - {target: www.hybrid-analysis.com, why: "Hybrid Analysis website"}
 - {target: api.binaryedge.io, why: "BinaryEdge API"}
 - {target: fofa.info, why: "FOFA website"}
+- {target: safebrowsing.googleapis.com, why: "Google API"}
+- {target: api.security.microsoft.com, why: "Microsoft API"}
+- {target: www.fortinet.com, why: "security vendor, classical"}
+- {target: www.f5.com, why: "F5, PQ"}
+- {target: api.fraudlabspro.com, why: "FraudLabs Pro Fraud Detection API"}

@@ -157,7 +157,6 @@
 - {target: api.axesso.de, why: "Axesso API"}
 - {target: api.beezup.com, why: "BeezUP Merchant API"}
 - {target: api.cloud-elements.com, why: "ecwid API"}
-- {target: api.fraudlabspro.com, why: "FraudLabs Pro Fraud Detection API"}
 - {target: api.fulfillment.com, why: "Fulfillment.com APIv2 API"}
 - {target: api.jumpseller.com, why: "Jumpseller API"}
 - {target: api.reverb.com, why: "reverb API"}
@@ -177,7 +176,6 @@
 - {target: docs.descripio.com, why: "Descripio Amazon Reviews API"}
 - {target: docs.pangolinfo.com, why: "Pangolinfo Amazon Data API"}
 - {target: lianex.ai, why: "Lianex API"}
-- {target: live-api.letmc.com, why: "LetMC Api V2, Basic API"}
 - {target: marketplace.walmartapis.com, why: "Inventory Management API"}
 - {target: nuvinty.com, why: "Nuvinty API"}
 - {target: octopart.com, why: "Octopart API"}
@@ -192,10 +190,8 @@
 - {target: secure.agco-ats.com, why: "AGCO API"}
 - {target: sellerscalc.com, why: "Marketplace Fee Data API"}
 - {target: sparepilot.com, why: "Sparepilot API"}
-- {target: spectrocoin.com, why: "SpectroCoin Merchant API"}
 - {target: swanum.com, why: "Swanum Comps API"}
 - {target: uglyhd.com, why: "uglyHD API"}
-- {target: uk.api.just-eat.io, why: "Just Eat UK API"}
 - {target: vantaspec.com, why: "VantaSpec API"}
 - {target: apisd.ebay.com, why: "eBay API"}
 - {target: svcs.ebay.com, why: "eBay API"}
@@ -242,8 +238,14 @@
 - {target: www.coupang.com, why: "Coupang website"}
 - {target: www.vinted.com, why: "Vinted website"}
 - {target: www.groupon.com, why: "Groupon website"}
-- {target: x.klarnacdn.net, why: "Klarna API"}
-- {target: www.taobao.com, why: "Taobao website"}
-- {target: acs.m.taobao.com, why: "Taobao API"}
-- {target: www.jd.com, why: "JD.com website"}
-- {target: api.m.jd.com, why: "JD.com API"}
+- {target: www.shopify.com, why: "Shopify website"}
+- {target: accounts.shopify.com, why: "Shopify sign-in"}
+- {target: cdn.shopify.com, why: "Shopify media"}
+- {target: partners.shopify.com, why: "Shopify API"}
+- {target: www.etsy.com, why: "Etsy website"}
+- {target: www.walmart.com, why: "Walmart website"}
+- {target: www.target.com, why: "Target website"}
+- {target: developer.api.walmart.com, why: "Walmart API"}
+- {target: www.amazon.com, why: "Amazon website"}
+- {target: images-na.ssl-images-amazon.com, why: "Amazon media"}
+- {target: completion.amazon.com, why: "Amazon API"}

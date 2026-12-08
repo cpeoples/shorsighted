@@ -100,3 +100,40 @@
 - {target: api.100ms.live, why: "100ms API"}
 - {target: api.whereby.dev, why: "Whereby API"}
 - {target: api.pushbullet.com, why: "Pushbullet real-time"}
+- {target: dl.discordapp.net, why: "Discord media"}
+- {target: images-ext-1.discordapp.net, why: "Discord media"}
+- {target: contentproxy.signal.org, why: "Signal API"}
+- {target: app.slack.com, why: "Slack API"}
+- {target: wss-backup.slack.com, why: "Slack real-time"}
+- {target: wss-mobile.slack.com, why: "Slack real-time"}
+- {target: us04web.zoom.us, why: "Zoom API"}
+- {target: us05web.zoom.us, why: "Zoom API"}
+- {target: us06web.zoom.us, why: "Zoom API"}
+- {target: applications.zoom.us, why: "Zoom API"}
+- {target: prod-nginz-https.wire.com, why: "Wire API"}
+- {target: msgapi.threema.ch, why: "Threema API"}
+- {target: api.eu.mailgun.net, why: "Mailgun API"}
+- {target: us1.api.mailchimp.com, why: "Mailchimp API"}
+- {target: api.klaviyo.com, why: "Klaviyo API"}
+- {target: a.klaviyo.com, why: "Klaviyo API"}
+- {target: api.mailjet.com, why: "mailjet API"}
+- {target: statics.teams.cdn.office.net, why: "Microsoft media"}
+- {target: teams.live.com, why: "Microsoft API"}
+- {target: api.mattermost.com, why: "Mattermost API"}
+- {target: wire.com, why: "secure messaging"}
+- {target: threema.ch, why: "secure messaging"}
+- {target: twilio.com, why: "comms API"}
+- {target: sendgrid.com, why: "email API"}
+- {target: api.bulksms.com, why: "BulkSMS JSON API"}
+- {target: api.callcontrol.com, why: "Call Control API"}
+- {target: api.callfire.com, why: "CallFire API Documentation API"}
+- {target: gateway.sms77.io, why: "sms77.io API"}
+- {target: whatsapp.com, why: "Meta, 91-day certs renewed late"}
+- {target: telegram.org, why: "messaging"}
+- {target: signal.org, why: "messaging"}
+- {target: graph.whatsapp.com, why: "WhatsApp Business API"}
+- {target: cdn2.signal.org, why: "Signal media"}
+- {target: cdsi.signal.org, why: "Signal API"}
+- {target: svr2.signal.org, why: "Signal API"}
+- {target: updates.signal.org, why: "Signal config"}
+- {target: static.whatsapp.net, why: "WhatsApp media"}

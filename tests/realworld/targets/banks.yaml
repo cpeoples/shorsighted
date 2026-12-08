@@ -133,3 +133,5 @@
 - {target: www.chime.com, why: "Chime website"}
 - {target: www.sofi.com, why: "SoFi website"}
 - {target: api.bunq.com, why: "bunq API"}
+- {target: www.americanexpress.com, why: "American Express website"}
+- {target: global.americanexpress.com, why: "American Express API"}

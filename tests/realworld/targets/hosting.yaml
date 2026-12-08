@@ -42,3 +42,14 @@
 - {target: data.mongodb-api.com, why: "MongoDB API"}
 - {target: insights.algolia.io, why: "Algolia telemetry"}
 - {target: api.elastic-cloud.com, why: "Elastic API"}
+- {target: dash.cloudflare.com, why: "Cloudflare API"}
+- {target: cloud.elastic.co, why: "Elastic API"}
+- {target: firebasestorage.googleapis.com, why: "Google API"}
+- {target: firebasehosting.googleapis.com, why: "Google API"}
+- {target: fly.io, why: "PaaS edge, classical"}
+- {target: vercel.com, why: "PaaS"}
+- {target: netlify.com, why: "PaaS"}
+- {target: heroku.com, why: "PaaS"}
+- {target: digitalocean.com, why: "cloud"}
+- {target: render.com, why: "PaaS"}
+- {target: supabase.com, why: "BaaS"}

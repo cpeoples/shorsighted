@@ -96,7 +96,6 @@
 - {target: checkwaitingtimes.co.uk, why: "CheckWaitingTimes API"}
 - {target: coronavirus.data.gov.uk, why: "Coronavirus in the UK API"}
 - {target: covid-19.dataflowkit.com, why: "Dataflow Kit COVID-19 API"}
-- {target: covid19api.com, why: "Covid-19 API"}
 - {target: covidtracking.com, why: "Covid Tracking Project API"}
 - {target: curecancerwithai.com, why: "Cure Cancer With AI API"}
 - {target: data.covid19india.org, why: "Covid-19 India API"}
@@ -132,3 +131,5 @@
 - {target: client-api.8slp.net, why: "Eight Sleep API"}
 - {target: auth-api.8slp.net, why: "Eight Sleep sign-in"}
 - {target: eutils.ncbi.nlm.nih.gov, why: "NIH API"}
+- {target: api.dexcom.com, why: "Dexcom API"}
+- {target: share2.dexcom.com, why: "Dexcom API"}

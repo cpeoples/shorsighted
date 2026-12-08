@@ -1,0 +1,77 @@
+- {target: www.google-analytics.com, why: "Google telemetry"}
+- {target: region1.google-analytics.com, why: "Google telemetry"}
+- {target: www.googletagmanager.com, why: "Google website"}
+- {target: stats.g.doubleclick.net, why: "Google telemetry"}
+- {target: analytics.google.com, why: "Google telemetry"}
+- {target: teams.events.data.microsoft.com, why: "Microsoft telemetry"}
+- {target: v10.events.data.microsoft.com, why: "Microsoft telemetry"}
+- {target: browser.events.data.msn.com, why: "MSN telemetry"}
+- {target: mobile.events.data.microsoft.com, why: "Microsoft app telemetry"}
+- {target: device-metrics-us.amazon.com, why: "Amazon telemetry"}
+- {target: unagi.amazon.com, why: "Amazon API"}
+- {target: fls-na.amazon.com, why: "Amazon API"}
+- {target: c.bing.com, why: "Bing telemetry"}
+- {target: collector.github.com, why: "GitHub telemetry"}
+- {target: rs.fullstory.com, why: "FullStory telemetry"}
+- {target: heapanalytics.com, why: "Heap telemetry"}
+- {target: cdn.heapanalytics.com, why: "Heap media"}
+- {target: us.i.posthog.com, why: "PostHog API"}
+- {target: eu.i.posthog.com, why: "PostHog API"}
+- {target: app.posthog.com, why: "PostHog API"}
+- {target: www.clarity.ms, why: "Microsoft Clarity API"}
+- {target: cdn.mxpnl.com, why: "Mixpanel media"}
+- {target: api-js.mixpanel.com, why: "Mixpanel API"}
+- {target: api-eu.mixpanel.com, why: "Mixpanel API"}
+- {target: events.eu1.segmentapis.com, why: "Segment telemetry"}
+- {target: cdn.segment.com, why: "Segment SDK settings"}
+- {target: hosted.rudderlabs.com, why: "RudderStack API"}
+- {target: rec.smartlook.com, why: "Smartlook telemetry"}
+- {target: r.lr-ingest.io, why: "LogRocket telemetry"}
+- {target: cdn.logrocket.io, why: "LogRocket media"}
+- {target: vc.hotjar.io, why: "Hotjar telemetry"}
+- {target: static.hotjar.com, why: "Hotjar media"}
+- {target: script.hotjar.com, why: "Hotjar API"}
+- {target: api.eu.amplitude.com, why: "Amplitude API"}
+- {target: cdn.amplitude.com, why: "Amplitude media"}
+- {target: api2.amplitude.com, why: "Amplitude HTTP API"}
+- {target: hq1.appsflyer.com, why: "AppsFlyer API"}
+- {target: gcdsdk.appsflyer.com, why: "AppsFlyer API"}
+- {target: register.appsflyer.com, why: "AppsFlyer API"}
+- {target: monitorsdk.appsflyer.com, why: "AppsFlyer telemetry"}
+- {target: validate.appsflyer.com, why: "AppsFlyer API"}
+- {target: inapps.appsflyer.com, why: "attribution SDK"}
+- {target: launches.appsflyer.com, why: "AppsFlyer telemetry"}
+- {target: conversions.appsflyer.com, why: "AppsFlyer telemetry"}
+- {target: onelink.me, why: "AppsFlyer website"}
+- {target: bnc.lt, why: "Branch website"}
+- {target: app.link, why: "Branch website"}
+- {target: api3.branch.io, why: "Branch API"}
+- {target: cdn.branch.io, why: "Branch media"}
+- {target: api2.branch.io, why: "deep link SDK"}
+- {target: api.branch.io, why: "Branch API"}
+- {target: gdpr.adjust.com, why: "Adjust API"}
+- {target: subscription.adjust.com, why: "Adjust API"}
+- {target: view.adjust.com, why: "Adjust API"}
+- {target: cdn.adjust.com, why: "Adjust media"}
+- {target: app.adjust.com, why: "attribution SDK"}
+- {target: s2s.adjust.com, why: "Adjust telemetry"}
+- {target: kvinit-prod.api.kochava.com, why: "Kochava API"}
+- {target: api.kochava.com, why: "Kochava API"}
+- {target: control.kochava.com, why: "Kochava SDK"}
+- {target: api.singular.net, why: "Singular API"}
+- {target: sdk-api-v1.singular.net, why: "Singular SDK"}
+- {target: api.mparticle.com, why: "mParticle API"}
+- {target: nativesdks.mparticle.com, why: "mParticle SDK"}
+- {target: sdk.airbridge.io, why: "Airbridge API"}
+- {target: track.tenjin.com, why: "Tenjin telemetry"}
+- {target: sp.analytics.yahoo.com, why: "Yahoo telemetry"}
+- {target: ups.analytics.yahoo.com, why: "Yahoo telemetry"}
+- {target: analytics.tiktok.com, why: "TikTok telemetry"}
+- {target: analytics.twitter.com, why: "X telemetry"}
+- {target: events.reddit.com, why: "Reddit telemetry"}
+- {target: track.hubspot.com, why: "HubSpot telemetry"}
+- {target: app-measurement.com, why: "Google Analytics for Firebase"}
+- {target: firebaselogging-pa.googleapis.com, why: "Firebase SDK"}
+- {target: logx.optimizely.com, why: "Optimizely telemetry"}
+- {target: mc.yandex.ru, why: "Yandex telemetry"}
+- {target: report.appmetrica.yandex.net, why: "Yandex telemetry"}

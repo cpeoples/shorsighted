@@ -47,8 +47,5 @@
 - {target: extraspace.com, why: "Extra Space Storage"}
 - {target: cubesmart.com, why: "CubeSmart"}
 - {target: cws.correios.com.br, why: "Correios API"}
-- {target: developer.whatpulse.org, why: "WhatPulse API"}
 - {target: docs.lastscanned.com, why: "lastscanned API"}
-- {target: docs.wecantrack.com, why: "WeCanTrack API"}
-- {target: pixe.la, why: "Pixela API"}
 - {target: whereparcel.com, why: "WhereParcel API"}

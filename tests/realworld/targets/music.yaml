@@ -67,13 +67,7 @@
 - {target: stemconsole.ai, why: "StemConsole API"}
 - {target: tastedive.com, why: "TasteDive API"}
 - {target: theaudiodb.com, why: "TheAudioDB API"}
-- {target: api.development.push.apple.com, why: "Apple push (development)"}
-- {target: buy.itunes.apple.com, why: "App Store receipts"}
-- {target: sandbox.itunes.apple.com, why: "App Store receipts sandbox"}
-- {target: api.storekit.itunes.apple.com, why: "App Store Server API"}
 - {target: api.music.apple.com, why: "Apple Music API"}
-- {target: avs-alexa-na.amazon.com, why: "Alexa Voice Service"}
-- {target: atv-ps.amazon.com, why: "Prime Video API"}
 - {target: api-partner.spotify.com, why: "Spotify API"}
 - {target: api.deezer.com, why: "Deezer API"}
 - {target: api.tidal.com, why: "TIDAL API"}
@@ -83,9 +77,6 @@
 - {target: api.audiomack.com, why: "Audiomack API"}
 - {target: ws.audioscrobbler.com, why: "Last.fm real-time"}
 - {target: api.pocketcasts.com, why: "Pocket Casts API"}
-- {target: www.youtube.com, why: "YouTube website"}
-- {target: m.youtube.com, why: "YouTube website"}
-- {target: s.youtube.com, why: "YouTube media"}
 - {target: www.pandora.com, why: "Pandora website"}
 - {target: api.iheart.com, why: "iHeart API"}
 - {target: us.api.iheart.com, why: "iHeart API"}
@@ -94,3 +85,22 @@
 - {target: www.deezer.com, why: "Deezer website"}
 - {target: connect.deezer.com, why: "Deezer API"}
 - {target: www.jiosaavn.com, why: "JioSaavn website"}
+- {target: api-mobile.soundcloud.com, why: "SoundCloud API"}
+- {target: open.spotify.com, why: "Spotify API"}
+- {target: mosaic.scdn.co, why: "Spotify media"}
+- {target: dealer.spotify.com, why: "Spotify real-time"}
+- {target: guc3-spclient.spotify.com, why: "Spotify API"}
+- {target: gew1-spclient.spotify.com, why: "Spotify API"}
+- {target: gae2-spclient.spotify.com, why: "Spotify API"}
+- {target: login5.spotify.com, why: "Spotify sign-in"}
+- {target: clienttoken.spotify.com, why: "Spotify API"}
+- {target: podcasters.spotify.com, why: "Spotify API"}
+- {target: www.spotify.com, why: "Spotify website"}
+- {target: api-auth.soundcloud.com, why: "SoundCloud sign-in"}
+- {target: opml.radiotime.com, why: "TuneIn API"}
+- {target: api.musixmatch.com, why: "Musixmatch API"}
+- {target: freesound.org, why: "Freesound API"}
+- {target: api.zeno.fm, why: "Aggregators API Service API"}
+- {target: spinitron.com, why: "Spinitron API"}
+- {target: art19.com, why: "ART19 Content API Documentation API"}
+- {target: api.flat.io, why: "Flat API"}

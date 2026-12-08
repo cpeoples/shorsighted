@@ -34,53 +34,14 @@
 - {target: marketplace.visualstudio.com, why: "VS Code extensions"}
 - {target: open-vsx.org, why: "Open VSX extensions"}
 - {target: download.jetbrains.com, why: "JetBrains"}
-- {target: cursor.com, why: "Cursor"}
 - {target: download.mozilla.org, why: "Firefox"}
 - {target: dl.google.com, why: "Chrome"}
-- {target: swcdn.apple.com, why: "macOS updates"}
-- {target: download.windowsupdate.com, why: "Windows Update"}
 # identity and cloud consoles
-- {target: login.microsoftonline.com, why: "Entra ID"}
-- {target: accounts.google.com, why: "Google identity"}
-- {target: appleid.apple.com, why: "Apple identity"}
-- {target: signin.aws.amazon.com, why: "AWS console sign-in"}
-- {target: portal.azure.com, why: "Azure portal"}
-- {target: console.cloud.google.com, why: "GCP console"}
-- {target: okta.com, why: "IdP"}
-- {target: auth0.com, why: "IdP"}
 # developer platforms and SaaS
 - {target: api.github.com, why: "GitHub API"}
-- {target: vercel.com, why: "PaaS"}
-- {target: netlify.com, why: "PaaS"}
-- {target: heroku.com, why: "PaaS"}
-- {target: digitalocean.com, why: "cloud"}
-- {target: render.com, why: "PaaS"}
-- {target: supabase.com, why: "BaaS"}
-- {target: sentry.io, why: "observability"}
-- {target: datadoghq.com, why: "observability"}
-- {target: pagerduty.com, why: "on-call"}
-- {target: twilio.com, why: "comms API"}
-- {target: sendgrid.com, why: "email API"}
-- {target: hubspot.com, why: "CRM"}
-- {target: salesforce.com, why: "CRM"}
-- {target: zendesk.com, why: "support"}
-- {target: servicenow.com, why: "ITSM"}
-- {target: workday.com, why: "HR"}
-- {target: sap.com, why: "ERP"}
-- {target: oracle.com, why: "Akamai"}
-- {target: adobe.com, why: "SaaS"}
-- {target: autodesk.com, why: "CAD"}
 - {target: redhat.com, why: "Red Hat"}
 - {target: jetbrains.com, why: "IDE vendor"}
 - {target: sourceforge.net, why: "downloads"}
-- {target: ctldl.windowsupdate.com, why: "Windows Update config"}
-- {target: copilot-proxy.githubusercontent.com, why: "GitHub API"}
-- {target: avatars.githubusercontent.com, why: "GitHub media"}
-- {target: codeload.github.com, why: "GitHub media"}
-- {target: collector.github.com, why: "GitHub telemetry"}
-- {target: pkg-containers.githubusercontent.com, why: "GitHub API"}
-- {target: dash.cloudflare.com, why: "Cloudflare API"}
-- {target: api.us5.datadoghq.com, why: "Datadog API"}
 - {target: registry.yarnpkg.com, why: "Yarn API"}
 - {target: upload.pypi.org, why: "PyPI media"}
 - {target: sum.golang.org, why: "Go API"}
@@ -95,9 +56,20 @@
 - {target: api.appetize.io, why: "Appetize API"}
 - {target: api.browserstack.com, why: "BrowserStack API"}
 - {target: hub-cloud.browserstack.com, why: "BrowserStack API"}
-- {target: f-droid.org, why: "F-Droid website"}
-- {target: fota-cloud-dn.ospserver.net, why: "Samsung API"}
-- {target: track.hubspot.com, why: "HubSpot telemetry"}
-- {target: forms.hubspot.com, why: "HubSpot API"}
-- {target: cdn.auth0.com, why: "Auth0 sign-in"}
-- {target: gateway.ai.cloudflare.com, why: "Cloudflare API"}
+- {target: registry.gitlab.com, why: "GitLab API"}
+- {target: cdn.cocoapods.org, why: "CocoaPods media"}
+- {target: trunk.cocoapods.org, why: "CocoaPods API"}
+- {target: registry.hub.docker.com, why: "Docker API"}
+- {target: production.cloudflare.docker.com, why: "Docker API"}
+- {target: security.ubuntu.com, why: "Ubuntu API"}
+- {target: mirrors.fedoraproject.org, why: "Fedora API"}
+- {target: api.travis-ci.com, why: "Travis CI API"}
+- {target: app.bitrise.io, why: "Bitrise API"}
+- {target: agent.buildkite.com, why: "Buildkite API"}
+- {target: install.appcenter.ms, why: "App Center API"}
+- {target: avatars.githubusercontent.com, why: "GitHub media"}
+- {target: codeload.github.com, why: "GitHub media"}
+- {target: pkg-containers.githubusercontent.com, why: "GitHub API"}
+- {target: maven.google.com, why: "Google API"}
+- {target: api.us-west-1.saucelabs.com, why: "Sauce Labs device cloud API"}
+- {target: ondemand.us-west-1.saucelabs.com, why: "Sauce Labs WebDriver endpoint"}

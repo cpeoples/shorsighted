@@ -95,7 +95,6 @@
 - {target: coinxview.com, why: "CoinXview API"}
 - {target: corpstacking.com, why: "CorpStacking API"}
 - {target: covalenthq.com, why: "Covalent API"}
-- {target: cryptingup.com, why: "CryptingUp API"}
 - {target: cryptocompare.com, why: "CryptoCompare API"}
 - {target: cryptocurrency.cv, why: "Crypto Vision API"}
 - {target: cryptodataapi.com, why: "CryptoDataAPI API"}
@@ -166,7 +165,6 @@
 - {target: worldcoinindex.com, why: "WorldCoinIndex API"}
 - {target: xaxios.com, why: "xAxios API"}
 - {target: xrpl.to, why: "XRPL.to API"}
-- {target: zmok.io, why: "ZMOK API"}
 - {target: ws-feed.exchange.coinbase.com, why: "Coinbase real-time"}
 - {target: stream.binance.com, why: "Binance real-time"}
 - {target: api.binance.us, why: "Binance.US API"}
@@ -206,3 +204,4 @@
 - {target: deep-index.moralis.io, why: "Moralis API"}
 - {target: api.covalenthq.com, why: "Covalent API"}
 - {target: api.dexscreener.com, why: "DEX Screener API"}
+- {target: spectrocoin.com, why: "SpectroCoin Merchant API"}

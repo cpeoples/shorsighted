@@ -75,3 +75,4 @@
 - {target: www.realtor.com, why: "Realtor.com website"}
 - {target: www.trulia.com, why: "Trulia website"}
 - {target: www.apartments.com, why: "Apartments.com website"}
+- {target: live-api.letmc.com, why: "LetMC Api V2, Basic API"}

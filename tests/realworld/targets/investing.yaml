@@ -182,7 +182,6 @@
 - {target: smartapi.angelbroking.com, why: "SmartAPI API"}
 - {target: stanzaapi.com, why: "Stanza VAT Validator API"}
 - {target: stockdata.org, why: "StockData API"}
-- {target: styvio.com, why: "Styvio API"}
 - {target: sugra.ai, why: "Sugra API"}
 - {target: t21.one, why: "T21 API"}
 - {target: tickerinside.com, why: "TickerInside API"}
@@ -191,7 +190,6 @@
 - {target: tradoshi.com, why: "Tradoshi API"}
 - {target: twelvedata.com, why: "Twelve Data API"}
 - {target: usmortgagecalc.com, why: "US Mortgage Calculator API"}
-- {target: voxodds.com, why: "VoxOdds API"}
 - {target: xfinlab.com, why: "XFINLAB API"}
 - {target: xoomar.com, why: "XOOMAR API"}
 - {target: yieldterminalpro.com, why: "YieldTerminal Pro API"}
@@ -212,3 +210,4 @@
 - {target: api.ibkr.com, why: "Interactive Brokers API"}
 - {target: api.tastytrade.com, why: "tastytrade API"}
 - {target: efts.sec.gov, why: "SEC API"}
+- {target: query2.finance.yahoo.com, why: "Yahoo API"}

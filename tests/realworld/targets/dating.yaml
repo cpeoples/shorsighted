@@ -6,7 +6,6 @@
 - {target: grindr.com, why: "Grindr"}
 - {target: eharmony.com, why: "eharmony"}
 - {target: pof.com, why: "Plenty of Fish"}
-- {target: her.app, why: "HER"}
 - {target: coffeemeetsbagel.com, why: "Coffee Meets Bagel"}
 - {target: feeld.co, why: "Feeld"}
 - {target: raya.app, why: "Raya"}
@@ -23,11 +22,9 @@
 - {target: tantanapp.com, why: "Tantan"}
 - {target: shaadi.com, why: "Shaadi.com"}
 - {target: bharatmatrimony.com, why: "BharatMatrimony"}
-- {target: meetup.com, why: "Meetup"}
 - {target: boo.world, why: "Boo"}
 - {target: lovoo.com, why: "LOVOO"}
 - {target: seeking.com, why: "Seeking"}
 - {target: grindr.mobi, why: "Grindr API"}
-- {target: api.meetup.com, why: "Meetup API"}
 - {target: www.okcupid.com, why: "OkCupid website"}
 - {target: www.match.com, why: "Match website"}

@@ -215,6 +215,7 @@ def test_every_target_has_a_company(build_docs: ModuleType) -> None:
     hosts = {
         build_docs.base_domain(build_docs.target_host(str(e["target"])))
         for p in targets.glob("*.yaml")
+        if p.stem not in build_docs.FIXTURE_CATEGORIES
         for e in yaml.safe_load(p.read_text(encoding="utf-8")) or []
     }
     missing = sorted(
@@ -288,3 +289,5 @@ def test_badssl_is_left_out_of_the_headline(build_docs: ModuleType, tmp_path: Pa
     assert "1<small> / 1</small>" in page
     assert "leave out the 1 badssl.com test hosts" in page
     assert json.loads(build_docs.BADGE_FILE.read_text())["message"] == "1/1 (100%)"
+    assert 'class="rw-fixture">Test host</td>' in page
+    assert 'data-rw-co="badssl.com"' not in page
