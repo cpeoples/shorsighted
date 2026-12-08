@@ -18,6 +18,7 @@ import os
 import re
 import shutil
 import subprocess
+import warnings
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -25,6 +26,7 @@ from pathlib import Path
 import certifi
 from cryptography import x509
 from cryptography.hazmat.primitives.asymmetric import ec
+from cryptography.utils import CryptographyDeprecationWarning
 
 PEM = re.compile(r"-----BEGIN CERTIFICATE-----.+?-----END CERTIFICATE-----", re.S)
 PQ_GROUPS = "X25519MLKEM768:SecP256r1MLKEM768:SecP384r1MLKEM1024"
@@ -216,7 +218,9 @@ def tls(ip: str, port: int, sni: str, starttls: str | None) -> Oracle:
     if vr:
         o.verified = vr.group(1) == "0"
         o.verify_msg = vr.group(2)
-    certs = [x509.load_pem_x509_certificate(m.encode()) for m in PEM.findall(full)]
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", CryptographyDeprecationWarning)  # serial-0 roots
+        certs = [x509.load_pem_x509_certificate(m.encode()) for m in PEM.findall(full)]
     if certs:
         from cryptography.hazmat.primitives import hashes
 
@@ -284,8 +288,6 @@ def _is_p256(c: x509.Certificate) -> bool:
 
 @lru_cache(maxsize=1)
 def _roots() -> list[x509.Certificate]:
-    import warnings
-
     pem = Path(certifi.where()).read_text()
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
