@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import concurrent.futures as cf
 import os
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -91,7 +92,12 @@ async def _scan(values: list[str]) -> tuple[list[ProbeResult], Report]:
     return report.probes, report
 
 
-def run(entries: list[Entry], workers: int = 12) -> tuple[list[Outcome], Report]:
+RETRY_DELAY = float(os.environ.get("SHORSIGHTED_REALWORLD_RETRY_DELAY", "60"))
+
+
+def run(
+    entries: list[Entry], workers: int = 12, retry_delay: float = RETRY_DELAY
+) -> tuple[list[Outcome], Report]:
     probes, report = asyncio.run(_scan([e.target for e in entries]))
     by_raw = _index(entries, probes)
     with cf.ThreadPoolExecutor(workers) as ex:
@@ -116,8 +122,10 @@ def run(entries: list[Entry], workers: int = 12) -> tuple[list[Outcome], Report]
         )
 
     # Retry anything that disagreed, once, on both sides: a real bug reproduces.
+    # The wait gives a server that throttled the runner time to recover.
     retry = [oc for oc in outcomes if oc.disagreements]
     if retry:
+        time.sleep(retry_delay)
         again, _ = asyncio.run(_scan([oc.entry.target for oc in retry]))
         again_by = _index([oc.entry for oc in retry], again)
         for oc in retry:

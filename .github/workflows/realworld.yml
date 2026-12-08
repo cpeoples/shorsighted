@@ -10,6 +10,12 @@ on:
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      fail_on:
+        description: "Fail on: any disagreement, one that repeats from the last run, or never"
+        type: choice
+        options: [any, repeat, never]
+        default: any
 
 permissions:
   contents: read
@@ -19,7 +25,37 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  previous:
+    # The last finished summary. Hourly runs fail only on a disagreement that
+    # was also there last time.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    steps:
+      - name: Fetch last summary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow realworld.yml --branch main \
+            --status completed --limit 10 --json databaseId,conclusion \
+            --jq '[.[] | select(.conclusion == "success" or .conclusion == "failure")][0].databaseId // empty')
+          mkdir -p prev
+          if [ -n "$run_id" ] && gh run download "$run_id" --repo "$GITHUB_REPOSITORY" \
+               --name realworld-summary --dir prev; then
+            echo "previous: run $run_id"
+          else
+            echo "no previous summary"
+            echo '{"targets": []}' > prev/realworld.json
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: previous-summary
+          path: prev/realworld.json
+          retention-days: 1
+
   differential:
+    needs: previous
     runs-on: ubuntu-latest
     timeout-minutes: 45
     # Ubuntu 24.04 ships OpenSSL 3.0; the oracle needs 3.5+ for ML-KEM groups.
@@ -39,10 +75,15 @@ jobs:
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           python -m pip install --quiet -e .
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: previous-summary
+          path: prev
       - name: Run differential suite
         env:
           SHORSIGHTED_REALWORLD_FROM: GitHub Actions (ubuntu-latest, Azure US)
-        run: python -m tests.realworld --summary realworld.json
+          FAIL_ON: ${{ github.event_name == 'schedule' && 'repeat' || inputs.fail_on }}
+        run: python -m tests.realworld --summary realworld.json --previous prev/realworld.json --fail-on "$FAIL_ON"
       - name: Upload summary
         if: always() && hashFiles('realworld.json') != ''
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
