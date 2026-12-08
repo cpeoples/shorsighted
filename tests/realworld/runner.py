@@ -190,6 +190,16 @@ def _grade_rules(findings: list[ScoredFinding]) -> list[str]:
     return sorted({f.rule or f.id for f in graded if f.severity == worst})
 
 
+def _grade_deadline(findings: list[ScoredFinding]) -> str | None:
+    """Earliest deadline among the findings that set the grade, as YYYY-MM-DD."""
+    graded = [f for f in findings if f.severity.rank > Severity.INFO.rank]
+    if not graded:
+        return None
+    worst = Severity.max(*(f.severity for f in graded))
+    dates = [f.deadline_date for f in graded if f.severity == worst and f.deadline_date]
+    return min(dates).isoformat() if dates else None
+
+
 def summarize(outcomes: list[Outcome], report: Report) -> dict[str, Any]:
     """A small, publishable record of one run (the docs site renders it)."""
     grades = {s.target: s.grade for s in report.targets}
@@ -219,6 +229,7 @@ def summarize(outcomes: list[Outcome], report: Report) -> dict[str, Any]:
                 "grade": "-" if proxy else grades.get(oc.display, "-"),
                 # The rules at the worst severity: they alone set the grade.
                 "grade_rules": [] if proxy else _grade_rules(failing.get(oc.display, [])),
+                "grade_deadline": None if proxy else _grade_deadline(failing.get(oc.display, [])),
                 "kex": status,
                 "group": group,
                 "result": result,
