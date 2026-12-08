@@ -364,3 +364,115 @@
 - {target: live.chartboost.com, why: "Chartboost ads"}
 - {target: api.w.inmobi.com, why: "InMobi ads"}
 - {target: cloud.appwrite.io, why: "Appwrite API"}
+- {target: connectivitycheck.android.com, why: "Android config"}
+- {target: api.apps.apple.com, why: "Apple API"}
+- {target: amp-api.apps.apple.com, why: "Apple API"}
+- {target: bag.itunes.apple.com, why: "Apple config"}
+- {target: itunes.apple.com, why: "Apple API"}
+- {target: books.apple.com, why: "Apple API"}
+- {target: uts-api.itunes.apple.com, why: "Apple API"}
+- {target: play.itunes.apple.com, why: "Apple API"}
+- {target: vpp.itunes.apple.com, why: "Apple API"}
+- {target: xp.apple.com, why: "Apple API"}
+- {target: configuration.ls.apple.com, why: "Apple config"}
+- {target: gspe1-ssl.ls.apple.com, why: "Apple API"}
+- {target: gsp-ssl.ls.apple.com, why: "Apple API"}
+- {target: api.smoot.apple.com, why: "Apple API"}
+- {target: appstoreconnect.apple.com, why: "Apple API"}
+- {target: testflight.apple.com, why: "Apple API"}
+- {target: identity.apple.com, why: "Apple sign-in"}
+- {target: albert.apple.com, why: "Apple API"}
+- {target: gs.apple.com, why: "Apple API"}
+- {target: ppq.apple.com, why: "Apple API"}
+- {target: valid.apple.com, why: "Apple API"}
+- {target: iprofiles.apple.com, why: "Apple API"}
+- {target: mdmenrollment.apple.com, why: "Apple API"}
+- {target: deviceenrollment.apple.com, why: "Apple API"}
+- {target: gdmf.apple.com, why: "Apple config"}
+- {target: swscan.apple.com, why: "Apple config"}
+- {target: courier.push.apple.com, why: "Apple real-time"}
+- {target: captive.apple.com, why: "Apple config"}
+- {target: www.apple.com, why: "Apple website"}
+- {target: s.amazon-adsystem.com, why: "Amazon Ads media"}
+- {target: c.amazon-adsystem.com, why: "Amazon Ads ads"}
+- {target: hn.algolia.com, why: "Algolia API"}
+- {target: links.duckduckgo.com, why: "DuckDuckGo API"}
+- {target: api.ipify.org, why: "IPify API"}
+- {target: api64.ipify.org, why: "IPify API"}
+- {target: analytics.algolia.com, why: "Algolia telemetry"}
+- {target: insights-collector.newrelic.com, why: "New Relic telemetry"}
+- {target: log-api.newrelic.com, why: "New Relic telemetry"}
+- {target: cdn.cocoapods.org, why: "CocoaPods media"}
+- {target: trunk.cocoapods.org, why: "CocoaPods API"}
+- {target: registry.hub.docker.com, why: "Docker API"}
+- {target: production.cloudflare.docker.com, why: "Docker API"}
+- {target: mirrors.fedoraproject.org, why: "Fedora API"}
+- {target: api.travis-ci.com, why: "Travis CI API"}
+- {target: app.bitrise.io, why: "Bitrise API"}
+- {target: agent.buildkite.com, why: "Buildkite API"}
+- {target: app.launchdarkly.com, why: "LaunchDarkly API"}
+- {target: sdk.launchdarkly.com, why: "LaunchDarkly API"}
+- {target: api.flagsmith.com, why: "Flagsmith API"}
+- {target: edge.api.flagsmith.com, why: "Flagsmith API"}
+- {target: cdn.growthbook.io, why: "GrowthBook media"}
+- {target: app.posthog.com, why: "PostHog API"}
+- {target: cdn.mxpnl.com, why: "Mixpanel media"}
+- {target: events.eu1.segmentapis.com, why: "Segment telemetry"}
+- {target: hosted.rudderlabs.com, why: "RudderStack API"}
+- {target: cdn.heapanalytics.com, why: "Heap media"}
+- {target: rec.smartlook.com, why: "Smartlook telemetry"}
+- {target: r.lr-ingest.io, why: "LogRocket telemetry"}
+- {target: cdn.logrocket.io, why: "LogRocket media"}
+- {target: vc.hotjar.io, why: "Hotjar telemetry"}
+- {target: onelink.me, why: "AppsFlyer website"}
+- {target: bnc.lt, why: "Branch website"}
+- {target: app.link, why: "Branch website"}
+- {target: sdk.airbridge.io, why: "Airbridge API"}
+- {target: track.tenjin.com, why: "Tenjin telemetry"}
+- {target: sdk-01.moengage.com, why: "MoEngage API"}
+- {target: widget.intercom.io, why: "Intercom API"}
+- {target: nexus-websocket-a.intercom.io, why: "Intercom real-time"}
+- {target: ekr.zdassets.com, why: "Zendesk media"}
+- {target: static.zdassets.com, why: "Zendesk media"}
+- {target: api.freshchat.com, why: "Freshworks API"}
+- {target: client.crisp.chat, why: "Crisp API"}
+- {target: embed.tawk.to, why: "tawk.to API"}
+- {target: js.driftt.com, why: "Drift API"}
+- {target: js.hs-scripts.com, why: "HubSpot API"}
+- {target: api.apphud.com, why: "Apphud API"}
+- {target: ib.adnxs.com, why: "Xandr ads"}
+- {target: acdn.adnxs.com, why: "Xandr ads"}
+- {target: prebid.adnxs.com, why: "Xandr ads"}
+- {target: fastlane.rubiconproject.com, why: "Magnite ads"}
+- {target: ads.pubmatic.com, why: "PubMatic ads"}
+- {target: hbopenbid.pubmatic.com, why: "PubMatic ads"}
+- {target: htlb.casalemedia.com, why: "Index Exchange media"}
+- {target: static.criteo.net, why: "Criteo media"}
+- {target: gum.criteo.com, why: "Criteo ads"}
+- {target: tlx.3lift.com, why: "TripleLift ads"}
+- {target: widgets.outbrain.com, why: "Outbrain ads"}
+- {target: log.outbrain.com, why: "Outbrain telemetry"}
+- {target: cdn.taboola.com, why: "Taboola media"}
+- {target: trc.taboola.com, why: "Taboola ads"}
+- {target: s.yimg.com, why: "Yahoo media"}
+- {target: a.applovin.com, why: "AppLovin ads"}
+- {target: ms4.applovin.com, why: "AppLovin ads"}
+- {target: prod-a.applovin.com, why: "AppLovin ads"}
+- {target: assets.applovin.com, why: "AppLovin media"}
+- {target: config.inmobi.com, why: "InMobi config"}
+- {target: configure.rayjump.com, why: "Mintegral config"}
+- {target: setting.rayjump.com, why: "Mintegral ads"}
+- {target: analytics.rayjump.com, why: "Mintegral telemetry"}
+- {target: publisher-config.unityads.unity3d.com, why: "Unity config"}
+- {target: httpkafka.unityads.unity3d.com, why: "Unity telemetry"}
+- {target: auction-load.unityads.unity3d.com, why: "Unity ads"}
+- {target: logs.ironsrc.mobi, why: "ironSource telemetry"}
+- {target: config.ads.vungle.com, why: "Liftoff Vungle config"}
+- {target: da.chartboost.com, why: "Chartboost ads"}
+- {target: impression-east.liftoff.io, why: "Liftoff Vungle telemetry"}
+- {target: cdn2.inner-active.mobi, why: "DT Exchange media"}
+- {target: wv.inner-active.mobi, why: "DT Exchange ads"}
+- {target: api16-access-sg.pangle.io, why: "Pangle ads"}
+- {target: ws.tapjoyads.com, why: "Tapjoy real-time"}
+- {target: init.startappservice.com, why: "Start.io ads"}
+- {target: api.hunter.io, why: "Hunter API"}

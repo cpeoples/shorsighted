@@ -35,3 +35,36 @@
 - {target: api.onfido.com, why: "Onfido API"}
 - {target: api.eu.onfido.com, why: "Onfido API"}
 - {target: withpersona.com, why: "Persona API"}
+- {target: account.live.com, why: "Microsoft sign-in"}
+- {target: teams.live.com, why: "Microsoft API"}
+- {target: nexus.officeapps.live.com, why: "Microsoft API"}
+- {target: m.facebook.com, why: "Facebook website"}
+- {target: web.facebook.com, why: "Facebook website"}
+- {target: developers.facebook.com, why: "Facebook API"}
+- {target: business.facebook.com, why: "Facebook API"}
+- {target: graph-video.facebook.com, why: "Facebook API"}
+- {target: edge-mqtt.facebook.com, why: "Facebook real-time"}
+- {target: mqtt-mini.facebook.com, why: "Facebook real-time"}
+- {target: query2.finance.yahoo.com, why: "Yahoo API"}
+- {target: www.yahoo.com, why: "Yahoo website"}
+- {target: api.login.yahoo.com, why: "Yahoo sign-in"}
+- {target: ads.yahoo.com, why: "Yahoo ads"}
+- {target: sp.analytics.yahoo.com, why: "Yahoo telemetry"}
+- {target: ups.analytics.yahoo.com, why: "Yahoo telemetry"}
+- {target: api.clerk.com, why: "Clerk API"}
+- {target: api.clerk.dev, why: "Clerk API"}
+- {target: api.stytch.com, why: "Stytch API"}
+- {target: test.stytch.com, why: "Stytch sandbox"}
+- {target: auth.magic.link, why: "Magic Labs sign-in"}
+- {target: api.descope.com, why: "Descope API"}
+- {target: api.workos.com, why: "WorkOS API"}
+- {target: api.privy.io, why: "Privy API"}
+- {target: app.dynamicauth.com, why: "Dynamic Labs API"}
+- {target: netverify.com, why: "Jumio website"}
+- {target: api.sumsub.com, why: "Sumsub API"}
+- {target: ivs.idenfy.com, why: "iDenfy API"}
+- {target: api.trulioo.com, why: "Trulioo API"}
+- {target: api.seon.io, why: "SEON API"}
+- {target: api.castle.io, why: "Castle API"}
+- {target: hcaptcha.com, why: "hCaptcha website"}
+- {target: www.adobe.com, why: "Adobe website"}

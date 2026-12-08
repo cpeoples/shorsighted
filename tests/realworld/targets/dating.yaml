@@ -28,3 +28,6 @@
 - {target: lovoo.com, why: "LOVOO"}
 - {target: seeking.com, why: "Seeking"}
 - {target: grindr.mobi, why: "Grindr API"}
+- {target: api.meetup.com, why: "Meetup API"}
+- {target: www.okcupid.com, why: "OkCupid website"}
+- {target: www.match.com, why: "Match website"}

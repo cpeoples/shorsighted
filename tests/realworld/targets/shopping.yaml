@@ -202,3 +202,48 @@
 - {target: api.bestbuy.com, why: "Best Buy API"}
 - {target: api.mercari.jp, why: "Mercari API"}
 - {target: webapi.depop.com, why: "Depop API"}
+- {target: shopify.dev, why: "Shopify website"}
+- {target: monorail-edge.shopifysvc.com, why: "Shopify telemetry"}
+- {target: server.shop.app, why: "Shop API"}
+- {target: i.etsystatic.com, why: "Etsy media"}
+- {target: www.ebay.com, why: "eBay website"}
+- {target: i.ebayimg.com, why: "eBay media"}
+- {target: ir.ebaystatic.com, why: "eBay API"}
+- {target: signin.ebay.com, why: "eBay sign-in"}
+- {target: auth.ebay.com, why: "eBay sign-in"}
+- {target: api.sandbox.ebay.com, why: "eBay sandbox"}
+- {target: i5.walmartimages.com, why: "Walmart media"}
+- {target: target.scene7.com, why: "Adobe API"}
+- {target: www.costco.com, why: "Costco website"}
+- {target: www.homedepot.com, why: "Home Depot website"}
+- {target: apionline.homedepot.com, why: "Home Depot API"}
+- {target: www.bestbuy.com, why: "Best Buy website"}
+- {target: www.wayfair.com, why: "Wayfair website"}
+- {target: www.ikea.com, why: "IKEA website"}
+- {target: www.chewy.com, why: "Chewy website"}
+- {target: api.nike.com, why: "Nike API"}
+- {target: www.nike.com, why: "Nike website"}
+- {target: www.adidas.com, why: "Adidas website"}
+- {target: www.goat.com, why: "GOAT website"}
+- {target: www.mercari.com, why: "Mercari website"}
+- {target: www.craigslist.org, why: "Craigslist website"}
+- {target: www.aliexpress.com, why: "AliExpress website"}
+- {target: api-sg.aliexpress.com, why: "AliExpress API"}
+- {target: www.alibaba.com, why: "Alibaba website"}
+- {target: www.temu.com, why: "Temu website"}
+- {target: www.shein.com, why: "SHEIN website"}
+- {target: www.wish.com, why: "Wish website"}
+- {target: www.rakuten.com, why: "Rakuten website"}
+- {target: www.flipkart.com, why: "Flipkart website"}
+- {target: www.myntra.com, why: "Myntra website"}
+- {target: api.mercadolibre.com, why: "Mercado Libre API"}
+- {target: www.mercadolibre.com, why: "Mercado Libre website"}
+- {target: www.lazada.com, why: "Lazada website"}
+- {target: www.coupang.com, why: "Coupang website"}
+- {target: www.vinted.com, why: "Vinted website"}
+- {target: www.groupon.com, why: "Groupon website"}
+- {target: x.klarnacdn.net, why: "Klarna API"}
+- {target: www.taobao.com, why: "Taobao website"}
+- {target: acs.m.taobao.com, why: "Taobao API"}
+- {target: www.jd.com, why: "JD.com website"}
+- {target: api.m.jd.com, why: "JD.com API"}

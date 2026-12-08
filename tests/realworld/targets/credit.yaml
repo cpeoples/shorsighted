@@ -44,3 +44,5 @@
 - {target: loandepot.com, why: "loanDepot"}
 - {target: better.com, why: "Better"}
 - {target: gateway.sezzle.com, why: "Sezzle API"}
+- {target: www.creditkarma.com, why: "Credit Karma website"}
+- {target: www.nerdwallet.com, why: "NerdWallet website"}

@@ -121,3 +121,14 @@
 - {target: platform-docs.opentargets.org, why: "Open Targets API"}
 - {target: sante.handled.tools, why: "Urgences Québec API"}
 - {target: trtcompare.co, why: "TRTcompare API"}
+- {target: fhir.epic.com, why: "Epic API"}
+- {target: fhir-open.cerner.com, why: "Oracle Health API"}
+- {target: www.zocdoc.com, why: "Zocdoc website"}
+- {target: www.goodrx.com, why: "GoodRx website"}
+- {target: api.23andme.com, why: "23andMe API"}
+- {target: www.ancestry.com, why: "Ancestry website"}
+- {target: api.libreview.io, why: "Abbott LibreView API"}
+- {target: api-us.libreview.io, why: "Abbott LibreView API"}
+- {target: client-api.8slp.net, why: "Eight Sleep API"}
+- {target: auth-api.8slp.net, why: "Eight Sleep sign-in"}
+- {target: eutils.ncbi.nlm.nih.gov, why: "NIH API"}

@@ -38,3 +38,6 @@
 - {target: sportsbet.com.au, why: "Sportsbet"}
 - {target: tab.com.au, why: "TAB"}
 - {target: betfred.com, why: "Betfred"}
+- {target: api.the-odds-api.com, why: "The Odds API API"}
+- {target: api.underdogfantasy.com, why: "Underdog Fantasy API"}
+- {target: api.prizepicks.com, why: "PrizePicks API"}

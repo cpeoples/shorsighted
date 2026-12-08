@@ -60,3 +60,16 @@
 - {target: seaworld.com, why: "SeaWorld"}
 - {target: mobile-apps.booking.com, why: "Booking.com API"}
 - {target: apim.expedia.com, why: "Expedia API"}
+- {target: www.expedia.com, why: "Expedia website"}
+- {target: www.hotels.com, why: "Hotels.com website"}
+- {target: www.kayak.com, why: "KAYAK website"}
+- {target: www.skyscanner.net, why: "Skyscanner website"}
+- {target: partners.api.skyscanner.net, why: "Skyscanner API"}
+- {target: www.tripadvisor.com, why: "Tripadvisor website"}
+- {target: api.content.tripadvisor.com, why: "Tripadvisor API"}
+- {target: www.amtrak.com, why: "Amtrak website"}
+- {target: aeroapi.flightaware.com, why: "FlightAware API"}
+- {target: www.flightradar24.com, why: "Flightradar24 website"}
+- {target: data-cloud.flightradar24.com, why: "Flightradar24 API"}
+- {target: data-live.flightradar24.com, why: "Flightradar24 API"}
+- {target: api.gojekapi.com, why: "Gojek API"}

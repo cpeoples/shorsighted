@@ -45,3 +45,17 @@
 - {target: api.quizlet.com, why: "Quizlet API"}
 - {target: api.coursera.org, why: "Coursera API"}
 - {target: www.udemy.com, why: "Udemy API"}
+- {target: www.chegg.com, why: "Chegg website"}
+- {target: api.schoology.com, why: "Schoology API"}
+- {target: www.classdojo.com, why: "ClassDojo website"}
+- {target: quizizz.com, why: "Quizizz website"}
+- {target: kahoot.it, why: "Kahoot! website"}
+- {target: create.kahoot.it, why: "Kahoot! API"}
+- {target: www.blooket.com, why: "Blooket website"}
+- {target: edpuzzle.com, why: "Edpuzzle website"}
+- {target: courses.edx.org, why: "edX API"}
+- {target: www.codecademy.com, why: "Codecademy website"}
+- {target: brilliant.org, why: "Brilliant website"}
+- {target: www.babbel.com, why: "Babbel website"}
+- {target: ankiweb.net, why: "Anki website"}
+- {target: sync.ankiweb.net, why: "Anki API"}

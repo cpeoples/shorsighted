@@ -117,3 +117,19 @@
 - {target: openbanking.monzo.com, why: "Monzo open banking"}
 - {target: api.starlingbank.com, why: "Starling API"}
 - {target: developer.starlingbank.com, why: "Starling developer portal"}
+- {target: www.chase.com, why: "Chase website"}
+- {target: secure.chase.com, why: "Chase sign-in"}
+- {target: www.bankofamerica.com, why: "Bank of America website"}
+- {target: secure.bankofamerica.com, why: "Bank of America sign-in"}
+- {target: www.wellsfargo.com, why: "Wells Fargo website"}
+- {target: connect.secure.wellsfargo.com, why: "Wells Fargo sign-in"}
+- {target: www.capitalone.com, why: "Capital One website"}
+- {target: online.citi.com, why: "Citi API"}
+- {target: www.usbank.com, why: "U.S. Bank website"}
+- {target: www.pnc.com, why: "PNC website"}
+- {target: www.discover.com, why: "Discover website"}
+- {target: www.ally.com, why: "Ally website"}
+- {target: www.navyfederal.org, why: "Navy Federal website"}
+- {target: www.chime.com, why: "Chime website"}
+- {target: www.sofi.com, why: "SoFi website"}
+- {target: api.bunq.com, why: "bunq API"}

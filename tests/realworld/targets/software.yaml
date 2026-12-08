@@ -73,3 +73,31 @@
 - {target: redhat.com, why: "Red Hat"}
 - {target: jetbrains.com, why: "IDE vendor"}
 - {target: sourceforge.net, why: "downloads"}
+- {target: ctldl.windowsupdate.com, why: "Windows Update config"}
+- {target: copilot-proxy.githubusercontent.com, why: "GitHub API"}
+- {target: avatars.githubusercontent.com, why: "GitHub media"}
+- {target: codeload.github.com, why: "GitHub media"}
+- {target: collector.github.com, why: "GitHub telemetry"}
+- {target: pkg-containers.githubusercontent.com, why: "GitHub API"}
+- {target: dash.cloudflare.com, why: "Cloudflare API"}
+- {target: api.us5.datadoghq.com, why: "Datadog API"}
+- {target: registry.yarnpkg.com, why: "Yarn API"}
+- {target: upload.pypi.org, why: "PyPI media"}
+- {target: sum.golang.org, why: "Go API"}
+- {target: index.crates.io, why: "crates.io API"}
+- {target: plugins.gradle.org, why: "Gradle API"}
+- {target: services.gradle.org, why: "Gradle API"}
+- {target: repo.packagist.org, why: "Packagist API"}
+- {target: auth.docker.io, why: "Docker sign-in"}
+- {target: registry.k8s.io, why: "Kubernetes API"}
+- {target: api.snapcraft.io, why: "Canonical API"}
+- {target: upload.diawi.com, why: "Diawi media"}
+- {target: api.appetize.io, why: "Appetize API"}
+- {target: api.browserstack.com, why: "BrowserStack API"}
+- {target: hub-cloud.browserstack.com, why: "BrowserStack API"}
+- {target: f-droid.org, why: "F-Droid website"}
+- {target: fota-cloud-dn.ospserver.net, why: "Samsung API"}
+- {target: track.hubspot.com, why: "HubSpot telemetry"}
+- {target: forms.hubspot.com, why: "HubSpot API"}
+- {target: cdn.auth0.com, why: "Auth0 sign-in"}
+- {target: gateway.ai.cloudflare.com, why: "Cloudflare API"}

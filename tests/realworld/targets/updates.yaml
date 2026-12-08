@@ -16,3 +16,7 @@
 - {target: account.xiaomi.com, why: "Xiaomi sign-in"}
 - {target: push-api.cloud.huawei.com, why: "Huawei real-time"}
 - {target: oauth-login.cloud.huawei.com, why: "Huawei sign-in"}
+- {target: appgallery.huawei.com, why: "Huawei API"}
+- {target: api.search.brave.com, why: "Brave API"}
+- {target: detectportal.firefox.com, why: "Mozilla config"}
+- {target: nmcheck.gnome.org, why: "GNOME config"}

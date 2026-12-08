@@ -81,3 +81,7 @@
 - {target: plannedparenthood.org, why: "Planned Parenthood"}
 - {target: shrinerschildrens.org, why: "Shriners Children's"}
 - {target: api.wikimedia.org, why: "Wikimedia API"}
+- {target: www.patreon.com, why: "Patreon website"}
+- {target: commons.wikimedia.org, why: "Wikimedia media"}
+- {target: upload.wikimedia.org, why: "Wikimedia media"}
+- {target: web.archive.org, why: "Internet Archive website"}

@@ -63,3 +63,5 @@
 - {target: xeramail.com, why: "Xeramail Temp Mail API"}
 - {target: zerobounce.net, why: "ZeroBounce API"}
 - {target: outlook.office365.com, why: "Microsoft 365 API"}
+- {target: "imap.mail.me.com:993", why: "Apple IMAPS"}
+- {target: api.fastmail.com, why: "Fastmail API"}

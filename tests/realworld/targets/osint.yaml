@@ -24,3 +24,11 @@
 - {target: malshare.com, why: "MalShare API"}
 - {target: scanmalware.com, why: "ScanMalware API"}
 - {target: support.mywot.com, why: "Web of Trust API"}
+- {target: api.certspotter.com, why: "SSLMate Cert Spotter API"}
+- {target: api.ssllabs.com, why: "Qualys SSL Labs API"}
+- {target: urlhaus-api.abuse.ch, why: "abuse.ch API"}
+- {target: mb-api.abuse.ch, why: "abuse.ch API"}
+- {target: threatfox-api.abuse.ch, why: "abuse.ch API"}
+- {target: 2.intelx.io, why: "Intelligence X API"}
+- {target: api.zoomeye.org, why: "ZoomEye API"}
+- {target: api.criminalip.io, why: "Criminal IP API"}

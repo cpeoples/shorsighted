@@ -12,3 +12,7 @@
 - {target: radissonhotels.com, why: "hotels"}
 - {target: omnihotels.com, why: "Omni"}
 - {target: loewshotels.com, why: "Loews"}
+- {target: www.airbnb.com, why: "Airbnb website"}
+- {target: www.vrbo.com, why: "Vrbo website"}
+- {target: www.marriott.com, why: "Marriott website"}
+- {target: www.hilton.com, why: "Hilton website"}

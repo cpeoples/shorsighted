@@ -84,3 +84,19 @@
 - {target: trove.nla.gov.au, why: "Trove API"}
 - {target: content.guardianapis.com, why: "The Guardian API"}
 - {target: cloud.feedly.com, why: "Feedly API"}
+- {target: www.washingtonpost.com, why: "The Washington Post website"}
+- {target: www.wsj.com, why: "The Wall Street Journal website"}
+- {target: www.bloomberg.com, why: "Bloomberg website"}
+- {target: www.reuters.com, why: "Reuters website"}
+- {target: www.foxnews.com, why: "Fox News website"}
+- {target: www.bbc.com, why: "BBC website"}
+- {target: www.bbc.co.uk, why: "BBC website"}
+- {target: www.theguardian.com, why: "The Guardian website"}
+- {target: www.npr.org, why: "NPR website"}
+- {target: api.npr.org, why: "NPR API"}
+- {target: www.axios.com, why: "Axios website"}
+- {target: www.theverge.com, why: "The Verge website"}
+- {target: hacker-news.firebaseio.com, why: "Firebase Realtime Database API"}
+- {target: www.wikidata.org, why: "Wikidata website"}
+- {target: query.wikidata.org, why: "Wikidata API"}
+- {target: openlibrary.org, why: "Internet Archive website"}

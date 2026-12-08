@@ -176,3 +176,33 @@
 - {target: relay.walletconnect.org, why: "WalletConnect real-time"}
 - {target: pro-api.coinmarketcap.com, why: "CoinMarketCap API"}
 - {target: api.moonpay.com, why: "MoonPay API"}
+- {target: api.commerce.coinbase.com, why: "Coinbase API"}
+- {target: api.developer.coinbase.com, why: "Coinbase API"}
+- {target: advanced-trade-ws.coinbase.com, why: "Coinbase API"}
+- {target: www.bitstamp.net, why: "Bitstamp website"}
+- {target: api.bitget.com, why: "Bitget API"}
+- {target: api.gateio.ws, why: "Gate.io API"}
+- {target: api.huobi.pro, why: "HTX API"}
+- {target: api.mexc.com, why: "MEXC API"}
+- {target: api.upbit.com, why: "Upbit API"}
+- {target: api.blockchain.info, why: "Blockchain.com API"}
+- {target: api.blockcypher.com, why: "BlockCypher API"}
+- {target: api.opensea.io, why: "OpenSea API"}
+- {target: api.trongrid.io, why: "TRON API"}
+- {target: api.polygonscan.com, why: "Etherscan API"}
+- {target: api.bscscan.com, why: "Etherscan API"}
+- {target: api.arbiscan.io, why: "Etherscan API"}
+- {target: rpc.ankr.com, why: "Ankr API"}
+- {target: cloudflare-eth.com, why: "Cloudflare website"}
+- {target: polygon-mainnet.g.alchemy.com, why: "Alchemy API"}
+- {target: polygon-rpc.com, why: "Polygon website"}
+- {target: bsc-dataseed.binance.org, why: "Binance API"}
+- {target: api.1inch.dev, why: "1inch API"}
+- {target: api.0x.org, why: "0x API"}
+- {target: api.thegraph.com, why: "The Graph API"}
+- {target: gateway.thegraph.com, why: "The Graph API"}
+- {target: api.phantom.app, why: "Phantom API"}
+- {target: pro-api.coingecko.com, why: "CoinGecko API"}
+- {target: deep-index.moralis.io, why: "Moralis API"}
+- {target: api.covalenthq.com, why: "Covalent API"}
+- {target: api.dexscreener.com, why: "DEX Screener API"}
