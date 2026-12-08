@@ -83,3 +83,6 @@
 - {target: pastebin.com, why: "Pastebin API"}
 - {target: revdoku.com, why: "Revdoku API"}
 - {target: web3.storage, why: "Web3 Storage API"}
+- {target: push.services.mozilla.com, why: "Remote Settings PROD real-time"}
+- {target: realm.mongodb.com, why: "MongoDB API"}
+- {target: services.cloud.mongodb.com, why: "MongoDB API"}

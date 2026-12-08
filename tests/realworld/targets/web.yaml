@@ -30,3 +30,8 @@
 - {target: tls13.1d.pw, why: "expired cert; SecP256r1MLKEM768"}
 - {target: ietf.org, why: "IETF"}
 - {target: w3.org, why: "W3C"}
+- {target: b-graph.facebook.com, why: "Facebook API"}
+- {target: api.facebook.com, why: "Facebook API"}
+- {target: edge-chat.facebook.com, why: "Facebook real-time"}
+- {target: rupload.facebook.com, why: "Facebook uploads"}
+- {target: an.facebook.com, why: "Facebook telemetry"}

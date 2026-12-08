@@ -88,3 +88,5 @@
 - {target: transparent.pt, why: "TransparentCars API"}
 - {target: vpic.nhtsa.dot.gov, why: "NHTSA API"}
 - {target: whichtrim.com, why: "WhichTrim API"}
+- {target: auth.tesla.com, why: "Tesla sign-in"}
+- {target: streaming.vn.teslamotors.com, why: "Tesla real-time"}

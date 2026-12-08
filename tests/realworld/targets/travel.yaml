@@ -58,3 +58,5 @@
 - {target: universalorlando.com, why: "Universal Orlando"}
 - {target: sixflags.com, why: "Six Flags"}
 - {target: seaworld.com, why: "SeaWorld"}
+- {target: mobile-apps.booking.com, why: "Booking.com API"}
+- {target: apim.expedia.com, why: "Expedia API"}

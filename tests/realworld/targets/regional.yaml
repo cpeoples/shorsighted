@@ -8,3 +8,6 @@
 - {target: fly.io, why: "PaaS edge, classical"}
 - {target: "smtps://smtp.yandex.com:465", why: "SMTPS negotiating secp256r1"}
 - {target: "smtp://smtp.aol.com:587", why: "SMTP STARTTLS, PQ"}
+- {target: api.weixin.qq.com, why: "QQ API"}
+- {target: open.weixin.qq.com, why: "QQ API"}
+- {target: graph.qq.com, why: "QQ API"}

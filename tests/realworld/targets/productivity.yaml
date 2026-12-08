@@ -114,3 +114,9 @@
 - {target: wakatime.com, why: "WakaTime API"}
 - {target: webcite.co, why: "Webcite API"}
 - {target: zube.io, why: "Zube API"}
+- {target: mtalk.google.com, why: "Firebase Cloud Messaging"}
+- {target: substrate.office.com, why: "Microsoft 365 API"}
+- {target: upload.box.com, why: "Box uploads"}
+- {target: www.evernote.com, why: "Evernote API"}
+- {target: api.canva.com, why: "Canva API"}
+- {target: account.docusign.com, why: "DocuSign sign-in"}

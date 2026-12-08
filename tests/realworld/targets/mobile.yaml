@@ -187,3 +187,32 @@
 - {target: js.stripe.com, why: "Stripe.js"}
 - {target: m.stripe.network, why: "Stripe fraud signals"}
 - {target: msgstore.www.notion.so, why: "Notion live sync"}
+- {target: graph.oculus.com, why: "Meta Quest API"}
+- {target: api.apple-cloudkit.com, why: "Apple CloudKit"}
+- {target: api.onedrive.com, why: "OneDrive API"}
+- {target: api19-normal-c-useast1a.tiktokv.com, why: "TikTok API"}
+- {target: api22-normal-c-useast2a.tiktokv.com, why: "TikTok API"}
+- {target: log16-normal-c-useast1a.tiktokv.com, why: "TikTok telemetry"}
+- {target: webcast16-normal-c-useast1a.tiktokv.com, why: "TikTok real-time"}
+- {target: mon.tiktokv.com, why: "TikTok telemetry"}
+- {target: ios.prod.ftl.netflix.com, why: "Netflix API"}
+- {target: auth.hulu.com, why: "Hulu sign-in"}
+- {target: images-ssl.gotinder.com, why: "Tinder media"}
+- {target: api-m.sandbox.paypal.com, why: "PayPal sandbox"}
+- {target: m.stripe.com, why: "Stripe fraud signals"}
+- {target: r.stripe.com, why: "Stripe telemetry"}
+- {target: openapi.etsy.com, why: "Etsy API"}
+- {target: oauth.ring.com, why: "Ring sign-in"}
+- {target: app-snaps.ring.com, why: "Ring media"}
+- {target: s2s.adjust.com, why: "Adjust telemetry"}
+- {target: launches.appsflyer.com, why: "AppsFlyer telemetry"}
+- {target: conversions.appsflyer.com, why: "AppsFlyer telemetry"}
+- {target: api-mobile.soundcloud.com, why: "SoundCloud API"}
+- {target: www.notion.so, why: "Notion API"}
+- {target: remote-data.urbanairship.com, why: "Airship config"}
+- {target: in.appcenter.ms, why: "App Center telemetry"}
+- {target: ads-api.tiktok.com, why: "TikTok ads"}
+- {target: analytics.tiktok.com, why: "TikTok telemetry"}
+- {target: tr.snapchat.com, why: "Snapchat telemetry"}
+- {target: ct.pinterest.com, why: "Pinterest telemetry"}
+- {target: alb.reddit.com, why: "Reddit telemetry"}

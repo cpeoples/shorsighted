@@ -393,11 +393,12 @@ def kex_parts(rows: list[dict]) -> list[tuple[str, int, str]]:
     ]
 
 
-def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> str:
+def rw_dashboard(rows: list[dict], measured: list[dict]) -> str:
     """Summary cards and bars at the top of the real-world page."""
     pq = sum(r["kex"] == "pq_hybrid" for r in measured)
     share = pct(pq, len(measured))
-    agree = t.get("agree", 0)
+    agree = sum(r["result"] == "agree" for r in measured)
+    disagree = len(measured) - agree
     at_risk = sum(r["grade"] in ("D", "F") for r in measured)
     not_measured = len(rows) - len(measured)
     gauge = (
@@ -415,7 +416,7 @@ def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> s
         (
             "Oracle agreement",
             f"{pct(agree, len(measured))}%",
-            f"{agree} agree, {t.get('disagree', 0)} disagree",
+            f"{agree} agree, {disagree} disagree",
             "",
         ),
         ("Grade D or F", str(at_risk), "high or critical finding open", ""),
@@ -437,6 +438,9 @@ def rw_dashboard(rows: list[dict], measured: list[dict], t: dict[str, int]) -> s
 
 BADGE_FILE = HUGO_DIR / "static" / "badges" / "realworld.json"
 
+# Categories of deliberately broken test hosts, kept out of the headline numbers.
+FIXTURE_CATEGORIES = frozenset({"badssl"})
+
 
 def write_realworld_badge(pq: int, measured: int) -> None:
     """shields.io endpoint JSON for the README's Real-world badge."""
@@ -454,13 +458,23 @@ def write_realworld_badge(pq: int, measured: int) -> None:
     BADGE_FILE.write_text(json.dumps(badge) + "\n", encoding="utf-8")
 
 
+def oracle_name(version: str) -> str:
+    """'OpenSSH_10.0p2 Debian-7+deb13u4' -> 'OpenSSH 10.0'; 'OpenSSL 3.5.10' stays."""
+    m = re.match(r"(OpenSSL|LibreSSL|OpenSSH)[ _]([\d.]+)", version)
+    if not m:
+        return version
+    num = m.group(2).rstrip(".")
+    return f"{m.group(1)} {num}"
+
+
 def rw_updated(stamp: str) -> str:
-    """'Last scanned' line. realworld.js appends how long ago that was."""
+    """'Last scanned' notice. realworld.js adds local time, how long ago, and the next run."""
     when = datetime.datetime.fromisoformat(stamp).astimezone(datetime.UTC)
     label = f"{when.day} {when:%b %Y, %H:%M} UTC"
     return (
-        f'<p class="rw-updated">Last scanned <time datetime="{esc(when.isoformat())}">'
-        f"{label}</time></p>\n"
+        f'<div class="rw-updated" role="status"><strong>Last scanned</strong> '
+        f'<time datetime="{esc(when.isoformat())}">{label}</time>'
+        '<span class="rw-ago"></span><span class="rw-next"> · scans run hourly</span></div>\n'
     )
 
 
@@ -468,7 +482,7 @@ def gen_realworld() -> None:
     """Live results from the differential suite (docs/realworld.json).
 
     The JSON is written by `python -m tests.realworld --summary docs/realworld.json`
-    (by hand, or the Real-world workflow, every 6 hours); this page only renders it.
+    (by hand, or the Real-world workflow, hourly); this page only renders it.
     """
     src = DOCS / "realworld.json"
     if not src.exists():
@@ -480,9 +494,12 @@ def gen_realworld() -> None:
     t = {k: int(v) for k, v in data["totals"].items()}
     # Unreachable and intercepted rows say nothing about the real server.
     measured = [r for r in rows if r["result"] in ("agree", "disagree")]
-    pq = sum(r["kex"] == "pq_hybrid" for r in measured)
-    oracles = ", ".join(map(esc, data.get("oracles", {}).values())) or "none recorded"
-    write_realworld_badge(pq, len(measured))
+    sites = [r for r in rows if r["category"] not in FIXTURE_CATEGORIES]
+    sites_measured = [r for r in measured if r["category"] not in FIXTURE_CATEGORIES]
+    fixtures = len(rows) - len(sites)
+    pq = sum(r["kex"] == "pq_hybrid" for r in sites_measured)
+    oracles = " and ".join(map(esc, map(oracle_name, data.get("oracles", {}).values())))
+    write_realworld_badge(pq, len(sites_measured))
 
     by_cat: dict[str, list[dict]] = {}
     for r in rows:
@@ -497,15 +514,23 @@ def gen_realworld() -> None:
         "versions, certificate and trust result. A **disagree** is a bug in one "
         "of the two and fails the suite. The table records what each site did on "
         "the date below. It doesn't rate the sites, and it changes whenever they "
-        "change their configuration. A new scan runs every 6 hours.\n",
-        f"Run {esc(data['generated_at'])} · ShorSighted {esc(data['tool_version'])} · "
-        f"oracles: {oracles} · from {esc(data['probed_from'])}.\n",
+        "change their configuration. A new scan runs every hour.\n",
+        f'<p class="rw-run">ShorSighted {esc(data["tool_version"])}, checked against '
+        f"{oracles or 'no oracle'}, from {esc(data['probed_from'])}</p>\n",
         rw_updated(data["generated_at"]),
-        rw_dashboard(rows, measured, t) + "\n",
+        rw_dashboard(sites, sites_measured) + "\n",
+        *(
+            [
+                f"The cards and badge leave out the {fixtures} badssl.com test hosts, which "
+                "are misconfigured on purpose. They are still in the tables below.\n"
+            ]
+            if fixtures
+            else []
+        ),
         f"**{t['targets']} targets**: "
         + ", ".join(f"{t.get(r, 0)} {chip_label(RESULT_LABEL[r], r)}" for r in RESULT_LABEL)
         + (f", {t['flaky']} flaky once and agreed on retry" if t.get("flaky") else "")
-        + f". {pq} of {len(measured)} measured endpoints negotiated post-quantum key exchange.\n",
+        + f". {pq} of {len(sites_measured)} measured endpoints negotiated post-quantum key exchange.\n",
         *(
             [
                 f"**{t['intercepted']} targets were not measured**: a TLS-inspecting "

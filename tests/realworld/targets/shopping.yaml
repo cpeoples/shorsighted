@@ -197,3 +197,8 @@
 - {target: uglyhd.com, why: "uglyHD API"}
 - {target: uk.api.just-eat.io, why: "Just Eat UK API"}
 - {target: vantaspec.com, why: "VantaSpec API"}
+- {target: apisd.ebay.com, why: "eBay API"}
+- {target: svcs.ebay.com, why: "eBay API"}
+- {target: api.bestbuy.com, why: "Best Buy API"}
+- {target: api.mercari.jp, why: "Mercari API"}
+- {target: webapi.depop.com, why: "Depop API"}

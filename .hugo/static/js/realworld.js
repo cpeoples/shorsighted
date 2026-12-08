@@ -1,17 +1,29 @@
 // Real-world results page: sortable columns, text + category filter.
 // The table comes from build_docs.py (rw_table) as a separate file.
 
-// "Last scanned" lines (rw_updated): add how long ago. Scans run every
-// 6 hours, so older than 12 means runs were missed.
+// "Last scanned" notices (rw_updated): add local time, how long ago, and when
+// the next hourly scan should land. Older than 2 hours means a run was missed.
 (function () {
-  document.querySelectorAll(".rw-updated time").forEach(function (t) {
-    var hours = (Date.now() - Date.parse(t.getAttribute("datetime"))) / 36e5;
-    if (!(hours >= 0)) return;
-    var ago = hours < 1 ? "less than an hour ago"
-      : hours < 48 ? Math.floor(hours) + (Math.floor(hours) === 1 ? " hour ago" : " hours ago")
-      : Math.floor(hours / 24) + " days ago";
-    t.insertAdjacentText("afterend", " (" + ago + ")");
-    if (hours > 12) t.parentElement.classList.add("rw-stale");
+  document.querySelectorAll(".rw-updated").forEach(function (box) {
+    var t = box.querySelector("time");
+    var when = t && Date.parse(t.getAttribute("datetime"));
+    if (!when) return;
+    var mins = Math.floor((Date.now() - when) / 6e4);
+    if (!(mins >= 0)) return;
+    var ago = mins < 1 ? "just now"
+      : mins < 60 ? mins + (mins === 1 ? " minute ago" : " minutes ago")
+      : mins < 2880 ? Math.floor(mins / 60) + (mins < 120 ? " hour ago" : " hours ago")
+      : Math.floor(mins / 1440) + " days ago";
+    var local = new Date(when).toLocaleString(undefined, {
+      dateStyle: "medium", timeStyle: "short",
+    });
+    box.querySelector(".rw-ago").textContent = " (" + local + " your time, " + ago + ")";
+    var next = new Date(when + 36e5);
+    if (next > Date.now()) {
+      box.querySelector(".rw-next").textContent =
+        " · next scan around " + next.toLocaleTimeString(undefined, { timeStyle: "short" });
+    }
+    if (mins > 120) box.classList.add("rw-stale");
   });
 })();
 

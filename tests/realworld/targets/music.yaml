@@ -67,3 +67,19 @@
 - {target: stemconsole.ai, why: "StemConsole API"}
 - {target: tastedive.com, why: "TasteDive API"}
 - {target: theaudiodb.com, why: "TheAudioDB API"}
+- {target: api.development.push.apple.com, why: "Apple push (development)"}
+- {target: buy.itunes.apple.com, why: "App Store receipts"}
+- {target: sandbox.itunes.apple.com, why: "App Store receipts sandbox"}
+- {target: api.storekit.itunes.apple.com, why: "App Store Server API"}
+- {target: api.music.apple.com, why: "Apple Music API"}
+- {target: avs-alexa-na.amazon.com, why: "Alexa Voice Service"}
+- {target: atv-ps.amazon.com, why: "Prime Video API"}
+- {target: api-partner.spotify.com, why: "Spotify API"}
+- {target: api.deezer.com, why: "Deezer API"}
+- {target: api.tidal.com, why: "TIDAL API"}
+- {target: openapi.tidal.com, why: "TIDAL API"}
+- {target: auth.tidal.com, why: "TIDAL sign-in"}
+- {target: amp.shazam.com, why: "Shazam API"}
+- {target: api.audiomack.com, why: "Audiomack API"}
+- {target: ws.audioscrobbler.com, why: "Last.fm real-time"}
+- {target: api.pocketcasts.com, why: "Pocket Casts API"}

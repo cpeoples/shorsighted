@@ -55,3 +55,38 @@
 - {target: geforcenow.com, why: "GeForce NOW"}
 - {target: xboxlive.com, why: "Xbox Live"}
 - {target: valorant.com, why: "VALORANT"}
+- {target: apis.roblox.com, why: "Roblox API"}
+- {target: auth.roblox.com, why: "Roblox sign-in"}
+- {target: users.roblox.com, why: "Roblox API"}
+- {target: games.roblox.com, why: "Roblox API"}
+- {target: friends.roblox.com, why: "Roblox API"}
+- {target: presence.roblox.com, why: "Roblox real-time"}
+- {target: thumbnails.roblox.com, why: "Roblox media"}
+- {target: economy.roblox.com, why: "Roblox API"}
+- {target: catalog.roblox.com, why: "Roblox API"}
+- {target: avatar.roblox.com, why: "Roblox API"}
+- {target: account-public-service-prod.ol.epicgames.com, why: "Epic Games sign-in"}
+- {target: fortnite-public-service-prod11.ol.epicgames.com, why: "Epic Games API"}
+- {target: datarouter.ol.epicgames.com, why: "Epic Games telemetry"}
+- {target: api.epicgames.dev, why: "Epic Games API"}
+- {target: user.auth.xboxlive.com, why: "Xbox Live sign-in"}
+- {target: xsts.auth.xboxlive.com, why: "Xbox Live sign-in"}
+- {target: profile.xboxlive.com, why: "Xbox Live API"}
+- {target: social.xboxlive.com, why: "Xbox Live API"}
+- {target: achievements.xboxlive.com, why: "Xbox Live API"}
+- {target: m.np.playstation.com, why: "PlayStation API"}
+- {target: web.np.playstation.com, why: "PlayStation API"}
+- {target: api.accounts.nintendo.com, why: "Nintendo sign-in"}
+- {target: api-lp1.znc.srv.nintendo.net, why: "Nintendo API"}
+- {target: auth.riotgames.com, why: "Riot Games sign-in"}
+- {target: entitlements.auth.riotgames.com, why: "Riot Games sign-in"}
+- {target: oauth.battle.net, why: "Battle.net sign-in"}
+- {target: us.api.blizzard.com, why: "Blizzard API"}
+- {target: accounts.ea.com, why: "EA sign-in"}
+- {target: gateway.ea.com, why: "EA API"}
+- {target: api.clashofclans.com, why: "Supercell API"}
+- {target: api.clashroyale.com, why: "Supercell API"}
+- {target: api.brawlstars.com, why: "Supercell API"}
+- {target: pgorelease.nianticlabs.com, why: "Niantic API"}
+- {target: api.gameanalytics.com, why: "GameAnalytics telemetry"}
+- {target: api.chess.com, why: "Chess.com API"}

@@ -163,3 +163,13 @@
 - {target: uttesh.com, why: "EXUDE-API API"}
 - {target: v2.namsor.com, why: "NamSor API"}
 - {target: voxell.ai, why: "Voxell Forge API"}
+- {target: api.bing.microsoft.com, why: "Bing Search API"}
+- {target: ios.chat.openai.com, why: "ChatGPT iOS app"}
+- {target: android.chat.openai.com, why: "ChatGPT Android app"}
+- {target: neo.character.ai, why: "Character.AI API"}
+- {target: classroom.googleapis.com, why: "Google API"}
+- {target: payments.google.com, why: "Google API"}
+- {target: aiplatform.googleapis.com, why: "Google API"}
+- {target: playintegrity.googleapis.com, why: "Google API"}
+- {target: imasdk.googleapis.com, why: "Google ads"}
+- {target: firebasestorage.googleapis.com, why: "Google API"}

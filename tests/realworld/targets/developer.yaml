@@ -332,3 +332,35 @@
 - {target: whatsdownnow.com, why: "WhatsDownNow API"}
 - {target: your-domain.atlassian.net, why: "The Jira Cloud platform API"}
 - {target: zenrows.com, why: "ZenRows API"}
+- {target: browser-intake-datadoghq.com, why: "Datadog telemetry"}
+- {target: events.launchdarkly.com, why: "LaunchDarkly telemetry"}
+- {target: ms.applovin.com, why: "AppLovin ads"}
+- {target: d.applovin.com, why: "AppLovin ads"}
+- {target: rt.applovin.com, why: "AppLovin ads"}
+- {target: config.unityads.unity3d.com, why: "Unity Ads config"}
+- {target: auction.unityads.unity3d.com, why: "Unity Ads auction"}
+- {target: cdp.cloud.unity3d.com, why: "Unity API"}
+- {target: config.uca.cloud.unity3d.com, why: "Unity config"}
+- {target: improving.duckduckgo.com, why: "DuckDuckGo telemetry"}
+- {target: data.emb-api.com, why: "Embrace telemetry"}
+- {target: rs.fullstory.com, why: "FullStory telemetry"}
+- {target: heapanalytics.com, why: "Heap telemetry"}
+- {target: us.i.posthog.com, why: "PostHog API"}
+- {target: eu.i.posthog.com, why: "PostHog API"}
+- {target: track.customer.io, why: "Customer.io telemetry"}
+- {target: featuregates.org, why: "Statsig config"}
+- {target: sdk.split.io, why: "Split API"}
+- {target: events.split.io, why: "Split telemetry"}
+- {target: api.rollbar.com, why: "Rollbar API"}
+- {target: www.clarity.ms, why: "Microsoft Clarity API"}
+- {target: api.adapty.io, why: "Adapty API"}
+- {target: api.qonversion.io, why: "Qonversion API"}
+- {target: aax.amazon-adsystem.com, why: "Amazon Ads ads"}
+- {target: bidder.criteo.com, why: "Criteo ads"}
+- {target: api.vungle.com, why: "Liftoff Vungle ads"}
+- {target: ads.api.vungle.com, why: "Liftoff Vungle ads"}
+- {target: init.supersonicads.com, why: "ironSource ads"}
+- {target: outcome-ssp.supersonicads.com, why: "ironSource telemetry"}
+- {target: live.chartboost.com, why: "Chartboost ads"}
+- {target: api.w.inmobi.com, why: "InMobi ads"}
+- {target: cloud.appwrite.io, why: "Appwrite API"}

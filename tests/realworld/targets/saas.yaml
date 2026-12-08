@@ -93,3 +93,4 @@
 - {target: trendsagi.com, why: "TrendsAGI API"}
 - {target: ugc-vz.de, why: "UGC VZ API"}
 - {target: vibe-manufacturing.com, why: "Vibe Manufacturing API"}
+- {target: logx.optimizely.com, why: "Optimizely telemetry"}

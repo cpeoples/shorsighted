@@ -49,3 +49,14 @@
 - {target: myprotein.com, why: "Myprotein"}
 - {target: athleticgreens.com, why: "AG1"}
 - {target: withings.com, why: "Withings"}
+- {target: connectapi.garmin.com, why: "Garmin API"}
+- {target: sso.garmin.com, why: "Garmin sign-in"}
+- {target: api.myfitnesspal.com, why: "MyFitnessPal API"}
+- {target: api.prod.headspace.com, why: "Headspace ads"}
+- {target: api.ouraring.com, why: "Oura API"}
+- {target: cloud.ouraring.com, why: "Oura API"}
+- {target: api.prod.whoop.com, why: "WHOOP API"}
+- {target: wbsapi.withings.net, why: "Withings API"}
+- {target: www.polaraccesslink.com, why: "Polar API"}
+- {target: api.dexcom.com, why: "Dexcom API"}
+- {target: share2.dexcom.com, why: "Dexcom API"}

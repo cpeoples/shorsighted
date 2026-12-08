@@ -10,3 +10,9 @@
 - {target: rustup.rs, why: "Rust installer"}
 - {target: download.visualstudio.microsoft.com, why: "Visual Studio"}
 - {target: repo.maven.apache.org, why: "Maven Central"}
+- {target: laptop-updates.brave.com, why: "Brave config"}
+- {target: go-updater.brave.com, why: "Brave config"}
+- {target: p3a.brave.com, why: "Brave telemetry"}
+- {target: account.xiaomi.com, why: "Xiaomi sign-in"}
+- {target: push-api.cloud.huawei.com, why: "Huawei real-time"}
+- {target: oauth-login.cloud.huawei.com, why: "Huawei sign-in"}

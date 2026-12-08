@@ -10,3 +10,5 @@
 - {target: api.themoviedb.org, why: "metadata API used by Plex/Jellyfin/*arr"}
 - {target: roku.com, why: "devices"}
 - {target: sonos.com, why: "devices"}
+- {target: api.ws.sonos.com, why: "Sonos API"}
+- {target: metadata.provider.plex.tv, why: "Plex media"}

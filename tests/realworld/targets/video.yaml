@@ -104,3 +104,8 @@
 - {target: vidwords.com, why: "VidWords API"}
 - {target: ws.api.video, why: "api.video API"}
 - {target: xkcd.com, why: "XKCD API"}
+- {target: beta-api.crunchyroll.com, why: "Crunchyroll API"}
+- {target: inferred.litix.io, why: "Mux telemetry"}
+- {target: edge.api.brightcove.com, why: "Brightcove API"}
+- {target: players.brightcove.net, why: "Brightcove media"}
+- {target: cdn.jwplayer.com, why: "JW Player media"}
