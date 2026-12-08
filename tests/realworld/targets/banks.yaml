@@ -79,3 +79,41 @@
 - {target: bancolombia.com, why: "Bancolombia"}
 - {target: banorte.com, why: "Banorte"}
 - {target: standardbank.co.za, why: "Standard Bank"}
+- {target: developer.chase.com, why: "Chase developer portal"}
+- {target: developer.jpmorgan.com, why: "J.P. Morgan developer portal"}
+- {target: api.jpmorgan.com, why: "J.P. Morgan payments API"}
+- {target: api.bankofamerica.com, why: "Bank of America API"}
+- {target: developer.bankofamerica.com, why: "Bank of America developer portal"}
+- {target: api-sandbox.wellsfargo.com, why: "Wells Fargo sandbox"}
+- {target: developer.wellsfargo.com, why: "Wells Fargo Gateway portal"}
+- {target: sandbox.apihub.citi.com, why: "Citi sandbox"}
+- {target: developer.citi.com, why: "Citi Developer Hub"}
+- {target: api-sandbox.capitalone.com, why: "Capital One sandbox"}
+- {target: developer.capitalone.com, why: "Capital One DevExchange"}
+- {target: verified.capitalone.com, why: "Capital One sign-in"}
+- {target: developer.usbank.com, why: "U.S. Bank developer portal"}
+- {target: alpha-api.usbank.com, why: "U.S. Bank sandbox"}
+- {target: developer.pnc.com, why: "PNC developer portal"}
+- {target: api.pnc.com, why: "PNC API"}
+- {target: developer.truist.com, why: "Truist developer portal"}
+- {target: api.truist.com, why: "Truist API"}
+- {target: api.ob.hsbc.co.uk, why: "HSBC UK open banking"}
+- {target: developer.hsbc.com, why: "HSBC developer portal"}
+- {target: developer.barclays.com, why: "Barclays developer portal"}
+- {target: oauth.tiaa.barclays.com, why: "Barclays OAuth"}
+- {target: api.natwest.com, why: "NatWest open banking"}
+- {target: developer.lloydsbanking.com, why: "Lloyds developer portal"}
+- {target: www.bbvaapimarket.com, why: "BBVA API Market"}
+- {target: developer.db.com, why: "Deutsche Bank developer portal"}
+- {target: simulator-api.db.com, why: "Deutsche Bank sandbox"}
+- {target: api.ing.com, why: "ING API"}
+- {target: developer.ing.com, why: "ING developer portal"}
+- {target: developer.rbc.com, why: "RBC developer portal"}
+- {target: developer.td.com, why: "TD developer portal"}
+- {target: oba.revolut.com, why: "Revolut open banking"}
+- {target: b2b.revolut.com, why: "Revolut Business API"}
+- {target: developer.revolut.com, why: "Revolut developer portal"}
+- {target: api.monzo.com, why: "Monzo API"}
+- {target: openbanking.monzo.com, why: "Monzo open banking"}
+- {target: api.starlingbank.com, why: "Starling API"}
+- {target: developer.starlingbank.com, why: "Starling developer portal"}

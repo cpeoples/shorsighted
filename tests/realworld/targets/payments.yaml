@@ -81,3 +81,31 @@
 - {target: zettle.com, why: "Zettle"}
 - {target: paysafe.com, why: "Paysafe"}
 - {target: skrill.com, why: "Skrill"}
+- {target: sandbox.plaid.com, why: "Plaid sandbox"}
+- {target: cdn.plaid.com, why: "Plaid Link"}
+- {target: api.finicity.com, why: "Finicity API"}
+- {target: developer.yodlee.com, why: "Yodlee developer portal"}
+- {target: production.api.yodlee.com, why: "Yodlee API"}
+- {target: api.mx.com, why: "MX API"}
+- {target: int-api.mx.com, why: "MX sandbox"}
+- {target: api.akoya.com, why: "Akoya FDX API"}
+- {target: api.tink.com, why: "Tink API"}
+- {target: link.tink.com, why: "Tink Link"}
+- {target: api.truelayer.com, why: "TrueLayer API"}
+- {target: auth.truelayer.com, why: "TrueLayer auth"}
+- {target: bankaccountdata.gocardless.com, why: "GoCardless Bank Account Data"}
+- {target: api.belvo.com, why: "Belvo API"}
+- {target: sandbox.belvo.com, why: "Belvo sandbox"}
+- {target: api.visa.com, why: "Visa API"}
+- {target: sandbox.api.visa.com, why: "Visa sandbox"}
+- {target: developer.visa.com, why: "Visa developer portal"}
+- {target: api.mastercard.com, why: "Mastercard API"}
+- {target: sandbox.api.mastercard.com, why: "Mastercard sandbox"}
+- {target: developer.mastercard.com, why: "Mastercard developer portal"}
+- {target: developer.americanexpress.com, why: "American Express developer portal"}
+- {target: connect.stripe.com, why: "Stripe Connect"}
+- {target: sandbox-api.marqeta.com, why: "Marqeta sandbox"}
+- {target: www.marqeta.com, why: "Marqeta"}
+- {target: api.s.unit.sh, why: "Unit sandbox API"}
+- {target: api.unit.co, why: "Unit API"}
+- {target: backend.mercury.com, why: "Mercury API"}

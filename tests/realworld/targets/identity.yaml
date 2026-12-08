@@ -16,3 +16,5 @@
 - {target: clerk.com, why: "auth API"}
 - {target: workos.com, why: "auth API"}
 - {target: stytch.com, why: "auth API"}
+- {target: api.auth.adobe.com, why: "Adobe Pass TV Everywhere auth"}
+- {target: sp.auth.adobe.com, why: "Adobe Pass provider redirect"}

@@ -29,3 +29,19 @@
 - {target: bandwidth.com, why: "communications API"}
 - {target: pusher.com, why: "realtime API"}
 - {target: ably.com, why: "realtime API"}
+- {target: rest.nexmo.com, why: "Vonage SMS API"}
+- {target: api-eu.vonage.com, why: "Vonage EU API"}
+- {target: developer.vonage.com, why: "Vonage developer portal"}
+- {target: network-as-code.p-eu.rapidapi.com, why: "Nokia Network as Code"}
+- {target: networkascode.nokia.io, why: "Nokia Network as Code portal"}
+- {target: api.infobip.com, why: "Infobip API"}
+- {target: sms.api.sinch.com, why: "Sinch SMS API"}
+- {target: verification.api.sinch.com, why: "Sinch Verification API"}
+- {target: auth.sinch.com, why: "Sinch auth"}
+- {target: lookups.twilio.com, why: "Twilio Lookup"}
+- {target: messaging.bandwidth.com, why: "Bandwidth Messaging API"}
+- {target: voice.bandwidth.com, why: "Bandwidth Voice API"}
+- {target: rest-api.telesign.com, why: "Telesign API"}
+- {target: rest-ww.telesign.com, why: "Telesign global API"}
+- {target: api.glideidentity.app, why: "Glide Open Gateway API"}
+- {target: glideidentity.com, why: "Glide"}

@@ -96,3 +96,39 @@
 - {target: globe.com.ph, why: "Globe"}
 - {target: safaricom.co.ke, why: "Safaricom"}
 - {target: stc.com.sa, why: "stc"}
+- {target: api.comcast.com, why: "Comcast partner API gateway"}
+- {target: developer.comcast.com, why: "Comcast developer portal"}
+- {target: oauth.xfinity.com, why: "Xfinity OAuth"}
+- {target: login.xfinity.com, why: "Xfinity sign-in"}
+- {target: api.att.com, why: "AT&T API gateway"}
+- {target: developer.att.com, why: "AT&T developer portal"}
+- {target: oidc.idp.clogin.att.com, why: "AT&T OpenID Connect"}
+- {target: signin.att.com, why: "AT&T sign-in"}
+- {target: api.t-mobile.com, why: "T-Mobile API gateway"}
+- {target: developer.t-mobile.com, why: "T-Mobile developer portal"}
+- {target: devedge.t-mobile.com, why: "T-Mobile DevEdge"}
+- {target: account.t-mobile.com, why: "T-Mobile account sign-in"}
+- {target: brass.account.t-mobile.com, why: "T-Mobile OAuth"}
+- {target: api.verizon.com, why: "Verizon API gateway"}
+- {target: thingspace.verizon.com, why: "Verizon ThingSpace IoT"}
+- {target: 5gedge.verizon.com, why: "Verizon 5G Edge"}
+- {target: secure.verizon.com, why: "Verizon sign-in"}
+- {target: login.verizonwireless.com, why: "Verizon Wireless sign-in"}
+- {target: api.spectrum.net, why: "Spectrum API"}
+- {target: id.spectrum.net, why: "Spectrum identity"}
+- {target: watch.spectrum.net, why: "Spectrum TV app"}
+- {target: api.cox.com, why: "Cox API"}
+- {target: developer.vodafone.com, why: "Vodafone developer portal"}
+- {target: api.vodafone.com, why: "Vodafone API gateway"}
+- {target: api.orange.com, why: "Orange API gateway"}
+- {target: developer.orange.com, why: "Orange developer portal"}
+- {target: opengateway.telefonica.com, why: "Telefonica Open Gateway"}
+- {target: developer.telekom.com, why: "Deutsche Telekom developer portal"}
+- {target: accounts.login.idm.telekom.com, why: "Deutsche Telekom identity"}
+- {target: developer.bt.com, why: "BT developer portal"}
+- {target: api.ee.co.uk, why: "EE API"}
+- {target: api.rogers.com, why: "Rogers API"}
+- {target: api.bell.ca, why: "Bell API"}
+- {target: api.telus.com, why: "Telus API"}
+- {target: api.smt.docomo.ne.jp, why: "NTT DOCOMO API"}
+- {target: id.smt.docomo.ne.jp, why: "NTT DOCOMO identity"}

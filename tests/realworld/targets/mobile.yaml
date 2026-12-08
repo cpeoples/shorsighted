@@ -139,3 +139,51 @@
 - {target: api.codemagic.io, why: "Codemagic API"}
 - {target: api.emergetools.com, why: "Emerge Tools API"}
 - {target: api.dynatrace.com, why: "Dynatrace API"}
+- {target: scontent.cdninstagram.com, why: "Instagram media CDN"}
+- {target: edge-chat.instagram.com, why: "Instagram real-time chat"}
+- {target: open.tiktokapis.com, why: "TikTok Open API"}
+- {target: www.tiktok.com, why: "TikTok web and auth"}
+- {target: accounts.snapchat.com, why: "Snapchat auth"}
+- {target: cf-st.sc-cdn.net, why: "Snapchat media CDN"}
+- {target: pbs.twimg.com, why: "X images"}
+- {target: video.twimg.com, why: "X video"}
+- {target: abs.twimg.com, why: "X static assets"}
+- {target: i.redd.it, why: "Reddit images"}
+- {target: v.redd.it, why: "Reddit video"}
+- {target: i.pinimg.com, why: "Pinterest images"}
+- {target: media.licdn.com, why: "LinkedIn media"}
+- {target: static.licdn.com, why: "LinkedIn static assets"}
+- {target: g.whatsapp.net, why: "WhatsApp app endpoint"}
+- {target: cdn.discordapp.com, why: "Discord CDN"}
+- {target: media.discordapp.net, why: "Discord media proxy"}
+- {target: venus.web.telegram.org, why: "Telegram web DC"}
+- {target: wss-primary.slack.com, why: "Slack real-time"}
+- {target: edgeapi.slack.com, why: "Slack edge API"}
+- {target: files.slack.com, why: "Slack files"}
+- {target: us02web.zoom.us, why: "Zoom meeting routing"}
+- {target: storage.signal.org, why: "Signal storage service"}
+- {target: cdn.signal.org, why: "Signal attachments CDN"}
+- {target: sfu.voip.signal.org, why: "Signal group calls"}
+- {target: accounts.spotify.com, why: "Spotify auth"}
+- {target: audio-fa.scdn.co, why: "Spotify audio CDN"}
+- {target: i.scdn.co, why: "Spotify images"}
+- {target: i.ytimg.com, why: "YouTube thumbnails"}
+- {target: redirector.googlevideo.com, why: "YouTube video"}
+- {target: ichnaea.netflix.com, why: "Netflix telemetry"}
+- {target: assets.nflxext.com, why: "Netflix assets"}
+- {target: api.twitch.tv, why: "Twitch Helix API"}
+- {target: id.twitch.tv, why: "Twitch auth"}
+- {target: irc-ws.chat.twitch.tv, why: "Twitch chat WebSocket"}
+- {target: usher.ttvnw.net, why: "Twitch stream playlists"}
+- {target: api-v2.soundcloud.com, why: "SoundCloud app API"}
+- {target: api.soundcloud.com, why: "SoundCloud API"}
+- {target: i1.sndcdn.com, why: "SoundCloud images"}
+- {target: auth.uber.com, why: "Uber auth"}
+- {target: api.doordash.com, why: "DoorDash API"}
+- {target: identity.doordash.com, why: "DoorDash auth"}
+- {target: img.cdn4dd.com, why: "DoorDash images"}
+- {target: a0.muscache.com, why: "Airbnb photos and assets"}
+- {target: m.media-amazon.com, why: "Amazon media"}
+- {target: js.stripe.com, why: "Stripe.js"}
+- {target: m.stripe.network, why: "Stripe fraud signals"}
+- {target: msgstore.www.notion.so, why: "Notion live sync"}
