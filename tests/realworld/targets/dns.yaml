@@ -6,9 +6,7 @@
 - {target: controld.com, why: "protective DNS"}
 - {target: cloudflare-dns.com, why: "Cloudflare DNS over HTTPS"}
 - {target: dns.quad9.net, why: "Quad9 DNS over HTTPS"}
-- {target: doh.opendns.com, why: "OpenDNS DNS over HTTPS"}
 - {target: adguard-dns.io, why: "AdGuard DNS"}
-- {target: opendns.com, why: "OpenDNS"}
 - {target: dnsimple.com, why: "DNSimple"}
 - {target: ns1.com, why: "NS1"}
 - {target: dyn.com, why: "Dyn"}

@@ -48,7 +48,6 @@
 - {target: console.cloud.google.com, why: "GCP console"}
 - {target: okta.com, why: "IdP"}
 - {target: auth0.com, why: "IdP"}
-- {target: duo.com, why: "MFA"}
 # developer platforms and SaaS
 - {target: api.github.com, why: "GitHub API"}
 - {target: vercel.com, why: "PaaS"}
