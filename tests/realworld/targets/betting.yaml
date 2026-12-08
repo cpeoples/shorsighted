@@ -41,3 +41,17 @@
 - {target: api.the-odds-api.com, why: "The Odds API API"}
 - {target: api.underdogfantasy.com, why: "Underdog Fantasy API"}
 - {target: api.prizepicks.com, why: "PrizePicks API"}
+- {target: cloudbet.com, why: "Cloudbet API"}
+- {target: data.oddsmagnet.com, why: "Oddsmagnet API"}
+- {target: docs.odds-api.io, why: "Odds-API API"}
+- {target: moviodds.com, why: "MoviOdds API"}
+- {target: nopunt.com, why: "NoPunt API"}
+- {target: oddsbench.xyz, why: "OddsBench API"}
+- {target: oddsradarwire.com, why: "OddsRadarWire API"}
+- {target: parlay-api.com, why: "Parlay API"}
+- {target: pinnfeed.io, why: "PinnFeed API"}
+- {target: pinnwire.com, why: "PinnWire API"}
+- {target: therundown.io, why: "TheRundown API"}
+- {target: betbetter.world, why: "Bet Better API"}
+- {target: haterpicks.app, why: "HaterPicks API"}
+- {target: voxodds.com, why: "VoxOdds API"}

@@ -91,3 +91,4 @@
 - {target: auth.tesla.com, why: "Tesla sign-in"}
 - {target: streaming.vn.teslamotors.com, why: "Tesla real-time"}
 - {target: api.nhtsa.gov, why: "NHTSA API"}
+- {target: api.mercedes-benz.com, why: "Car Configurator API"}

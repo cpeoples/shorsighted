@@ -66,3 +66,6 @@
 - {target: "imap.mail.me.com:993", why: "Apple IMAPS"}
 - {target: api.fastmail.com, why: "Fastmail API"}
 - {target: mail-api.proton.me, why: "Proton API"}
+- {target: "smtps://smtp.yandex.com:465", why: "SMTPS negotiating secp256r1"}
+- {target: "smtp://smtp.aol.com:587", why: "SMTP STARTTLS, PQ"}
+- {target: api.protonmail.ch, why: "Proton API"}

@@ -30,11 +30,6 @@
 - {target: tls13.1d.pw, why: "expired cert; SecP256r1MLKEM768"}
 - {target: ietf.org, why: "IETF"}
 - {target: w3.org, why: "W3C"}
-- {target: b-graph.facebook.com, why: "Facebook API"}
-- {target: api.facebook.com, why: "Facebook API"}
-- {target: edge-chat.facebook.com, why: "Facebook real-time"}
-- {target: rupload.facebook.com, why: "Facebook uploads"}
-- {target: an.facebook.com, why: "Facebook telemetry"}
 - {target: cdn.cookielaw.org, why: "OneTrust media"}
 - {target: geolocation.onetrust.com, why: "OneTrust API"}
 - {target: consent.cookiebot.com, why: "Cookiebot API"}
@@ -52,3 +47,13 @@
 - {target: cdn.tailwindcss.com, why: "Tailwind CSS media"}
 - {target: esm.sh, why: "esm.sh website"}
 - {target: ga.jspm.io, why: "JSPM API"}
+- {target: www.gstatic.com, why: "Google website"}
+- {target: fonts.gstatic.com, why: "Google media"}
+- {target: ajax.googleapis.com, why: "Google API"}
+- {target: suggestqueries.google.com, why: "Google API"}
+- {target: www.bing.com, why: "Bing website"}
+- {target: www.microsoft.com, why: "Microsoft website"}
+- {target: www.apple.com, why: "Apple website"}
+- {target: links.duckduckgo.com, why: "DuckDuckGo API"}
+- {target: xkcd.com, why: "XKCD API"}
+- {target: s.yimg.com, why: "Yahoo media"}

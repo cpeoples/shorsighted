@@ -93,7 +93,6 @@
 - {target: trendsagi.com, why: "TrendsAGI API"}
 - {target: ugc-vz.de, why: "UGC VZ API"}
 - {target: vibe-manufacturing.com, why: "Vibe Manufacturing API"}
-- {target: logx.optimizely.com, why: "Optimizely telemetry"}
 - {target: api.datadoghq.eu, why: "Datadog API"}
 - {target: api.statuspage.io, why: "Atlassian Statuspage API"}
 - {target: api.sumologic.com, why: "Sumo Logic API"}
@@ -106,3 +105,18 @@
 - {target: insights-collector.newrelic.com, why: "New Relic telemetry"}
 - {target: log-api.newrelic.com, why: "New Relic telemetry"}
 - {target: otlp.nr-data.net, why: "New Relic API"}
+- {target: api.powerbi.com, why: "Microsoft API"}
+- {target: dynatrace.com, why: "Dynatrace"}
+- {target: sentry.io, why: "observability"}
+- {target: datadoghq.com, why: "observability"}
+- {target: pagerduty.com, why: "on-call"}
+- {target: hubspot.com, why: "CRM"}
+- {target: salesforce.com, why: "CRM"}
+- {target: zendesk.com, why: "support"}
+- {target: servicenow.com, why: "ITSM"}
+- {target: workday.com, why: "HR"}
+- {target: sap.com, why: "ERP"}
+- {target: oracle.com, why: "Akamai"}
+- {target: adobe.com, why: "SaaS"}
+- {target: autodesk.com, why: "CAD"}
+- {target: browser-intake-datadoghq.com, why: "Datadog telemetry"}

@@ -101,3 +101,5 @@
 - {target: ca.account.sony.com, why: "Sony sign-in"}
 - {target: cdp.cloud.unity3d.com, why: "Unity API"}
 - {target: config.uca.cloud.unity3d.com, why: "Unity config"}
+- {target: bungie.net, why: "Bungie.Net API"}
+- {target: esi.evetech.net, why: "EVE Swagger Interface API"}

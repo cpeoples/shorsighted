@@ -13,12 +13,32 @@
 - {target: laptop-updates.brave.com, why: "Brave config"}
 - {target: go-updater.brave.com, why: "Brave config"}
 - {target: p3a.brave.com, why: "Brave telemetry"}
-- {target: account.xiaomi.com, why: "Xiaomi sign-in"}
-- {target: push-api.cloud.huawei.com, why: "Huawei real-time"}
-- {target: oauth-login.cloud.huawei.com, why: "Huawei sign-in"}
 - {target: detectportal.firefox.com, why: "Mozilla config"}
 - {target: nmcheck.gnome.org, why: "GNOME config"}
 - {target: network-test.debian.org, why: "Debian config"}
 - {target: incoming.telemetry.mozilla.org, why: "Mozilla telemetry"}
 - {target: push.services.mozilla.com, why: "Remote Settings PROD real-time"}
 - {target: improving.duckduckgo.com, why: "DuckDuckGo telemetry"}
+- {target: connectivitycheck.gstatic.com, why: "Google config"}
+- {target: connectivitycheck.android.com, why: "Android config"}
+- {target: clients3.google.com, why: "Google config"}
+- {target: clients4.google.com, why: "Google config"}
+- {target: www.msftconnecttest.com, why: "Microsoft config"}
+- {target: www.msftncsi.com, why: "Microsoft config"}
+- {target: ctldl.windowsupdate.com, why: "Windows Update config"}
+- {target: fe2.update.microsoft.com, why: "Microsoft config"}
+- {target: update.googleapis.com, why: "Google config"}
+- {target: edge.microsoft.com, why: "Microsoft API"}
+- {target: redirector.gvt1.com, why: "Google API"}
+- {target: edgedl.me.gvt1.com, why: "Google API"}
+- {target: ota.googlezip.net, why: "Google API"}
+- {target: firefox.settings.services.mozilla.com, why: "Remote Settings PROD API"}
+- {target: settings-win.data.microsoft.com, why: "Microsoft config"}
+- {target: chromewebstore.googleapis.com, why: "Google API"}
+- {target: optimizationguide-pa.googleapis.com, why: "Google API"}
+- {target: content-autofill.googleapis.com, why: "Google API"}
+- {target: time.google.com, why: "Google API"}
+- {target: captive.apple.com, why: "Apple config"}
+- {target: fota-cloud-dn.ospserver.net, why: "Samsung API"}
+- {target: swcdn.apple.com, why: "macOS updates"}
+- {target: download.windowsupdate.com, why: "Windows Update"}

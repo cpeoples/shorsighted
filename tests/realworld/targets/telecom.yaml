@@ -132,8 +132,4 @@
 - {target: api.telus.com, why: "Telus API"}
 - {target: api.smt.docomo.ne.jp, why: "NTT DOCOMO API"}
 - {target: id.smt.docomo.ne.jp, why: "NTT DOCOMO identity"}
-- {target: api.bulksms.com, why: "BulkSMS JSON API"}
-- {target: api.callcontrol.com, why: "Call Control API"}
-- {target: api.callfire.com, why: "CallFire API Documentation API"}
 - {target: api.cloudrf.com, why: "Cloud-RF API"}
-- {target: gateway.sms77.io, why: "sms77.io API"}

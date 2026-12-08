@@ -6,12 +6,10 @@
 - {target: reuters.com, why: "wire"}
 - {target: apnews.com, why: "wire"}
 - {target: bloomberg.com, why: "finance news"}
-- {target: espn.com, why: "sports"}
 - {target: npr.org, why: "public radio"}
 - {target: aljazeera.com, why: "Middle East"}
 - {target: lemonde.fr, why: "France"}
 - {target: spiegel.de, why: "Germany"}
-- {target: weather.com, why: "weather"}
 - {target: usatoday.com, why: "USA Today"}
 - {target: latimes.com, why: "Los Angeles Times"}
 - {target: foxnews.com, why: "Fox News"}
@@ -105,10 +103,12 @@
 - {target: www.cnn.com, why: "CNN website"}
 - {target: feeds.bbci.co.uk, why: "BBC iPlayer Business Layer API"}
 - {target: www.yahoo.com, why: "Yahoo website"}
-- {target: api.login.yahoo.com, why: "Yahoo sign-in"}
 - {target: hn.algolia.com, why: "Algolia API"}
 - {target: www.wikipedia.org, why: "Wikipedia website"}
 - {target: en.wikipedia.org, why: "Wikipedia API"}
 - {target: www.fandom.com, why: "Fandom website"}
 - {target: services.fandom.com, why: "Fandom API"}
-- {target: links.duckduckgo.com, why: "DuckDuckGo API"}
+- {target: www.msn.com, why: "MSN website"}
+- {target: api.msn.com, why: "MSN API"}
+- {target: assets.msn.com, why: "MSN media"}
+- {target: dowjones.com, why: "Dow Jones"}

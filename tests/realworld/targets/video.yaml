@@ -50,41 +50,28 @@
 - {target: themoviedb.org, why: "TMDB"}
 - {target: anapioficeandfire.com, why: "An API of Ice And Fire API"}
 - {target: api.deeparteffects.com, why: "Deep Art Effects API"}
-- {target: api.flat.io, why: "Flat API"}
-- {target: api.flickr.com, why: "Flickr API Schema API"}
 - {target: api.kpainter.ai, why: "KPainter API"}
-- {target: api.musixmatch.com, why: "Musixmatch API"}
 - {target: api.shotstack.io, why: "Shotstack API"}
-- {target: api.shutterstock.com, why: "Shutterstock API Explorer API"}
 - {target: api.stream.cz, why: "Stream API"}
-- {target: api.thenounproject.com, why: "The Noun Project API"}
 - {target: api.tvmaze.com, why: "TVmaze user API"}
 - {target: api.watchmode.com, why: "Watchmode API"}
-- {target: api.zeno.fm, why: "Aggregators API Service API"}
 - {target: arcmira.com, why: "Arcmira API"}
-- {target: art19.com, why: "ART19 Content API Documentation API"}
 - {target: bulktranscripts.co, why: "BulkTranscripts API"}
-- {target: bungie.net, why: "Bungie.Net API"}
 - {target: docs.scalereach.ai, why: "ScaleReach API"}
 - {target: ee.iva-api.com, why: "Entertainment Express API"}
-- {target: esi.evetech.net, why: "EVE Swagger Interface API"}
 - {target: etmdb.com, why: "EtMDB API"}
 - {target: ffmpeg-micro.com, why: "FFmpeg Micro API"}
 - {target: finalspaceapi.com, why: "Final Space API"}
-- {target: freesound.org, why: "Freesound API"}
 - {target: galaxymovies.app, why: "Galaxy Movies API"}
 - {target: gameofthronesquotes.xyz, why: "Game of Thrones Quotes API"}
-- {target: graphql.org, why: "SWAPI GraphQL API"}
 - {target: hyperserve.io, why: "Hyperserve API"}
 - {target: ibl.api.bbci.co.uk, why: "BBC iPlayer Business Layer API"}
-- {target: image-charts.com, why: "Image-Charts API"}
 - {target: json2video.com, why: "JSON2Video API"}
 - {target: kinopipe.com, why: "KinoPipe API"}
 - {target: omdbapi.com, why: "OMDb API"}
 - {target: opensubtitles.com, why: "OpenSubtitles API"}
 - {target: rendobar.com, why: "Rendobar API"}
 - {target: shotstack.io, why: "Shotstack API"}
-- {target: spinitron.com, why: "Spinitron API"}
 - {target: staging2.freetv-app.com, why: "News Plugin API"}
 - {target: stromberg-api.de, why: "Stromberg Quotes API"}
 - {target: swapi.dev, why: "SWAPI API"}
@@ -103,7 +90,6 @@
 - {target: vidsmaller.com, why: "VidSmaller API"}
 - {target: vidwords.com, why: "VidWords API"}
 - {target: ws.api.video, why: "api.video API"}
-- {target: xkcd.com, why: "XKCD API"}
 - {target: beta-api.crunchyroll.com, why: "Crunchyroll API"}
 - {target: inferred.litix.io, why: "Mux telemetry"}
 - {target: edge.api.brightcove.com, why: "Brightcove API"}
@@ -125,23 +111,12 @@
 - {target: graphql.api.dailymotion.com, why: "Dailymotion API"}
 - {target: player.vimeo.com, why: "Vimeo API"}
 - {target: i.vimeocdn.com, why: "Vimeo media"}
-- {target: opml.radiotime.com, why: "TuneIn API"}
 - {target: www.crunchyroll.com, why: "Crunchyroll website"}
 - {target: www.hotstar.com, why: "Disney+ Hotstar website"}
 - {target: api.hotstar.com, why: "Disney+ Hotstar API"}
 - {target: www.youtube.com, why: "YouTube website"}
 - {target: m.youtube.com, why: "YouTube website"}
 - {target: s.youtube.com, why: "YouTube media"}
-- {target: open.spotify.com, why: "Spotify API"}
-- {target: mosaic.scdn.co, why: "Spotify media"}
-- {target: dealer.spotify.com, why: "Spotify real-time"}
-- {target: guc3-spclient.spotify.com, why: "Spotify API"}
-- {target: gew1-spclient.spotify.com, why: "Spotify API"}
-- {target: gae2-spclient.spotify.com, why: "Spotify API"}
-- {target: login5.spotify.com, why: "Spotify sign-in"}
-- {target: clienttoken.spotify.com, why: "Spotify API"}
-- {target: podcasters.spotify.com, why: "Spotify API"}
-- {target: www.spotify.com, why: "Spotify website"}
 - {target: www.netflix.com, why: "Netflix website"}
 - {target: secure.netflix.com, why: "Netflix sign-in"}
 - {target: codex.nflxext.com, why: "Netflix API"}
@@ -152,10 +127,6 @@
 - {target: appboot.netflix.com, why: "Netflix API"}
 - {target: uiboot.netflix.com, why: "Netflix API"}
 - {target: bam-sdk-configs.bamgrid.com, why: "Disney+ config"}
-- {target: site.web.api.espn.com, why: "ESPN API"}
-- {target: sports.core.api.espn.com, why: "ESPN API"}
-- {target: lm-api-reads.fantasy.espn.com, why: "ESPN API"}
-- {target: watch.product.api.espn.com, why: "ESPN API"}
 - {target: www.hulu.com, why: "Hulu website"}
 - {target: home.hulu.com, why: "Hulu API"}
 - {target: www.max.com, why: "Max website"}
@@ -164,6 +135,11 @@
 - {target: passport.twitch.tv, why: "Twitch sign-in"}
 - {target: pubsub-edge.twitch.tv, why: "Twitch real-time"}
 - {target: eventsub.wss.twitch.tv, why: "Twitch telemetry"}
-- {target: api-auth.soundcloud.com, why: "SoundCloud sign-in"}
 - {target: stream.mux.com, why: "Mux media"}
 - {target: image.mux.com, why: "Mux media"}
+- {target: yt3.ggpht.com, why: "YouTube media"}
+- {target: youtube.googleapis.com, why: "Google API"}
+- {target: youtubeanalytics.googleapis.com, why: "Google telemetry"}
+- {target: www.imdb.com, why: "IMDb website"}
+- {target: api.graphql.imdb.com, why: "IMDb API"}
+- {target: atv-ps.amazon.com, why: "Prime Video API"}

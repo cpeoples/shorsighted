@@ -20,17 +20,6 @@
 - {target: login.gov, why: "US government identity"}
 - {target: ssa.gov, why: "one IP serves leaf-only chain (verify 21 in OpenSSL too)"}
 # defense
-- {target: www.army.mil, why: "military (.mil, DoD PKI); apex has no A record"}
-- {target: www.navy.mil, why: "military; apex has no A record"}
-- {target: www.af.mil, why: "military; apex has no A record"}
-- {target: www.disa.mil, why: "defense IT agency; apex times out"}
-- {target: darpa.mil, why: "research"}
-- {target: nato.int, why: "alliance"}
-- {target: lockheedmartin.com, why: "defense contractor"}
-- {target: rtx.com, why: "defense contractor"}
-- {target: northropgrumman.com, why: "defense contractor"}
-- {target: boeing.com, why: "aerospace / defense"}
-- {target: gd.com, why: "defense contractor"}
 # state and local
 - {target: ca.gov, why: "California"}
 - {target: dmv.ca.gov, why: "California DMV"}
@@ -204,3 +193,6 @@
 - {target: api.govinfo.gov, why: "GovInfo API"}
 - {target: api.regulations.gov, why: "Regulations.gov API"}
 - {target: api.bls.gov, why: "BLS API"}
+- {target: canada.ca, why: "government, no TLS 1.3"}
+- {target: gov.uk, why: "government, PQ, 397-day cert"}
+- {target: data.police.uk, why: "UK Police API"}

@@ -121,3 +121,11 @@
 - {target: api.ipify.org, why: "IPify API"}
 - {target: api64.ipify.org, why: "IPify API"}
 - {target: tile.openstreetmap.org, why: "OpenStreetMap media"}
+- {target: places.googleapis.com, why: "Google Places API"}
+- {target: api.foursquare.com, why: "Foursquare API"}
+- {target: places-api.foursquare.com, why: "Foursquare Places API"}
+- {target: waze.com, why: "navigation"}
+- {target: openstreetmap.org, why: "maps"}
+- {target: mapbox.com, why: "maps API"}
+- {target: here.com, why: "maps"}
+- {target: events.mapbox.com, why: "Mapbox telemetry"}

@@ -117,3 +117,23 @@
 - {target: api.klaviyo.com, why: "Klaviyo API"}
 - {target: a.klaviyo.com, why: "Klaviyo API"}
 - {target: api.mailjet.com, why: "mailjet API"}
+- {target: statics.teams.cdn.office.net, why: "Microsoft media"}
+- {target: teams.live.com, why: "Microsoft API"}
+- {target: api.mattermost.com, why: "Mattermost API"}
+- {target: wire.com, why: "secure messaging"}
+- {target: threema.ch, why: "secure messaging"}
+- {target: twilio.com, why: "comms API"}
+- {target: sendgrid.com, why: "email API"}
+- {target: api.bulksms.com, why: "BulkSMS JSON API"}
+- {target: api.callcontrol.com, why: "Call Control API"}
+- {target: api.callfire.com, why: "CallFire API Documentation API"}
+- {target: gateway.sms77.io, why: "sms77.io API"}
+- {target: whatsapp.com, why: "Meta, 91-day certs renewed late"}
+- {target: telegram.org, why: "messaging"}
+- {target: signal.org, why: "messaging"}
+- {target: graph.whatsapp.com, why: "WhatsApp Business API"}
+- {target: cdn2.signal.org, why: "Signal media"}
+- {target: cdsi.signal.org, why: "Signal API"}
+- {target: svr2.signal.org, why: "Signal API"}
+- {target: updates.signal.org, why: "Signal config"}
+- {target: static.whatsapp.net, why: "WhatsApp media"}

@@ -14,3 +14,5 @@
 - {target: images.unsplash.com, why: "Unsplash media"}
 - {target: api.pexels.com, why: "Pexels API"}
 - {target: www.scribd.com, why: "Scribd website"}
+- {target: api.shutterstock.com, why: "Shutterstock API Explorer API"}
+- {target: api.thenounproject.com, why: "The Noun Project API"}

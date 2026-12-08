@@ -220,3 +220,6 @@
 - {target: payments.google.com, why: "Google API"}
 - {target: apple-pay-gateway.apple.com, why: "Apple API"}
 - {target: apple-pay-gateway-cert.apple.com, why: "Apple sandbox"}
+- {target: pay-api.amazon.com, why: "Amazon API"}
+- {target: privacy.com, why: "Privacy.com API"}
+- {target: x.klarnacdn.net, why: "Klarna API"}

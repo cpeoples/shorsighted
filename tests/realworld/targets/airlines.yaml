@@ -38,3 +38,5 @@
 - {target: www.united.com, why: "United Airlines website"}
 - {target: www.aa.com, why: "American Airlines website"}
 - {target: www.southwest.com, why: "Southwest Airlines website"}
+- {target: api.lufthansa.com, why: "LH Partner API"}
+- {target: api.transavia.com, why: "Transavia API"}

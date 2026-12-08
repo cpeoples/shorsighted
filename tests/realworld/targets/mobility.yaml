@@ -22,10 +22,7 @@
 - {target: api-docs.izi.travel, why: "Izi API"}
 - {target: api.cts-strasbourg.eu, why: "CTS API"}
 - {target: api.departureboard.io, why: "departureboard.io API"}
-- {target: api.lufthansa.com, why: "LH Partner API"}
-- {target: api.mercedes-benz.com, why: "Car Configurator API"}
 - {target: api.tfl.gov.uk, why: "Transport for London, England API"}
-- {target: api.transavia.com, why: "Transavia API"}
 - {target: api.travelriskapi.com, why: "Travel Risk Aviation API"}
 - {target: api.wmata.com, why: "Real-Time Bus Predictions API"}
 - {target: apimetro.dev, why: "Apimetro API"}
@@ -91,3 +88,10 @@
 - {target: partner-api.grab.com, why: "Grab API"}
 - {target: web-production.lime.bike, why: "Lime API"}
 - {target: gbfs.citibikenyc.com, why: "Citi Bike API"}
+- {target: api.gojekapi.com, why: "Gojek API"}
+- {target: www.uber.com, why: "Uber website"}
+- {target: m.uber.com, why: "Uber website"}
+- {target: www.lyft.com, why: "Lyft website"}
+- {target: www.waze.com, why: "Waze website"}
+- {target: api.citybik.es, why: "City Bikes API"}
+- {target: developer.jcdecaux.com, why: "JCDecaux Bike API"}

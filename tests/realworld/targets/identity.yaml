@@ -1,8 +1,6 @@
 - {target: login.live.com, why: "Microsoft account sign-in"}
 - {target: idmsa.apple.com, why: "Apple sign-in"}
-- {target: www.facebook.com, why: "Meta sign-in"}
 - {target: login.salesforce.com, why: "Salesforce sign-in"}
-- {target: console.aws.amazon.com, why: "AWS console"}
 - {target: id.atlassian.com, why: "Atlassian sign-in"}
 - {target: auth.atlassian.com, why: "Atlassian OAuth"}
 - {target: ims-na1.adobelogin.com, why: "Adobe sign-in"}
@@ -56,3 +54,15 @@
 - {target: api.devicecheck.apple.com, why: "Apple API"}
 - {target: api.development.devicecheck.apple.com, why: "Apple sandbox"}
 - {target: challenges.cloudflare.com, why: "Cloudflare API"}
+- {target: login.microsoft.com, why: "Microsoft sign-in"}
+- {target: account.live.com, why: "Microsoft sign-in"}
+- {target: myaccount.google.com, why: "Google sign-in"}
+- {target: login.microsoftonline.com, why: "Entra ID"}
+- {target: accounts.google.com, why: "Google identity"}
+- {target: appleid.apple.com, why: "Apple identity"}
+- {target: signin.aws.amazon.com, why: "AWS console sign-in"}
+- {target: okta.com, why: "IdP"}
+- {target: auth0.com, why: "IdP"}
+- {target: account.xiaomi.com, why: "Xiaomi sign-in"}
+- {target: oauth-login.cloud.huawei.com, why: "Huawei sign-in"}
+- {target: api.login.yahoo.com, why: "Yahoo sign-in"}

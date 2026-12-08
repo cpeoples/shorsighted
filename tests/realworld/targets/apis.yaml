@@ -153,3 +153,4 @@
 - {target: notify.dropboxapi.com, why: "Dropbox real-time"}
 - {target: api-iam.intercom.io, why: "Intercom API"}
 - {target: res.cloudinary.com, why: "Cloudinary media"}
+- {target: api.bing.microsoft.com, why: "Bing Search API"}

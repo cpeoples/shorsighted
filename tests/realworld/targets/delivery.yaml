@@ -4,12 +4,6 @@
 - {target: grubhub.com, why: "delivery"}
 - {target: deliveroo.co.uk, why: "UK delivery"}
 - {target: just-eat.co.uk, why: "UK delivery"}
-- {target: starbucks.com, why: "app ordering"}
-- {target: mcdonalds.com, why: "app ordering"}
-- {target: dominos.com, why: "online ordering"}
-- {target: chipotle.com, why: "online ordering"}
-- {target: opentable.com, why: "reservations"}
-- {target: yelp.com, why: "reviews"}
 - {target: wolt.com, why: "Europe, delivery"}
 - {target: glovoapp.com, why: "Europe, delivery"}
 - {target: zomato.com, why: "India, delivery"}
@@ -29,14 +23,10 @@
 - {target: roadie.com, why: "Roadie"}
 - {target: lalamove.com, why: "Lalamove"}
 - {target: www.instacart.com, why: "Instacart website"}
-- {target: www.starbucks.com, why: "Starbucks website"}
-- {target: order.dominos.com, why: "Domino's API"}
-- {target: www.dominos.com, why: "Domino's website"}
 - {target: www.ubereats.com, why: "Uber Eats website"}
 - {target: www.doordash.com, why: "DoorDash website"}
 - {target: www.grubhub.com, why: "Grubhub website"}
 - {target: www.just-eat.co.uk, why: "Just Eat website"}
 - {target: www.swiggy.com, why: "Swiggy website"}
 - {target: www.zomato.com, why: "Zomato website"}
-- {target: www.opentable.com, why: "OpenTable website"}
-- {target: www.yelp.com, why: "Yelp website"}
+- {target: uk.api.just-eat.io, why: "Just Eat UK API"}

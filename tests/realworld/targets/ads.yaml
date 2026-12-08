@@ -1,0 +1,72 @@
+- {target: ad.doubleclick.net, why: "Google ads"}
+- {target: securepubads.g.doubleclick.net, why: "Google ads"}
+- {target: pubads.g.doubleclick.net, why: "Google ads"}
+- {target: cm.g.doubleclick.net, why: "Google ads"}
+- {target: static.doubleclick.net, why: "Google media"}
+- {target: tpc.googlesyndication.com, why: "Google ads"}
+- {target: www.googleadservices.com, why: "Google ads"}
+- {target: adservice.google.com, why: "Google ads"}
+- {target: s.amazon-adsystem.com, why: "Amazon Ads media"}
+- {target: c.amazon-adsystem.com, why: "Amazon Ads ads"}
+- {target: aax.amazon-adsystem.com, why: "Amazon Ads ads"}
+- {target: advertising-api.amazon.com, why: "Amazon API"}
+- {target: snap.licdn.com, why: "LinkedIn telemetry"}
+- {target: bat.bing.com, why: "Bing telemetry"}
+- {target: bidder.criteo.com, why: "Criteo ads"}
+- {target: api.vungle.com, why: "Liftoff Vungle ads"}
+- {target: ads.api.vungle.com, why: "Liftoff Vungle ads"}
+- {target: config.ads.vungle.com, why: "Liftoff Vungle config"}
+- {target: init.supersonicads.com, why: "ironSource ads"}
+- {target: outcome-ssp.supersonicads.com, why: "ironSource telemetry"}
+- {target: logs.ironsrc.mobi, why: "ironSource telemetry"}
+- {target: live.chartboost.com, why: "Chartboost ads"}
+- {target: da.chartboost.com, why: "Chartboost ads"}
+- {target: api.w.inmobi.com, why: "InMobi ads"}
+- {target: config.inmobi.com, why: "InMobi config"}
+- {target: ib.adnxs.com, why: "Xandr ads"}
+- {target: acdn.adnxs.com, why: "Xandr ads"}
+- {target: prebid.adnxs.com, why: "Xandr ads"}
+- {target: fastlane.rubiconproject.com, why: "Magnite ads"}
+- {target: ads.pubmatic.com, why: "PubMatic ads"}
+- {target: hbopenbid.pubmatic.com, why: "PubMatic ads"}
+- {target: htlb.casalemedia.com, why: "Index Exchange media"}
+- {target: static.criteo.net, why: "Criteo media"}
+- {target: gum.criteo.com, why: "Criteo ads"}
+- {target: tlx.3lift.com, why: "TripleLift ads"}
+- {target: widgets.outbrain.com, why: "Outbrain ads"}
+- {target: log.outbrain.com, why: "Outbrain telemetry"}
+- {target: cdn.taboola.com, why: "Taboola media"}
+- {target: trc.taboola.com, why: "Taboola ads"}
+- {target: a.applovin.com, why: "AppLovin ads"}
+- {target: ms4.applovin.com, why: "AppLovin ads"}
+- {target: prod-a.applovin.com, why: "AppLovin ads"}
+- {target: assets.applovin.com, why: "AppLovin media"}
+- {target: ms.applovin.com, why: "AppLovin ads"}
+- {target: d.applovin.com, why: "AppLovin ads"}
+- {target: rt.applovin.com, why: "AppLovin ads"}
+- {target: config.unityads.unity3d.com, why: "Unity Ads config"}
+- {target: auction.unityads.unity3d.com, why: "Unity Ads auction"}
+- {target: publisher-config.unityads.unity3d.com, why: "Unity config"}
+- {target: httpkafka.unityads.unity3d.com, why: "Unity telemetry"}
+- {target: auction-load.unityads.unity3d.com, why: "Unity ads"}
+- {target: configure.rayjump.com, why: "Mintegral config"}
+- {target: setting.rayjump.com, why: "Mintegral ads"}
+- {target: analytics.rayjump.com, why: "Mintegral telemetry"}
+- {target: impression-east.liftoff.io, why: "Liftoff Vungle telemetry"}
+- {target: cdn2.inner-active.mobi, why: "DT Exchange media"}
+- {target: wv.inner-active.mobi, why: "DT Exchange ads"}
+- {target: api16-access-sg.pangle.io, why: "Pangle ads"}
+- {target: ws.tapjoyads.com, why: "Tapjoy real-time"}
+- {target: init.startappservice.com, why: "Start.io ads"}
+- {target: ads.yahoo.com, why: "Yahoo ads"}
+- {target: ads-api.tiktok.com, why: "TikTok ads"}
+- {target: tr.snapchat.com, why: "Snapchat telemetry"}
+- {target: ct.pinterest.com, why: "Pinterest telemetry"}
+- {target: ads-api.x.com, why: "X ads"}
+- {target: alb.reddit.com, why: "Reddit telemetry"}
+- {target: imasdk.googleapis.com, why: "Google ads"}
+- {target: px.ads.linkedin.com, why: "LinkedIn telemetry"}
+- {target: static.ads-twitter.com, why: "X media"}
+- {target: trk.pinterest.com, why: "Pinterest telemetry"}
+- {target: mobile.yandexadexchange.net, why: "Yandex ads"}
+- {target: an.yandex.ru, why: "Yandex ads"}

@@ -132,3 +132,5 @@
 - {target: client-api.8slp.net, why: "Eight Sleep API"}
 - {target: auth-api.8slp.net, why: "Eight Sleep sign-in"}
 - {target: eutils.ncbi.nlm.nih.gov, why: "NIH API"}
+- {target: api.dexcom.com, why: "Dexcom API"}
+- {target: share2.dexcom.com, why: "Dexcom API"}

@@ -1,5 +1,4 @@
 - {target: instagram.com, why: "Meta, 91-day certs renewed late"}
-- {target: whatsapp.com, why: "Meta, 91-day certs renewed late"}
 - {target: x.com, why: "social"}
 - {target: linkedin.com, why: "Microsoft edge"}
 - {target: reddit.com, why: "Fastly"}
@@ -14,8 +13,6 @@
 - {target: quora.com, why: "Q&A"}
 - {target: substack.com, why: "newsletters"}
 - {target: nextdoor.com, why: "local social"}
-- {target: telegram.org, why: "messaging"}
-- {target: signal.org, why: "messaging"}
 - {target: weibo.com, why: "China"}
 - {target: line.me, why: "Japan / Taiwan messaging"}
 - {target: kakao.com, why: "Korea messaging"}
@@ -89,19 +86,12 @@
 - {target: xfetch.io, why: "xfetch API"}
 - {target: xfluxapi.com, why: "XFlux API"}
 - {target: graph.threads.net, why: "Threads API"}
-- {target: graph.whatsapp.com, why: "WhatsApp Business API"}
 - {target: business-api.tiktok.com, why: "TikTok API"}
 - {target: gcp.api.snapchat.com, why: "Snapchat API"}
 - {target: aws.api.snapchat.com, why: "Snapchat API"}
 - {target: us-east1-aws.api.snapchat.com, why: "Snapchat API"}
 - {target: kit.snapchat.com, why: "Snapchat API"}
 - {target: gql-fed.reddit.com, why: "Reddit API"}
-- {target: events.reddit.com, why: "Reddit telemetry"}
-- {target: trk.pinterest.com, why: "Pinterest telemetry"}
-- {target: cdn2.signal.org, why: "Signal media"}
-- {target: cdsi.signal.org, why: "Signal API"}
-- {target: svr2.signal.org, why: "Signal API"}
-- {target: updates.signal.org, why: "Signal config"}
 - {target: api.letterboxd.com, why: "Letterboxd API"}
 - {target: bsky.social, why: "Bluesky API"}
 - {target: api.bsky.app, why: "Bluesky API"}
@@ -116,7 +106,6 @@
 - {target: gd2.line.naver.jp, why: "LINE API"}
 - {target: g.tenor.com, why: "Tenor API"}
 - {target: www.linkedin.com, why: "LinkedIn website"}
-- {target: px.ads.linkedin.com, why: "LinkedIn telemetry"}
 - {target: connect.facebook.net, why: "Facebook API"}
 - {target: static.xx.fbcdn.net, why: "Facebook media"}
 - {target: scontent.xx.fbcdn.net, why: "Facebook media"}
@@ -124,8 +113,6 @@
 - {target: www.messenger.com, why: "Facebook website"}
 - {target: twitter.com, why: "X website"}
 - {target: t.co, why: "X website"}
-- {target: static.ads-twitter.com, why: "X media"}
-- {target: analytics.twitter.com, why: "X telemetry"}
 - {target: www.capcut.com, why: "CapCut website"}
 - {target: styles.redditmedia.com, why: "Reddit media"}
 - {target: emoji.redditmedia.com, why: "Reddit media"}
@@ -154,7 +141,6 @@
 - {target: mqtt-mini.facebook.com, why: "Facebook real-time"}
 - {target: www.instagram.com, why: "Instagram website"}
 - {target: static.cdninstagram.com, why: "Instagram media"}
-- {target: static.whatsapp.net, why: "WhatsApp media"}
 - {target: ton.twimg.com, why: "X API"}
 - {target: m.tiktok.com, why: "TikTok website"}
 - {target: ads.tiktok.com, why: "TikTok ads"}
@@ -168,6 +154,16 @@
 - {target: www.pinterest.com, why: "Pinterest website"}
 - {target: s.pinimg.com, why: "Pinterest media"}
 - {target: v1.pinimg.com, why: "Pinterest media"}
-- {target: www.ticketmaster.com, why: "Ticketmaster website"}
 - {target: kapi.kakao.com, why: "Kakao API"}
 - {target: kauth.kakao.com, why: "Kakao sign-in"}
+- {target: tenor.googleapis.com, why: "Google API"}
+- {target: www.facebook.com, why: "Meta sign-in"}
+- {target: www.tiktok.com, why: "TikTok web and auth"}
+- {target: meetup.com, why: "Meetup"}
+- {target: api.meetup.com, why: "Meetup API"}
+- {target: api.flickr.com, why: "Flickr API Schema API"}
+- {target: b-graph.facebook.com, why: "Facebook API"}
+- {target: api.facebook.com, why: "Facebook API"}
+- {target: edge-chat.facebook.com, why: "Facebook real-time"}
+- {target: rupload.facebook.com, why: "Facebook uploads"}
+- {target: an.facebook.com, why: "Facebook telemetry"}

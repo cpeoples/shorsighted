@@ -63,15 +63,11 @@
 - {target: slicelife.com, why: "pizza ordering"}
 - {target: www.chick-fil-a.com, why: "restaurant chain"}
 # APIs restaurant apps use: places, menus, nutrition, reservations, POS
-- {target: places.googleapis.com, why: "Google Places API"}
 - {target: api.yelp.com, why: "Yelp Places API"}
-- {target: places-api.foursquare.com, why: "Foursquare Places API"}
-- {target: api.foursquare.com, why: "Foursquare API"}
 - {target: api.documenu.com, why: "Documenu menu API"}
 - {target: trackapi.nutritionix.com, why: "Nutritionix API"}
 - {target: api.edamam.com, why: "Edamam nutrition API"}
 - {target: api.spoonacular.com, why: "Spoonacular food API"}
-- {target: rapidapi.com, why: "RapidAPI marketplace"}
 - {target: platform.opentable.com, why: "OpenTable API"}
 - {target: api.thefork.com, why: "TheFork API"}
 - {target: ws-api.toasttab.com, why: "Toast POS API"}
@@ -122,3 +118,14 @@
 - {target: www.toasttab.com, why: "Toast website"}
 - {target: web.squarecdn.com, why: "Square website"}
 - {target: connect.squareupsandbox.com, why: "Square sandbox"}
+- {target: starbucks.com, why: "app ordering"}
+- {target: www.starbucks.com, why: "Starbucks website"}
+- {target: mcdonalds.com, why: "app ordering"}
+- {target: chipotle.com, why: "online ordering"}
+- {target: dominos.com, why: "online ordering"}
+- {target: www.dominos.com, why: "Domino's website"}
+- {target: order.dominos.com, why: "Domino's API"}
+- {target: opentable.com, why: "reservations"}
+- {target: www.opentable.com, why: "OpenTable website"}
+- {target: yelp.com, why: "reviews"}
+- {target: www.yelp.com, why: "Yelp website"}
