@@ -181,7 +181,6 @@
 - {target: genderize.io, why: "Genderize.io API"}
 - {target: geracodigo.com.br, why: "GeraCode API"}
 - {target: getping.info, why: "GETPing API"}
-- {target: getsandbox.com, why: "Sandbox API"}
 - {target: ghost.org, why: "Ghost API"}
 - {target: githubtrends.app, why: "GithubTrends API"}
 - {target: go.netlicensing.io, why: "Labs64 NetLicensing RESTful API Test Center API"}
@@ -194,11 +193,9 @@
 - {target: host.io, why: "Host.io API"}
 - {target: hostdealradar.com, why: "HostDealRadar API"}
 - {target: hourora.app, why: "Hourora API"}
-- {target: http2.pro, why: "HTTP2.Pro API"}
 - {target: httpbin.org, why: "httpbin.org API"}
 - {target: hub.openapihub.com, why: "OpenAPIHub API"}
 - {target: hunter.io, why: "Hunter API"}
-- {target: icanhazepoch.com, why: "Icanhazepoch API"}
 - {target: indexagentica.com, why: "Index Agentica API"}
 - {target: invowerk.dev, why: "invowerk API"}
 - {target: ip-fast.com, why: "ip-fast.com API"}
@@ -218,7 +215,6 @@
 - {target: kroki.io, why: "Kroki API"}
 - {target: labelixa.com, why: "Labelixa API"}
 - {target: latestat.com, why: "latest@ API"}
-- {target: lgtm.com, why: "LGTM API specification API"}
 - {target: libraries.io, why: "Libraries.io API"}
 - {target: litport.net, why: "Litport Free Proxy API"}
 - {target: liveordown.com, why: "LiveOrDown API"}
@@ -244,7 +240,6 @@
 - {target: noqt.no-qt.chatgpt.site, why: "Yumi Wheel Evidence API"}
 - {target: octocrawl.dev, why: "Octocrawl API"}
 - {target: onlinecompiler.io, why: "OnlineCompiler API"}
-- {target: opengraphr.com, why: "OpenGraphr API"}
 - {target: openqr.uk, why: "OpenQR API"}
 - {target: orcascan.com, why: "Orca Scan API"}
 - {target: outagedeck.com, why: "OutageDeck API"}

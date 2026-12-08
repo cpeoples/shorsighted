@@ -182,7 +182,6 @@
 - {target: smartapi.angelbroking.com, why: "SmartAPI API"}
 - {target: stanzaapi.com, why: "Stanza VAT Validator API"}
 - {target: stockdata.org, why: "StockData API"}
-- {target: styvio.com, why: "Styvio API"}
 - {target: sugra.ai, why: "Sugra API"}
 - {target: t21.one, why: "T21 API"}
 - {target: tickerinside.com, why: "TickerInside API"}

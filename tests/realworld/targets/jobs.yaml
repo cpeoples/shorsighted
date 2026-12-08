@@ -5,7 +5,6 @@
 - {target: careerbuilder.com, why: "job board"}
 - {target: dice.com, why: "tech jobs"}
 - {target: wellfound.com, why: "startup jobs"}
-- {target: handshake.com, why: "student jobs"}
 - {target: upwork.com, why: "freelance"}
 - {target: fiverr.com, why: "freelance"}
 - {target: seek.com.au, why: "Australia"}
@@ -20,7 +19,6 @@
 - {target: icims.com, why: "ATS"}
 - {target: simplyhired.com, why: "SimplyHired"}
 - {target: builtin.com, why: "Built In"}
-- {target: hired.com, why: "Hired"}
 - {target: joinhandshake.com, why: "Handshake"}
 - {target: snagajob.com, why: "Snagajob"}
 - {target: flexjobs.com, why: "FlexJobs"}

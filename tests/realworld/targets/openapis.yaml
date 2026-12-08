@@ -16,7 +16,6 @@
 - {target: api.vectara.io, why: "Vectara API"}
 - {target: api.vonage.com, why: "Account API"}
 - {target: api2.bigoven.com, why: "1,000,000+ Recipe and Grocery List API"}
-- {target: cenit.io, why: "Cenit IO - REST API Specification API"}
 - {target: chat.stream-io-api.com, why: "Stream Chat API"}
 - {target: data.orghunter.com, why: "OrgHunter API"}
 - {target: geodesystems.com, why: "geodesystems.com:443 API"}

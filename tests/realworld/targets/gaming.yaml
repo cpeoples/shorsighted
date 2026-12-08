@@ -54,7 +54,6 @@
 - {target: speedrun.com, why: "Speedrun.com"}
 - {target: geforcenow.com, why: "GeForce NOW"}
 - {target: xboxlive.com, why: "Xbox Live"}
-- {target: valorant.com, why: "VALORANT"}
 - {target: apis.roblox.com, why: "Roblox API"}
 - {target: auth.roblox.com, why: "Roblox sign-in"}
 - {target: users.roblox.com, why: "Roblox API"}

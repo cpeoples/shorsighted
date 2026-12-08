@@ -62,7 +62,6 @@
 - {target: einvoiceengine.com, why: "EInvoice Engine API"}
 - {target: eurovalidate.com, why: "EuroValidate API"}
 - {target: firmbase.be, why: "Firmbase API"}
-- {target: fundingsignals.net, why: "Funding Signals API"}
 - {target: globalentityapi.com, why: "GlobalEntity API"}
 - {target: gstinapi.in, why: "gstinapi API"}
 - {target: hailtrades.com, why: "Hailtrades API"}
@@ -86,7 +85,6 @@
 - {target: registerwire.uk, why: "RegisterWire API"}
 - {target: requstory.com, why: "Requstory API"}
 - {target: rundossier.com, why: "RunDossier API"}
-- {target: signaliz.docs.buildwithfern.com, why: "Signaliz API"}
 - {target: softoteca.com.br, why: "Softoteca API"}
 - {target: tomba.io, why: "Tomba email finder API"}
 - {target: tradedatahub.net, why: "TradeDataHub API"}
