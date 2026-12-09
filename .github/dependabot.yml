@@ -13,10 +13,15 @@ updates:
         dependency-type: production
 
   - package-ecosystem: pip
-    # Hash-pinned build frontend used by release.yml.
+    # Hash-pinned installs for CI and the release: buildfrontend.txt, dev.txt,
+    # runtime.txt, docs.txt and audit.txt. Weekly, like the pyproject.toml
+    # pins they follow; test_ci_locks.py fails a PR that leaves them apart.
     directory: /.github
     schedule:
-      interval: monthly
+      interval: weekly
+    groups:
+      locks:
+        patterns: ["*"]
 
   - package-ecosystem: github-actions
     # "/" covers .github/workflows/*.yml and the root action.yml.

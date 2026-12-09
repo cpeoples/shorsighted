@@ -1,0 +1,10 @@
+# Compiled with the pyproject.toml dev extra into .github/dev.txt.
+# Build backend from [build-system], so CI can install the project with
+# --no-build-isolation and nothing unpinned.
+hatchling>=1.24
+hatch-vcs>=0.5.0
+# hatchling needs it for the editable install (pip install -e).
+editables
+# pip-compile keeps only what the current platform needs; click and pytest
+# also need colorama on Windows.
+colorama
