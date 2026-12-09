@@ -186,7 +186,7 @@ def tls(ip: str, port: int, sni: str, starttls: str | None) -> Oracle:
         if _ok(base):
             break
         base = _s_client(pq_bin, ip, port, sni, starttls, "-tls1_3")
-    only13 = ("-tls1_3",)
+    only13: tuple[str, ...] = ("-tls1_3",)
     if not _ok(base) and "SSL alert" in base:
         # boot.net.anydesk.com answers a hello offering only TLS 1.3 with alert 71
         # but negotiates 1.3 when 1.2 is offered too, as browsers and the tool do.
