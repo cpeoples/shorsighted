@@ -468,13 +468,13 @@ def oracle_name(version: str) -> str:
 
 
 def rw_updated(stamp: str) -> str:
-    """'Last scanned' notice. realworld.js adds local time, how long ago, and the next run."""
+    """'Last scanned' notice. realworld.js adds local time and how long ago."""
     when = datetime.datetime.fromisoformat(stamp).astimezone(datetime.UTC)
     label = f"{when.day} {when:%b %Y, %H:%M} UTC"
     return (
         f'<div class="rw-updated" role="status"><strong>Last scanned</strong> '
         f'<time datetime="{esc(when.isoformat())}">{label}</time>'
-        '<span class="rw-ago"></span><span class="rw-next"> · scans run hourly</span></div>\n'
+        '<span class="rw-ago"></span></div>\n'
     )
 
 
@@ -514,7 +514,7 @@ def gen_realworld() -> None:
         "versions, certificate and trust result. A **disagree** is a bug in one "
         "of the two and fails the suite. The table records what each site did on "
         "the date below. It doesn't rate the sites, and it changes whenever they "
-        "change their configuration. A new scan runs every hour.\n",
+        "change their configuration.\n",
         f'<p class="rw-run">ShorSighted {esc(data["tool_version"])}, checked against '
         f"{oracles or 'no oracle'}, from {esc(data['probed_from'])}</p>\n",
         rw_updated(data["generated_at"]),
@@ -850,7 +850,7 @@ def company_cell(target: str, icons: dict[str, str]) -> str:
             'loading="lazy" decoding="async">'
         )
     return (
-        f'<td data-sort="{esc(name.lower())}"><button type="button" class="rw-co" '
+        f'<td class="rw-co-cell" data-sort="{esc(name.lower())}"><button type="button" class="rw-co" '
         f'data-rw-co="{esc(name)}" title="Show only {esc(name)}">{img}{esc(name)}</button></td>'
     )
 

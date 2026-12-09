@@ -192,14 +192,18 @@
   opacity: 0.75;
   font-size: 0.9em;
 }
-/* Company cell: clicking filters to that company. */
+/* Company cell: clicking filters to that company. Long names wrap. */
+.nowrap-table td.rw-co-cell {
+  white-space: normal;
+  min-width: 8em;
+  max-width: 11em;
+}
 .rw-sortable button.rw-co {
   all: unset;
   display: inline-flex;
   align-items: center;
   gap: 0.45em;
   cursor: pointer;
-  white-space: nowrap;
 }
 .rw-sortable button.rw-co:hover {
   text-decoration: underline;
@@ -231,8 +235,7 @@
   background: color-mix(in srgb, var(--PRIMARY-color) 10%, transparent);
   font-size: 0.9em;
 }
-.rw-updated .rw-ago,
-.rw-updated .rw-next {
+.rw-updated .rw-ago {
   opacity: 0.75;
 }
 .rw-updated.rw-stale {

@@ -1,8 +1,8 @@
 // Real-world results page: sortable columns, text + category filter.
 // The table comes from build_docs.py (rw_table) as a separate file.
 
-// "Last scanned" notices (rw_updated): add local time, how long ago, and when
-// the next hourly scan should land. Older than 2 hours means a run was missed.
+// "Last scanned" notices (rw_updated): add local time and how long ago.
+// Older than 2 hours means a run was missed or is still queued.
 (function () {
   document.querySelectorAll(".rw-updated").forEach(function (box) {
     var t = box.querySelector("time");
@@ -18,11 +18,6 @@
       dateStyle: "medium", timeStyle: "short",
     });
     box.querySelector(".rw-ago").textContent = " (" + local + " your time, " + ago + ")";
-    var next = new Date(when + 36e5);
-    if (next > Date.now()) {
-      box.querySelector(".rw-next").textContent =
-        " · next scan around " + next.toLocaleTimeString(undefined, { timeStyle: "short" });
-    }
     if (mins > 120) box.classList.add("rw-stale");
   });
 })();
