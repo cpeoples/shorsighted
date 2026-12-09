@@ -1,0 +1,3 @@
+# Release dependency audit in release.yml.
+# Compiled against dev.txt (-c), since both install into the same environment.
+pip-audit==2.10.1

@@ -78,12 +78,31 @@ Runtime dependencies are kept few and widely used: each one has to be
 maintained, Apache-2.0-compatible and needed by a core feature. Add one in
 `[project].dependencies` with a lower bound only; dev tools in the `dev` extra
 are pinned exactly. pip installs everything from PyPI. Dependabot opens update
-pull requests weekly (pip, GitHub Actions) and monthly (Docker base images,
-the release build tools in `.github/buildfrontend.txt`), and dependency review
+pull requests weekly (pip, GitHub Actions, the CI locks in `.github/`) and
+monthly (Docker base images), and dependency review
 blocks pull requests that add a vulnerable or disallowed-license package.
-GitHub Actions are pinned to full commit SHAs. The release build installs its
+GitHub Actions are pinned to full commit SHAs and Docker base images to
+digests. The release build installs its
 frontend from hash-pinned requirements and records every runtime dependency
 in the CycloneDX SBOM. See [SECURITY.md](SECURITY.md) for remediation times.
+
+CI installs from hash-pinned locks in `.github/`, not straight from
+`pyproject.toml`: `dev.txt` (lint and tests), `runtime.txt` (the real-world
+scan), `docs.txt` (site build, link check) and `audit.txt` (release audit).
+`tests/unit/test_ci_locks.py` fails if a lock falls behind `pyproject.toml`.
+After changing a dependency, regenerate the locks with pip-tools on Python 3.12:
+
+```sh
+cd .github
+pip-compile --allow-unsafe --generate-hashes --strip-extras --extra dev \
+  --output-file=dev.txt ../pyproject.toml dev.in
+pip-compile --allow-unsafe --generate-hashes --strip-extras -c dev.txt \
+  --output-file=runtime.txt ../pyproject.toml runtime.in
+pip-compile --allow-unsafe --generate-hashes --strip-extras -c dev.txt \
+  --output-file=audit.txt audit.in
+pip-compile --allow-unsafe --generate-hashes --strip-extras \
+  --output-file=docs.txt docs.in
+```
 
 ## Updating a deadline
 

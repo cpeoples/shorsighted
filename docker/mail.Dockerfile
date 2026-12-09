@@ -1,6 +1,6 @@
 # Real Postfix 3.11 + Dovecot 2.4 on OpenSSL 3.5 for tests/integration/test_docker_mail.py.
 # One image; each compose service picks the daemon and its TLS configuration.
-FROM alpine:3.24
+FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
 
 RUN apk add --no-cache postfix dovecot dovecot-pop3d openssl \
  && openssl version && postconf -d mail_version && dovecot --version \
