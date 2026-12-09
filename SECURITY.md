@@ -110,6 +110,12 @@ CodeQL (Python and GitHub Actions) runs on every pull request and push, and
 weekly. Its results are a required check: a new error-level finding blocks the
 merge. ruff and mypy (strict) are required checks too.
 
+OpenSSF Scorecard runs weekly and on every push to `main`. It checks the
+repository settings and workflows (branch protection, pinned actions, token
+permissions) and publishes to code scanning and
+[scorecard.dev](https://scorecard.dev/viewer/?uri=github.com/cpeoples/shorsighted).
+It is not a required check, so a lower score never blocks a merge.
+
 | Finding | Remediation |
 | --- | --- |
 | Critical, high or error-level | Fixed before merge; on `main`, within 14 days |
