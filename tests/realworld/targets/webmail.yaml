@@ -32,3 +32,13 @@
 - {target: wp.pl, why: "WP"}
 - {target: onet.pl, why: "Onet"}
 - {target: app.hey.com, why: "HEY API"}
+- {target: mail.zoho.com, why: "webmail"}
+- {target: login.aol.com, why: "webmail"}
+- {target: www.aol.com, why: "webmail"}
+- {target: mail.yandex.ru, why: "webmail"}
+- {target: e.mail.ru, why: "webmail"}
+- {target: www.gmx.com, why: "webmail"}
+- {target: www.gmx.net, why: "webmail"}
+- {target: www.mail.com, why: "webmail"}
+- {target: app.tuta.com, why: "webmail"}
+- {target: www.fastmail.com, why: "webmail"}

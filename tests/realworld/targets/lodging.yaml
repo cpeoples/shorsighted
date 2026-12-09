@@ -16,3 +16,11 @@
 - {target: www.vrbo.com, why: "Vrbo website"}
 - {target: www.marriott.com, why: "Marriott website"}
 - {target: www.hilton.com, why: "Hilton website"}
+- {target: www.ihg.com, why: "hotel"}
+- {target: www.hyatt.com, why: "hotel"}
+- {target: www.choicehotels.com, why: "hotel"}
+- {target: www.wyndhamhotels.com, why: "hotel"}
+- {target: www.bestwestern.com, why: "hotel"}
+- {target: all.accor.com, why: "hotel"}
+- {target: www.fourseasons.com, why: "hotel"}
+- {target: www.ritzcarlton.com, why: "hotel"}

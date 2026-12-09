@@ -66,3 +66,47 @@
 - {target: api.komoot.de, why: "komoot API"}
 - {target: fitness.googleapis.com, why: "Google API"}
 - {target: wger.de, why: "Wger API"}
+- {target: www.noom.com, why: "wellness app"}
+- {target: www.weightwatchers.com, why: "wellness app"}
+- {target: www.myfitnesspal.com, why: "wellness app"}
+- {target: www.headspace.com, why: "wellness app"}
+- {target: www.calm.com, why: "wellness app"}
+- {target: flo.health, why: "wellness app"}
+- {target: helloclue.com, why: "wellness app"}
+- {target: www.naturalcycles.com, why: "wellness app"}
+- {target: www.healthifyme.com, why: "wellness app"}
+- {target: www.loseit.com, why: "fitness and nutrition app"}
+- {target: www.carbmanager.com, why: "fitness and nutrition app"}
+- {target: insighttimer.com, why: "fitness and nutrition app"}
+- {target: www.tenpercent.com, why: "fitness and nutrition app"}
+- {target: www.wakingup.com, why: "fitness and nutrition app"}
+- {target: www.sleepcycle.com, why: "fitness and nutrition app"}
+- {target: fitbod.me, why: "fitness and nutrition app"}
+- {target: www.hevyapp.com, why: "fitness and nutrition app"}
+- {target: api.hevyapp.com, why: "fitness and nutrition app"}
+- {target: www.jefit.com, why: "fitness and nutrition app"}
+- {target: www.mapmyrun.com, why: "fitness and nutrition app"}
+- {target: www.whoop.com, why: "wearable and training"}
+- {target: www.eightsleep.com, why: "wearable and training"}
+- {target: www.garmin.com, why: "wearable and training"}
+- {target: www.polar.com, why: "wearable and training"}
+- {target: www.suunto.com, why: "wearable and training"}
+- {target: www.wahoofitness.com, why: "wearable and training"}
+- {target: www.trainerroad.com, why: "wearable and training"}
+- {target: www.trainingpeaks.com, why: "wearable and training"}
+- {target: www.zwift.com, why: "wearable and training"}
+- {target: www.onepeloton.com, why: "wearable and training"}
+- {target: www.tonal.com, why: "wearable and training"}
+- {target: www.hydrow.com, why: "wearable and training"}
+- {target: www.underarmour.com, why: "wearable and training"}
+- {target: www.mindbodyonline.com, why: "gym and classes"}
+- {target: api.mindbodyonline.com, why: "gym and classes"}
+- {target: www.planetfitness.com, why: "gym and classes"}
+- {target: www.lafitness.com, why: "gym and classes"}
+- {target: www.equinox.com, why: "gym and classes"}
+- {target: www.orangetheory.com, why: "gym and classes"}
+- {target: www.crunch.com, why: "gym and classes"}
+- {target: www.24hourfitness.com, why: "gym and classes"}
+- {target: www.goldsgym.com, why: "gym and classes"}
+- {target: www.lifetime.life, why: "gym and classes"}
+- {target: www.ymca.org, why: "gym and classes"}

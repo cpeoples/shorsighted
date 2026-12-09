@@ -115,3 +115,37 @@
 - {target: api.windy.com, why: "Windy API"}
 - {target: www.weather.com, why: "The Weather Channel website"}
 - {target: weather.com, why: "weather"}
+- {target: www.wunderground.com, why: "weather"}
+- {target: www.weather.gov, why: "weather"}
+- {target: forecast.weather.gov, why: "weather"}
+- {target: radar.weather.gov, why: "weather"}
+- {target: www.windy.com, why: "weather"}
+- {target: www.ventusky.com, why: "weather"}
+- {target: www.metoffice.gov.uk, why: "weather"}
+- {target: www.bom.gov.au, why: "weather"}
+- {target: www.dwd.de, why: "weather"}
+- {target: www.yr.no, why: "weather"}
+- {target: www.weatherbug.com, why: "weather"}
+- {target: www.theweathernetwork.com, why: "weather"}
+- {target: www.foreca.com, why: "weather"}
+- {target: www.meteoblue.com, why: "weather"}
+- {target: www.lightningmaps.org, why: "weather"}
+- {target: www.spc.noaa.gov, why: "weather"}
+- {target: www.nhc.noaa.gov, why: "weather"}
+- {target: www.tropicaltidbits.com, why: "weather"}
+- {target: www.pivotalweather.com, why: "weather"}
+- {target: www.surfline.com, why: "weather"}
+- {target: www.windguru.cz, why: "weather"}
+- {target: api.sunrise-sunset.org, why: "weather"}
+- {target: tidesandcurrents.noaa.gov, why: "earth and air quality data"}
+- {target: waterservices.usgs.gov, why: "earth and air quality data"}
+- {target: www.airnowapi.org, why: "earth and air quality data"}
+- {target: api.openaq.org, why: "earth and air quality data"}
+- {target: www2.purpleair.com, why: "earth and air quality data"}
+- {target: api.purpleair.com, why: "earth and air quality data"}
+- {target: map.purpleair.com, why: "earth and air quality data"}
+- {target: www.iqair.com, why: "earth and air quality data"}
+- {target: api.airvisual.com, why: "earth and air quality data"}
+- {target: api.waqi.info, why: "earth and air quality data"}
+- {target: firms.modaps.eosdis.nasa.gov, why: "earth and air quality data"}
+- {target: eonet.gsfc.nasa.gov, why: "earth and air quality data"}

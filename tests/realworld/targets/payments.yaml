@@ -223,3 +223,15 @@
 - {target: pay-api.amazon.com, why: "Amazon API"}
 - {target: privacy.com, why: "Privacy.com API"}
 - {target: x.klarnacdn.net, why: "Klarna API"}
+- {target: checkoutshopper-live.adyen.com, why: "payments and KYC"}
+- {target: checkoutshopper-test.adyen.com, why: "payments and KYC"}
+- {target: checkout.razorpay.com, why: "payments and KYC"}
+- {target: lumberjack.razorpay.com, why: "payments and KYC"}
+- {target: access.worldpay.com, why: "payments and KYC"}
+- {target: try.access.worldpay.com, why: "payments and KYC"}
+- {target: api.cybersource.com, why: "payments and KYC"}
+- {target: apitest.cybersource.com, why: "payments and KYC"}
+- {target: api.paysafe.com, why: "payments and KYC"}
+- {target: api.alloy.co, why: "payments and KYC"}
+- {target: api.shuftipro.com, why: "payments and KYC"}
+- {target: api.dave.com, why: "payments and KYC"}

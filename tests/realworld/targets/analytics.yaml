@@ -75,3 +75,25 @@
 - {target: logx.optimizely.com, why: "Optimizely telemetry"}
 - {target: mc.yandex.ru, why: "Yandex telemetry"}
 - {target: report.appmetrica.yandex.net, why: "Yandex telemetry"}
+- {target: us.sentry.io, why: "mobile SDK telemetry"}
+- {target: de.sentry.io, why: "mobile SDK telemetry"}
+- {target: api.bugsnag.com, why: "mobile SDK telemetry"}
+- {target: api.raygun.io, why: "mobile SDK telemetry"}
+- {target: api.shakebugs.com, why: "mobile SDK telemetry"}
+- {target: app.pendo.io, why: "mobile SDK telemetry"}
+- {target: cdn.pendo.io, why: "mobile SDK telemetry"}
+- {target: data.pendo.io, why: "mobile SDK telemetry"}
+- {target: fast.appcues.com, why: "mobile SDK telemetry"}
+- {target: api.appcues.com, why: "mobile SDK telemetry"}
+- {target: cdn.walkme.com, why: "mobile SDK telemetry"}
+- {target: cdn-pci.optimizely.com, why: "mobile SDK telemetry"}
+- {target: dev.visualwebsiteoptimizer.com, why: "mobile SDK telemetry"}
+- {target: try.abtasty.com, why: "mobile SDK telemetry"}
+- {target: api.us3.datadoghq.com, why: "observability intake"}
+- {target: api.ap1.datadoghq.com, why: "observability intake"}
+- {target: api.ddog-gov.com, why: "observability intake"}
+- {target: http-intake.logs.us3.datadoghq.com, why: "observability intake"}
+- {target: http-intake.logs.us5.datadoghq.com, why: "observability intake"}
+- {target: http-intake.logs.datadoghq.eu, why: "observability intake"}
+- {target: api.eu.newrelic.com, why: "observability intake"}
+- {target: insights-collector.eu01.nr-data.net, why: "observability intake"}

@@ -205,3 +205,121 @@
 - {target: api.covalenthq.com, why: "Covalent API"}
 - {target: api.dexscreener.com, why: "DEX Screener API"}
 - {target: spectrocoin.com, why: "SpectroCoin Merchant API"}
+- {target: www.coinbase.com, why: "crypto exchange"}
+- {target: www.kraken.com, why: "crypto exchange"}
+- {target: www.binance.com, why: "crypto exchange"}
+- {target: api.messari.io, why: "crypto market data"}
+- {target: www.glassnode.com, why: "crypto market data"}
+- {target: api.glassnode.com, why: "crypto market data"}
+- {target: api.santiment.net, why: "crypto market data"}
+- {target: lunarcrush.com, why: "crypto market data"}
+- {target: www.coinmarketcap.com, why: "crypto market data"}
+- {target: www.coingecko.com, why: "crypto market data"}
+- {target: www.bybit.com, why: "crypto exchange"}
+- {target: www.kucoin.com, why: "crypto exchange"}
+- {target: www.gate.io, why: "crypto exchange"}
+- {target: www.htx.com, why: "crypto exchange"}
+- {target: www.mexc.com, why: "crypto exchange"}
+- {target: www.bitget.com, why: "crypto exchange"}
+- {target: www.crypto.com, why: "crypto exchange"}
+- {target: www.gemini.com, why: "crypto exchange"}
+- {target: www.bitfinex.com, why: "crypto exchange"}
+- {target: www.upbit.com, why: "crypto exchange"}
+- {target: www.bithumb.com, why: "crypto exchange"}
+- {target: www.bitflyer.com, why: "crypto exchange"}
+- {target: api.bitflyer.com, why: "crypto exchange"}
+- {target: coincheck.com, why: "crypto exchange"}
+- {target: www.bitso.com, why: "crypto exchange"}
+- {target: api.bitso.com, why: "crypto exchange"}
+- {target: www.mercadobitcoin.com.br, why: "crypto exchange"}
+- {target: www.luno.com, why: "crypto exchange"}
+- {target: api.luno.com, why: "crypto exchange"}
+- {target: www.wazirx.com, why: "crypto exchange"}
+- {target: api.wazirx.com, why: "crypto exchange"}
+- {target: www.coindcx.com, why: "crypto exchange"}
+- {target: api.coindcx.com, why: "crypto exchange"}
+- {target: www.btcmarkets.net, why: "crypto exchange"}
+- {target: api.btcmarkets.net, why: "crypto exchange"}
+- {target: www.independentreserve.com, why: "crypto exchange"}
+- {target: www.coinspot.com.au, why: "crypto exchange"}
+- {target: www.swyftx.com, why: "crypto exchange"}
+- {target: api.strike.me, why: "crypto exchange"}
+- {target: www.swan.com, why: "crypto exchange"}
+- {target: hodlhodl.com, why: "crypto exchange"}
+- {target: www.blockchain.com, why: "crypto wallet"}
+- {target: portfolio.metamask.io, why: "crypto wallet"}
+- {target: gas.api.infura.io, why: "crypto wallet"}
+- {target: assets-cdn.trustwallet.com, why: "crypto wallet"}
+- {target: www.ledger.com, why: "crypto wallet"}
+- {target: suite.trezor.io, why: "crypto wallet"}
+- {target: data.trezor.io, why: "crypto wallet"}
+- {target: eth.llamarpc.com, why: "blockchain RPC"}
+- {target: ethereum-rpc.publicnode.com, why: "blockchain RPC"}
+- {target: ethereum.publicnode.com, why: "blockchain RPC"}
+- {target: rpc.flashbots.net, why: "blockchain RPC"}
+- {target: mainnet.base.org, why: "blockchain RPC"}
+- {target: base.llamarpc.com, why: "blockchain RPC"}
+- {target: arb1.arbitrum.io, why: "blockchain RPC"}
+- {target: mainnet.optimism.io, why: "blockchain RPC"}
+- {target: api.avax.network, why: "blockchain RPC"}
+- {target: rpc.ftm.tools, why: "blockchain RPC"}
+- {target: rpc.gnosischain.com, why: "blockchain RPC"}
+- {target: bsc-dataseed1.binance.org, why: "blockchain RPC"}
+- {target: bsc-dataseed2.binance.org, why: "blockchain RPC"}
+- {target: rpc.linea.build, why: "blockchain RPC"}
+- {target: mainnet.era.zksync.io, why: "blockchain RPC"}
+- {target: rpc.scroll.io, why: "blockchain RPC"}
+- {target: rpc.mantle.xyz, why: "blockchain RPC"}
+- {target: forno.celo.org, why: "blockchain RPC"}
+- {target: evm.cronos.org, why: "blockchain RPC"}
+- {target: mainnet.aurora.dev, why: "blockchain RPC"}
+- {target: solana-mainnet.g.alchemy.com, why: "blockchain RPC"}
+- {target: api.devnet.solana.com, why: "blockchain RPC"}
+- {target: api.testnet.solana.com, why: "blockchain RPC"}
+- {target: fullnode.mainnet.sui.io, why: "blockchain RPC"}
+- {target: fullnode.mainnet.aptoslabs.com, why: "blockchain RPC"}
+- {target: api.mainnet.aptoslabs.com, why: "blockchain RPC"}
+- {target: rpc.mainnet.near.org, why: "blockchain RPC"}
+- {target: toncenter.com, why: "blockchain RPC"}
+- {target: tonapi.io, why: "blockchain RPC"}
+- {target: xrplcluster.com, why: "blockchain RPC"}
+- {target: s1.ripple.com, why: "blockchain RPC"}
+- {target: s2.ripple.com, why: "blockchain RPC"}
+- {target: horizon.stellar.org, why: "blockchain RPC"}
+- {target: api.mainnet.hiro.so, why: "blockchain RPC"}
+- {target: cardano-mainnet.blockfrost.io, why: "blockchain RPC"}
+- {target: api.koios.rest, why: "blockchain RPC"}
+- {target: rpc.cosmos.directory, why: "blockchain RPC"}
+- {target: rpc.polkadot.io, why: "blockchain RPC"}
+- {target: polkadot.api.subscan.io, why: "blockchain RPC"}
+- {target: api.hyperliquid.xyz, why: "DeFi and on-chain data API"}
+- {target: indexer.dydx.trade, why: "DeFi and on-chain data API"}
+- {target: eth-api.lido.fi, why: "DeFi and on-chain data API"}
+- {target: api.curve.fi, why: "DeFi and on-chain data API"}
+- {target: api.llama.fi, why: "DeFi and on-chain data API"}
+- {target: yields.llama.fi, why: "DeFi and on-chain data API"}
+- {target: coins.llama.fi, why: "DeFi and on-chain data API"}
+- {target: stablecoins.llama.fi, why: "DeFi and on-chain data API"}
+- {target: api.dune.com, why: "DeFi and on-chain data API"}
+- {target: api.arkhamintelligence.com, why: "DeFi and on-chain data API"}
+- {target: api.zerion.io, why: "DeFi and on-chain data API"}
+- {target: api.debank.com, why: "DeFi and on-chain data API"}
+- {target: pro-openapi.debank.com, why: "DeFi and on-chain data API"}
+- {target: api.rabby.io, why: "DeFi and on-chain data API"}
+- {target: safe-transaction-mainnet.safe.global, why: "DeFi and on-chain data API"}
+- {target: metadata.ens.domains, why: "DeFi and on-chain data API"}
+- {target: api-mainnet.magiceden.dev, why: "DeFi and on-chain data API"}
+- {target: api.jup.ag, why: "DeFi and on-chain data API"}
+- {target: api.raydium.io, why: "DeFi and on-chain data API"}
+- {target: api-v3.raydium.io, why: "DeFi and on-chain data API"}
+- {target: frontend-api.pump.fun, why: "DeFi and on-chain data API"}
+- {target: api.geckoterminal.com, why: "DeFi and on-chain data API"}
+- {target: public-api.birdeye.so, why: "DeFi and on-chain data API"}
+- {target: li.quest, why: "DeFi and on-chain data API"}
+- {target: api.socket.tech, why: "DeFi and on-chain data API"}
+- {target: api.across.to, why: "DeFi and on-chain data API"}
+- {target: api.relay.link, why: "DeFi and on-chain data API"}
+- {target: api.wormholescan.io, why: "DeFi and on-chain data API"}
+- {target: api.blockchair.com, why: "DeFi and on-chain data API"}
+- {target: chain.so, why: "DeFi and on-chain data API"}
+- {target: api.whatsonchain.com, why: "DeFi and on-chain data API"}

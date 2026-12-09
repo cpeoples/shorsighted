@@ -46,3 +46,7 @@
 - {target: gateway.sezzle.com, why: "Sezzle API"}
 - {target: www.creditkarma.com, why: "Credit Karma website"}
 - {target: www.nerdwallet.com, why: "NerdWallet website"}
+- {target: www.experian.com, why: "credit bureau and lender"}
+- {target: www.equifax.com, why: "credit bureau and lender"}
+- {target: www.transunion.com, why: "credit bureau and lender"}
+- {target: www.synchrony.com, why: "credit bureau and lender"}

@@ -222,3 +222,144 @@
 - {target: sydney.bing.com, why: "Bing API"}
 - {target: copilot-proxy.githubusercontent.com, why: "GitHub API"}
 - {target: cursor.com, why: "Cursor"}
+- {target: www.midjourney.com, why: "AI product"}
+- {target: www.krea.ai, why: "AI product"}
+- {target: www.udio.com, why: "AI product"}
+- {target: you.com, why: "AI product"}
+- {target: www.phind.com, why: "AI product"}
+- {target: replika.ai, why: "AI product"}
+- {target: www.jasper.ai, why: "AI product"}
+- {target: www.copy.ai, why: "AI product"}
+- {target: gamma.app, why: "AI product"}
+- {target: www.descript.com, why: "AI product"}
+- {target: www.heygen.com, why: "AI product"}
+- {target: www.synthesia.io, why: "AI product"}
+- {target: www.captions.ai, why: "AI product"}
+- {target: www.opus.pro, why: "AI product"}
+- {target: leonardo.ai, why: "AI product"}
+- {target: ideogram.ai, why: "AI product"}
+- {target: playground.com, why: "AI product"}
+- {target: lexica.art, why: "AI product"}
+- {target: civitai.com, why: "AI product"}
+- {target: tensor.art, why: "AI product"}
+- {target: codestral.mistral.ai, why: "AI product"}
+- {target: www.deepseek.com, why: "AI product"}
+- {target: pi.ai, why: "AI product"}
+- {target: kimi.moonshot.cn, why: "AI product"}
+- {target: tongyi.aliyun.com, why: "AI product"}
+- {target: yiyan.baidu.com, why: "AI product"}
+- {target: www.doubao.com, why: "AI product"}
+- {target: chatglm.cn, why: "AI product"}
+- {target: labs.perplexity.ai, why: "AI product"}
+- {target: notebooklm.google.com, why: "AI product"}
+- {target: colab.research.google.com, why: "AI product"}
+- {target: v0.app, why: "AI coding tool"}
+- {target: www.blackbox.ai, why: "AI coding tool"}
+- {target: registry.ollama.ai, why: "local models and model registry"}
+- {target: nvcr.io, why: "local models and model registry"}
+- {target: platform.openai.com, why: "model API"}
+- {target: api.llama.com, why: "model API"}
+- {target: integrate.api.nvidia.com, why: "model API"}
+- {target: api.ngc.nvidia.com, why: "model API"}
+- {target: api.writer.com, why: "model API"}
+- {target: api.reka.ai, why: "model API"}
+- {target: api.upstage.ai, why: "model API"}
+- {target: api.inceptionlabs.ai, why: "model API"}
+- {target: api.featherless.ai, why: "model API"}
+- {target: api.deepinfra.com, why: "model API"}
+- {target: api.roboflow.com, why: "model API"}
+- {target: detect.roboflow.com, why: "model API"}
+- {target: api.scale.com, why: "ML data and evaluation"}
+- {target: api.labelbox.com, why: "ML data and evaluation"}
+- {target: www.comet.com, why: "ML data and evaluation"}
+- {target: app.neptune.ai, why: "ML data and evaluation"}
+- {target: api.arize.com, why: "ML data and evaluation"}
+- {target: api.braintrust.dev, why: "ML data and evaluation"}
+- {target: api.promptlayer.com, why: "ML data and evaluation"}
+- {target: cloud.qdrant.io, why: "vector DB and agent memory"}
+- {target: console.weaviate.cloud, why: "vector DB and agent memory"}
+- {target: api.trychroma.com, why: "vector DB and agent memory"}
+- {target: api.turbopuffer.com, why: "vector DB and agent memory"}
+- {target: api.mem0.ai, why: "vector DB and agent memory"}
+- {target: api.getzep.com, why: "vector DB and agent memory"}
+- {target: api.letta.com, why: "vector DB and agent memory"}
+- {target: api.e2b.dev, why: "vector DB and agent memory"}
+- {target: api.unstructuredapp.io, why: "document parsing"}
+- {target: api.cloud.llamaindex.ai, why: "document parsing"}
+- {target: platform.reducto.ai, why: "document parsing"}
+- {target: api.mathpix.com, why: "document parsing"}
+- {target: asr.api.speechmatics.com, why: "speech and voice"}
+- {target: api.gladia.io, why: "speech and voice"}
+- {target: api.cartesia.ai, why: "speech and voice"}
+- {target: app.resemble.ai, why: "speech and voice"}
+- {target: api.hume.ai, why: "speech and voice"}
+- {target: api.vapi.ai, why: "speech and voice"}
+- {target: api.retellai.com, why: "speech and voice"}
+- {target: api.bland.ai, why: "speech and voice"}
+- {target: api.wit.ai, why: "speech and voice"}
+- {target: dialogflow.googleapis.com, why: "speech and voice"}
+- {target: api-free.deepl.com, why: "translation"}
+- {target: api.deepl.com, why: "translation"}
+- {target: www.deepl.com, why: "translation"}
+- {target: api.mymemory.translated.net, why: "translation"}
+- {target: libretranslate.com, why: "translation"}
+- {target: eastus.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: eastus.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: eastus.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: eastus2.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: eastus2.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: eastus2.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus2.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus2.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus2.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus3.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus3.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westus3.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: centralus.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: centralus.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: centralus.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: southcentralus.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: southcentralus.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: southcentralus.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: northeurope.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: northeurope.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: northeurope.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westeurope.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westeurope.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: westeurope.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: uksouth.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: uksouth.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: uksouth.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: francecentral.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: francecentral.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: francecentral.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: germanywestcentral.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: germanywestcentral.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: germanywestcentral.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: swedencentral.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: swedencentral.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: swedencentral.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: japaneast.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: japaneast.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: japaneast.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: australiaeast.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: australiaeast.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: australiaeast.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: southeastasia.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: southeastasia.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: southeastasia.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: canadacentral.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: canadacentral.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: canadacentral.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: koreacentral.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: koreacentral.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: koreacentral.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: brazilsouth.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: brazilsouth.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: brazilsouth.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: centralindia.api.cognitive.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: centralindia.tts.speech.microsoft.com, why: "Azure AI regional endpoint"}
+- {target: centralindia.stt.speech.microsoft.com, why: "Azure AI regional endpoint"}

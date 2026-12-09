@@ -4,3 +4,14 @@
 - {target: entrust.com, why: "CA"}
 - {target: keyfactor.com, why: "PKI, PQC migration"}
 - {target: venafi.com, why: "Venafi"}
+- {target: acme-v02.api.letsencrypt.org, why: "ACME, OCSP and CRL"}
+- {target: acme-staging-v02.api.letsencrypt.org, why: "ACME, OCSP and CRL"}
+- {target: acme.zerossl.com, why: "ACME, OCSP and CRL"}
+- {target: www.digicert.com, why: "ACME, OCSP and CRL"}
+- {target: ocsp.digicert.com, why: "ACME, OCSP and CRL"}
+- {target: crl3.digicert.com, why: "ACME, OCSP and CRL"}
+- {target: ocsp.globalsign.com, why: "ACME, OCSP and CRL"}
+- {target: ocsp.pki.goog, why: "ACME, OCSP and CRL"}
+- {target: rekor.sigstore.dev, why: "ACME, OCSP and CRL"}
+- {target: fulcio.sigstore.dev, why: "ACME, OCSP and CRL"}
+- {target: tuf-repo-cdn.sigstore.dev, why: "ACME, OCSP and CRL"}

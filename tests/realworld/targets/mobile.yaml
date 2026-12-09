@@ -237,3 +237,7 @@
 - {target: firebase.googleapis.com, why: "Firebase API"}
 - {target: firebaseremoteconfig.googleapis.com, why: "Firebase Remote Config"}
 - {target: crashlyticsreports-pa.googleapis.com, why: "Firebase Crashlytics"}
+- {target: onesignal.com, why: "push notifications"}
+- {target: cdn.onesignal.com, why: "push notifications"}
+- {target: cp.pushwoosh.com, why: "push notifications"}
+- {target: api.batch.com, why: "push notifications"}

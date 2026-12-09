@@ -37,3 +37,8 @@
 - {target: elster.de, why: "ELSTER"}
 - {target: www.agenciatributaria.es, why: "Agencia Tributaria"}
 - {target: ird.govt.nz, why: "Inland Revenue"}
+- {target: rest.avatax.com, why: "tax filing and sales tax"}
+- {target: sandbox-rest.avatax.com, why: "tax filing and sales tax"}
+- {target: api.taxjar.com, why: "tax filing and sales tax"}
+- {target: www.everlance.com, why: "mileage tracking"}
+- {target: mileiq.com, why: "mileage tracking"}

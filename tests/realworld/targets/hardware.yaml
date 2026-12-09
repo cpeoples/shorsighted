@@ -12,3 +12,42 @@
 - {target: asus.com, why: "PCs"}
 - {target: acer.com, why: "PCs"}
 - {target: microcenter.com, why: "retail"}
+- {target: www.samsung.com, why: "phone maker"}
+- {target: www.oneplus.com, why: "phone maker"}
+- {target: www.oppo.com, why: "phone maker"}
+- {target: www.vivo.com, why: "phone maker"}
+- {target: www.realme.com, why: "phone maker"}
+- {target: www.motorola.com, why: "phone maker"}
+- {target: nothing.tech, why: "phone maker"}
+- {target: www.sony.com, why: "phone maker"}
+- {target: www.lg.com, why: "phone maker"}
+- {target: store.google.com, why: "phone maker"}
+- {target: www.fairphone.com, why: "phone maker"}
+- {target: www.huawei.com, why: "phone maker"}
+- {target: consumer.huawei.com, why: "phone maker"}
+- {target: www.honor.com, why: "phone maker"}
+- {target: www.mi.com, why: "phone maker"}
+- {target: www.nokia.com, why: "phone maker"}
+- {target: www.hmd.com, why: "phone maker"}
+- {target: www.tcl.com, why: "phone maker"}
+- {target: www.asus.com, why: "PC and peripherals"}
+- {target: www.lenovo.com, why: "PC and peripherals"}
+- {target: www.dell.com, why: "PC and peripherals"}
+- {target: www.hp.com, why: "PC and peripherals"}
+- {target: www.acer.com, why: "PC and peripherals"}
+- {target: www.msi.com, why: "PC and peripherals"}
+- {target: www.razer.com, why: "PC and peripherals"}
+- {target: www.logitech.com, why: "PC and peripherals"}
+- {target: www.corsair.com, why: "PC and peripherals"}
+- {target: steelseries.com, why: "PC and peripherals"}
+- {target: www.bose.com, why: "audio"}
+- {target: www.sonos.com, why: "audio"}
+- {target: www.jbl.com, why: "audio"}
+- {target: www.beatsbydre.com, why: "audio"}
+- {target: www.anker.com, why: "accessories"}
+- {target: www.belkin.com, why: "accessories"}
+- {target: www.netgear.com, why: "networking"}
+- {target: www.linksys.com, why: "networking"}
+- {target: www.tp-link.com, why: "networking"}
+- {target: eero.com, why: "networking"}
+- {target: www.ui.com, why: "networking"}

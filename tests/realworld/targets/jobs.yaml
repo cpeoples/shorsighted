@@ -98,3 +98,22 @@
 - {target: api.ashbyhq.com, why: "Ashby API"}
 - {target: api.upwork.com, why: "Upwork API"}
 - {target: www.fiverr.com, why: "Fiverr website"}
+- {target: www.monster.com, why: "job board"}
+- {target: www.careerbuilder.com, why: "job board"}
+- {target: www.simplyhired.com, why: "job board"}
+- {target: www.dice.com, why: "job board"}
+- {target: www.snagajob.com, why: "job board"}
+- {target: www.ycombinator.com, why: "job board"}
+- {target: www.levels.fyi, why: "job board"}
+- {target: www.teamblind.com, why: "job board"}
+- {target: www.usajobs.gov, why: "job board"}
+- {target: data.usajobs.gov, why: "job board"}
+- {target: www.smartrecruiters.com, why: "recruiting software"}
+- {target: api.smartrecruiters.com, why: "recruiting software"}
+- {target: www.jobvite.com, why: "recruiting software"}
+- {target: joinhomebase.com, why: "shift scheduling and gig work"}
+- {target: wheniwork.com, why: "shift scheduling and gig work"}
+- {target: www.deputy.com, why: "shift scheduling and gig work"}
+- {target: www.7shifts.com, why: "shift scheduling and gig work"}
+- {target: www.instawork.com, why: "shift scheduling and gig work"}
+- {target: www.wonolo.com, why: "shift scheduling and gig work"}

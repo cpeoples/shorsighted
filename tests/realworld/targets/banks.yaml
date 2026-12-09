@@ -135,3 +135,41 @@
 - {target: api.bunq.com, why: "bunq API"}
 - {target: www.americanexpress.com, why: "American Express website"}
 - {target: global.americanexpress.com, why: "American Express API"}
+- {target: app.revolut.com, why: "open banking"}
+- {target: api.yapily.com, why: "open banking"}
+- {target: www.marcus.com, why: "bank"}
+- {target: www.truist.com, why: "bank"}
+- {target: www.citizensbank.com, why: "bank"}
+- {target: www.fifththird.com, why: "bank"}
+- {target: www.key.com, why: "bank"}
+- {target: www.regions.com, why: "bank"}
+- {target: www.mtb.com, why: "bank"}
+- {target: www.huntington.com, why: "bank"}
+- {target: www.hsbc.com, why: "bank"}
+- {target: www.hsbc.co.uk, why: "bank"}
+- {target: www.barclays.co.uk, why: "bank"}
+- {target: www.lloydsbank.com, why: "bank"}
+- {target: www.natwest.com, why: "bank"}
+- {target: www.santander.co.uk, why: "bank"}
+- {target: www.bbva.com, why: "bank"}
+- {target: www.ing.com, why: "bank"}
+- {target: www.deutsche-bank.de, why: "bank"}
+- {target: www.bnpparibas.com, why: "bank"}
+- {target: www.ubs.com, why: "bank"}
+- {target: www.rbcroyalbank.com, why: "bank"}
+- {target: www.td.com, why: "bank"}
+- {target: www.scotiabank.com, why: "bank"}
+- {target: www.bmo.com, why: "bank"}
+- {target: www.cibc.com, why: "bank"}
+- {target: www.commbank.com.au, why: "bank"}
+- {target: www.nab.com.au, why: "bank"}
+- {target: www.westpac.com.au, why: "bank"}
+- {target: www.anz.com.au, why: "bank"}
+- {target: www.dbs.com.sg, why: "bank"}
+- {target: www.ocbc.com, why: "bank"}
+- {target: www.icicibank.com, why: "bank"}
+- {target: www.hdfcbank.com, why: "bank"}
+- {target: onlinesbi.sbi, why: "bank"}
+- {target: www.itau.com.br, why: "bank"}
+- {target: greenlight.com, why: "kids banking"}
+- {target: www.gohenry.com, why: "kids banking"}

@@ -136,3 +136,73 @@
 - {target: config.office.com, why: "Microsoft 365 config"}
 - {target: nexus.officeapps.live.com, why: "Microsoft API"}
 - {target: attachments.office.net, why: "Microsoft API"}
+- {target: api.miro.com, why: "collaboration API"}
+- {target: api.lucid.co, why: "collaboration API"}
+- {target: api.smartsheet.com, why: "collaboration API"}
+- {target: www.wrike.com, why: "collaboration API"}
+- {target: 3.basecampapi.com, why: "collaboration API"}
+- {target: launchpad.37signals.com, why: "collaboration API"}
+- {target: www.zohoapis.com, why: "collaboration API"}
+- {target: accounts.zoho.com, why: "collaboration API"}
+- {target: www.loom.com, why: "meetings and recording"}
+- {target: api.fireflies.ai, why: "meetings and recording"}
+- {target: api-ssl.bitly.com, why: "link shortener"}
+- {target: api.tinyurl.com, why: "link shortener"}
+- {target: api.rebrandly.com, why: "link shortener"}
+- {target: api.short.io, why: "link shortener"}
+- {target: api.languagetool.org, why: "grammar check"}
+- {target: www.instapaper.com, why: "read later and RSS"}
+- {target: api.raindrop.io, why: "read later and RSS"}
+- {target: www.inoreader.com, why: "read later and RSS"}
+- {target: newsblur.com, why: "read later and RSS"}
+- {target: api.feedbin.com, why: "read later and RSS"}
+- {target: api.obsidian.md, why: "notes app"}
+- {target: roamresearch.com, why: "notes app"}
+- {target: logseq.com, why: "notes app"}
+- {target: www.craft.do, why: "notes app"}
+- {target: bear.app, why: "notes app"}
+- {target: anytype.io, why: "notes app"}
+- {target: capacities.io, why: "notes app"}
+- {target: reflect.app, why: "notes app"}
+- {target: mem.ai, why: "notes app"}
+- {target: tana.inc, why: "notes app"}
+- {target: heptabase.com, why: "notes app"}
+- {target: www.remnote.com, why: "notes app"}
+- {target: www.todoist.com, why: "tasks and projects"}
+- {target: api.ticktick.com, why: "tasks and projects"}
+- {target: www.any.do, why: "tasks and projects"}
+- {target: culturedcode.com, why: "tasks and projects"}
+- {target: cloud.culturedcode.com, why: "tasks and projects"}
+- {target: www.omnigroup.com, why: "tasks and projects"}
+- {target: sync.omnigroup.com, why: "tasks and projects"}
+- {target: to-do.office.com, why: "tasks and projects"}
+- {target: www.smartsheet.com, why: "tasks and projects"}
+- {target: www.figma.com, why: "design tools"}
+- {target: www.sketch.com, why: "design tools"}
+- {target: www.framer.com, why: "design tools"}
+- {target: zeplin.io, why: "design tools"}
+- {target: api.zeplin.dev, why: "design tools"}
+- {target: cal.com, why: "calendar and scheduling"}
+- {target: api.cal.com, why: "calendar and scheduling"}
+- {target: savvycal.com, why: "calendar and scheduling"}
+- {target: reclaim.ai, why: "calendar and scheduling"}
+- {target: www.usemotion.com, why: "calendar and scheduling"}
+- {target: www.getclockwise.com, why: "calendar and scheduling"}
+- {target: flexibits.com, why: "calendar and scheduling"}
+- {target: www.sunsama.com, why: "calendar and scheduling"}
+- {target: akiflow.com, why: "calendar and scheduling"}
+- {target: calendar.notion.so, why: "calendar and scheduling"}
+- {target: www.raycast.com, why: "launcher"}
+- {target: backend.raycast.com, why: "launcher"}
+- {target: www.alfredapp.com, why: "launcher"}
+- {target: www.teamviewer.com, why: "remote desktop"}
+- {target: login.teamviewer.com, why: "remote desktop"}
+- {target: webapi.teamviewer.com, why: "remote desktop"}
+- {target: anydesk.com, why: "remote desktop"}
+- {target: boot.net.anydesk.com, why: "remote desktop"}
+- {target: www.splashtop.com, why: "remote desktop"}
+- {target: parsec.app, why: "remote desktop"}
+- {target: kessel-api.parsec.app, why: "remote desktop"}
+- {target: remotedesktop.google.com, why: "remote desktop"}
+- {target: www.logmein.com, why: "remote desktop"}
+- {target: www.goto.com, why: "remote desktop"}

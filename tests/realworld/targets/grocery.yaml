@@ -66,3 +66,25 @@
 - {target: carrefour.com, why: "Carrefour"}
 - {target: bigbasket.com, why: "BigBasket"}
 - {target: blinkit.com, why: "Blinkit"}
+- {target: www.kroger.com, why: "grocery chain"}
+- {target: www.safeway.com, why: "grocery chain"}
+- {target: www.albertsons.com, why: "grocery chain"}
+- {target: www.publix.com, why: "grocery chain"}
+- {target: www.heb.com, why: "grocery chain"}
+- {target: www.aldi.us, why: "grocery chain"}
+- {target: www.traderjoes.com, why: "grocery chain"}
+- {target: www.wholefoodsmarket.com, why: "grocery chain"}
+- {target: www.wegmans.com, why: "grocery chain"}
+- {target: www.meijer.com, why: "grocery chain"}
+- {target: www.tesco.com, why: "grocery chain"}
+- {target: www.sainsburys.co.uk, why: "grocery chain"}
+- {target: www.asda.com, why: "grocery chain"}
+- {target: www.ocado.com, why: "grocery chain"}
+- {target: www.loblaws.ca, why: "grocery chain"}
+- {target: www.woolworths.com.au, why: "grocery chain"}
+- {target: www.coles.com.au, why: "grocery chain"}
+- {target: www.hellofresh.com, why: "meal kit and online grocery"}
+- {target: www.blueapron.com, why: "meal kit and online grocery"}
+- {target: www.factor75.com, why: "meal kit and online grocery"}
+- {target: www.homechef.com, why: "meal kit and online grocery"}
+- {target: www.misfitsmarket.com, why: "meal kit and online grocery"}

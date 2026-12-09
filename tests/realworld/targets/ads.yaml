@@ -70,3 +70,8 @@
 - {target: trk.pinterest.com, why: "Pinterest telemetry"}
 - {target: mobile.yandexadexchange.net, why: "Yandex ads"}
 - {target: an.yandex.ru, why: "Yandex ads"}
+- {target: api.attentivemobile.com, why: "marketing and affiliate"}
+- {target: api.postscript.io, why: "marketing and affiliate"}
+- {target: api.impact.com, why: "marketing and affiliate"}
+- {target: api.cj.com, why: "marketing and affiliate"}
+- {target: api.awin.com, why: "marketing and affiliate"}

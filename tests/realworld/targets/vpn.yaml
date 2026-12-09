@@ -33,3 +33,15 @@
 - {target: controlplane.tailscale.com, why: "Tailscale API"}
 - {target: login.tailscale.com, why: "Tailscale sign-in"}
 - {target: vpn-api.proton.me, why: "Proton API"}
+- {target: api.surfshark.com, why: "VPN API"}
+- {target: api.windscribe.com, why: "VPN API"}
+- {target: api.ivpn.net, why: "VPN API"}
+- {target: mask-api.icloud.com, why: "VPN API"}
+- {target: www.zerotier.com, why: "mesh VPN and tunnels"}
+- {target: my.zerotier.com, why: "mesh VPN and tunnels"}
+- {target: api.zerotier.com, why: "mesh VPN and tunnels"}
+- {target: ngrok.com, why: "mesh VPN and tunnels"}
+- {target: tunnel.us.ngrok.com, why: "mesh VPN and tunnels"}
+- {target: loca.lt, why: "mesh VPN and tunnels"}
+- {target: serveo.net, why: "mesh VPN and tunnels"}
+- {target: vpn.mozilla.org, why: "VPN"}

@@ -147,3 +147,29 @@
 - {target: www.fortinet.com, why: "security vendor, classical"}
 - {target: www.f5.com, why: "F5, PQ"}
 - {target: api.fraudlabspro.com, why: "FraudLabs Pro Fraud Detection API"}
+- {target: api.us-2.crowdstrike.com, why: "security vendor"}
+- {target: api.eu-1.crowdstrike.com, why: "security vendor"}
+- {target: ts01-b.cloudsink.net, why: "security vendor"}
+- {target: lfodown01-b.cloudsink.net, why: "security vendor"}
+- {target: winatp-gw-cus.microsoft.com, why: "security vendor"}
+- {target: wdcp.microsoft.com, why: "security vendor"}
+- {target: wdcpalt.microsoft.com, why: "security vendor"}
+- {target: gateway.zscaler.net, why: "security vendor"}
+- {target: login.zscaler.net, why: "security vendor"}
+- {target: mobile.zscaler.net, why: "security vendor"}
+- {target: cloud.tenable.com, why: "security vendor"}
+- {target: qualysapi.qualys.com, why: "security vendor"}
+- {target: qualysguard.qualys.com, why: "security vendor"}
+- {target: us.api.insight.rapid7.com, why: "security vendor"}
+- {target: auth.app.wiz.io, why: "security vendor"}
+- {target: api.veracode.com, why: "security vendor"}
+- {target: analysiscenter.veracode.com, why: "security vendor"}
+- {target: ast.checkmarx.net, why: "security vendor"}
+- {target: api.socket.dev, why: "security vendor"}
+- {target: relay.firefox.com, why: "privacy tool"}
+- {target: monitor.firefox.com, why: "privacy tool"}
+- {target: www.torproject.org, why: "Tor Project"}
+- {target: check.torproject.org, why: "Tor Project"}
+- {target: aus1.torproject.org, why: "Tor Project"}
+- {target: dist.torproject.org, why: "Tor Project"}
+- {target: onionoo.torproject.org, why: "Tor Project"}

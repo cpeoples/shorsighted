@@ -167,3 +167,20 @@
 - {target: edge-chat.facebook.com, why: "Facebook real-time"}
 - {target: rupload.facebook.com, why: "Facebook uploads"}
 - {target: an.facebook.com, why: "Facebook telemetry"}
+- {target: www.lemon8-app.com, why: "social app"}
+- {target: vsco.co, why: "social app"}
+- {target: www.clubhouse.com, why: "social app"}
+- {target: www.yubo.live, why: "social app"}
+- {target: yikyak.com, why: "social app"}
+- {target: api.untappd.com, why: "social app"}
+- {target: www.vivino.com, why: "social app"}
+- {target: graphql.anilist.co, why: "anime tracking"}
+- {target: anilist.co, why: "anime tracking"}
+- {target: api.myanimelist.net, why: "anime tracking"}
+- {target: myanimelist.net, why: "anime tracking"}
+- {target: kitsu.io, why: "anime tracking"}
+- {target: a.4cdn.org, why: "forum and link aggregator"}
+- {target: boards.4chan.org, why: "forum and link aggregator"}
+- {target: i.4cdn.org, why: "forum and link aggregator"}
+- {target: lobste.rs, why: "forum and link aggregator"}
+- {target: digg.com, why: "forum and link aggregator"}

@@ -28,3 +28,17 @@
 - {target: regmovies.com, why: "Regal"}
 - {target: cinemark.com, why: "Cinemark"}
 - {target: www.ticketmaster.com, why: "Ticketmaster website"}
+- {target: www.songkick.com, why: "events and tickets"}
+- {target: api.songkick.com, why: "events and tickets"}
+- {target: www.bandsintown.com, why: "events and tickets"}
+- {target: rest.bandsintown.com, why: "events and tickets"}
+- {target: www.livenation.com, why: "events and tickets"}
+- {target: www.axs.com, why: "events and tickets"}
+- {target: www.eventbrite.com, why: "events and tickets"}
+- {target: www.stubhub.com, why: "events and tickets"}
+- {target: www.vividseats.com, why: "events and tickets"}
+- {target: www.fandango.com, why: "events and tickets"}
+- {target: www.atomtickets.com, why: "events and tickets"}
+- {target: www.amctheatres.com, why: "movie theater"}
+- {target: www.regmovies.com, why: "movie theater"}
+- {target: www.cinemark.com, why: "movie theater"}

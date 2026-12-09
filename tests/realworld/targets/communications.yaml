@@ -137,3 +137,50 @@
 - {target: svr2.signal.org, why: "Signal API"}
 - {target: updates.signal.org, why: "Signal config"}
 - {target: static.whatsapp.net, why: "WhatsApp media"}
+- {target: www.ringcentral.com, why: "business phone"}
+- {target: platform.ringcentral.com, why: "business phone"}
+- {target: www.8x8.com, why: "business phone"}
+- {target: www.nextiva.com, why: "business phone"}
+- {target: aircall.io, why: "business phone"}
+- {target: api.aircall.io, why: "business phone"}
+- {target: www.grasshopper.com, why: "business phone"}
+- {target: www.textnow.com, why: "business phone"}
+- {target: www.burnerapp.com, why: "business phone"}
+- {target: hushed.com, why: "business phone"}
+- {target: www.viber.com, why: "messaging"}
+- {target: www.wechat.com, why: "messaging"}
+- {target: app.element.io, why: "messaging"}
+- {target: getsession.org, why: "messaging"}
+- {target: www.rocket.chat, why: "messaging"}
+- {target: zulip.com, why: "messaging"}
+- {target: chat.zulip.org, why: "messaging"}
+- {target: www.teamspeak.com, why: "messaging"}
+- {target: www.chatwork.com, why: "messaging"}
+- {target: api.chatwork.com, why: "messaging"}
+- {target: flock.com, why: "messaging"}
+- {target: chat.google.com, why: "messaging"}
+- {target: meet.jit.si, why: "video meetings"}
+- {target: app.gather.town, why: "video meetings"}
+- {target: login.mailchimp.com, why: "newsletter and email marketing"}
+- {target: eepurl.com, why: "newsletter and email marketing"}
+- {target: www.beehiiv.com, why: "newsletter and email marketing"}
+- {target: api.beehiiv.com, why: "newsletter and email marketing"}
+- {target: kit.com, why: "newsletter and email marketing"}
+- {target: api.kit.com, why: "newsletter and email marketing"}
+- {target: buttondown.com, why: "newsletter and email marketing"}
+- {target: api.buttondown.com, why: "newsletter and email marketing"}
+- {target: www.mailerlite.com, why: "newsletter and email marketing"}
+- {target: connect.mailerlite.com, why: "newsletter and email marketing"}
+- {target: api.mailerlite.com, why: "newsletter and email marketing"}
+- {target: www.constantcontact.com, why: "newsletter and email marketing"}
+- {target: api.cc.email, why: "newsletter and email marketing"}
+- {target: www.activecampaign.com, why: "newsletter and email marketing"}
+- {target: www.drip.com, why: "newsletter and email marketing"}
+- {target: api.getdrip.com, why: "newsletter and email marketing"}
+- {target: www.aweber.com, why: "newsletter and email marketing"}
+- {target: api.aweber.com, why: "newsletter and email marketing"}
+- {target: www.campaignmonitor.com, why: "newsletter and email marketing"}
+- {target: api.createsend.com, why: "newsletter and email marketing"}
+- {target: app.sendgrid.com, why: "newsletter and email marketing"}
+- {target: app.mailgun.com, why: "newsletter and email marketing"}
+- {target: account.postmarkapp.com, why: "newsletter and email marketing"}

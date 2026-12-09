@@ -125,3 +125,34 @@
 - {target: googlehomefoyer-pa.googleapis.com, why: "Google API"}
 - {target: avs-alexa-na.amazon.com, why: "Alexa Voice Service"}
 - {target: smartdevicemanagement.googleapis.com, why: "Google Nest Device Access"}
+- {target: www.tile.com, why: "item tracker"}
+- {target: chipolo.net, why: "item tracker"}
+- {target: www.nanit.com, why: "baby monitor"}
+- {target: api.nanit.com, why: "baby monitor"}
+- {target: www.hatch.co, why: "baby monitor"}
+- {target: www.eufy.com, why: "smart home"}
+- {target: www.arlo.com, why: "smart home"}
+- {target: www.wyze.com, why: "smart home"}
+- {target: www.adt.com, why: "smart home"}
+- {target: www.vivint.com, why: "smart home"}
+- {target: www.ecobee.com, why: "smart home"}
+- {target: www.resideo.com, why: "smart home"}
+- {target: www.chamberlain.com, why: "smart home"}
+- {target: www.myq.com, why: "smart home"}
+- {target: www.schlage.com, why: "smart home"}
+- {target: www.lutron.com, why: "smart home"}
+- {target: device-login.lutron.com, why: "smart home"}
+- {target: www.philips-hue.com, why: "smart home"}
+- {target: www.lifx.com, why: "smart home"}
+- {target: www.govee.com, why: "smart home"}
+- {target: www.kasasmart.com, why: "smart home"}
+- {target: www.smartthings.com, why: "smart home"}
+- {target: www.home-assistant.io, why: "smart home"}
+- {target: api.athom.com, why: "smart home"}
+- {target: www.ezviz.com, why: "smart home"}
+- {target: reolink.com, why: "smart home"}
+- {target: www.hikvision.com, why: "smart home"}
+- {target: www.dahuasecurity.com, why: "smart home"}
+- {target: www.rainbird.com, why: "water and irrigation"}
+- {target: flumewater.com, why: "water and irrigation"}
+- {target: www.moen.com, why: "water and irrigation"}

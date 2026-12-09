@@ -65,3 +65,22 @@
 - {target: account.xiaomi.com, why: "Xiaomi sign-in"}
 - {target: oauth-login.cloud.huawei.com, why: "Huawei sign-in"}
 - {target: api.login.yahoo.com, why: "Yahoo sign-in"}
+- {target: oauth.platform.intuit.com, why: "sign-in"}
+- {target: accounts.intuit.com, why: "sign-in"}
+- {target: identity.xero.com, why: "sign-in"}
+- {target: login.xero.com, why: "sign-in"}
+- {target: accounts.sap.com, why: "sign-in"}
+- {target: iam.cloud.ibm.com, why: "sign-in"}
+- {target: www.clearme.com, why: "travel identity"}
+- {target: www.login.gov, why: "government sign-in"}
+- {target: api.id.me, why: "government sign-in"}
+- {target: www.singpass.gov.sg, why: "government sign-in"}
+- {target: accounts.firefox.com, why: "browser account"}
+- {target: api.accounts.firefox.com, why: "browser account"}
+- {target: token.services.mozilla.com, why: "browser account"}
+- {target: profile.accounts.firefox.com, why: "browser account"}
+- {target: oauth.accounts.firefox.com, why: "browser account"}
+- {target: account.samsung.com, why: "device account"}
+- {target: us.account.samsung.com, why: "device account"}
+- {target: id.cloud.huawei.com, why: "device account"}
+- {target: razerid.razer.com, why: "device account"}

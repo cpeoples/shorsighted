@@ -132,3 +132,12 @@
 - {target: wellknown.ai, why: "Wellknown API"}
 - {target: wikidata.org, why: "Wikidata API"}
 - {target: workbcjobs.api.gov.bc.ca, why: "WorkBC Job Posting API"}
+- {target: comtradeapi.un.org, why: "statistics API"}
+- {target: data.imf.org, why: "statistics API"}
+- {target: sdmx.oecd.org, why: "statistics API"}
+- {target: api.eia.gov, why: "statistics API"}
+- {target: quickstats.nass.usda.gov, why: "statistics API"}
+- {target: api.nal.usda.gov, why: "food and nutrition API"}
+- {target: www.themealdb.com, why: "food and nutrition API"}
+- {target: www.thecocktaildb.com, why: "food and nutrition API"}
+- {target: api.calorieninjas.com, why: "food and nutrition API"}

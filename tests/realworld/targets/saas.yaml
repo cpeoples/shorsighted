@@ -118,3 +118,38 @@
 - {target: adobe.com, why: "SaaS"}
 - {target: autodesk.com, why: "CAD"}
 - {target: browser-intake-datadoghq.com, why: "Datadog telemetry"}
+- {target: sandbox-quickbooks.api.intuit.com, why: "accounting and spend"}
+- {target: appcenter.intuit.com, why: "accounting and spend"}
+- {target: api.freshbooks.com, why: "accounting and spend"}
+- {target: gql.waveapps.com, why: "accounting and spend"}
+- {target: api.accounting.sage.com, why: "accounting and spend"}
+- {target: api.bill.com, why: "accounting and spend"}
+- {target: gateway.prod.bill.com, why: "accounting and spend"}
+- {target: www.expensify.com, why: "accounting and spend"}
+- {target: integrations.expensify.com, why: "accounting and spend"}
+- {target: api.ramp.com, why: "accounting and spend"}
+- {target: app.ramp.com, why: "accounting and spend"}
+- {target: platform.brexapis.com, why: "accounting and spend"}
+- {target: api.mercury.com, why: "accounting and spend"}
+- {target: us.api.concursolutions.com, why: "accounting and spend"}
+- {target: www.concursolutions.com, why: "accounting and spend"}
+- {target: api.carta.com, why: "accounting and spend"}
+- {target: api.sap.com, why: "enterprise software"}
+- {target: api.successfactors.com, why: "enterprise software"}
+- {target: api2.frontapp.com, why: "support, CRM and forms"}
+- {target: api.kustomerapp.com, why: "support, CRM and forms"}
+- {target: form.typeform.com, why: "support, CRM and forms"}
+- {target: api.jotform.com, why: "support, CRM and forms"}
+- {target: api.tally.so, why: "support, CRM and forms"}
+- {target: api.close.com, why: "sales and CRM"}
+- {target: api.apollo.io, why: "sales and CRM"}
+- {target: api.gong.io, why: "sales and CRM"}
+- {target: person.clearbit.com, why: "sales and CRM"}
+- {target: company.clearbit.com, why: "sales and CRM"}
+- {target: api.zoominfo.com, why: "sales and CRM"}
+- {target: health.aws.amazon.com, why: "status page"}
+- {target: www.githubstatus.com, why: "status page"}
+- {target: www.cloudflarestatus.com, why: "status page"}
+- {target: status.openai.com, why: "status page"}
+- {target: status.anthropic.com, why: "status page"}
+- {target: slack-status.com, why: "status page"}
