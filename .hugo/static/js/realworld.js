@@ -1,8 +1,8 @@
 // Real-world results page: sortable columns, text + category filter.
 // The table comes from build_docs.py (rw_table) as a separate file.
 
-// "Last scanned" notices (rw_updated): add local time, how long ago, and when
-// the next hourly scan should land. Older than 2 hours means a run was missed.
+// "Last scanned" notices (rw_updated): add local time and how long ago.
+// Older than 2 hours means a run was missed or is still queued.
 (function () {
   document.querySelectorAll(".rw-updated").forEach(function (box) {
     var t = box.querySelector("time");
@@ -18,11 +18,6 @@
       dateStyle: "medium", timeStyle: "short",
     });
     box.querySelector(".rw-ago").textContent = " (" + local + " your time, " + ago + ")";
-    var next = new Date(when + 36e5);
-    if (next > Date.now()) {
-      box.querySelector(".rw-next").textContent =
-        " · next scan around " + next.toLocaleTimeString(undefined, { timeStyle: "short" });
-    }
     if (mins > 120) box.classList.add("rw-stale");
   });
 })();
@@ -33,15 +28,39 @@
   var cat = document.getElementById("rw-cat");
   var count = document.getElementById("rw-count");
   if (!slot || !q || !cat) return;
+  // Only PAGE matching rows are in the page at a time, and more are added on
+  // scroll. Drawing all 7,000 rows at once took seconds on load and on every
+  // sort or filter.
+  var PAGE = 200;
   var table = null;
   var tbody = null;
-  var rows = [];
+  var all = [];      // every row, in the current sort order
+  var shown = [];    // rows passing the filters, in sort order
+  var drawn = 0;     // how many of shown are in tbody
+  var more = null;   // sentinel below the table
   var co = "";
   var chip = document.getElementById("rw-co-chip");
 
-  function key(tr, i) {
-    var td = tr.cells[i];
-    return td.hasAttribute("data-sort") ? td.getAttribute("data-sort") : td.textContent.trim();
+  // Sort keys and search text, read once per row and cached.
+  function key(r, i) {
+    if (!(i in r.keys)) {
+      var td = r.tr.cells[i];
+      r.keys[i] = td.hasAttribute("data-sort") ? td.getAttribute("data-sort") : td.textContent.trim();
+    }
+    return r.keys[i];
+  }
+
+  function draw(reset) {
+    if (reset) {
+      tbody.replaceChildren();
+      drawn = 0;
+    }
+    var frag = document.createDocumentFragment();
+    var end = Math.min(drawn + PAGE, shown.length);
+    for (var n = drawn; n < end; n++) frag.appendChild(shown[n].tr);
+    tbody.appendChild(frag);
+    drawn = end;
+    more.hidden = drawn >= shown.length;
   }
 
   function sortBy(th, i, type) {
@@ -49,30 +68,26 @@
     table.querySelectorAll("th").forEach(function (h) { h.setAttribute("aria-sort", "none"); });
     th.setAttribute("aria-sort", dir);
     var sign = dir === "ascending" ? 1 : -1;
-    // Decorate with the original index so equal keys keep their order (stable).
-    rows
-      .map(function (tr, n) { return [tr, key(tr, i), n]; })
-      .sort(function (a, b) {
-        var c = type === "num" ? Number(a[1]) - Number(b[1]) : a[1].localeCompare(b[1]);
-        return c * sign || a[2] - b[2];
-      })
-      .forEach(function (t) { tbody.appendChild(t[0]); });
-    rows = Array.prototype.slice.call(tbody.rows);
+    // Tie-break on the previous position so equal keys keep their order.
+    all.forEach(function (r, n) { r.pos = n; });
+    all.sort(function (a, b) {
+      var x = key(a, i), y = key(b, i);
+      var c = type === "num" ? Number(x) - Number(y) : x.localeCompare(y);
+      return c * sign || a.pos - b.pos;
+    });
+    filter();
   }
 
   function filter() {
     if (!table) return;
     var text = q.value.toLowerCase();
     var c = cat.value;
-    var shown = 0;
-    rows.forEach(function (tr) {
-      var ok = (!c || tr.getAttribute("data-cat") === c) &&
-        (!co || tr.getAttribute("data-co") === co) &&
-        (!text || tr.textContent.toLowerCase().indexOf(text) !== -1);
-      tr.hidden = !ok;
-      shown += ok ? 1 : 0;
+    shown = all.filter(function (r) {
+      return (!c || r.cat === c) && (!co || r.co === co) &&
+        (!text || r.text.indexOf(text) !== -1);
     });
-    count.textContent = shown + " of " + rows.length;
+    count.textContent = shown.length + " of " + all.length;
+    draw(true);
   }
 
   function showCompany(name) {
@@ -126,10 +141,25 @@
       return r.text();
     })
     .then(function (html) {
-      slot.innerHTML = html;
-      table = document.getElementById("rw-table");
+      // A template parses the file without laying anything out.
+      var tpl = document.createElement("template");
+      tpl.innerHTML = html;
+      table = tpl.content.getElementById("rw-table");
       tbody = table.tBodies[0];
-      rows = Array.prototype.slice.call(tbody.rows);
+      all = Array.prototype.map.call(tbody.rows, function (tr) {
+        return {
+          tr: tr,
+          cat: tr.getAttribute("data-cat"),
+          co: tr.getAttribute("data-co"),
+          text: tr.textContent.toLowerCase(),
+          keys: {},
+          pos: 0,
+        };
+      });
+      tbody.replaceChildren();
+      more = document.createElement("p");
+      more.className = "rw-more";
+      more.textContent = "Loading more rows...";
       table.querySelectorAll("th button").forEach(function (btn, i) {
         btn.addEventListener("click", function () {
           sortBy(btn.parentElement, i, btn.getAttribute("data-type"));
@@ -140,11 +170,25 @@
         if (b) showCompany(b.getAttribute("data-rw-co"));
       });
       filter();
+      slot.replaceChildren(tpl.content);
+      slot.appendChild(more);
+      slot.removeAttribute("aria-busy");
+      // The theme scrolls #R-body-inner, not the window. A null root still
+      // sees intersections inside it.
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (entries) {
+          if (entries[0].isIntersecting && drawn < shown.length) draw(false);
+        }, { rootMargin: "800px 0px" }).observe(more);
+      } else {
+        PAGE = Infinity;
+        draw(true);
+      }
     })
     .catch(function () {
       var link = document.createElement("a");
       link.href = src;
       link.textContent = "Open the targets table";
+      slot.removeAttribute("aria-busy");
       slot.replaceChildren(document.createTextNode("Couldn't load the table. "), link);
     });
 })();

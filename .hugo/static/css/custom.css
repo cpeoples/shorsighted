@@ -192,14 +192,18 @@
   opacity: 0.75;
   font-size: 0.9em;
 }
-/* Company cell: clicking filters to that company. */
+/* Company cell: clicking filters to that company. Long names wrap. */
+.nowrap-table td.rw-co-cell {
+  white-space: normal;
+  min-width: 8em;
+  max-width: 11em;
+}
 .rw-sortable button.rw-co {
   all: unset;
   display: inline-flex;
   align-items: center;
   gap: 0.45em;
   cursor: pointer;
-  white-space: nowrap;
 }
 .rw-sortable button.rw-co:hover {
   text-decoration: underline;
@@ -231,9 +235,50 @@
   background: color-mix(in srgb, var(--PRIMARY-color) 10%, transparent);
   font-size: 0.9em;
 }
-.rw-updated .rw-ago,
-.rw-updated .rw-next {
+.rw-updated .rw-ago {
   opacity: 0.75;
+}
+/* Skeleton rows shown while the targets table loads. */
+.rw-skeleton th {
+  opacity: 0.6;
+}
+.rw-bone {
+  display: block;
+  height: 0.9em;
+  min-width: 4em;
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 10%, transparent) 25%,
+    color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 22%, transparent) 50%,
+    color-mix(in srgb, var(--INTERNAL-MAIN-TEXT-color, #888) 10%, transparent) 75%
+  );
+  background-size: 300% 100%;
+  animation: rw-shimmer 1.4s ease-in-out infinite;
+}
+.rw-skeleton td:first-child .rw-bone {
+  min-width: 10em;
+}
+@keyframes rw-shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rw-bone {
+    animation: none;
+  }
+}
+.rw-loading,
+.rw-more {
+  opacity: 0.6;
+  font-size: 0.9em;
+}
+.rw-more[hidden] {
+  display: none;
 }
 .rw-updated.rw-stale {
   border-left-color: #e8710a;

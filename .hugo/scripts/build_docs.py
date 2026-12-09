@@ -468,13 +468,13 @@ def oracle_name(version: str) -> str:
 
 
 def rw_updated(stamp: str) -> str:
-    """'Last scanned' notice. realworld.js adds local time, how long ago, and the next run."""
+    """'Last scanned' notice. realworld.js adds local time and how long ago."""
     when = datetime.datetime.fromisoformat(stamp).astimezone(datetime.UTC)
     label = f"{when.day} {when:%b %Y, %H:%M} UTC"
     return (
         f'<div class="rw-updated" role="status"><strong>Last scanned</strong> '
         f'<time datetime="{esc(when.isoformat())}">{label}</time>'
-        '<span class="rw-ago"></span><span class="rw-next"> · scans run hourly</span></div>\n'
+        '<span class="rw-ago"></span></div>\n'
     )
 
 
@@ -514,7 +514,7 @@ def gen_realworld() -> None:
         "versions, certificate and trust result. A **disagree** is a bug in one "
         "of the two and fails the suite. The table records what each site did on "
         "the date below. It doesn't rate the sites, and it changes whenever they "
-        "change their configuration. A new scan runs every hour.\n",
+        "change their configuration.\n",
         f'<p class="rw-run">ShorSighted {esc(data["tool_version"])}, checked against '
         f"{oracles or 'no oracle'}, from {esc(data['probed_from'])}</p>\n",
         rw_updated(data["generated_at"]),
@@ -850,7 +850,7 @@ def company_cell(target: str, icons: dict[str, str]) -> str:
             'loading="lazy" decoding="async">'
         )
     return (
-        f'<td data-sort="{esc(name.lower())}"><button type="button" class="rw-co" '
+        f'<td class="rw-co-cell" data-sort="{esc(name.lower())}"><button type="button" class="rw-co" '
         f'data-rw-co="{esc(name)}" title="Show only {esc(name)}">{img}{esc(name)}</button></td>'
     )
 
@@ -876,37 +876,47 @@ def rw_controls(categories: list[str]) -> str:
 TABLE_FILE = HUGO_DIR / "static" / "data" / "realworld-table.html"
 
 
+RW_COLS = [
+    ("Target", "text"),
+    ("Company", "text"),
+    ("Category", "text"),
+    ("Grade", "text"),
+    ("Grade driven by", "text"),
+    ("Key exchange", "num"),
+    ("Group", "text"),
+    ("Oracle", "num"),
+    ("Covers", "text"),
+]
+# Placeholder rows shown while the table file loads.
+SKELETON_ROWS = 12
+
+
 def rw_table_slot(table: str) -> str:
     """Write the table to its own file and return the placeholder that loads it.
 
     Relearn renders the sidebar after the content, so a large inline table
-    delays the menu.
+    delays the menu. The placeholder is a skeleton of the table so the page
+    keeps its shape until realworld.js swaps the real rows in.
     """
     TABLE_FILE.parent.mkdir(parents=True, exist_ok=True)
     TABLE_FILE.write_text(table + "\n", encoding="utf-8")
     digest = hashlib.sha256(table.encode()).hexdigest()[:10]
     src = f"{site_base()}data/realworld-table.html?v={digest}"
+    head = "".join(f"<th>{name}</th>" for name, _ in RW_COLS)
+    row = "<tr>" + '<td><span class="rw-bone"></span></td>' * len(RW_COLS) + "</tr>"
     return (
-        f'<div id="rw-table-slot" data-src="{src}"><p class="rw-loading">Loading targets...</p>'
+        f'<div id="rw-table-slot" data-src="{src}" aria-busy="true">'
+        '<div class="nowrap-table rw-skeleton" aria-hidden="true"><table class="rw-sortable">'
+        f"<thead><tr>{head}</tr></thead><tbody>{row * SKELETON_ROWS}</tbody></table></div>"
+        '<p class="rw-loading">Loading targets...</p>'
         f'<noscript><a href="{src}">Open the targets table</a></noscript></div>'
     )
 
 
 def rw_table(rows: list[dict]) -> str:
-    cols = [
-        ("Target", "text"),
-        ("Company", "text"),
-        ("Category", "text"),
-        ("Grade", "text"),
-        ("Grade driven by", "text"),
-        ("Key exchange", "num"),
-        ("Group", "text"),
-        ("Oracle", "num"),
-        ("Covers", "text"),
-    ]
     head = "".join(
         f'<th aria-sort="none"><button type="button" data-type="{t}">{name}</button></th>'
-        for name, t in cols
+        for name, t in RW_COLS
     )
     rules_base = site_base() + "rules/#"
     known = {g[0] for g in KEX_GROUPS}
