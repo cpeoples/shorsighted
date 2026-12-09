@@ -32,3 +32,49 @@
 - {target: stellastra.com, why: "Stellastra API"}
 - {target: webservice.bridgedb.org, why: "bridgedb webservices API"}
 - {target: webservice.wikipathways.org, why: "WikiPathways Webservices API"}
+- {target: pokeapi.co, why: "public test API"}
+- {target: rickandmortyapi.com, why: "public test API"}
+- {target: api.chucknorris.io, why: "public test API"}
+- {target: v2.jokeapi.dev, why: "public test API"}
+- {target: icanhazdadjoke.com, why: "public test API"}
+- {target: catfact.ninja, why: "public test API"}
+- {target: api.thecatapi.com, why: "public test API"}
+- {target: api.thedogapi.com, why: "public test API"}
+- {target: dog.ceo, why: "public test API"}
+- {target: randomuser.me, why: "public test API"}
+- {target: reqres.in, why: "public test API"}
+- {target: dummyjson.com, why: "public test API"}
+- {target: fakestoreapi.com, why: "public test API"}
+- {target: api.agify.io, why: "public test API"}
+- {target: api.genderize.io, why: "public test API"}
+- {target: api.nationalize.io, why: "public test API"}
+- {target: api.adviceslip.com, why: "public test API"}
+- {target: zenquotes.io, why: "public test API"}
+- {target: api.kanye.rest, why: "public test API"}
+- {target: uselessfacts.jsph.pl, why: "public test API"}
+- {target: numbersapi.com, why: "public test API"}
+- {target: deckofcardsapi.com, why: "public test API"}
+- {target: opentdb.com, why: "public test API"}
+- {target: the-trivia-api.com, why: "public test API"}
+- {target: api.spacexdata.com, why: "space API"}
+- {target: ll.thespacedevs.com, why: "space API"}
+- {target: images-api.nasa.gov, why: "space API"}
+- {target: epic.gsfc.nasa.gov, why: "space API"}
+- {target: ssd-api.jpl.nasa.gov, why: "space API"}
+- {target: api.qrserver.com, why: "image and chart API"}
+- {target: api.screenshotone.com, why: "image and chart API"}
+- {target: image.thum.io, why: "image and chart API"}
+- {target: api.microlink.io, why: "image and chart API"}
+- {target: ui-avatars.com, why: "image and chart API"}
+- {target: api.dicebear.com, why: "image and chart API"}
+- {target: robohash.org, why: "image and chart API"}
+- {target: picsum.photos, why: "image and chart API"}
+- {target: placehold.co, why: "image and chart API"}
+- {target: via.placeholder.com, why: "image and chart API"}
+- {target: loremflickr.com, why: "image and chart API"}
+- {target: www.gravatar.com, why: "image and chart API"}
+- {target: secure.gravatar.com, why: "image and chart API"}
+- {target: en.gravatar.com, why: "image and chart API"}
+- {target: s.gravatar.com, why: "image and chart API"}
+- {target: icons.duckduckgo.com, why: "image and chart API"}
+- {target: api.iconify.design, why: "image and chart API"}

@@ -76,3 +76,21 @@
 - {target: www.trulia.com, why: "Trulia website"}
 - {target: www.apartments.com, why: "Apartments.com website"}
 - {target: live-api.letmc.com, why: "LetMC Api V2, Basic API"}
+- {target: www.opendoor.com, why: "real estate"}
+- {target: www.offerpad.com, why: "real estate"}
+- {target: www.compass.com, why: "real estate"}
+- {target: www.coldwellbanker.com, why: "real estate"}
+- {target: www.century21.com, why: "real estate"}
+- {target: www.kw.com, why: "real estate"}
+- {target: www.remax.com, why: "real estate"}
+- {target: www.homes.com, why: "real estate"}
+- {target: www.rent.com, why: "real estate"}
+- {target: www.zumper.com, why: "real estate"}
+- {target: www.padmapper.com, why: "real estate"}
+- {target: www.rentcafe.com, why: "real estate"}
+- {target: www.avail.co, why: "real estate"}
+- {target: www.loopnet.com, why: "real estate"}
+- {target: www.costar.com, why: "real estate"}
+- {target: www.crexi.com, why: "real estate"}
+- {target: www.appfolio.com, why: "property management"}
+- {target: www.buildium.com, why: "property management"}

@@ -128,3 +128,511 @@
 - {target: console.aws.amazon.com, why: "AWS console"}
 - {target: portal.azure.com, why: "Azure portal"}
 - {target: console.cloud.google.com, why: "GCP console"}
+- {target: objectstorage.us-ashburn-1.oraclecloud.com, why: "cloud API"}
+- {target: identity.us-ashburn-1.oraclecloud.com, why: "cloud API"}
+- {target: us-south.ml.cloud.ibm.com, why: "cloud API"}
+- {target: resource-controller.cloud.ibm.com, why: "cloud API"}
+- {target: api.pcloud.com, why: "file and object storage"}
+- {target: eapi.pcloud.com, why: "file and object storage"}
+- {target: g.api.mega.co.nz, why: "file and object storage"}
+- {target: mega.nz, why: "file and object storage"}
+- {target: api.backblazeb2.com, why: "file and object storage"}
+- {target: s3.us-west-002.backblazeb2.com, why: "file and object storage"}
+- {target: s3.us-west-004.backblazeb2.com, why: "file and object storage"}
+- {target: s3.wasabisys.com, why: "file and object storage"}
+- {target: s3.us-east-1.wasabisys.com, why: "file and object storage"}
+- {target: www.filestackapi.com, why: "file and object storage"}
+- {target: cdn.filestackcontent.com, why: "file and object storage"}
+- {target: upload.uploadcare.com, why: "file and object storage"}
+- {target: ucarecdn.com, why: "file and object storage"}
+- {target: api2.transloadit.com, why: "file and object storage"}
+- {target: manage.microsoft.com, why: "device management"}
+- {target: enrollment.manage.microsoft.com, why: "device management"}
+- {target: console.firebase.google.com, why: "cloud console"}
+- {target: www.oracle.com, why: "cloud console"}
+- {target: www.ibm.com, why: "cloud console"}
+- {target: www.alibabacloud.com, why: "cloud console"}
+- {target: www.tencentcloud.com, why: "cloud console"}
+- {target: www.huaweicloud.com, why: "cloud console"}
+- {target: cloud.baidu.com, why: "cloud console"}
+- {target: yandex.cloud, why: "cloud console"}
+- {target: ecs.aliyuncs.com, why: "cloud API"}
+- {target: oss-cn-hangzhou.aliyuncs.com, why: "cloud API"}
+- {target: oss-us-west-1.aliyuncs.com, why: "cloud API"}
+- {target: ram.aliyuncs.com, why: "cloud API"}
+- {target: sts.aliyuncs.com, why: "cloud API"}
+- {target: cvm.tencentcloudapi.com, why: "cloud API"}
+- {target: sts.tencentcloudapi.com, why: "cloud API"}
+- {target: iam.myhuaweicloud.com, why: "cloud API"}
+- {target: iam.api.cloud.yandex.net, why: "cloud API"}
+- {target: storage.yandexcloud.net, why: "cloud API"}
+- {target: ecs.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.us-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: us-central1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-central1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: us-central1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-east1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-east1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: us-east1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-east4-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-east4-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: us-east4-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-west1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-west1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: us-west1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-west2-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: us-west2-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: us-west2-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: europe-west1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west2-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west2-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: europe-west2-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west3-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west3-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: europe-west3-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west4-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: europe-west4-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: europe-west4-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: asia-east1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: asia-east1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: asia-east1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: asia-northeast1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: asia-northeast1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: asia-northeast1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: asia-southeast1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: asia-southeast1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: asia-southeast1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: australia-southeast1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: australia-southeast1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: australia-southeast1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: northamerica-northeast1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: northamerica-northeast1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: northamerica-northeast1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: southamerica-east1-aiplatform.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: southamerica-east1-docker.pkg.dev, why: "Google Cloud regional endpoint"}
+- {target: southamerica-east1-run.googleapis.com, why: "Google Cloud regional endpoint"}
+- {target: s3.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.us-east-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.us-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.us-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.ca-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.eu-west-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.eu-west-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.eu-central-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.eu-north-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.ap-south-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.ap-southeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.ap-southeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.ap-northeast-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: translate.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.ap-northeast-2.amazonaws.com, why: "AWS regional endpoint"}
+- {target: s3.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-idp.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cognito-identity.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: lambda.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: dynamodb.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sts.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sqs.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: sns.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: logs.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: monitoring.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kinesis.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: firehose.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: secretsmanager.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: kms.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ssm.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecr.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: ecs.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: eks.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: apigateway.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: states.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: events.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: iot.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rds.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: cloudformation.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: elasticloadbalancing.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: polly.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: rekognition.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: comprehend.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}
+- {target: runtime.sagemaker.sa-east-1.amazonaws.com, why: "AWS regional endpoint"}

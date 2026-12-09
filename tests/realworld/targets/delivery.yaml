@@ -30,3 +30,15 @@
 - {target: www.swiggy.com, why: "Swiggy website"}
 - {target: www.zomato.com, why: "Zomato website"}
 - {target: uk.api.just-eat.io, why: "Just Eat UK API"}
+- {target: www.gopuff.com, why: "food delivery"}
+- {target: www.seamless.com, why: "food delivery"}
+- {target: www.foodpanda.com, why: "food delivery"}
+- {target: www.ifood.com.br, why: "food delivery"}
+- {target: www.rappi.com, why: "food delivery"}
+- {target: www.talabat.com, why: "food delivery"}
+- {target: www.menulog.com.au, why: "food delivery"}
+- {target: www.skipthedishes.com, why: "food delivery"}
+- {target: www.thuisbezorgd.nl, why: "food delivery"}
+- {target: www.lieferando.de, why: "food delivery"}
+- {target: www.meituan.com, why: "food delivery"}
+- {target: www.ele.me, why: "food delivery"}

@@ -102,3 +102,125 @@
 - {target: config.uca.cloud.unity3d.com, why: "Unity config"}
 - {target: bungie.net, why: "Bungie.Net API"}
 - {target: esi.evetech.net, why: "EVE Swagger Interface API"}
+- {target: www.tcgplayer.com, why: "trading cards"}
+- {target: api.tcgplayer.com, why: "trading cards"}
+- {target: api.scryfall.com, why: "trading cards"}
+- {target: scryfall.com, why: "trading cards"}
+- {target: api.pokemontcg.io, why: "trading cards"}
+- {target: www.blizzard.com, why: "game publisher"}
+- {target: www.riotgames.com, why: "game publisher"}
+- {target: www.leagueoflegends.com, why: "game publisher"}
+- {target: www.ubisoft.com, why: "game publisher"}
+- {target: www.rockstargames.com, why: "game publisher"}
+- {target: www.2k.com, why: "game publisher"}
+- {target: www.activision.com, why: "game publisher"}
+- {target: www.callofduty.com, why: "game publisher"}
+- {target: www.square-enix.com, why: "game publisher"}
+- {target: www.capcom.com, why: "game publisher"}
+- {target: www.bandainamcoent.com, why: "game publisher"}
+- {target: www.sega.com, why: "game publisher"}
+- {target: www.konami.com, why: "game publisher"}
+- {target: www.cdprojektred.com, why: "game publisher"}
+- {target: www.king.com, why: "game publisher"}
+- {target: www.zynga.com, why: "game publisher"}
+- {target: www.playrix.com, why: "game publisher"}
+- {target: www.miniclip.com, why: "game publisher"}
+- {target: nianticlabs.com, why: "game publisher"}
+- {target: www.pokemon.com, why: "game publisher"}
+- {target: www.garena.com, why: "game publisher"}
+- {target: ff.garena.com, why: "game publisher"}
+- {target: www.pubgmobile.com, why: "game publisher"}
+- {target: www.pubg.com, why: "game publisher"}
+- {target: www.krafton.com, why: "game publisher"}
+- {target: www.fortnite.com, why: "game publisher"}
+- {target: www.minecraft.net, why: "Minecraft services"}
+- {target: api.minecraftservices.com, why: "Minecraft services"}
+- {target: sessionserver.mojang.com, why: "Minecraft services"}
+- {target: api.mojang.com, why: "Minecraft services"}
+- {target: textures.minecraft.net, why: "Minecraft services"}
+- {target: libraries.minecraft.net, why: "Minecraft services"}
+- {target: launchermeta.mojang.com, why: "Minecraft services"}
+- {target: piston-meta.mojang.com, why: "Minecraft services"}
+- {target: piston-data.mojang.com, why: "Minecraft services"}
+- {target: resources.download.minecraft.net, why: "Minecraft services"}
+- {target: pc.realms.minecraft.net, why: "Minecraft services"}
+- {target: public-ubiservices.ubi.com, why: "game account and store API"}
+- {target: connect.ubisoft.com, why: "game account and store API"}
+- {target: socialclub.rockstargames.com, why: "game account and store API"}
+- {target: prod.ros.rockstargames.com, why: "game account and store API"}
+- {target: api.bethesda.net, why: "game account and store API"}
+- {target: profile.callofduty.com, why: "game account and store API"}
+- {target: id.supercell.com, why: "game account and store API"}
+- {target: sso.pokemon.com, why: "game account and store API"}
+- {target: club.pokemon.com, why: "game account and store API"}
+- {target: www.gog.com, why: "game store"}
+- {target: api.gog.com, why: "game store"}
+- {target: auth.gog.com, why: "game store"}
+- {target: embed.gog.com, why: "game store"}
+- {target: content-system.gog.com, why: "game store"}
+- {target: www.humblebundle.com, why: "game store"}
+- {target: api.itch.io, why: "game store"}
+- {target: title.mgt.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: peoplehub.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: userpresence.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: titlehub.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: gameclipsmetadata.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: screenshotsmetadata.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: xblmessaging.xboxlive.com, why: "Xbox and Microsoft Store"}
+- {target: catalog.gamepass.com, why: "Xbox and Microsoft Store"}
+- {target: displaycatalog.mp.microsoft.com, why: "Xbox and Microsoft Store"}
+- {target: licensing.mp.microsoft.com, why: "Xbox and Microsoft Store"}
+- {target: purchase.mp.microsoft.com, why: "Xbox and Microsoft Store"}
+- {target: auth.api.sonyentertainmentnetwork.com, why: "console platform"}
+- {target: ec.nintendo.com, why: "console platform"}
+- {target: api.lp1.av5ja.srv.nintendo.net, why: "console platform"}
+- {target: atum.hac.lp1.d4c.nintendo.net, why: "console platform"}
+- {target: sun.hac.lp1.d4c.nintendo.net, why: "console platform"}
+- {target: sg-public-api.hoyoverse.com, why: "HoYoverse services"}
+- {target: api-account-os.hoyoverse.com, why: "HoYoverse services"}
+- {target: sg-hk4e-api.hoyoverse.com, why: "HoYoverse services"}
+- {target: bbs-api-os.hoyolab.com, why: "HoYoverse services"}
+- {target: www.hoyolab.com, why: "HoYoverse services"}
+- {target: act.hoyolab.com, why: "HoYoverse services"}
+- {target: hsr.hoyoverse.com, why: "HoYoverse services"}
+- {target: www.unrealengine.com, why: "game engine"}
+- {target: services.api.unity.com, why: "game engine"}
+- {target: ns.photonengine.io, why: "game engine"}
+- {target: steamcdn-a.akamaihd.net, why: "Steam services"}
+- {target: cdn.cloudflare.steamstatic.com, why: "Steam services"}
+- {target: cdn.akamai.steamstatic.com, why: "Steam services"}
+- {target: shared.akamai.steamstatic.com, why: "Steam services"}
+- {target: avatars.steamstatic.com, why: "Steam services"}
+- {target: clan.cloudflare.steamstatic.com, why: "Steam services"}
+- {target: login.steampowered.com, why: "Steam services"}
+- {target: help.steampowered.com, why: "Steam services"}
+- {target: partner.steam-api.com, why: "Steam services"}
+- {target: api.pubg.com, why: "game data and community"}
+- {target: www.speedrun.com, why: "game data and community"}
+- {target: api.igdb.com, why: "game data and community"}
+- {target: www.giantbomb.com, why: "game data and community"}
+- {target: api.rawg.io, why: "game data and community"}
+- {target: www.steamgriddb.com, why: "game data and community"}
+- {target: steamdb.info, why: "game data and community"}
+- {target: www.protondb.com, why: "game data and community"}
+- {target: www.nexusmods.com, why: "game data and community"}
+- {target: api.nexusmods.com, why: "game data and community"}
+- {target: www.curseforge.com, why: "game data and community"}
+- {target: api.curseforge.com, why: "game data and community"}
+- {target: modrinth.com, why: "game data and community"}
+- {target: api.modrinth.com, why: "game data and community"}
+- {target: www.planetminecraft.com, why: "game data and community"}
+- {target: www.overwolf.com, why: "game data and community"}
+- {target: www.faceit.com, why: "game data and community"}
+- {target: open.faceit.com, why: "game data and community"}
+- {target: www.hltv.org, why: "game data and community"}
+- {target: www.op.gg, why: "game data and community"}
+- {target: u.gg, why: "game data and community"}
+- {target: mobalytics.gg, why: "game data and community"}
+- {target: tracker.gg, why: "game data and community"}
+- {target: api.tracker.gg, why: "game data and community"}
+- {target: www.dotabuff.com, why: "game data and community"}
+- {target: api.opendota.com, why: "game data and community"}
+- {target: api.stratz.com, why: "game data and community"}
+- {target: top.gg, why: "game data and community"}
+- {target: www.rolimons.com, why: "game data and community"}

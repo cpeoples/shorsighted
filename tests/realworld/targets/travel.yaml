@@ -75,3 +75,43 @@
 - {target: www.booking.com, why: "Booking.com website"}
 - {target: distribution-xml.booking.com, why: "Booking.com API"}
 - {target: api.amadeus.com, why: "Amadeus for Developers API"}
+- {target: www.priceline.com, why: "travel booking"}
+- {target: www.orbitz.com, why: "travel booking"}
+- {target: www.travelocity.com, why: "travel booking"}
+- {target: www.hotwire.com, why: "travel booking"}
+- {target: www.trivago.com, why: "travel booking"}
+- {target: www.agoda.com, why: "travel booking"}
+- {target: www.trip.com, why: "travel booking"}
+- {target: www.ctrip.com, why: "travel booking"}
+- {target: www.hostelworld.com, why: "travel booking"}
+- {target: www.hopper.com, why: "travel booking"}
+- {target: www.universalorlando.com, why: "theme park and cruise"}
+- {target: www.sixflags.com, why: "theme park and cruise"}
+- {target: www.carnival.com, why: "theme park and cruise"}
+- {target: www.royalcaribbean.com, why: "theme park and cruise"}
+- {target: www.ncl.com, why: "theme park and cruise"}
+- {target: www.princess.com, why: "theme park and cruise"}
+- {target: www.hertz.com, why: "car rental"}
+- {target: www.avis.com, why: "car rental"}
+- {target: www.budget.com, why: "car rental"}
+- {target: www.enterprise.com, why: "car rental"}
+- {target: www.nationalcar.com, why: "car rental"}
+- {target: www.alamo.com, why: "car rental"}
+- {target: www.sixt.com, why: "car rental"}
+- {target: www.thetrainline.com, why: "rail and bus"}
+- {target: www.eurostar.com, why: "rail and bus"}
+- {target: www.sncf-connect.com, why: "rail and bus"}
+- {target: www.bahn.de, why: "rail and bus"}
+- {target: int.bahn.de, why: "rail and bus"}
+- {target: www.sbb.ch, why: "rail and bus"}
+- {target: www.ns.nl, why: "rail and bus"}
+- {target: www.renfe.com, why: "rail and bus"}
+- {target: www.trenitalia.com, why: "rail and bus"}
+- {target: www.italotreno.com, why: "rail and bus"}
+- {target: www.greyhound.com, why: "rail and bus"}
+- {target: global.flixbus.com, why: "rail and bus"}
+- {target: us.megabus.com, why: "rail and bus"}
+- {target: www.wanderu.com, why: "rail and bus"}
+- {target: www.busbud.com, why: "rail and bus"}
+- {target: www.blablacar.com, why: "rail and bus"}
+- {target: www.rome2rio.com, why: "rail and bus"}

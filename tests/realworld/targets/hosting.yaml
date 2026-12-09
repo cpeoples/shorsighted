@@ -53,3 +53,40 @@
 - {target: digitalocean.com, why: "cloud"}
 - {target: render.com, why: "PaaS"}
 - {target: supabase.com, why: "BaaS"}
+- {target: www.cloudflare.com, why: "hosting and cloud console"}
+- {target: www.heroku.com, why: "hosting and cloud console"}
+- {target: www.digitalocean.com, why: "hosting and cloud console"}
+- {target: cloud.digitalocean.com, why: "hosting and cloud console"}
+- {target: www.linode.com, why: "hosting and cloud console"}
+- {target: cloud.linode.com, why: "hosting and cloud console"}
+- {target: www.vultr.com, why: "hosting and cloud console"}
+- {target: my.vultr.com, why: "hosting and cloud console"}
+- {target: www.hetzner.com, why: "hosting and cloud console"}
+- {target: console.hetzner.cloud, why: "hosting and cloud console"}
+- {target: www.ovhcloud.com, why: "hosting and cloud console"}
+- {target: api.ovh.com, why: "hosting and cloud console"}
+- {target: eu.api.ovh.com, why: "hosting and cloud console"}
+- {target: ca.api.ovh.com, why: "hosting and cloud console"}
+- {target: www.scaleway.com, why: "hosting and cloud console"}
+- {target: api.scaleway.com, why: "hosting and cloud console"}
+- {target: api.upcloud.com, why: "hosting and cloud console"}
+- {target: contabo.com, why: "hosting and cloud console"}
+- {target: api.contabo.com, why: "hosting and cloud console"}
+- {target: www.godaddy.com, why: "domain registrar"}
+- {target: api.godaddy.com, why: "domain registrar"}
+- {target: www.namecheap.com, why: "domain registrar"}
+- {target: api.namecheap.com, why: "domain registrar"}
+- {target: api.porkbun.com, why: "domain registrar"}
+- {target: api.name.com, why: "domain registrar"}
+- {target: api.gandi.net, why: "domain registrar"}
+- {target: www.squarespace.com, why: "site host"}
+- {target: www.wix.com, why: "site host"}
+- {target: www.bluehost.com, why: "site host"}
+- {target: www.hostgator.com, why: "site host"}
+- {target: www.dreamhost.com, why: "site host"}
+- {target: api.dreamhost.com, why: "site host"}
+- {target: api.hosting.ionos.com, why: "site host"}
+- {target: www.hostinger.com, why: "site host"}
+- {target: api.kinsta.com, why: "site host"}
+- {target: api.wpengine.com, why: "site host"}
+- {target: cloud.acquia.com, why: "site host"}

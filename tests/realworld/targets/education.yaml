@@ -60,3 +60,101 @@
 - {target: ankiweb.net, why: "Anki website"}
 - {target: sync.ankiweb.net, why: "Anki API"}
 - {target: classroom.googleapis.com, why: "Google API"}
+- {target: www.grammarly.com, why: "writing and homework help"}
+- {target: quillbot.com, why: "writing and homework help"}
+- {target: www.turnitin.com, why: "writing and homework help"}
+- {target: www.coursehero.com, why: "writing and homework help"}
+- {target: www.sparknotes.com, why: "writing and homework help"}
+- {target: www.cliffsnotes.com, why: "writing and homework help"}
+- {target: www.studocu.com, why: "writing and homework help"}
+- {target: www.desmos.com, why: "math tools"}
+- {target: www.geogebra.org, why: "math tools"}
+- {target: www.symbolab.com, why: "math tools"}
+- {target: www.mathway.com, why: "math tools"}
+- {target: photomath.com, why: "math tools"}
+- {target: www.gauthmath.com, why: "math tools"}
+- {target: www.collegeboard.org, why: "admissions and testing"}
+- {target: apstudents.collegeboard.org, why: "admissions and testing"}
+- {target: satsuite.collegeboard.org, why: "admissions and testing"}
+- {target: www.act.org, why: "admissions and testing"}
+- {target: www.commonapp.org, why: "admissions and testing"}
+- {target: www.niche.com, why: "admissions and testing"}
+- {target: www.ratemyprofessors.com, why: "admissions and testing"}
+- {target: www.blackboard.com, why: "school software"}
+- {target: www.d2l.com, why: "school software"}
+- {target: www.schoology.com, why: "school software"}
+- {target: www.powerschool.com, why: "school software"}
+- {target: www.infinitecampus.com, why: "school software"}
+- {target: app.seesaw.me, why: "school software"}
+- {target: www.remind.com, why: "school software"}
+- {target: launchpad.classlink.com, why: "school software"}
+- {target: www.gonoodle.com, why: "K-12 learning"}
+- {target: www.ixl.com, why: "K-12 learning"}
+- {target: www.prodigygame.com, why: "K-12 learning"}
+- {target: www.abcmouse.com, why: "K-12 learning"}
+- {target: www.starfall.com, why: "K-12 learning"}
+- {target: pbskids.org, why: "K-12 learning"}
+- {target: www.brainpop.com, why: "K-12 learning"}
+- {target: nearpod.com, why: "K-12 learning"}
+- {target: www.peardeck.com, why: "K-12 learning"}
+- {target: www.readworks.org, why: "K-12 learning"}
+- {target: newsela.com, why: "K-12 learning"}
+- {target: www.commonlit.org, why: "K-12 learning"}
+- {target: www.raz-kids.com, why: "K-12 learning"}
+- {target: www.getepic.com, why: "K-12 learning"}
+- {target: scratch.mit.edu, why: "coding for kids"}
+- {target: api.scratch.mit.edu, why: "coding for kids"}
+- {target: code.org, why: "coding for kids"}
+- {target: studio.code.org, why: "coding for kids"}
+- {target: www.tynker.com, why: "coding for kids"}
+- {target: padlet.com, why: "classroom engagement"}
+- {target: www.mentimeter.com, why: "classroom engagement"}
+- {target: www.slido.com, why: "classroom engagement"}
+- {target: www.polleverywhere.com, why: "classroom engagement"}
+- {target: www.gimkit.com, why: "classroom engagement"}
+- {target: wordwall.net, why: "classroom engagement"}
+- {target: www.memrise.com, why: "language learning"}
+- {target: www.busuu.com, why: "language learning"}
+- {target: www.rosettastone.com, why: "language learning"}
+- {target: www.italki.com, why: "language learning"}
+- {target: preply.com, why: "language learning"}
+- {target: www.pimsleur.com, why: "language learning"}
+- {target: www.lingq.com, why: "language learning"}
+- {target: www.hellotalk.com, why: "language learning"}
+- {target: www.tandem.net, why: "language learning"}
+- {target: www.linguee.com, why: "language learning"}
+- {target: www.reverso.net, why: "language learning"}
+- {target: www.spanishdict.com, why: "language learning"}
+- {target: www.wordreference.com, why: "language learning"}
+- {target: jisho.org, why: "language learning"}
+- {target: www.wanikani.com, why: "language learning"}
+- {target: api.wanikani.com, why: "language learning"}
+- {target: bunpro.jp, why: "language learning"}
+- {target: www.masterclass.com, why: "online courses"}
+- {target: www.skillshare.com, why: "online courses"}
+- {target: www.pluralsight.com, why: "online courses"}
+- {target: www.udacity.com, why: "online courses"}
+- {target: www.edx.org, why: "online courses"}
+- {target: www.futurelearn.com, why: "online courses"}
+- {target: www.datacamp.com, why: "online courses"}
+- {target: www.freecodecamp.org, why: "online courses"}
+- {target: www.theodinproject.com, why: "online courses"}
+- {target: www.w3schools.com, why: "online courses"}
+- {target: www.geeksforgeeks.org, why: "online courses"}
+- {target: www.hackerrank.com, why: "coding practice"}
+- {target: www.codewars.com, why: "coding practice"}
+- {target: codesignal.com, why: "coding practice"}
+- {target: exercism.org, why: "coding practice"}
+- {target: www.topcoder.com, why: "coding practice"}
+- {target: atcoder.jp, why: "coding practice"}
+- {target: www.hackerearth.com, why: "coding practice"}
+- {target: tryhackme.com, why: "security training"}
+- {target: www.hackthebox.com, why: "security training"}
+- {target: app.hackthebox.com, why: "security training"}
+- {target: labs.hackthebox.com, why: "security training"}
+- {target: www.offsec.com, why: "security training"}
+- {target: www.root-me.org, why: "security training"}
+- {target: picoctf.org, why: "security training"}
+- {target: ctftime.org, why: "security training"}
+- {target: www.vulnhub.com, why: "security training"}
+- {target: pwn.college, why: "security training"}

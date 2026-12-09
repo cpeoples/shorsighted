@@ -12,3 +12,7 @@
 - {target: dyn.com, why: "Dyn"}
 - {target: no-ip.com, why: "No-IP"}
 - {target: duckdns.org, why: "Duck DNS"}
+- {target: api.nextdns.io, why: "DNS filtering"}
+- {target: dns.nextdns.io, why: "DNS filtering"}
+- {target: dns.adguard-dns.com, why: "DNS filtering"}
+- {target: api.adguard-dns.io, why: "DNS filtering"}

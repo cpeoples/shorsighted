@@ -196,3 +196,70 @@
 - {target: canada.ca, why: "government, no TLS 1.3"}
 - {target: gov.uk, why: "government, PQ, 397-day cert"}
 - {target: data.police.uk, why: "UK Police API"}
+- {target: www.sec.gov, why: "financial regulator and statistics"}
+- {target: www.federalreserve.gov, why: "financial regulator and statistics"}
+- {target: fred.stlouisfed.org, why: "financial regulator and statistics"}
+- {target: www.bls.gov, why: "financial regulator and statistics"}
+- {target: www.bea.gov, why: "financial regulator and statistics"}
+- {target: apps.bea.gov, why: "financial regulator and statistics"}
+- {target: www.treasury.gov, why: "financial regulator and statistics"}
+- {target: api.fiscaldata.treasury.gov, why: "financial regulator and statistics"}
+- {target: www.treasurydirect.gov, why: "financial regulator and statistics"}
+- {target: www.tsa.gov, why: "border and travel documents"}
+- {target: www.cbp.gov, why: "border and travel documents"}
+- {target: ttp.cbp.dhs.gov, why: "border and travel documents"}
+- {target: www.uscis.gov, why: "border and travel documents"}
+- {target: www.usa.gov, why: "government service"}
+- {target: www.irs.gov, why: "government service"}
+- {target: sa.www4.irs.gov, why: "government service"}
+- {target: www.ssa.gov, why: "government service"}
+- {target: secure.ssa.gov, why: "government service"}
+- {target: www.healthcare.gov, why: "government service"}
+- {target: www.va.gov, why: "government service"}
+- {target: api.va.gov, why: "government service"}
+- {target: www.medicare.gov, why: "government service"}
+- {target: www.medicaid.gov, why: "government service"}
+- {target: www.cms.gov, why: "government service"}
+- {target: www.dmv.ca.gov, why: "government service"}
+- {target: www.flhsmv.gov, why: "government service"}
+- {target: www.txdmv.gov, why: "government service"}
+- {target: www.ny.gov, why: "government service"}
+- {target: www.ca.gov, why: "government service"}
+- {target: www.texas.gov, why: "government service"}
+- {target: www.dol.gov, why: "government service"}
+- {target: www.fema.gov, why: "government service"}
+- {target: www.ready.gov, why: "government service"}
+- {target: www.nps.gov, why: "government service"}
+- {target: developer.nps.gov, why: "government service"}
+- {target: www.recreation.gov, why: "government service"}
+- {target: ridb.recreation.gov, why: "government service"}
+- {target: www.fbi.gov, why: "government service"}
+- {target: www.ic3.gov, why: "government service"}
+- {target: www.ftc.gov, why: "government service"}
+- {target: reportfraud.ftc.gov, why: "government service"}
+- {target: www.consumerfinance.gov, why: "government service"}
+- {target: www.fdic.gov, why: "government service"}
+- {target: banks.data.fdic.gov, why: "government service"}
+- {target: www.federalregister.gov, why: "government service"}
+- {target: www.uspto.gov, why: "government service"}
+- {target: developer.uspto.gov, why: "government service"}
+- {target: www.copyright.gov, why: "government service"}
+- {target: www.loc.gov, why: "government service"}
+- {target: www.archives.gov, why: "government service"}
+- {target: catalog.archives.gov, why: "government service"}
+- {target: www.whitehouse.gov, why: "government service"}
+- {target: www.senate.gov, why: "government service"}
+- {target: www.house.gov, why: "government service"}
+- {target: www.supremecourt.gov, why: "government service"}
+- {target: www.gov.uk, why: "international government"}
+- {target: www.legislation.gov.uk, why: "international government"}
+- {target: www.canada.ca, why: "international government"}
+- {target: www.service-public.fr, why: "international government"}
+- {target: www.bund.de, why: "international government"}
+- {target: www.servicesaustralia.gov.au, why: "international government"}
+- {target: www.digilocker.gov.in, why: "international government"}
+- {target: web.umang.gov.in, why: "international government"}
+- {target: www.gov.br, why: "international government"}
+- {target: www.gob.mx, why: "international government"}
+- {target: data.europa.eu, why: "international government"}
+- {target: ec.europa.eu, why: "international government"}

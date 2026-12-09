@@ -49,3 +49,13 @@
 - {target: cws.correios.com.br, why: "Correios API"}
 - {target: docs.lastscanned.com, why: "lastscanned API"}
 - {target: whereparcel.com, why: "WhereParcel API"}
+- {target: www.ups.com, why: "shipping"}
+- {target: apis-sandbox.fedex.com, why: "shipping"}
+- {target: www.fedex.com, why: "shipping"}
+- {target: express.api.dhl.com, why: "shipping"}
+- {target: www.dhl.com, why: "shipping"}
+- {target: ssapi.shipstation.com, why: "shipping"}
+- {target: api.aftership.com, why: "shipping"}
+- {target: api.17track.net, why: "shipping"}
+- {target: www.usps.com, why: "shipping"}
+- {target: tools.usps.com, why: "shipping"}

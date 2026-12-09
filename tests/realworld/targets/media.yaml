@@ -12,3 +12,19 @@
 - {target: sonos.com, why: "devices"}
 - {target: api.ws.sonos.com, why: "Sonos API"}
 - {target: metadata.provider.plex.tv, why: "Plex media"}
+- {target: www.stremio.com, why: "media server"}
+- {target: api.strem.io, why: "media server"}
+- {target: www.justwatch.com, why: "movie and TV metadata"}
+- {target: apis.justwatch.com, why: "movie and TV metadata"}
+- {target: reelgood.com, why: "movie and TV metadata"}
+- {target: www.rottentomatoes.com, why: "movie and TV metadata"}
+- {target: www.metacritic.com, why: "movie and TV metadata"}
+- {target: www.tvmaze.com, why: "movie and TV metadata"}
+- {target: api4.thetvdb.com, why: "movie and TV metadata"}
+- {target: www.omdbapi.com, why: "movie and TV metadata"}
+- {target: image.tmdb.org, why: "movie and TV metadata"}
+- {target: www.themoviedb.org, why: "movie and TV metadata"}
+- {target: api.opensubtitles.com, why: "movie and TV metadata"}
+- {target: www.opensubtitles.org, why: "movie and TV metadata"}
+- {target: fanart.tv, why: "movie and TV metadata"}
+- {target: webservice.fanart.tv, why: "movie and TV metadata"}

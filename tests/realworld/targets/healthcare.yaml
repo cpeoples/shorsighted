@@ -133,3 +133,62 @@
 - {target: eutils.ncbi.nlm.nih.gov, why: "NIH API"}
 - {target: api.dexcom.com, why: "Dexcom API"}
 - {target: share2.dexcom.com, why: "Dexcom API"}
+- {target: www.webmd.com, why: "health information"}
+- {target: www.mayoclinic.org, why: "health information"}
+- {target: www.healthline.com, why: "health information"}
+- {target: www.medicalnewstoday.com, why: "health information"}
+- {target: www.nih.gov, why: "health information"}
+- {target: www.cdc.gov, why: "health information"}
+- {target: www.who.int, why: "health information"}
+- {target: www.nhs.uk, why: "health information"}
+- {target: www.ncbi.nlm.nih.gov, why: "health information"}
+- {target: rxnav.nlm.nih.gov, why: "clinical data API"}
+- {target: clinicaltables.nlm.nih.gov, why: "clinical data API"}
+- {target: connect.medlineplus.gov, why: "clinical data API"}
+- {target: hapi.fhir.org, why: "clinical data API"}
+- {target: r4.smarthealthit.org, why: "clinical data API"}
+- {target: launch.smarthealthit.org, why: "clinical data API"}
+- {target: sandbox.bluebutton.cms.gov, why: "clinical data API"}
+- {target: api.bluebutton.cms.gov, why: "clinical data API"}
+- {target: npiregistry.cms.hhs.gov, why: "clinical data API"}
+- {target: data.cms.gov, why: "clinical data API"}
+- {target: api.redoxengine.com, why: "clinical data API"}
+- {target: api.1up.health, why: "clinical data API"}
+- {target: api.validic.com, why: "clinical data API"}
+- {target: api.tryterra.co, why: "clinical data API"}
+- {target: api.metriport.com, why: "clinical data API"}
+- {target: www.teladoc.com, why: "telehealth"}
+- {target: www.hims.com, why: "telehealth"}
+- {target: www.betterhelp.com, why: "telehealth"}
+- {target: www.talkspace.com, why: "telehealth"}
+- {target: www.onemedical.com, why: "telehealth"}
+- {target: khealth.com, why: "telehealth"}
+- {target: www.mdlive.com, why: "telehealth"}
+- {target: www.doctorondemand.com, why: "telehealth"}
+- {target: plushcare.com, why: "telehealth"}
+- {target: sesamecare.com, why: "telehealth"}
+- {target: www.forhims.com, why: "telehealth"}
+- {target: www.nurx.com, why: "telehealth"}
+- {target: www.cerebral.com, why: "telehealth"}
+- {target: headway.co, why: "telehealth"}
+- {target: helloalma.com, why: "telehealth"}
+- {target: www.psychologytoday.com, why: "telehealth"}
+- {target: growtherapy.com, why: "telehealth"}
+- {target: www.practo.com, why: "telehealth"}
+- {target: ada.com, why: "telehealth"}
+- {target: www.labcorp.com, why: "lab testing"}
+- {target: www.questdiagnostics.com, why: "lab testing"}
+- {target: www.healthgrades.com, why: "clinician reference"}
+- {target: www.doximity.com, why: "clinician reference"}
+- {target: www.medscape.com, why: "clinician reference"}
+- {target: www.uptodate.com, why: "clinician reference"}
+- {target: www.epocrates.com, why: "clinician reference"}
+- {target: www.mysugr.com, why: "diabetes and devices"}
+- {target: www.libreview.com, why: "diabetes and devices"}
+- {target: www.dexcom.com, why: "diabetes and devices"}
+- {target: www.omnipod.com, why: "diabetes and devices"}
+- {target: www.tandemdiabetes.com, why: "diabetes and devices"}
+- {target: carelink.minimed.com, why: "diabetes and devices"}
+- {target: www.withings.com, why: "diabetes and devices"}
+- {target: www.omronhealthcare.com, why: "diabetes and devices"}
+- {target: www.kardia.com, why: "diabetes and devices"}

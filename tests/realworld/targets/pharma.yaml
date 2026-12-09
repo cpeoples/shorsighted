@@ -43,3 +43,14 @@
 - {target: boehringer-ingelheim.com, why: "Boehringer Ingelheim"}
 - {target: teva.com, why: "Teva"}
 - {target: viatris.com, why: "Viatris"}
+- {target: www.cvs.com, why: "pharmacy"}
+- {target: www.walgreens.com, why: "pharmacy"}
+- {target: www.express-scripts.com, why: "pharmacy and prescriptions"}
+- {target: www.optumrx.com, why: "pharmacy and prescriptions"}
+- {target: www.drugs.com, why: "pharmacy and prescriptions"}
+- {target: www.rxlist.com, why: "pharmacy and prescriptions"}
+- {target: www.singlecare.com, why: "pharmacy and prescriptions"}
+- {target: www.capsule.com, why: "pharmacy and prescriptions"}
+- {target: www.medisafe.com, why: "pharmacy and prescriptions"}
+- {target: www.1mg.com, why: "pharmacy and prescriptions"}
+- {target: pharmeasy.in, why: "pharmacy and prescriptions"}

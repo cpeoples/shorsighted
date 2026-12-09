@@ -371,3 +371,60 @@
 - {target: docs.wecantrack.com, why: "WeCanTrack API"}
 - {target: graphql.org, why: "SWAPI GraphQL API"}
 - {target: image-charts.com, why: "Image-Charts API"}
+- {target: api.browserbase.com, why: "browser automation and scraping"}
+- {target: api.steel.dev, why: "browser automation and scraping"}
+- {target: production-sfo.browserless.io, why: "browser automation and scraping"}
+- {target: api.apify.com, why: "browser automation and scraping"}
+- {target: app.scrapingbee.com, why: "browser automation and scraping"}
+- {target: api.zenrows.com, why: "browser automation and scraping"}
+- {target: api.brightdata.com, why: "browser automation and scraping"}
+- {target: api.scraperapi.com, why: "browser automation and scraping"}
+- {target: api.diffbot.com, why: "browser automation and scraping"}
+- {target: codeberg.org, why: "code hosting"}
+- {target: git.sr.ht, why: "code hosting"}
+- {target: www.atlassian.com, why: "code hosting"}
+- {target: api.media.atlassian.com, why: "code hosting"}
+- {target: android.googlesource.com, why: "code hosting"}
+- {target: chromium.googlesource.com, why: "code hosting"}
+- {target: www.jetbrains.com, why: "IDE and editor"}
+- {target: account.jetbrains.com, why: "IDE and editor"}
+- {target: data.services.jetbrains.com, why: "IDE and editor"}
+- {target: vscode.dev, why: "IDE and editor"}
+- {target: jsfiddle.net, why: "IDE and editor"}
+- {target: www.postman.com, why: "API tools"}
+- {target: identity.getpostman.com, why: "API tools"}
+- {target: insomnia.rest, why: "API tools"}
+- {target: api.insomnia.rest, why: "API tools"}
+- {target: editor.swagger.io, why: "API tools"}
+- {target: petstore.swagger.io, why: "API tools"}
+- {target: www.apollographql.com, why: "API tools"}
+- {target: studio.apollographql.com, why: "API tools"}
+- {target: graphql.api.apollographql.io, why: "API tools"}
+- {target: www.docker.com, why: "dev tool site"}
+- {target: www.terraform.io, why: "dev tool site"}
+- {target: golang.org, why: "language and runtime site"}
+- {target: deno.land, why: "language and runtime site"}
+- {target: jsr.io, why: "language and runtime site"}
+- {target: bun.sh, why: "language and runtime site"}
+- {target: www.python.org, why: "language and runtime site"}
+- {target: www.rust-lang.org, why: "language and runtime site"}
+- {target: ziglang.org, why: "language and runtime site"}
+- {target: www.java.com, why: "language and runtime site"}
+- {target: adoptium.net, why: "language and runtime site"}
+- {target: www.ruby-lang.org, why: "language and runtime site"}
+- {target: www.php.net, why: "language and runtime site"}
+- {target: getcomposer.org, why: "language and runtime site"}
+- {target: www.swift.org, why: "language and runtime site"}
+- {target: dart.dev, why: "language and runtime site"}
+- {target: flutter.dev, why: "language and runtime site"}
+- {target: docs.flutter.dev, why: "language and runtime site"}
+- {target: source.android.com, why: "language and runtime site"}
+- {target: gradle.org, why: "language and runtime site"}
+- {target: expo.dev, why: "language and runtime site"}
+- {target: snack.expo.dev, why: "language and runtime site"}
+- {target: reactnative.dev, why: "language and runtime site"}
+- {target: ionicframework.com, why: "language and runtime site"}
+- {target: capacitorjs.com, why: "language and runtime site"}
+- {target: cordova.apache.org, why: "language and runtime site"}
+- {target: dotnet.microsoft.com, why: "language and runtime site"}
+- {target: godotengine.org, why: "language and runtime site"}

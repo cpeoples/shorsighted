@@ -104,3 +104,55 @@
 - {target: spinitron.com, why: "Spinitron API"}
 - {target: art19.com, why: "ART19 Content API Documentation API"}
 - {target: api.flat.io, why: "Flat API"}
+- {target: coverartarchive.org, why: "music metadata"}
+- {target: api.discogs.com, why: "music metadata"}
+- {target: www.discogs.com, why: "music metadata"}
+- {target: www.allmusic.com, why: "music metadata"}
+- {target: www.setlist.fm, why: "music metadata"}
+- {target: api.setlist.fm, why: "music metadata"}
+- {target: listen.tidal.com, why: "music streaming"}
+- {target: www.qobuz.com, why: "music streaming"}
+- {target: www.anghami.com, why: "music streaming"}
+- {target: www.boomplay.com, why: "music streaming"}
+- {target: www.jamendo.com, why: "music streaming"}
+- {target: api.jamendo.com, why: "music streaming"}
+- {target: www.mixcloud.com, why: "music streaming"}
+- {target: api.mixcloud.com, why: "music streaming"}
+- {target: www.beatport.com, why: "music streaming"}
+- {target: api.beatport.com, why: "music streaming"}
+- {target: www.tunecore.com, why: "music creation"}
+- {target: www.landr.com, why: "music creation"}
+- {target: www.ultimate-guitar.com, why: "music creation"}
+- {target: www.songsterr.com, why: "music creation"}
+- {target: chordify.net, why: "music creation"}
+- {target: musescore.com, why: "music creation"}
+- {target: yousician.com, why: "music creation"}
+- {target: www.podbean.com, why: "podcast host"}
+- {target: www.buzzsprout.com, why: "podcast host"}
+- {target: api.buzzsprout.com, why: "podcast host"}
+- {target: libsyn.com, why: "podcast host"}
+- {target: simplecast.com, why: "podcast host"}
+- {target: api.simplecast.com, why: "podcast host"}
+- {target: transistor.fm, why: "podcast host"}
+- {target: api.transistor.fm, why: "podcast host"}
+- {target: www.captivate.fm, why: "podcast host"}
+- {target: megaphone.fm, why: "podcast host"}
+- {target: www.acast.com, why: "podcast host"}
+- {target: anchor.fm, why: "podcast host"}
+- {target: feeds.acast.com, why: "podcast feed"}
+- {target: feeds.megaphone.fm, why: "podcast feed"}
+- {target: feeds.simplecast.com, why: "podcast feed"}
+- {target: feeds.buzzsprout.com, why: "podcast feed"}
+- {target: feeds.libsyn.com, why: "podcast feed"}
+- {target: feeds.transistor.fm, why: "podcast feed"}
+- {target: rss.art19.com, why: "podcast feed"}
+- {target: castbox.fm, why: "podcast and radio app"}
+- {target: podcastaddict.com, why: "podcast and radio app"}
+- {target: www.iheart.com, why: "podcast and radio app"}
+- {target: www.audacy.com, why: "podcast and radio app"}
+- {target: www.siriusxm.com, why: "podcast and radio app"}
+- {target: player.siriusxm.com, why: "podcast and radio app"}
+- {target: api.podcastindex.org, why: "podcast directory API"}
+- {target: podcastindex.org, why: "podcast directory API"}
+- {target: listen-api.listennotes.com, why: "podcast directory API"}
+- {target: www.listennotes.com, why: "podcast directory API"}

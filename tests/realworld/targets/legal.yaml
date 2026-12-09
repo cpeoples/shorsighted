@@ -47,3 +47,5 @@
 - {target: patentref.io, why: "PatentRef API"}
 - {target: patentsview.org, why: "PatentsView API"}
 - {target: tiponet.tipo.gov.tw, why: "TIPO API"}
+- {target: patents.google.com, why: "legal research"}
+- {target: www.courtlistener.com, why: "legal research"}

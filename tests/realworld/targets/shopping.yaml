@@ -249,3 +249,96 @@
 - {target: www.amazon.com, why: "Amazon website"}
 - {target: images-na.ssl-images-amazon.com, why: "Amazon media"}
 - {target: completion.amazon.com, why: "Amazon API"}
+- {target: login.bigcommerce.com, why: "commerce platform"}
+- {target: api.printful.com, why: "commerce platform"}
+- {target: api.printify.com, why: "commerce platform"}
+- {target: api.yotpo.com, why: "commerce platform"}
+- {target: judge.me, why: "commerce platform"}
+- {target: api.rechargeapps.com, why: "commerce platform"}
+- {target: api.trustpilot.com, why: "commerce platform"}
+- {target: widget.trustpilot.com, why: "commerce platform"}
+- {target: api.bazaarvoice.com, why: "commerce platform"}
+- {target: ac.cnstrc.com, why: "commerce platform"}
+- {target: core.dxpapi.com, why: "commerce platform"}
+- {target: www.ibotta.com, why: "deals and resale"}
+- {target: www.joinhoney.com, why: "deals and resale"}
+- {target: www.thredup.com, why: "deals and resale"}
+- {target: www.therealreal.com, why: "deals and resale"}
+- {target: www.grailed.com, why: "deals and resale"}
+- {target: www.depop.com, why: "deals and resale"}
+- {target: www.whatnot.com, why: "deals and resale"}
+- {target: api.whatnot.com, why: "deals and resale"}
+- {target: swappa.com, why: "deals and resale"}
+- {target: www.backmarket.com, why: "deals and resale"}
+- {target: www.samsclub.com, why: "retailer"}
+- {target: www.bjs.com, why: "retailer"}
+- {target: www.dollargeneral.com, why: "retailer"}
+- {target: www.dollartree.com, why: "retailer"}
+- {target: www.macys.com, why: "retailer"}
+- {target: www.nordstrom.com, why: "retailer"}
+- {target: www.kohls.com, why: "retailer"}
+- {target: www.jcpenney.com, why: "retailer"}
+- {target: www.gap.com, why: "retailer"}
+- {target: www.oldnavy.com, why: "retailer"}
+- {target: www2.hm.com, why: "retailer"}
+- {target: www.zara.com, why: "retailer"}
+- {target: www.uniqlo.com, why: "retailer"}
+- {target: shop.lululemon.com, why: "retailer"}
+- {target: www.sephora.com, why: "retailer"}
+- {target: www.ulta.com, why: "retailer"}
+- {target: www.bathandbodyworks.com, why: "retailer"}
+- {target: www.footlocker.com, why: "retailer"}
+- {target: www.dickssportinggoods.com, why: "retailer"}
+- {target: www.rei.com, why: "retailer"}
+- {target: www.gamestop.com, why: "retailer"}
+- {target: www.newegg.com, why: "retailer"}
+- {target: www.bhphotovideo.com, why: "retailer"}
+- {target: www.microcenter.com, why: "retailer"}
+- {target: www.staples.com, why: "retailer"}
+- {target: www.officedepot.com, why: "retailer"}
+- {target: www.petsmart.com, why: "retailer"}
+- {target: www.petco.com, why: "retailer"}
+- {target: www.tractorsupply.com, why: "retailer"}
+- {target: www.overstock.com, why: "retailer"}
+- {target: www.zappos.com, why: "retailer"}
+- {target: www.asos.com, why: "retailer"}
+- {target: www.farfetch.com, why: "retailer"}
+- {target: www.ssense.com, why: "retailer"}
+- {target: www.revolve.com, why: "retailer"}
+- {target: www.urbanoutfitters.com, why: "retailer"}
+- {target: www.anthropologie.com, why: "retailer"}
+- {target: www.williams-sonoma.com, why: "retailer"}
+- {target: www.potterybarn.com, why: "retailer"}
+- {target: www.crateandbarrel.com, why: "retailer"}
+- {target: www.michaels.com, why: "retailer"}
+- {target: www.hobbylobby.com, why: "retailer"}
+- {target: www.barnesandnoble.com, why: "retailer"}
+- {target: www.thriftbooks.com, why: "retailer"}
+- {target: www.abebooks.com, why: "retailer"}
+- {target: www.otto.de, why: "international retailer"}
+- {target: www.argos.co.uk, why: "international retailer"}
+- {target: www.johnlewis.com, why: "international retailer"}
+- {target: www.currys.co.uk, why: "international retailer"}
+- {target: www.bol.com, why: "international retailer"}
+- {target: www.cdiscount.com, why: "international retailer"}
+- {target: www.fnac.com, why: "international retailer"}
+- {target: www.mediamarkt.de, why: "international retailer"}
+- {target: www.jumia.com.ng, why: "international retailer"}
+- {target: www.noon.com, why: "international retailer"}
+- {target: www.takealot.com, why: "international retailer"}
+- {target: www.trendyol.com, why: "international retailer"}
+- {target: www.hepsiburada.com, why: "international retailer"}
+- {target: www.ozon.ru, why: "international retailer"}
+- {target: www.wildberries.ru, why: "international retailer"}
+- {target: www.avito.ru, why: "international retailer"}
+- {target: www.gumtree.com, why: "international retailer"}
+- {target: www.kijiji.ca, why: "international retailer"}
+- {target: www.canadiantire.ca, why: "international retailer"}
+- {target: www.jbhifi.com.au, why: "international retailer"}
+- {target: www.kmart.com.au, why: "international retailer"}
+- {target: www.trademe.co.nz, why: "international retailer"}
+- {target: shopee.sg, why: "international retailer"}
+- {target: www.fender.com, why: "music gear"}
+- {target: www.guitarcenter.com, why: "music gear"}
+- {target: www.sweetwater.com, why: "music gear"}
+- {target: reverb.com, why: "music gear"}

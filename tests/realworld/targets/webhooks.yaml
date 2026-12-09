@@ -39,3 +39,4 @@
 - {target: api.outreach.io, why: "Outreach webhooks API"}
 - {target: api.easyship.com, why: "Easyship webhooks API"}
 - {target: api.blueink.com, why: "Blueink webhooks API"}
+- {target: connect.ifttt.com, why: "automation webhooks"}

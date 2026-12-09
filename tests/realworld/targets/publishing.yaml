@@ -16,3 +16,25 @@
 - {target: www.scribd.com, why: "Scribd website"}
 - {target: api.shutterstock.com, why: "Shutterstock API Explorer API"}
 - {target: api.thenounproject.com, why: "The Noun Project API"}
+- {target: api.webflow.com, why: "site builder and CMS"}
+- {target: public-api.wordpress.com, why: "site builder and CMS"}
+- {target: api.wordpress.org, why: "site builder and CMS"}
+- {target: cdn.contentful.com, why: "site builder and CMS"}
+- {target: api.contentful.com, why: "site builder and CMS"}
+- {target: preview.contentful.com, why: "site builder and CMS"}
+- {target: images.ctfassets.net, why: "site builder and CMS"}
+- {target: api.sanity.io, why: "site builder and CMS"}
+- {target: cdn.sanity.io, why: "site builder and CMS"}
+- {target: api.storyblok.com, why: "site builder and CMS"}
+- {target: mapi.storyblok.com, why: "site builder and CMS"}
+- {target: graphql.datocms.com, why: "site builder and CMS"}
+- {target: site-api.datocms.com, why: "site builder and CMS"}
+- {target: cdn.builder.io, why: "site builder and CMS"}
+- {target: app.thestorygraph.com, why: "reading and fiction"}
+- {target: www.wattpad.com, why: "reading and fiction"}
+- {target: api.wattpad.com, why: "reading and fiction"}
+- {target: archiveofourown.org, why: "reading and fiction"}
+- {target: www.webtoons.com, why: "reading and fiction"}
+- {target: tapas.io, why: "reading and fiction"}
+- {target: api.mangadex.org, why: "reading and fiction"}
+- {target: mangadex.org, why: "reading and fiction"}

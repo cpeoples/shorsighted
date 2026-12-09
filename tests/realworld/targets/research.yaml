@@ -52,3 +52,40 @@
 - {target: vpsscouter.com, why: "VPS Scouter API"}
 - {target: www.wolframalpha.com, why: "Wolfram Alpha website"}
 - {target: api.wolframalpha.com, why: "Wolfram Alpha API"}
+- {target: www.britannica.com, why: "dictionary and reference"}
+- {target: www.merriam-webster.com, why: "dictionary and reference"}
+- {target: www.dictionary.com, why: "dictionary and reference"}
+- {target: www.thesaurus.com, why: "dictionary and reference"}
+- {target: www.oed.com, why: "dictionary and reference"}
+- {target: dictionary.cambridge.org, why: "dictionary and reference"}
+- {target: www.collinsdictionary.com, why: "dictionary and reference"}
+- {target: www.urbandictionary.com, why: "dictionary and reference"}
+- {target: api.urbandictionary.com, why: "dictionary and reference"}
+- {target: api.dictionaryapi.dev, why: "dictionary and reference"}
+- {target: www.wordnik.com, why: "dictionary and reference"}
+- {target: api.datamuse.com, why: "dictionary and reference"}
+- {target: en.wiktionary.org, why: "dictionary and reference"}
+- {target: www.wikihow.com, why: "dictionary and reference"}
+- {target: www.investopedia.com, why: "dictionary and reference"}
+- {target: www.semanticscholar.org, why: "scholarly search and preprints"}
+- {target: api.crossref.org, why: "scholarly search and preprints"}
+- {target: api.openalex.org, why: "scholarly search and preprints"}
+- {target: export.arxiv.org, why: "scholarly search and preprints"}
+- {target: www.biorxiv.org, why: "scholarly search and preprints"}
+- {target: api.biorxiv.org, why: "scholarly search and preprints"}
+- {target: www.medrxiv.org, why: "scholarly search and preprints"}
+- {target: www.ssrn.com, why: "scholarly search and preprints"}
+- {target: www.jstor.org, why: "scholarly search and preprints"}
+- {target: www.researchgate.net, why: "scholarly search and preprints"}
+- {target: www.academia.edu, why: "scholarly search and preprints"}
+- {target: pub.orcid.org, why: "scholarly search and preprints"}
+- {target: api.unpaywall.org, why: "scholarly search and preprints"}
+- {target: zenodo.org, why: "research data repository"}
+- {target: figshare.com, why: "research data repository"}
+- {target: datadryad.org, why: "research data repository"}
+- {target: www.kaggle.com, why: "research data repository"}
+- {target: www.overleaf.com, why: "writing and citations"}
+- {target: www.zotero.org, why: "writing and citations"}
+- {target: api.zotero.org, why: "writing and citations"}
+- {target: www.mendeley.com, why: "writing and citations"}
+- {target: api.mendeley.com, why: "writing and citations"}

@@ -92,3 +92,34 @@
 - {target: streaming.vn.teslamotors.com, why: "Tesla real-time"}
 - {target: api.nhtsa.gov, why: "NHTSA API"}
 - {target: api.mercedes-benz.com, why: "Car Configurator API"}
+- {target: www.autozone.com, why: "auto parts and car shopping"}
+- {target: shop.advanceautoparts.com, why: "auto parts and car shopping"}
+- {target: www.oreillyauto.com, why: "auto parts and car shopping"}
+- {target: www.carmax.com, why: "auto parts and car shopping"}
+- {target: www.carvana.com, why: "auto parts and car shopping"}
+- {target: www.autotrader.com, why: "auto parts and car shopping"}
+- {target: www.cars.com, why: "auto parts and car shopping"}
+- {target: www.cargurus.com, why: "auto parts and car shopping"}
+- {target: www.kbb.com, why: "auto parts and car shopping"}
+- {target: www.edmunds.com, why: "auto parts and car shopping"}
+- {target: www.tesla.com, why: "automaker"}
+- {target: www.lucidmotors.com, why: "automaker"}
+- {target: www.ford.com, why: "automaker"}
+- {target: www.toyota.com, why: "automaker"}
+- {target: automobiles.honda.com, why: "automaker"}
+- {target: www.hyundaiusa.com, why: "automaker"}
+- {target: www.kia.com, why: "automaker"}
+- {target: www.bmwusa.com, why: "automaker"}
+- {target: www.mercedes-benz.com, why: "automaker"}
+- {target: www.audiusa.com, why: "automaker"}
+- {target: www.vw.com, why: "automaker"}
+- {target: www.subaru.com, why: "automaker"}
+- {target: www.mazdausa.com, why: "automaker"}
+- {target: www.nissanusa.com, why: "automaker"}
+- {target: www.chevrolet.com, why: "automaker"}
+- {target: www.jeep.com, why: "automaker"}
+- {target: www.polestar.com, why: "automaker"}
+- {target: api.smartcar.com, why: "connected car API"}
+- {target: auth.smartcar.com, why: "connected car API"}
+- {target: connect.smartcar.com, why: "connected car API"}
+- {target: id.mercedes-benz.com, why: "connected car API"}

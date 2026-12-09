@@ -73,3 +73,16 @@
 - {target: maven.google.com, why: "Google API"}
 - {target: api.us-west-1.saucelabs.com, why: "Sauce Labs device cloud API"}
 - {target: ondemand.us-west-1.saucelabs.com, why: "Sauce Labs WebDriver endpoint"}
+- {target: www.npmjs.com, why: "package registry and CDN"}
+- {target: www.jsdelivr.com, why: "package registry and CDN"}
+- {target: data.jsdelivr.com, why: "package registry and CDN"}
+- {target: downloads.sourceforge.net, why: "package registry and CDN"}
+- {target: jitpack.io, why: "package registry and CDN"}
+- {target: oss.sonatype.org, why: "package registry and CDN"}
+- {target: s01.oss.sonatype.org, why: "package registry and CDN"}
+- {target: search.maven.org, why: "package registry and CDN"}
+- {target: www.nuget.org, why: "package registry and CDN"}
+- {target: swiftpackageindex.com, why: "package registry and CDN"}
+- {target: pub.dartlang.org, why: "package registry and CDN"}
+- {target: artifacthub.io, why: "package registry and CDN"}
+- {target: plugins.jetbrains.com, why: "package registry and CDN"}

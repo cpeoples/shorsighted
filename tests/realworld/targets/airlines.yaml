@@ -40,3 +40,35 @@
 - {target: www.southwest.com, why: "Southwest Airlines website"}
 - {target: api.lufthansa.com, why: "LH Partner API"}
 - {target: api.transavia.com, why: "Transavia API"}
+- {target: www.alaskaair.com, why: "airline"}
+- {target: www.jetblue.com, why: "airline"}
+- {target: www.flyfrontier.com, why: "airline"}
+- {target: www.allegiantair.com, why: "airline"}
+- {target: www.hawaiianairlines.com, why: "airline"}
+- {target: www.aircanada.com, why: "airline"}
+- {target: www.westjet.com, why: "airline"}
+- {target: www.britishairways.com, why: "airline"}
+- {target: www.lufthansa.com, why: "airline"}
+- {target: wwws.airfrance.us, why: "airline"}
+- {target: www.klm.com, why: "airline"}
+- {target: www.emirates.com, why: "airline"}
+- {target: www.qatarairways.com, why: "airline"}
+- {target: www.etihad.com, why: "airline"}
+- {target: www.singaporeair.com, why: "airline"}
+- {target: www.cathaypacific.com, why: "airline"}
+- {target: www.qantas.com, why: "airline"}
+- {target: www.ana.co.jp, why: "airline"}
+- {target: www.jal.co.jp, why: "airline"}
+- {target: www.turkishairlines.com, why: "airline"}
+- {target: www.ryanair.com, why: "airline"}
+- {target: www.easyjet.com, why: "airline"}
+- {target: www.vueling.com, why: "airline"}
+- {target: www.iberia.com, why: "airline"}
+- {target: www.latamairlines.com, why: "airline"}
+- {target: www.avianca.com, why: "airline"}
+- {target: www.copaair.com, why: "airline"}
+- {target: www.virginatlantic.com, why: "airline"}
+- {target: www.koreanair.com, why: "airline"}
+- {target: www.airindia.com, why: "airline"}
+- {target: www.flysas.com, why: "airline"}
+- {target: www.finnair.com, why: "airline"}

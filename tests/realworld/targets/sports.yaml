@@ -138,3 +138,15 @@
 - {target: sports.core.api.espn.com, why: "ESPN API"}
 - {target: lm-api-reads.fantasy.espn.com, why: "ESPN API"}
 - {target: watch.product.api.espn.com, why: "ESPN API"}
+- {target: www.espn.com, why: "sports"}
+- {target: www.nfl.com, why: "sports"}
+- {target: www.nba.com, why: "sports"}
+- {target: www.mlb.com, why: "sports"}
+- {target: www.nhl.com, why: "sports"}
+- {target: www.mlssoccer.com, why: "sports"}
+- {target: www.foxsports.com, why: "sports"}
+- {target: www.cbssports.com, why: "sports"}
+- {target: www.nbcsports.com, why: "sports"}
+- {target: www.si.com, why: "sports"}
+- {target: www.ufc.com, why: "sports"}
+- {target: www.wwe.com, why: "sports"}

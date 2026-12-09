@@ -95,3 +95,39 @@
 - {target: www.waze.com, why: "Waze website"}
 - {target: api.citybik.es, why: "City Bikes API"}
 - {target: developer.jcdecaux.com, why: "JCDecaux Bike API"}
+- {target: www.getaround.com, why: "car sharing"}
+- {target: www.zipcar.com, why: "car sharing"}
+- {target: api-endpoint.mta.info, why: "public transit API"}
+- {target: api.bart.gov, why: "public transit API"}
+- {target: api.511.org, why: "public transit API"}
+- {target: developer.trimet.org, why: "public transit API"}
+- {target: www.ctabustracker.com, why: "public transit API"}
+- {target: lapi.transitchicago.com, why: "public transit API"}
+- {target: api-v3.mbta.com, why: "public transit API"}
+- {target: www3.septa.org, why: "public transit API"}
+- {target: svc.metrotransit.org, why: "public transit API"}
+- {target: api.irail.be, why: "public transit API"}
+- {target: api.entur.io, why: "public transit API"}
+- {target: v5.vbb.transport.rest, why: "public transit API"}
+- {target: api.digitransit.fi, why: "public transit API"}
+- {target: api.transport.nsw.gov.au, why: "public transit API"}
+- {target: www.bird.co, why: "rideshare and scooters"}
+- {target: www.li.me, why: "rideshare and scooters"}
+- {target: www.free-now.com, why: "rideshare and scooters"}
+- {target: cabify.com, why: "rideshare and scooters"}
+- {target: www.didiglobal.com, why: "rideshare and scooters"}
+- {target: www.olacabs.com, why: "rideshare and scooters"}
+- {target: www.careem.com, why: "rideshare and scooters"}
+- {target: www.gojek.com, why: "rideshare and scooters"}
+- {target: www.grab.com, why: "rideshare and scooters"}
+- {target: indrive.com, why: "rideshare and scooters"}
+- {target: ridewithvia.com, why: "rideshare and scooters"}
+- {target: api.spothero.com, why: "parking"}
+- {target: www.parkwhiz.com, why: "parking"}
+- {target: www.paybyphone.com, why: "parking"}
+- {target: www.plugshare.com, why: "EV charging"}
+- {target: api.openchargemap.io, why: "EV charging"}
+- {target: www.electrifyamerica.com, why: "EV charging"}
+- {target: www.evgo.com, why: "EV charging"}
+- {target: www.chargepoint.com, why: "EV charging"}
+- {target: wallbox.com, why: "EV charging"}

@@ -69,3 +69,19 @@
 - {target: "smtps://smtp.yandex.com:465", why: "SMTPS negotiating secp256r1"}
 - {target: "smtp://smtp.aol.com:587", why: "SMTP STARTTLS, PQ"}
 - {target: api.protonmail.ch, why: "Proton API"}
+- {target: sparkmailapp.com, why: "email client"}
+- {target: www.spikenow.com, why: "email client"}
+- {target: www.shortwave.com, why: "email client"}
+- {target: front.com, why: "email client"}
+- {target: missiveapp.com, why: "email client"}
+- {target: "imap.aol.com:993", why: "mail server"}
+- {target: "smtp.aol.com:465", why: "mail server"}
+- {target: "imap.mail.ru:993", why: "mail server"}
+- {target: "smtp.mail.ru:465", why: "mail server"}
+- {target: "imap.gmx.com:993", why: "mail server"}
+- {target: "smtp.fastmail.com:465", why: "mail server"}
+- {target: "imap-mail.outlook.com:993", why: "mail server"}
+- {target: "smtp-mail.outlook.com:587", why: "mail server"}
+- {target: "smtp.zoho.com:465", why: "mail server"}
+- {target: "imap.yandex.com:993", why: "mail server"}
+- {target: "smtp.yandex.com:465", why: "mail server"}

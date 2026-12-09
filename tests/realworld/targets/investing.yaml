@@ -211,3 +211,41 @@
 - {target: api.tastytrade.com, why: "tastytrade API"}
 - {target: efts.sec.gov, why: "SEC API"}
 - {target: query2.finance.yahoo.com, why: "Yahoo API"}
+- {target: api.ynab.com, why: "budgeting and investing"}
+- {target: www.ynab.com, why: "budgeting and investing"}
+- {target: www.monarchmoney.com, why: "budgeting and investing"}
+- {target: api.monarchmoney.com, why: "budgeting and investing"}
+- {target: www.rocketmoney.com, why: "budgeting and investing"}
+- {target: www.robinhood.com, why: "budgeting and investing"}
+- {target: www.webull.com, why: "budgeting and investing"}
+- {target: www.wealthfront.com, why: "budgeting and investing"}
+- {target: www.betterment.com, why: "budgeting and investing"}
+- {target: www.acorns.com, why: "budgeting and investing"}
+- {target: www.stash.com, why: "budgeting and investing"}
+- {target: www.public.com, why: "budgeting and investing"}
+- {target: www.tradingview.com, why: "market data"}
+- {target: scanner.tradingview.com, why: "market data"}
+- {target: symbol-search.tradingview.com, why: "market data"}
+- {target: data.tradingview.com, why: "market data"}
+- {target: www.investing.com, why: "market data"}
+- {target: elite.finviz.com, why: "market data"}
+- {target: api.stocktwits.com, why: "market data"}
+- {target: www.stocktwits.com, why: "market data"}
+- {target: www.morningstar.com, why: "market data"}
+- {target: www.zacks.com, why: "market data"}
+- {target: www.marketbeat.com, why: "market data"}
+- {target: www.benzinga.com, why: "market data"}
+- {target: api.benzinga.com, why: "market data"}
+- {target: www.nasdaq.com, why: "market data"}
+- {target: api.nasdaq.com, why: "market data"}
+- {target: data.nasdaq.com, why: "market data"}
+- {target: www.nyse.com, why: "market data"}
+- {target: www.cboe.com, why: "market data"}
+- {target: cdn.cboe.com, why: "market data"}
+- {target: www.cmegroup.com, why: "market data"}
+- {target: www.barchart.com, why: "market data"}
+- {target: www.macrotrends.net, why: "market data"}
+- {target: www.unusualwhales.com, why: "market data"}
+- {target: api.unusualwhales.com, why: "market data"}
+- {target: www.quiverquant.com, why: "market data"}
+- {target: api.quiverquant.com, why: "market data"}

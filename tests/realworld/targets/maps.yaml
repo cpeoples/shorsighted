@@ -127,3 +127,43 @@
 - {target: mapbox.com, why: "maps API"}
 - {target: here.com, why: "maps"}
 - {target: events.mapbox.com, why: "Mapbox telemetry"}
+- {target: citymapper.com, why: "transit app"}
+- {target: transitapp.com, why: "transit app"}
+- {target: moovitapp.com, why: "transit app"}
+- {target: www.openstreetmap.org, why: "maps and geocoding"}
+- {target: api.openstreetmap.org, why: "maps and geocoding"}
+- {target: dev.virtualearth.net, why: "maps and geocoding"}
+- {target: atlas.microsoft.com, why: "maps and geocoding"}
+- {target: www.mapquest.com, why: "maps and geocoding"}
+- {target: www.mapquestapi.com, why: "maps and geocoding"}
+- {target: www.here.com, why: "maps and geocoding"}
+- {target: wego.here.com, why: "maps and geocoding"}
+- {target: geocode.search.hereapi.com, why: "maps and geocoding"}
+- {target: discover.search.hereapi.com, why: "maps and geocoding"}
+- {target: revgeocode.search.hereapi.com, why: "maps and geocoding"}
+- {target: autosuggest.search.hereapi.com, why: "maps and geocoding"}
+- {target: vector.hereapi.com, why: "maps and geocoding"}
+- {target: isoline.router.hereapi.com, why: "maps and geocoding"}
+- {target: www.mapbox.com, why: "maps and geocoding"}
+- {target: studio.mapbox.com, why: "maps and geocoding"}
+- {target: maps.apple.com, why: "maps and geocoding"}
+- {target: api.what3words.com, why: "maps and geocoding"}
+- {target: api.openrouteservice.org, why: "maps and geocoding"}
+- {target: router.project-osrm.org, why: "maps and geocoding"}
+- {target: photon.komoot.io, why: "maps and geocoding"}
+- {target: api.positionstack.com, why: "maps and geocoding"}
+- {target: us1.locationiq.com, why: "maps and geocoding"}
+- {target: secure.geonames.org, why: "maps and geocoding"}
+- {target: api.zippopotam.us, why: "maps and geocoding"}
+- {target: api.postcodes.io, why: "maps and geocoding"}
+- {target: api.mapy.cz, why: "maps and geocoding"}
+- {target: catalog.api.2gis.com, why: "maps and geocoding"}
+- {target: geocode-maps.yandex.ru, why: "maps and geocoding"}
+- {target: www.gaiagps.com, why: "outdoor maps"}
+- {target: www.onxmaps.com, why: "outdoor maps"}
+- {target: caltopo.com, why: "outdoor maps"}
+- {target: globe.adsbexchange.com, why: "flight and ship tracking"}
+- {target: www.adsbexchange.com, why: "flight and ship tracking"}
+- {target: opensky-network.org, why: "flight and ship tracking"}
+- {target: www.marinetraffic.com, why: "flight and ship tracking"}
+- {target: www.vesselfinder.com, why: "flight and ship tracking"}

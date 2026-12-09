@@ -57,3 +57,19 @@
 - {target: links.duckduckgo.com, why: "DuckDuckGo API"}
 - {target: xkcd.com, why: "XKCD API"}
 - {target: s.yimg.com, why: "Yahoo media"}
+- {target: www.google.com, why: "search and portal"}
+- {target: brave.com, why: "browser and search engine"}
+- {target: search.brave.com, why: "browser and search engine"}
+- {target: www.opera.com, why: "browser and search engine"}
+- {target: vivaldi.com, why: "browser and search engine"}
+- {target: arc.net, why: "browser and search engine"}
+- {target: www.ecosia.org, why: "browser and search engine"}
+- {target: ac.ecosia.org, why: "browser and search engine"}
+- {target: www.startpage.com, why: "browser and search engine"}
+- {target: www.qwant.com, why: "browser and search engine"}
+- {target: api.qwant.com, why: "browser and search engine"}
+- {target: kagi.com, why: "browser and search engine"}
+- {target: www.mojeek.com, why: "browser and search engine"}
+- {target: www.seznam.cz, why: "browser and search engine"}
+- {target: www.sogou.com, why: "browser and search engine"}
+- {target: www.so.com, why: "browser and search engine"}
