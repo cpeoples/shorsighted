@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/cpeoples/shorsighted/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/cpeoples/shorsighted/ci.yml?branch=main&label=CI&style=flat-square&logo=github&logoColor=white" alt="CI" /></a>&nbsp;&nbsp;
   <a href="https://github.com/cpeoples/shorsighted/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/cpeoples/shorsighted/codeql.yml?branch=main&label=CodeQL&style=flat-square&logo=github&logoColor=white" alt="CodeQL" /></a>&nbsp;&nbsp;
+  <a href="https://scorecard.dev/viewer/?uri=github.com/cpeoples/shorsighted"><img src="https://img.shields.io/ossf-scorecard/github.com/cpeoples/shorsighted?style=flat-square&label=OpenSSF%20Scorecard" alt="OpenSSF Scorecard" /></a>&nbsp;&nbsp;
   <a href="https://cpeoples.github.io/shorsighted/realworld/"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcpeoples.github.io%2Fshorsighted%2Fbadges%2Frealworld.json&style=flat-square" alt="Real-world endpoints negotiating post-quantum key exchange" /></a>&nbsp;&nbsp;
   <a href="https://www.bestpractices.dev/en/projects/17555/baseline-3"><img src="https://img.shields.io/badge/OpenSSF%20Baseline-Level%203-blueviolet?style=flat-square" alt="OpenSSF Baseline Level 3" /></a>&nbsp;&nbsp;
   <a href="https://cpeoples.github.io/shorsighted/"><img src="https://img.shields.io/badge/docs-ShorSighted-blue?style=flat-square&logo=hugo&logoColor=white" alt="ShorSighted docs" /></a>&nbsp;&nbsp;
