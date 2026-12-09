@@ -876,37 +876,47 @@ def rw_controls(categories: list[str]) -> str:
 TABLE_FILE = HUGO_DIR / "static" / "data" / "realworld-table.html"
 
 
+RW_COLS = [
+    ("Target", "text"),
+    ("Company", "text"),
+    ("Category", "text"),
+    ("Grade", "text"),
+    ("Grade driven by", "text"),
+    ("Key exchange", "num"),
+    ("Group", "text"),
+    ("Oracle", "num"),
+    ("Covers", "text"),
+]
+# Placeholder rows shown while the table file loads.
+SKELETON_ROWS = 12
+
+
 def rw_table_slot(table: str) -> str:
     """Write the table to its own file and return the placeholder that loads it.
 
     Relearn renders the sidebar after the content, so a large inline table
-    delays the menu.
+    delays the menu. The placeholder is a skeleton of the table so the page
+    keeps its shape until realworld.js swaps the real rows in.
     """
     TABLE_FILE.parent.mkdir(parents=True, exist_ok=True)
     TABLE_FILE.write_text(table + "\n", encoding="utf-8")
     digest = hashlib.sha256(table.encode()).hexdigest()[:10]
     src = f"{site_base()}data/realworld-table.html?v={digest}"
+    head = "".join(f"<th>{name}</th>" for name, _ in RW_COLS)
+    row = "<tr>" + '<td><span class="rw-bone"></span></td>' * len(RW_COLS) + "</tr>"
     return (
-        f'<div id="rw-table-slot" data-src="{src}"><p class="rw-loading">Loading targets...</p>'
+        f'<div id="rw-table-slot" data-src="{src}" aria-busy="true">'
+        '<div class="nowrap-table rw-skeleton" aria-hidden="true"><table class="rw-sortable">'
+        f"<thead><tr>{head}</tr></thead><tbody>{row * SKELETON_ROWS}</tbody></table></div>"
+        '<p class="rw-loading">Loading targets...</p>'
         f'<noscript><a href="{src}">Open the targets table</a></noscript></div>'
     )
 
 
 def rw_table(rows: list[dict]) -> str:
-    cols = [
-        ("Target", "text"),
-        ("Company", "text"),
-        ("Category", "text"),
-        ("Grade", "text"),
-        ("Grade driven by", "text"),
-        ("Key exchange", "num"),
-        ("Group", "text"),
-        ("Oracle", "num"),
-        ("Covers", "text"),
-    ]
     head = "".join(
         f'<th aria-sort="none"><button type="button" data-type="{t}">{name}</button></th>'
-        for name, t in cols
+        for name, t in RW_COLS
     )
     rules_base = site_base() + "rules/#"
     known = {g[0] for g in KEX_GROUPS}

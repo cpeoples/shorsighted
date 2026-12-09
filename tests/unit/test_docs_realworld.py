@@ -276,6 +276,18 @@ def test_fetch_icons_rasterizes_svg() -> None:
 def test_rw_updated_shows_utc(build_docs: ModuleType) -> None:
     line = build_docs.rw_updated("2026-12-06T15:23:54-05:00")
     assert '<time datetime="2026-12-06T20:23:54+00:00">6 Dec 2026, 20:23 UTC</time>' in line
+    assert "hourly" not in line
+
+
+def test_table_slot_has_a_skeleton(build_docs: ModuleType) -> None:
+    slot = build_docs.rw_table_slot("<table></table>")
+    heads = "".join(f"<th>{name}</th>" for name, _ in build_docs.RW_COLS)
+    assert 'aria-busy="true"' in slot
+    assert heads in slot
+    assert slot.count('<span class="rw-bone">') == build_docs.SKELETON_ROWS * len(
+        build_docs.RW_COLS
+    )
+    assert build_docs.TABLE_FILE.read_text() == "<table></table>\n"
 
 
 def test_badssl_is_left_out_of_the_headline(build_docs: ModuleType, tmp_path: Path) -> None:
