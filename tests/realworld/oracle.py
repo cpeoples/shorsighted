@@ -156,6 +156,11 @@ def _ok(out: str) -> bool:
     return bool(cipher and cipher.group(1) not in ("(NONE)", "0000"))
 
 
+def _is_tls13(out: str) -> bool:
+    """A completed handshake that negotiated TLS 1.3, from a hello that also offered 1.2."""
+    return _ok(out) and bool(re.search(r"New, TLSv1\.3,|Protocol\s*:\s*TLSv1\.3", out))
+
+
 def _connect_failed(out: str) -> bool:
     return out == "TIMEOUT" or bool(
         re.search(
@@ -181,6 +186,14 @@ def tls(ip: str, port: int, sni: str, starttls: str | None) -> Oracle:
         if _ok(base):
             break
         base = _s_client(pq_bin, ip, port, sni, starttls, "-tls1_3")
+    only13: tuple[str, ...] = ("-tls1_3",)
+    if not _ok(base) and "SSL alert" in base:
+        # boot.net.anydesk.com answers a hello offering only TLS 1.3 with alert 71
+        # but negotiates 1.3 when 1.2 is offered too, as browsers and the tool do.
+        wide = _s_client(pq_bin, ip, port, sni, starttls)
+        if _is_tls13(wide):
+            base, only13 = wide, ()
+            o.limits.append("server refuses a TLS 1.3-only hello; checked with 1.2 also offered")
     o.tls13 = _ok(base)
     if (
         starttls
@@ -197,7 +210,8 @@ def tls(ip: str, port: int, sni: str, starttls: str | None) -> Oracle:
         return o
     g = re.search(r"Negotiated TLS1\.3 group: (\S+)", base)
     o.group = g.group(1) if g else None
-    o.pq = _ok(_s_client(pq_bin, ip, port, sni, starttls, "-tls1_3", "-groups", PQ_GROUPS))
+    pq_hello = _s_client(pq_bin, ip, port, sni, starttls, *only13, "-groups", PQ_GROUPS)
+    o.pq = _ok(pq_hello) if only13 else _is_tls13(pq_hello)
 
     for name, flag in (("tls12", "-tls1_2"), ("tls11", "-tls1_1"), ("tls10", "-tls1")):
         setattr(o, name, _ok(_s_client(pq_bin, ip, port, sni, starttls, flag, *LEGACY)))
@@ -259,7 +273,16 @@ def pq_accepted(ip: str, port: int, sni: str, starttls: str | None) -> bool:
     A completed retry proves the server negotiates an ML-KEM group, so the tool's
     PQ verdict stands (tls13.1d.pw fails about 2 in 5 such hellos with alert 40).
     """
-    return _any_ok(ip, port, sni, starttls, "-tls1_3", "-groups", PQ_GROUPS)
+    if _any_ok(ip, port, sni, starttls, "-tls1_3", "-groups", PQ_GROUPS):
+        return True
+    pq_bin = openssl_pq()
+    if pq_bin is None:
+        return False
+    # Servers that refuse a 1.3-only hello (see tls()) get one with 1.2 offered too.
+    hello = ("-groups", PQ_GROUPS)
+    return any(
+        _is_tls13(_s_client(pq_bin, ip, port, sni, starttls, *hello)) for _ in range(RETRIES)
+    )
 
 
 def weak_version(
