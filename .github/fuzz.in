@@ -1,0 +1,2 @@
+# Atheris for fuzz.yml, installed next to dev.txt. It has no dependencies.
+atheris==3.1.0
