@@ -16,7 +16,7 @@ from packaging.utils import canonicalize_name
 
 ROOT = Path(__file__).resolve().parents[2]
 PYPROJECT = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-LOCKS = ("dev", "runtime", "docs", "audit")
+LOCKS = ("dev", "runtime", "docs", "audit", "fuzz")
 
 
 def pins(name: str) -> dict[str, str]:
@@ -59,9 +59,9 @@ def test_lock_satisfies_runtime_and_build_requirements(lock: str) -> None:
         )
 
 
-@pytest.mark.parametrize("lock", ["runtime", "audit"])
+@pytest.mark.parametrize("lock", ["runtime", "audit", "fuzz"])
 def test_lock_agrees_with_dev(lock: str) -> None:
-    # They install into the same environments as dev.txt (realworld, release).
+    # They install into the same environments as dev.txt (realworld, release, fuzz).
     dev = pins("dev")
     clash = {n: (v, dev[n]) for n, v in pins(lock).items() if n in dev and dev[n] != v}
     assert not clash

@@ -53,10 +53,26 @@ _SIG_NAMES = {
 
 
 def load_der(der: bytes) -> x509.Certificate:
-    """Parse DER without warning on non-positive serials (an RFC 5280 violation still served)."""
-    with warnings.catch_warnings():
-        warnings.simplefilter("ignore", CryptographyDeprecationWarning)
-        return x509.load_der_x509_certificate(der)
+    """Parse DER and read every field the scan uses.
+
+    cryptography decodes some fields only when they are first read, so a
+    certificate with a malformed subject or extension loads and then raises
+    later, mid-report. Reading them here, and mapping the exception types
+    cryptography uses for malformed input onto ValueError, means a bad
+    certificate fails in one place with one exception. Non-positive serials
+    (an RFC 5280 violation some roots still have) don't warn.
+    """
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", CryptographyDeprecationWarning)
+            cert = x509.load_der_x509_certificate(der)
+        cert_info(cert, "leaf")
+    except (TypeError, x509.InvalidVersion, x509.DuplicateExtension) as exc:
+        # TypeError: e.g. a BIT STRING value in a name attribute.
+        # InvalidVersion: a version other than v1, v2 or v3.
+        # DuplicateExtension: RFC 5280 4.2 allows each extension once.
+        raise ValueError(f"undecodable certificate: {exc}") from exc
+    return cert
 
 
 def load_ders(ders: Iterable[bytes]) -> list[x509.Certificate]:
