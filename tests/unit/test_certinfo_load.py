@@ -42,17 +42,18 @@ def test_undecodable_name_is_dropped_at_load(cn: bytes) -> None:
     assert [c.subject for c in chain_info(certs)] == ["CN=Other"]
 
 
-def duplicate_ski() -> bytes:
-    """Two SubjectKeyIdentifier extensions, which RFC 5280 forbids.
+UNKNOWN_OID = x509.ObjectIdentifier("2.5.29.99")  # same DER length as 2.5.29.x
 
-    The builder refuses a repeated OID, so add an unknown extension whose OID
-    is the same length as 2.5.29.14 and rename it in the DER.
+
+def renamed_extension(oid: bytes, value: bytes, *extra: x509.ExtensionType) -> bytes:
+    """A cert with an extension the builder won't write, by renaming an unknown one.
+
+    ``oid`` is the DER of the real 2.5.29.x OID; ``value`` its raw contents.
     """
     key = ec.generate_private_key(ec.SECP256R1())
-    name = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, "Dup")])
-    ski = x509.SubjectKeyIdentifier(b"\x01" * 20)
+    name = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, "Renamed")])
     start = dt.datetime(2026, 1, 1, tzinfo=dt.UTC)
-    cert = (
+    builder = (
         x509.CertificateBuilder()
         .subject_name(name)
         .issuer_name(name)
@@ -60,21 +61,27 @@ def duplicate_ski() -> bytes:
         .serial_number(1)
         .not_valid_before(start)
         .not_valid_after(start + dt.timedelta(days=30))
-        .add_extension(ski, critical=False)
-        .add_extension(
-            x509.UnrecognizedExtension(x509.ObjectIdentifier("2.5.29.99"), ski.public_bytes()),
-            critical=False,
-        )
-        .sign(key, hashes.SHA256())
+        .add_extension(x509.UnrecognizedExtension(UNKNOWN_OID, value), critical=False)
     )
-    der = cert.public_bytes(Encoding.DER)
-    unknown, ski_oid = bytes.fromhex("0603551d63"), bytes.fromhex("0603551d0e")
+    for ext in extra:
+        builder = builder.add_extension(ext, critical=False)
+    der = builder.sign(key, hashes.SHA256()).public_bytes(Encoding.DER)
+    unknown = bytes.fromhex("0603551d63")
     assert der.count(unknown) == 1
-    return der.replace(unknown, ski_oid)
+    return der.replace(unknown, oid)
 
 
 def test_duplicate_extension_is_dropped_at_load() -> None:
-    assert load_ders([duplicate_ski()]) == []
+    # RFC 5280 4.2 allows each extension once; the builder refuses a repeat.
+    ski = x509.SubjectKeyIdentifier(b"\x01" * 20)
+    der = renamed_extension(bytes.fromhex("0603551d0e"), ski.public_bytes(), ski)
+    assert load_ders([der]) == []
+
+
+def test_undecodable_general_name_is_dropped_at_load() -> None:
+    # SubjectAltName holding an EDIPartyName ([5]), which cryptography can't decode.
+    san = bytes.fromhex("3006a504a1020c00")  # partyName ""
+    assert load_ders([renamed_extension(bytes.fromhex("0603551d11"), san)]) == []
 
 
 def test_invalid_version_is_dropped_at_load() -> None:

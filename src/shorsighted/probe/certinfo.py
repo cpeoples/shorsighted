@@ -67,10 +67,17 @@ def load_der(der: bytes) -> x509.Certificate:
             warnings.simplefilter("ignore", CryptographyDeprecationWarning)
             cert = x509.load_der_x509_certificate(der)
         cert_info(cert, "leaf")
-    except (TypeError, x509.InvalidVersion, x509.DuplicateExtension) as exc:
+    except (
+        TypeError,
+        x509.InvalidVersion,
+        x509.DuplicateExtension,
+        x509.UnsupportedGeneralNameType,
+    ) as exc:
         # TypeError: e.g. a BIT STRING value in a name attribute.
         # InvalidVersion: a version other than v1, v2 or v3.
         # DuplicateExtension: RFC 5280 4.2 allows each extension once.
+        # UnsupportedGeneralNameType: an x400Address or EDIPartyName, which
+        # cryptography can't decode, so none of the extensions can be read.
         raise ValueError(f"undecodable certificate: {exc}") from exc
     return cert
 
