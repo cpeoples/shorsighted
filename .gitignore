@@ -34,3 +34,10 @@ htmlcov/
 
 # hatch-vcs writes this at build time from the git tag
 src/shorsighted/_version.py
+
+# fuzz/fuzz_parsers.py writes seeds and libFuzzer finds here
+/fuzz/corpus/
+crash-*
+oom-*
+timeout-*
+slow-unit-*
