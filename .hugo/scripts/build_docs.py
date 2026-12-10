@@ -812,8 +812,8 @@ ICON_MAGIC = (b"\x89PNG", b"\x00\x00\x01\x00", b"GIF8", b"\xff\xd8\xff", b"RIFF"
 
 
 def target_host(target: str) -> str:
-    """smtps://smtp.yandex.com:465 -> smtp.yandex.com"""
-    return re.sub(r"^[a-z]+://", "", target).split("/")[0].rsplit(":", 1)[0].lower()
+    """smtps://smtp.yandex.com:465 -> smtp.yandex.com, pop3://pop.example:110 -> pop.example"""
+    return re.sub(r"^[a-z][a-z0-9]*://", "", target).split("/")[0].rsplit(":", 1)[0].lower()
 
 
 def base_domain(host: str) -> str:

@@ -4,6 +4,8 @@
 - {target: "pop.gmail.com:995", why: "POP3S, PQ"}
 - {target: "smtp.office365.com:587", why: "silent close on PQ-only hello; secp384r1 only"}
 - {target: "outlook.office365.com:993", why: "IMAPS, HRR to secp384r1"}
+- {target: "imap://outlook.office365.com:143", why: "IMAP STARTTLS"}
+- {target: "pop3://outlook.office365.com:110", why: "POP3 STARTTLS"}
 - {target: "imap.mail.yahoo.com:993", why: "alert unexpected_message on PQ-only hello"}
 - {target: "smtp.mail.yahoo.com:465", why: "SMTPS, PQ"}
 - {target: "smtp.fastmail.com:587", why: "SMTP STARTTLS, PQ"}

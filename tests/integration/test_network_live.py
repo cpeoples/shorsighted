@@ -1,6 +1,6 @@
 """Live probes against public hosts known to negotiate X25519MLKEM768.
 
-Opt-in (pytest -m network); run nightly, never in default CI.
+Opt-in (pytest -m network); runs when CI is started by hand, never by default.
 """
 
 from __future__ import annotations
