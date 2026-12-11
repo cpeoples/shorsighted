@@ -199,6 +199,7 @@ def test_badge_matches_gauge(build_docs: ModuleType, tmp_path: Path) -> None:
         ("api16-normal-c-useast1a.tiktokv.com", "TikTok", "tiktokv.com"),
         ("www.sainsburys.co.uk", "Sainsbury's", "sainsburys.co.uk"),
         ("smtps://smtp.yandex.com:465", "Yandex", "yandex.com"),
+        ("pop3://outlook.office365.com:110", "Microsoft 365", "office365.com"),
         ("play.hulu.com", "Hulu", "hulu.com"),
         ("spclient.wg.spotify.com", "Spotify", "spotify.com"),
         ("smtp.gmail.com:587", "Gmail", "gmail.com"),

@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "17 5 * * *"   # nightly: live network + docker integration
   workflow_dispatch:
 
 permissions:
@@ -94,8 +92,10 @@ jobs:
       - if: always()
         run: docker compose -f docker/docker-compose.yml down
 
+  # Live public hosts. Manual only: the hourly Real-world workflow scans the
+  # same hosts on every run.
   network:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

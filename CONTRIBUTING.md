@@ -13,7 +13,7 @@ CI runs the same four commands. `pytest` skips the opt-in suites by default:
 ```bash
 docker compose -f docker/docker-compose.yml up -d --build --wait
 pytest -m docker        # real OpenSSL 3.5, OpenSSH, Postfix and Dovecot servers
-pytest -m network       # live public hosts (nightly in CI)
+pytest -m network       # live public hosts (manual runs of CI)
 pytest -m realworld     # differential tests against local OpenSSL/OpenSSH (manual)
 ```
 
@@ -49,10 +49,10 @@ The version comes from the latest `vX.Y.Z` git tag, so a clone needs its tags
 `pytest` runs the unit suite (fake servers, no network) and fails below 88%
 line coverage. In CI the unit suite runs on every pull request and push to
 `main`, on Ubuntu and Windows with Python 3.11 to 3.14 and on macOS with
-3.11 and 3.14 (pull requests and nightly). The Docker integration suite runs on pushes to `main`,
-nightly, and on pull requests labelled `integration`; the network suite
-runs nightly; the differential
-suite runs hourly in the Real-world workflow. A pull request can
+3.11 and 3.14 (pull requests). The Docker integration suite runs on pushes
+to `main` and on pull requests labelled `integration`; the network suite
+runs when CI is started by hand; the differential suite runs hourly in the
+Real-world workflow. A pull request can
 merge only when the `ci-ok` check is green. GitHub sometimes finds no macOS
 runner and cancels the job before it starts; `ci-ok` allows that, with a
 warning, but not a macOS test that runs and fails.

@@ -86,7 +86,7 @@ asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 markers = [
   "docker: integration tests that need docker compose and OpenSSL 3.5+ test servers (opt-in)",
-  "network: live probes against public hosts (opt-in, nightly)",
+  "network: live probes against public hosts (opt-in, manual CI runs)",
   "realworld: differential tests vs OpenSSL/OpenSSH on live public targets (opt-in, manual)",
   "perf: synthetic large-batch tests",
 ]
