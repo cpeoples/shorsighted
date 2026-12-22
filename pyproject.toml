@@ -54,7 +54,7 @@ dev = [
   "types-PyYAML==6.0.12.20261206",
   "types-jsonschema==4.26.0.20261006",
   # Runtime floors are ranges; pin the two whose output the docs/snapshot tests compare.
-  "typer==0.29.3",
+  "typer==0.29.4",
   "rich==15.0.0",
 ]
 
